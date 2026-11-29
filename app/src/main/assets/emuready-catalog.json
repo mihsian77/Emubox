@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-28T01:48:56Z",
+ "generated_at": "2026-11-29T00:09:02Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -214,7 +214,7 @@
    "modelName": "11 Pro",
    "brandName": "RedMagic",
    "socName": "Snapdragon 8 Elite Gen 5",
-   "listingsCount": 1513,
+   "listingsCount": 1514,
    "keys": [
     "11pro",
     "redmagic11pro"
@@ -280,7 +280,7 @@
    "modelName": "Pocket 6",
    "brandName": "Retroid",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 393,
+   "listingsCount": 395,
    "keys": [
     "pocket6",
     "retroidpocket6"
@@ -357,7 +357,7 @@
    "modelName": "Thor Base",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 157,
+   "listingsCount": 158,
    "keys": [
     "thorbase",
     "aynthorbase"
@@ -870,6 +870,17 @@
    ]
   },
   {
+   "id": "3efa1dd0-c568-42da-b468-47f4fe6ffb6d",
+   "modelName": "Poco F5",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 7+ Gen 2",
+   "listingsCount": 38,
+   "keys": [
+    "pocof5",
+    "xiaomipocof5"
+   ]
+  },
+  {
    "id": "7d61b924-da0f-4f25-a259-baa1585ef34e",
    "modelName": "Redmi Note 12",
    "brandName": "Xiaomi",
@@ -889,17 +900,6 @@
    "keys": [
     "galaxyzfold6",
     "samsunggalaxyzfold6"
-   ]
-  },
-  {
-   "id": "3efa1dd0-c568-42da-b468-47f4fe6ffb6d",
-   "modelName": "Poco F5",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 7+ Gen 2",
-   "listingsCount": 36,
-   "keys": [
-    "pocof5",
-    "xiaomipocof5"
    ]
   },
   {
@@ -1178,6 +1178,17 @@
    ]
   },
   {
+   "id": "b126ecd3-db3a-4d9e-b38e-b4beac749b73",
+   "modelName": "Galaxy A32 4G",
+   "brandName": "Samsung",
+   "socName": "Helio G80",
+   "listingsCount": 23,
+   "keys": [
+    "galaxya324g",
+    "samsunggalaxya324g"
+   ]
+  },
+  {
    "id": "fc4ef9e4-8df9-48b7-97b4-c9cace9a417f",
    "modelName": "Galaxy Tab S9",
    "brandName": "Samsung",
@@ -1387,17 +1398,6 @@
    ]
   },
   {
-   "id": "b126ecd3-db3a-4d9e-b38e-b4beac749b73",
-   "modelName": "Galaxy A32 4G",
-   "brandName": "Samsung",
-   "socName": "Helio G80",
-   "listingsCount": 18,
-   "keys": [
-    "galaxya324g",
-    "samsunggalaxya324g"
-   ]
-  },
-  {
    "id": "871b1dc3-98d8-4ff6-9a77-b0e83ffe0b12",
    "modelName": "Poco X3 Pro",
    "brandName": "Xiaomi",
@@ -1450,6 +1450,17 @@
    "keys": [
     "galaxys22ultra",
     "samsunggalaxys22ultra"
+   ]
+  },
+  {
+   "id": "47386701-8863-4b45-b265-44fc019e2c83",
+   "modelName": "13",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 8 Gen 2",
+   "listingsCount": 17,
+   "keys": [
+    "13",
+    "xiaomi13"
    ]
   },
   {
@@ -1516,6 +1527,17 @@
    "keys": [
     "note30",
     "infinixnote30"
+   ]
+  },
+  {
+   "id": "e9cef8ce-4114-42e3-8d90-2e6de4d19044",
+   "modelName": "Pad 7",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 7+ Gen 3",
+   "listingsCount": 16,
+   "keys": [
+    "pad7",
+    "xiaomipad7"
    ]
   },
   {
@@ -1626,28 +1648,6 @@
    "keys": [
     "galaxyzfold5",
     "samsunggalaxyzfold5"
-   ]
-  },
-  {
-   "id": "47386701-8863-4b45-b265-44fc019e2c83",
-   "modelName": "13",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 15,
-   "keys": [
-    "13",
-    "xiaomi13"
-   ]
-  },
-  {
-   "id": "e9cef8ce-4114-42e3-8d90-2e6de4d19044",
-   "modelName": "Pad 7",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 7+ Gen 3",
-   "listingsCount": 15,
-   "keys": [
-    "pad7",
-    "xiaomipad7"
    ]
   },
   {
@@ -2091,6 +2091,17 @@
    ]
   },
   {
+   "id": "f3b95d58-5ec6-4f98-8f3f-a8783f178cfe",
+   "modelName": "Edge 60 Fusion",
+   "brandName": "Motorola",
+   "socName": "Dimensity 7300",
+   "listingsCount": 10,
+   "keys": [
+    "edge60fusion",
+    "motorolaedge60fusion"
+   ]
+  },
+  {
    "id": "d31c4460-1ea8-49ce-98c8-a428d98c8179",
    "modelName": "Phone 3",
    "brandName": "Nothing",
@@ -2143,6 +2154,17 @@
    "keys": [
     "galaxys10e",
     "samsunggalaxys10e"
+   ]
+  },
+  {
+   "id": "c1f818e1-c93d-4678-9b94-6728f2f26303",
+   "modelName": "Galaxy S23",
+   "brandName": "Samsung",
+   "socName": "Exynos 2200",
+   "listingsCount": 10,
+   "keys": [
+    "galaxys23",
+    "samsunggalaxys23"
    ]
   },
   {
@@ -2231,17 +2253,6 @@
    "keys": [
     "pixel9pro",
     "googlepixel9pro"
-   ]
-  },
-  {
-   "id": "f3b95d58-5ec6-4f98-8f3f-a8783f178cfe",
-   "modelName": "Edge 60 Fusion",
-   "brandName": "Motorola",
-   "socName": "Dimensity 7300",
-   "listingsCount": 9,
-   "keys": [
-    "edge60fusion",
-    "motorolaedge60fusion"
    ]
   },
   {
@@ -2462,17 +2473,6 @@
    "keys": [
     "galaxys21ultra",
     "samsunggalaxys21ultra"
-   ]
-  },
-  {
-   "id": "c1f818e1-c93d-4678-9b94-6728f2f26303",
-   "modelName": "Galaxy S23",
-   "brandName": "Samsung",
-   "socName": "Exynos 2200",
-   "listingsCount": 8,
-   "keys": [
-    "galaxys23",
-    "samsunggalaxys23"
    ]
   },
   {
@@ -6219,7 +6219,7 @@
    "id": "9a00646e-8922-4bae-8f7c-6ee0e339f7bc",
    "modelName": "RG DDS",
    "brandName": "Anbernic",
-   "socName": "",
+   "socName": "Snapdragon G2 Gen 2",
    "listingsCount": 0,
    "keys": [
     "rgdds",
@@ -9044,7 +9044,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6304,
+   "listings": 6311,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9057,7 +9057,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3428,
+   "listings": 3429,
    "description": ""
   },
   {
@@ -9070,7 +9070,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2031,
+   "listings": 2032,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -9136,7 +9136,7 @@
    "systems": [
     "sony_playstation_2"
    ],
-   "listings": 298,
+   "listings": 299,
    "description": ""
   },
   {
@@ -9175,7 +9175,7 @@
    "systems": [
     "nintendo_wii_u"
    ],
-   "listings": 229,
+   "listings": 230,
    "description": ""
   },
   {
@@ -9306,7 +9306,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 57,
+   "listings": 61,
    "description": ""
   },
   {
@@ -9392,19 +9392,6 @@
    "description": ""
   },
   {
-   "id": "57ce003e-0117-412b-a065-e71971dce8b0",
-   "name": "MeloNX",
-   "logo": "melonx.png",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "nintendo_switch"
-   ],
-   "listings": 20,
-   "description": ""
-  },
-  {
    "id": "b22a565e-183d-46dc-850c-3ab63190b05e",
    "name": "Xenia",
    "logo": "xenia.png",
@@ -9413,6 +9400,19 @@
    "androidRepoUrl": "",
    "systems": [
     "microsoft_xbox_360"
+   ],
+   "listings": 22,
+   "description": ""
+  },
+  {
+   "id": "57ce003e-0117-412b-a065-e71971dce8b0",
+   "name": "MeloNX",
+   "logo": "melonx.png",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "nintendo_switch"
    ],
    "listings": 20,
    "description": ""
