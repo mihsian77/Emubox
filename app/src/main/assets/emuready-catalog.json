@@ -1,12 +1,12 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T00:09:02Z",
+ "generated_at": "2026-11-30T00:52:47Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
-  "devices": 805,
+  "devices": 808,
   "brands": 56,
-  "socs": 209,
+  "socs": 210,
   "systems": 21,
   "emulators": 50
  },
@@ -247,7 +247,7 @@
    "modelName": "Thor Pro",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 624,
+   "listingsCount": 625,
    "keys": [
     "thorpro",
     "aynthorpro"
@@ -401,7 +401,7 @@
    "modelName": "Poco X7 Pro",
    "brandName": "Xiaomi",
    "socName": "Dimensity 8400 Ultra",
-   "listingsCount": 143,
+   "listingsCount": 144,
    "keys": [
     "pocox7pro",
     "xiaomipocox7pro"
@@ -419,6 +419,17 @@
    ]
   },
   {
+   "id": "c0215117-4f4d-4a3b-b4db-31e51958d819",
+   "modelName": "Air X",
+   "brandName": "MANGMI",
+   "socName": "Snapdragon 662",
+   "listingsCount": 123,
+   "keys": [
+    "airx",
+    "mangmiairx"
+   ]
+  },
+  {
    "id": "851c6e38-607d-4d23-b11b-900ce96b9984",
    "modelName": "Odin 2",
    "brandName": "AYN",
@@ -427,17 +438,6 @@
    "keys": [
     "odin2",
     "aynodin2"
-   ]
-  },
-  {
-   "id": "c0215117-4f4d-4a3b-b4db-31e51958d819",
-   "modelName": "Air X",
-   "brandName": "MANGMI",
-   "socName": "Snapdragon 662",
-   "listingsCount": 122,
-   "keys": [
-    "airx",
-    "mangmiairx"
    ]
   },
   {
@@ -914,6 +914,17 @@
    ]
   },
   {
+   "id": "974e2c9d-9c66-4e54-9a43-5e698c9888d6",
+   "modelName": "Redmi Note 13",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 685",
+   "listingsCount": 35,
+   "keys": [
+    "redminote13",
+    "xiaomiredminote13"
+   ]
+  },
+  {
    "id": "803d8ae1-38b2-47b4-afa4-a2f71d9c95f2",
    "modelName": "E13",
    "brandName": "Motorola",
@@ -922,17 +933,6 @@
    "keys": [
     "e13",
     "motorolae13"
-   ]
-  },
-  {
-   "id": "974e2c9d-9c66-4e54-9a43-5e698c9888d6",
-   "modelName": "Redmi Note 13",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 685",
-   "listingsCount": 34,
-   "keys": [
-    "redminote13",
-    "xiaomiredminote13"
    ]
   },
   {
@@ -1101,6 +1101,17 @@
    ]
   },
   {
+   "id": "b126ecd3-db3a-4d9e-b38e-b4beac749b73",
+   "modelName": "Galaxy A32 4G",
+   "brandName": "Samsung",
+   "socName": "Helio G80",
+   "listingsCount": 26,
+   "keys": [
+    "galaxya324g",
+    "samsunggalaxya324g"
+   ]
+  },
+  {
    "id": "784c872b-61a5-4985-878d-8d4ea7ebe072",
    "modelName": "S24 FE",
    "brandName": "Samsung",
@@ -1175,17 +1186,6 @@
    "keys": [
     "edge50fusion",
     "motorolaedge50fusion"
-   ]
-  },
-  {
-   "id": "b126ecd3-db3a-4d9e-b38e-b4beac749b73",
-   "modelName": "Galaxy A32 4G",
-   "brandName": "Samsung",
-   "socName": "Helio G80",
-   "listingsCount": 23,
-   "keys": [
-    "galaxya324g",
-    "samsunggalaxya324g"
    ]
   },
   {
@@ -1596,6 +1596,17 @@
    ]
   },
   {
+   "id": "032e3960-6d5c-4030-8673-80d86ca40170",
+   "modelName": "Moto G51",
+   "brandName": "Motorola",
+   "socName": "Snapdragon 480+",
+   "listingsCount": 15,
+   "keys": [
+    "motog51",
+    "motorolamotog51"
+   ]
+  },
+  {
    "id": "894a884c-a3af-4c1c-8838-7e8da28ecc7d",
    "modelName": "Galaxy A04",
    "brandName": "Samsung",
@@ -1670,17 +1681,6 @@
    "keys": [
     "pocketevo",
     "ayaneopocketevo"
-   ]
-  },
-  {
-   "id": "032e3960-6d5c-4030-8673-80d86ca40170",
-   "modelName": "Moto G51",
-   "brandName": "Motorola",
-   "socName": "Snapdragon 480+",
-   "listingsCount": 14,
-   "keys": [
-    "motog51",
-    "motorolamotog51"
    ]
   },
   {
@@ -6194,6 +6194,39 @@
    ]
   },
   {
+   "id": "9f6d5e16-b94e-442c-88df-3ad676cf8e7c",
+   "modelName": "Odin 3 Portal",
+   "brandName": "AYN",
+   "socName": "Dragonwing Q8",
+   "listingsCount": 0,
+   "keys": [
+    "odin3portal",
+    "aynodin3portal"
+   ]
+  },
+  {
+   "id": "eb3ea17a-fb59-4d47-a21a-7f71cf8ca8cb",
+   "modelName": "Odin 3 Portal Max",
+   "brandName": "AYN",
+   "socName": "Dragonwing Q8",
+   "listingsCount": 0,
+   "keys": [
+    "odin3portalmax",
+    "aynodin3portalmax"
+   ]
+  },
+  {
+   "id": "50c01b3f-7d2d-4f27-9cdb-8ef554542b11",
+   "modelName": "Odin 3 Portal Pro",
+   "brandName": "AYN",
+   "socName": "Dragonwing Q8",
+   "listingsCount": 0,
+   "keys": [
+    "odin3portalpro",
+    "aynodin3portalpro"
+   ]
+  },
+  {
    "id": "0126f707-eb4c-472a-b95e-637b06098d37",
    "modelName": "RG 477V",
    "brandName": "Anbernic",
@@ -9044,7 +9077,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6311,
+   "listings": 6314,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9057,7 +9090,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3429,
+   "listings": 3431,
    "description": ""
   },
   {
@@ -9123,7 +9156,7 @@
     "nintendo_gamecube",
     "nintendo_wii"
    ],
-   "listings": 384,
+   "listings": 385,
    "description": ""
   },
   {
@@ -9149,7 +9182,7 @@
    "systems": [
     "nintendo_3ds"
    ],
-   "listings": 262,
+   "listings": 263,
    "description": "Azahar is an open-source 3DS emulator project based on Citra. It was created from the merging of PabloMK7's Citra fork and the Lime3DS project, both of which emerged shortly after Citra was taken down. The goal of this project is to be the de-facto platform for future development"
   },
   {
@@ -9299,14 +9332,14 @@
   {
    "id": "435a39f7-72d1-4e98-b633-f0fe25280fcc",
    "name": "DroidDeck",
-   "logo": "",
+   "logo": "droiddeck.webp",
    "repositoryUrl": "https://github.com/Droid-Deck/DroidDeck",
    "officialUrl": "https://github.com/Droid-Deck/DroidDeck",
    "androidRepoUrl": "https://github.com/Droid-Deck/DroidDeck",
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 61,
+   "listings": 62,
    "description": ""
   },
   {
@@ -9446,7 +9479,7 @@
   {
    "id": "d887dca2-3217-4e79-ae7f-35f876935271",
    "name": "ARMSX3",
-   "logo": "",
+   "logo": "armsx3.webp",
    "repositoryUrl": "https://github.com/ARMSX2/ARMSX3",
    "officialUrl": "https://github.com/ARMSX2/ARMSX3",
    "androidRepoUrl": "https://github.com/ARMSX2/ARMSX3",
@@ -9670,7 +9703,7 @@
   {
    "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
    "name": "NX",
-   "logo": "",
+   "logo": "nx.webp",
    "repositoryUrl": "https://github.com/seedds/nxnative",
    "officialUrl": "https://github.com/seedds/nxnative",
    "androidRepoUrl": "https://github.com/seedds/nxnative",
@@ -9679,12 +9712,12 @@
     "nintendo_switch"
    ],
    "listings": 0,
-   "description": "This is a collective emulator category for all the NxNative, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
+   "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
   },
   {
    "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
    "name": "touchHLE",
-   "logo": "",
+   "logo": "touchhle.webp",
    "repositoryUrl": "https://github.com/touchHLE/touchHLE",
    "officialUrl": "https://github.com/touchHLE/touchHLE",
    "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
