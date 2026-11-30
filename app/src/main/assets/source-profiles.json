@@ -370,6 +370,16 @@
       ],
       "caution": "实验项目，README 明确警告可能卡死应用、GPU 故障、需要重启设备"
     },
+    "panvk-jm-kirin": {
+      "fit": "面向麒麟 Mali GPU 的 PanVK JM 后端驱动构建。",
+      "how": [
+        "下载机型对应的 zip",
+        "Winlator 容器「显卡驱动」里导入",
+        "重启容器生效"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "panvk-kirin990": {
       "fit": "华为 P40 / Kirin 990（Mali-G76 MC16）的 PanVK 驱动，基于原厂 mali_kbase",
       "how": [
