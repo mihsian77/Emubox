@@ -2477,43 +2477,15 @@
       "latest_body": "## VKWIND11 v0.3.0-alpha\n\nFirst alpha release of the performance-optimized VKWIND11 for Risk of Rain 2 (30 FPS target).\n\n### Performance Optimizations (Phase 1-3)\n\n**Pipeline (Phase 2):**\n- POD PipelineKey — zero heap allocations per hash (was std::vector iteration)\n- Async pipeline compilation — skip draw on cache miss instead of blocking\n- Device-level shader module cache — no SM4→SPIR-V re-translation on shader switch\n- State batching — skip redundant `vkCmdBindPipeline` calls"
     },
     {
-      "id": "panvk-minegraph",
-      "name": "PanVK (MineGraph)",
-      "owner": "MineGraph-bilibili",
-      "repo": "MineGraph-bilibili/panvk-Android",
-      "api_url": "https://api.github.com/repos/MineGraph-bilibili/panvk-Android",
-      "gpu_vendor": "ARM",
-      "gpu_arch": "Mali G710/G610/G615/G715/G720",
-      "gpu_models": [
-        "Mali-G710",
-        "Mali-G610",
-        "Mali-G615",
-        "Mali-G715",
-        "Mali-G720"
-      ],
-      "driver_type": "wrapper",
-      "frontend": "Vortek",
-      "target_emulator": "Winlator",
-      "package_format": "zip",
-      "maturity": "experimental",
-      "description": "面向安卓 Mali GPU 的 Mesa PanVK 原生 Vulkan 驱动构建。",
-      "notes": "",
-      "companion": "",
-      "filters": [],
-      "stars": 28,
-      "updated_at": "2026-11-25T12:18:13Z",
-      "latest_tag": "Mesa.26.3.0-panvk.8",
-      "latest_date": "2026-11-19T14:06:14Z",
-      "latest_body": "# Mesa 26.3.0 panvk.8 — Release Notes\n\n> 中英双语发布说明。对比上一版 `Mesa.26.3.0-panvk.7`。\n> 测试设备：ARM Mali-G715 Immortalis MC11，Winlator Mali。\n\n---\n\n## 简体中文\n\n### 发布内容\n\n| 项目 | 值 |\n| --- | --- |\n| 产物 | `Mesa.26.3.0-panvk.8.zip` |\n| 大小 | 7,529,991 字节 |\n| SHA-256 | `e71e23cdd2ddf52f72d7c348b5754df323cd56fbe6e0087b4c5c9b116565be4b` |\n| MD5 | `72c93941f0ee98b3f234d7cdb3eba00a` |\n| 包内文件 | `libvulkan_panfrost.so`、`meta.json` |\n| `packageVersion` / `minApi` | `26.3.0-panvk.8` / `30` |\n| 驱动显示名 / 版本 | `Mesa 26.3.0 panvk` / `Mesa 26.3.0-devel` |\n| 驱动库 SHA-256 | `e894207420d5a166a7c56bccc10dd8361a557c62d7b4216d00757e3749d61aea` |\n| 驱动库 Build ID | `84e24b81922d613a8a46121b86ffabd977180789` |\n\n驱动提供 DirectX 9/10/11（DXVK）与 DirectX 12（VKD3D-Proton）所需的 Vulkan 能力，继续内置 BC1–BC7 纹理转码（BC1–3→ETC2、BC4/5→EAC、BC6H/BC7→ASTC 4x4）。"
-    },
-    {
       "id": "panvk-jm-kirin",
       "name": "PanVK JM (Kirin)",
       "owner": "MineGraph-bilibili",
-      "repo": "MineGraph-bilibili/panvk-JM-kirin",
+      "repo": "panvk-JM-kirin",
       "api_url": "https://api.github.com/repos/MineGraph-bilibili/panvk-JM-kirin",
       "gpu_vendor": "ARM",
-      "gpu_arch": "Kirin Mali v6/v7/v9",
+      "gpu_arch": [
+        "valhall"
+      ],
       "gpu_models": [
         "Kirin-Mali-v6",
         "Kirin-Mali-v7",
@@ -2526,8 +2498,13 @@
       "maturity": "experimental",
       "description": "面向麒麟 Mali GPU 的 PanVK JM 后端驱动构建。",
       "notes": "",
-      "companion": "",
-      "filters": [],
+      "companion": [],
+      "filters": {
+        "default": [
+          "PanVK",
+          "Kirin"
+        ]
+      },
       "stars": 8,
       "updated_at": "2026-11-25T17:55:18Z",
       "latest_tag": "v1.0.0-jm",
