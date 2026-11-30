@@ -28,7 +28,7 @@ FAMILIES = {
     }),
     "microsoft": ("微软系", {"xbox", "xbox360"}),
     "sega": ("世嘉系", {
-        "dreamcast", "saturn", "mega-drive", "master-system", "game-gear",
+        "dreamcast", "saturn", "mega-drive", "sega-32x", "master-system", "game-gear",
         "sg-1000", "model3",
     }),
     # 街机与冷门掌机合并（设计稿「街机与掌机」）：单条太薄，合起来才有二级意义
@@ -39,7 +39,7 @@ FAMILIES = {
     "retro-computer": ("复古电脑", {
         "dos", "amiga", "c64", "msx", "apple2", "pc-98", "zx-spectrum",
         "atari-st", "pc-6001", "amstrad-cpc", "philips-p2000", "nc2000",
-        "pico-8",
+        "pico-8", "fm-1",
     }),
     "mobile-legacy": ("老移动系统", {
         "java-me", "symbian", "brew", "windows-mobile", "zeebo",

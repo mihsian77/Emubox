@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "updated_at": "2026-11-26T13:20:00Z",
+  "version": "1.1.2",
+  "updated_at": "2026-11-30T08:56:50Z",
   "description": "EmuHub 驱动仓库注册表，按 GPU 厂商/架构/型号自动分类匹配",
   "repositories": [
     {
@@ -43,7 +43,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "stable",
-      "stars": 5214,
+      "stars": 5211,
       "description": "Skyline / Strato / Vita3K / Yuzu 通用的 Adreno 驱动集，A6xx–A7xx 型号覆盖最广",
       "notes": "长期维护，兼容性最好",
       "companion": [],
@@ -105,7 +105,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "stable",
-      "stars": 1393,
+      "stars": 1370,
       "description": "从 Mesa 源码自动构建 Turnip，同时提供高通官方驱动",
       "notes": "通用 turnip 源；最新 v891.7 为 Honor 固件提取的闭源 Qualcomm 驱动（A8xx），混有闭源包，安装前留意",
       "companion": [],
@@ -206,7 +206,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "stable",
-      "stars": 982,
+      "stars": 974,
       "description": "第三方 Turnip 编译，一套包覆盖 A6xx / A7xx / A8xx，每日跟进上游",
       "notes": "活跃：2026-08-17 T30-toasted 发布；turnip + adrenotools 通用",
       "companion": [],
@@ -280,10 +280,10 @@
           "Mesa"
         ]
       },
-      "updated_at": "2026-11-29T10:37:26Z",
-      "latest_tag": "29_nov_2026",
-      "latest_date": "2026-11-29T10:37:26Z",
-      "latest_body": "**Nov 29, 2026**: Mesa v26.3.1 Hotfix (KernelSU & APatch OverlayFS)\n\n## KernelSU, Magisk, and APatch supported\n## Android 14 and above required to install\n\n* 🛠️ **KernelSU & APatch Fix:** Added native `/vendor` partition layout alongside `/system/vendor` with appropriate SELinux contexts, resolving module overlay issues on devices with dedicated vendor partitions (e.g. Lenovo Legion Y700).\n* ✅ **Turnip (Vulkan driver):** Mesa 26.3.1 stable."
+      "updated_at": "2026-11-20T18:50:16Z",
+      "latest_tag": "20_nov_2026",
+      "latest_date": "2026-11-20T18:50:16Z",
+      "latest_body": "**Nov 20, 2026**: Updated Mesa to v26.3.1\n\n## KernelSU, Magisk, and APatch supported\n## Android 14 and above required to install\n\n* ✅ **Turnip (Vulkan driver)** upgraded to **Mesa 26.3.1**, synced with latest upstream changes.\n* ⚡ Continued **performance improvements** and **bug fixes** for various Vulkan games and applications.\n* 🎮 Enhanced compatibility and support for newer **Qualcomm Adreno GPUs**.\n* 🧩 Additional tuning for Android-specific driver quirks and rendering edge cases."
     },
     {
       "id": "banner",
@@ -333,7 +333,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "ci",
-      "stars": 275,
+      "stars": 273,
       "description": "自动构建最新 Mesa Turnip，bleeding-edge",
       "notes": "CI 自动构建，最新但可能不稳定",
       "companion": [],
@@ -359,10 +359,10 @@
           "710-720-Test"
         ]
       },
-      "updated_at": "2026-11-29T18:58:47Z",
-      "latest_tag": "v27.0.0-20261129-r3",
-      "latest_date": "2026-11-29T18:58:47Z",
-      "latest_body": "> ⚠️ **Automated build** from Mesa `main`: checked by CI, **not tested on a device.**\n\n> ❌ The **Wayland** build of **A8xx** didn't build this run. Its X11 zip is fine.\n\n> ❌ The **Wayland** build of **Banners-AIO** didn't build this run. Its X11 zip is fine.\n\n> ❌ The **Linux** build of **A8xx** didn't build this run. Its X11 zip is fine.\n\n> ❌ The **Linux** build of **Banners-AIO** didn't build this run. Its X11 zip is fine.\n\n| Mesa | |\n| :--- | :--- |"
+      "updated_at": "2026-11-27T01:16:49Z",
+      "latest_tag": "v27.0.0-20261127",
+      "latest_date": "2026-11-27T01:16:49Z",
+      "latest_body": "> ⚠️ **Automated build** from Mesa `main`: checked by CI, **not tested on a device.**\n\n| Mesa | |\n| :--- | :--- |\n| **Commit** | [`3a7226f`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/3a7226f64c839cffb5be00d98e77687cd2aaac8a) |\n| **Commit title** | intel/gen: Fix byte-to-word source region validation |\n| **Vulkan version** | Vulkan 1.4.368 |\n| **Date** | 2026-11-27 |\n\n### Downloads\n\n| Driver | GPUs | X11 / AdrenoTools | Bannerlator Wayland | Linux runtime |"
     },
     {
       "id": "ilhan-athn7-ci",
@@ -475,7 +475,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "experimental",
-      "stars": 496,
+      "stars": 495,
       "description": "面向 Adreno 8xx 的 Turnip 构建，作者自述为实验性版本。",
       "notes": "",
       "companion": [],
@@ -772,7 +772,7 @@
       "target_emulator": "winlator",
       "package_format": "adpkg",
       "maturity": "stable",
-      "stars": 147,
+      "stars": 140,
       "description": "Adreno 710 / 720 / 722 的 Turnip，分 Winlator glibc 与通用两版",
       "notes": "710 用户首选",
       "companion": [],
@@ -811,7 +811,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "experimental",
-      "stars": 53,
+      "stars": 49,
       "description": "Adreno 8xx Turnip，修复显示损坏问题",
       "notes": "遇到花屏/显示异常时尝试",
       "companion": [],
@@ -843,7 +843,7 @@
       "target_emulator": "winlator",
       "package_format": "zip",
       "maturity": "beta",
-      "stars": 214,
+      "stars": 200,
       "description": "Mali-G57 PanVK 驱动，D3D11+DXVK 2.x 已可用，专为 Winlator 调优",
       "notes": "G57 用户首选，需配合 FristOneRR-Wrapper",
       "companion": [
@@ -878,7 +878,7 @@
       "target_emulator": "winlator",
       "package_format": "zip",
       "maturity": "alpha",
-      "stars": 39,
+      "stars": 38,
       "description": "Mali-G52（Bifrost JM）PanVK，V7 起支持几何着色器，仍是 alpha",
       "notes": "G52 早期支持，可能不稳定",
       "companion": [
@@ -913,7 +913,7 @@
       "target_emulator": "winlator",
       "package_format": "zip",
       "maturity": "alpha",
-      "stars": 27,
+      "stars": 26,
       "description": "Helio G99/Mali-G57 MC2 JM 前端 PanVK，FourFectVK 构建",
       "notes": "针对 G99 设备测试，含详细研究文档",
       "companion": [
@@ -1019,7 +1019,7 @@
       "target_emulator": "generic",
       "package_format": "so",
       "maturity": "beta",
-      "stars": 191,
+      "stars": 185,
       "description": "独立 Mesa PanVK 驱动，直接通过 Android mali_kbase 通信，持续更新",
       "notes": "提供 android 和 glibc 两个 .so，beta 活跃开发中",
       "companion": [],
@@ -1090,7 +1090,7 @@
       "target_emulator": "generic",
       "package_format": "so",
       "maturity": "experimental",
-      "stars": 31,
+      "stars": 28,
       "description": "GameForce Ace 掌机 Mali-G610 PanVK",
       "notes": "掌机设备专用",
       "companion": [],
@@ -1122,7 +1122,7 @@
       "target_emulator": "generic",
       "package_format": "so",
       "maturity": "experimental",
-      "stars": 48,
+      "stars": 43,
       "description": "Anbernic RG556 掌机 Mali-G57 PanVK",
       "notes": "掌机设备专用",
       "companion": [
@@ -1251,7 +1251,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "experimental",
-      "stars": 91,
+      "stars": 86,
       "description": "JimVulkan 的 radv-xclipse：把 Mesa RADV 移植到三星 Xclipse GPU",
       "notes": "v1.6.0 2026-10-13；替代原 Matheus-TestUser1 停更仓库",
       "companion": [],
@@ -1314,7 +1314,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "beta",
-      "stars": 103,
+      "stars": 101,
       "description": "WinNative 团队构建的 Turnip 合集，按设备分批发布",
       "notes": "同时提供 Android 包与 Linux 变体",
       "companion": [],
@@ -1376,7 +1376,7 @@
       "target_emulator": "winlator",
       "package_format": "adpkg",
       "maturity": "experimental",
-      "stars": 305,
+      "stars": 302,
       "description": "基于 Mesa 26.3 的优化定制 Turnip，分 ULTIMATE 与 Universal 两版",
       "notes": "IR3 编译器优化 + 4GB 着色器缓存，塞尔达 TOTK/BOTW 花屏修复",
       "companion": [],
@@ -1424,7 +1424,7 @@
       "target_emulator": "winlator",
       "package_format": "zip",
       "maturity": "beta",
-      "stars": 148,
+      "stars": 141,
       "description": "Mesa 官方 PanVK 上游移植：Mali 全架构（Bifrost/Valhall/CSF）免 root 运行于原厂 kbase",
       "notes": "v1.4.0（r8）基于 Mesa 27.0.0-devel，新增 Valhall 一代与 CSF（G610/G710/G615/G715/G720）支持；Vulkan 1.3（CSF 报 1.4），几何/曲面细分 compute 模拟，DXVK+zink 可用；实测机型覆盖 S10e/S20/S21/Tab S6 Lite/Tab S10+ 等",
       "companion": [],
@@ -1588,7 +1588,7 @@
       "target_emulator": "generic",
       "package_format": "zip",
       "maturity": "experimental",
-      "stars": 197,
+      "stars": 189,
       "description": "面向 Adreno 865 的 Turnip 修改版（TurnipZ），主打模拟器帧率与画面稳定",
       "notes": "对比 StevenMXZ R5 提升明显（Switch 模拟 5 款实测无崩溃）；仅 sysmem 无 GMEM；实测 zip 含 meta.json 合规，活跃（2026-10-11）",
       "companion": [],
@@ -1656,7 +1656,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "experimental",
-      "stars": 15,
+      "stars": 12,
       "notes": "faux123 全家桶之一：Ace/RG556/RP4Pro/Pixel7 按 GPU 型号分发；活跃（2026-10-13 v0.10.0）",
       "companion": [
         "faux123-ace",
@@ -1690,7 +1690,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "experimental",
-      "stars": 31,
+      "stars": 28,
       "notes": "v1.0.0 起与 ace/pixel7/rg556 四仓发布同一 adpkg 包（同名同字节），四设备全部实测；活跃（2026-10-29 v1.1.3 修 WWE 12 掉 GPU）",
       "companion": [
         "faux123-ace",
@@ -1815,7 +1815,7 @@
       "target_emulator": "generic",
       "package_format": "zip",
       "maturity": "experimental",
-      "stars": 13,
+      "stars": 12,
       "notes": "Lemon-Ade-v0.0.7 2026-10-13；配合 Lemon Project Switch 模拟器使用",
       "companion": [
         "ghaelv-lemon-project"
@@ -1823,7 +1823,7 @@
       "filters": {
         "default": []
       },
-      "updated_at": "2026-11-27T15:52:39Z",
+      "updated_at": "2026-11-23T21:22:22Z",
       "latest_tag": "",
       "latest_date": "",
       "latest_body": ""
@@ -1874,7 +1874,7 @@
       "target_emulator": "winlator",
       "package_format": "tzst",
       "maturity": "stable",
-      "stars": 143,
+      "stars": 144,
       "description": "BannerHub Wrapper 目录：wmali-wrapper/compat-bcn/gamenative/original 等 14 个 Vulkan/GL 包装层",
       "notes": "wrappers-v1 2026-07-20（App 读仓库 wrappers.json 清单，不依赖 release 标签顺序；Rutabaga/linuxfs/steamdeck 等混装 release 已过滤）",
       "companion": [],
@@ -1965,7 +1965,7 @@
       "description": "Rutabaga GPU 虚拟化库，Rust 编写，供 Cuttlefish 等虚拟设备使用。",
       "pushed_at": "2026-10-20",
       "updated_at": "2026-08-06T14:16:04Z",
-      "stars": 79,
+      "stars": 78,
       "latest_tag": "v0.1.85",
       "latest_date": "2026-08-06T14:16:04Z",
       "latest_body": "## What's Changed\n* rutabaga: Fix map_placed implementation for fixed mappings by @valentineburley in https://github.com/magma-gpu/rutabaga_gfx/pull/65\n* Fixes to magma-gpu crates by @gurchetansingh in https://github.com/magma-gpu/rutabaga_gfx/pull/67\n* Fixes ported from libkrun's downstream rutabaga_gfx by @dorindabassey in https://github.com/magma-gpu/rutabaga_gfx/pull/68\n* rutabaga release 0.1.85 + flexible array removal by @gurchetansingh in https://github.com/magma-gpu/rutabaga_gfx/pull/69",
@@ -2005,7 +2005,7 @@
       },
       "strict_filter": true,
       "updated_at": "2026-10-13T03:33:30Z",
-      "stars": 143,
+      "stars": 144,
       "latest_tag": "rutabaga-drivers-v1",
       "latest_date": "2026-10-13T03:33:30Z",
       "latest_body": "Rutabaga Turnip (Mesa freedreno) Vulkan drivers for Adreno, repackaged from GameHub as AdrenoTools zips (meta.json + libvulkan_freedreno.so).\n\n- **Rutabaga-26.10.10**: Mesa 26.3.0-devel git-b00479181d. Newest: Uncharted A6xx/A7xx compat + SSBO emulation, Assassin's Creed IV work, indexed-draw hang workaround (witcher3-hdr branch).\n- **Rutabaga-26.09.24**: Mesa 26.3.0-devel git-511bc6093f. First Rutabaga build (R33): Uncharted + Onimusha profiles, Wave32 option, mesh-shader opt-out."
@@ -2090,7 +2090,7 @@
       "target_emulator": "droiddeck",
       "package_format": "zip",
       "maturity": "ci",
-      "stars": 52,
+      "stars": 49,
       "description": "DroidDeck 官方每周构建的 Turnip 驱动包，同时出 Android 与 ARM Linux 两套，Mesa 27.0.0-devel 基线",
       "notes": "2026-11-12 收录。与 DroidDeck 客户端同源，装 DroidDeck 后可在其驱动选择器直接导入。Mesa 27.0.0-devel @34c83ff",
       "companion": [],
@@ -2124,7 +2124,7 @@
       "target_emulator": "generic",
       "package_format": "zip",
       "maturity": "beta",
-      "stars": 219,
+      "stars": 206,
       "description": "Mali v7/v9/v11 的 Vulkan 驱动，基于原厂 kbase 内核驱动，供 ARMSX2、Dolphin、hakuX、Vita3K-Plus 等自定义驱动模拟器使用",
       "notes": "2026-11-12 收录。Mali 侧目前型号覆盖最全的第三方驱动包；同 owner 的 armsx2-turnip 为 Adreno 分支，挂 companion",
       "companion": [
@@ -2158,7 +2158,7 @@
       "target_emulator": "anka-native",
       "package_format": "zip",
       "maturity": "stable",
-      "stars": 22,
+      "stars": 21,
       "description": "Adreno 8xx 的 Mesa Turnip，带 Anka 补丁，专为 Anka Native 构建",
       "notes": "2026-11-12 收录。Anka Native 的配套驱动，从 App 内 GPU 驱动设置导入。Mesa 基线 db6c407",
       "companion": [],
@@ -2192,7 +2192,7 @@
       "target_emulator": "generic",
       "package_format": "zip",
       "maturity": "beta",
-      "stars": 82,
+      "stars": 78,
       "description": "针对 Adreno 722 调优的 Turnip 驱动（Duo 版），Mesa 基线较新",
       "notes": "2026-11-12 收录。Adreno 722 是 2026 年中端主力（骁龙 6 Gen 4 / 7s Gen 3），专用构建少",
       "companion": [],
@@ -2260,7 +2260,7 @@
       "target_emulator": "generic",
       "package_format": "zip",
       "maturity": "experimental",
-      "stars": 10,
+      "stars": 9,
       "description": "华为 P40 / Kirin 990（Mali-G76 MC16）的 PanVK 驱动，基于原厂 mali_kbase",
       "notes": "2026-11-12 收录。该 owner 按「SoC × 运行环境」拆了多个仓，本条为 Kirin 990 主条，Bifrost 另一仓挂 companion",
       "companion": [
@@ -2298,7 +2298,7 @@
       "target_emulator": "winlator",
       "package_format": "zip",
       "maturity": "beta",
-      "stars": 159,
+      "stars": 158,
       "description": "三星 Xclipse 的 Vortek 驱动包，按 Exynos 机型分包，Winlator 直接加载",
       "notes": "2.1（2026-06-06）起 release 直接发 MdiEx v3.2 包；与 avavo/MdiEx 同源，互为 companion。Nativo 包走原生路径，不经 Vortek",
       "companion": [
@@ -2373,7 +2373,7 @@
       "target_emulator": "generic",
       "package_format": "zip",
       "maturity": "beta",
-      "stars": 113,
+      "stars": 112,
       "description": "nihui 独立维护的 Android Mesa Turnip 构建，每个 Mesa 版本跟一次",
       "notes": "26.3.1（2026-11-19）；单 zip 内为 libvulkan_freedreno.so，导入式加载",
       "companion": [],
@@ -2410,10 +2410,10 @@
           "libvulkan_wrapper"
         ]
       },
-      "updated_at": "2025-08-22T11:16:05Z",
-      "latest_tag": "v0.0.5r5",
-      "latest_date": "2025-08-22T11:16:05Z",
-      "latest_body": "See https://github.com/leegao/bionic-vulkan-wrapper/releases/tag/v0.0.4 for instructions on how to use it\n\nMissing Feature/Extension emulation for Winlator Bionic on:\n\n1. Adreno 6XX stuck on 512.502 (BCn)\n2. Some Mali devices (e.g. Pixel 8)\n3. Some Xclipse devices\n\nFor Mali devices, be sure to:\n\n1. Try using dxvk 1.5.5 if 1.10.3 doesn't work"
+      "updated_at": "2026-05-21T17:12:20Z",
+      "latest_tag": "ETC2-Milestone-2",
+      "latest_date": "2026-05-21T17:12:20Z",
+      "latest_body": "Enable ETC2 transcoding (lower quality, significantly lower vram heap usage), set the following environment variable:\n\n```\nUSE_IMAGE_VIEW=0\n```\n\nDoc: https://docs.google.com/document/d/1lyu7vRDGmXe3G0DedLf9aiBVK9pElZ9lzdGqAUd0B8o/edit?usp=sharing\n\n---\n\nTest Results - see https://photos.app.goo.gl/forSrmjpWwfHkSrW8\n\n## DOG WITCH\n\n**Full Quality - RGBA8**:\n\n2046MB of vram used, the stars on the hat and the particle effects are all full quality"
     },
     {
       "id": "xclipse-radv-aaditya",
@@ -2471,10 +2471,68 @@
           "d3d11"
         ]
       },
-      "updated_at": "2026-09-30T14:29:48Z",
-      "latest_tag": "v0.2.2",
-      "latest_date": "2026-09-30T14:29:48Z",
-      "latest_body": "## VKWIND11 v0.2.2\n\n### Features\n- **Texture initial data upload** — `CreateTexture2D` with `D3D11_SUBRESOURCE_DATA` now uploads pixel data to GPU via staging buffer + `vkCmdCopyBufferToImage` with proper layout transitions (was previously a TODO)\n\n### Bug Fixes\n- **vkMapMemory return value** — `VkResult` 0 = VK_SUCCESS, not boolean true. The upload code silently skipped due to inverted condition"
+      "updated_at": "2026-10-04T17:06:41Z",
+      "latest_tag": "v0.3.0-alpha",
+      "latest_date": "2026-10-04T17:06:41Z",
+      "latest_body": "## VKWIND11 v0.3.0-alpha\n\nFirst alpha release of the performance-optimized VKWIND11 for Risk of Rain 2 (30 FPS target).\n\n### Performance Optimizations (Phase 1-3)\n\n**Pipeline (Phase 2):**\n- POD PipelineKey — zero heap allocations per hash (was std::vector iteration)\n- Async pipeline compilation — skip draw on cache miss instead of blocking\n- Device-level shader module cache — no SM4→SPIR-V re-translation on shader switch\n- State batching — skip redundant `vkCmdBindPipeline` calls"
+    },
+    {
+      "id": "panvk-minegraph",
+      "name": "PanVK (MineGraph)",
+      "owner": "MineGraph-bilibili",
+      "repo": "MineGraph-bilibili/panvk-Android",
+      "api_url": "https://api.github.com/repos/MineGraph-bilibili/panvk-Android",
+      "gpu_vendor": "ARM",
+      "gpu_arch": "Mali G710/G610/G615/G715/G720",
+      "gpu_models": [
+        "Mali-G710",
+        "Mali-G610",
+        "Mali-G615",
+        "Mali-G715",
+        "Mali-G720"
+      ],
+      "driver_type": "wrapper",
+      "frontend": "Vortek",
+      "target_emulator": "Winlator",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "description": "面向安卓 Mali GPU 的 Mesa PanVK 原生 Vulkan 驱动构建。",
+      "notes": "",
+      "companion": "",
+      "filters": [],
+      "stars": 28,
+      "updated_at": "2026-11-25T12:18:13Z",
+      "latest_tag": "Mesa.26.3.0-panvk.8",
+      "latest_date": "2026-11-19T14:06:14Z",
+      "latest_body": "# Mesa 26.3.0 panvk.8 — Release Notes\n\n> 中英双语发布说明。对比上一版 `Mesa.26.3.0-panvk.7`。\n> 测试设备：ARM Mali-G715 Immortalis MC11，Winlator Mali。\n\n---\n\n## 简体中文\n\n### 发布内容\n\n| 项目 | 值 |\n| --- | --- |\n| 产物 | `Mesa.26.3.0-panvk.8.zip` |\n| 大小 | 7,529,991 字节 |\n| SHA-256 | `e71e23cdd2ddf52f72d7c348b5754df323cd56fbe6e0087b4c5c9b116565be4b` |\n| MD5 | `72c93941f0ee98b3f234d7cdb3eba00a` |\n| 包内文件 | `libvulkan_panfrost.so`、`meta.json` |\n| `packageVersion` / `minApi` | `26.3.0-panvk.8` / `30` |\n| 驱动显示名 / 版本 | `Mesa 26.3.0 panvk` / `Mesa 26.3.0-devel` |\n| 驱动库 SHA-256 | `e894207420d5a166a7c56bccc10dd8361a557c62d7b4216d00757e3749d61aea` |\n| 驱动库 Build ID | `84e24b81922d613a8a46121b86ffabd977180789` |\n\n驱动提供 DirectX 9/10/11（DXVK）与 DirectX 12（VKD3D-Proton）所需的 Vulkan 能力，继续内置 BC1–BC7 纹理转码（BC1–3→ETC2、BC4/5→EAC、BC6H/BC7→ASTC 4x4）。"
+    },
+    {
+      "id": "panvk-jm-kirin",
+      "name": "PanVK JM (Kirin)",
+      "owner": "MineGraph-bilibili",
+      "repo": "MineGraph-bilibili/panvk-JM-kirin",
+      "api_url": "https://api.github.com/repos/MineGraph-bilibili/panvk-JM-kirin",
+      "gpu_vendor": "ARM",
+      "gpu_arch": "Kirin Mali v6/v7/v9",
+      "gpu_models": [
+        "Kirin-Mali-v6",
+        "Kirin-Mali-v7",
+        "Kirin-Mali-v9"
+      ],
+      "driver_type": "wrapper",
+      "frontend": "Vortek",
+      "target_emulator": "Winlator",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "description": "面向麒麟 Mali GPU 的 PanVK JM 后端驱动构建。",
+      "notes": "",
+      "companion": "",
+      "filters": [],
+      "stars": 8,
+      "updated_at": "2026-11-25T17:55:18Z",
+      "latest_tag": "v1.0.0-jm",
+      "latest_date": "2026-11-23T15:34:58Z",
+      "latest_body": "# mali-jm 1.0.0 (Mesa 27.0.0-devel, JM v6/v7/v9)\r\n\r\n正式发布包：`mali-jm-27.0.0-devel.zip`\r\nSHA256：`a301caa77e78f39b38ebbf86d47e1f833e44c358ab2e331f4998f186bd3fcccf`\r\npackageVersion：`3`\r\n\r\n## 支持的机型（仅 JM 后端 GPU）\r\n\r\n| 后端 | GPU | 麒麟平台示例 |\r\n| --- | --- | --- |\r\n| v9 | Mali-G78 | Kirin 9000 / 9000E |\r\n| v7 | Mali-G76 / G77 / G57 | Kirin 990 / 990 5G / 985 / 980 / 820 |\r\n| v6 | Mali-G72 / G52 / G51 / G31 | Kirin 970 / 810 / 710 / 710F |\r\n\r\n要求：原生 Arm kbase（`/dev/mali0`）、Android 12+ arm64、Winlator / AdrenoTools 环境。实测 Kirin 9000 系列（Mali-G78 MC24，arch 9，UAPI 11.38）。\r\n本包只覆盖 JM 后端；CSF 后端的 GPU 不在支持范围，非 Mali 的 GPU（例如 Maleoon）也不支持。\r\n\r\n## 做了什么优化\r\n\r\n- 回到干净的 JimVulkan/mali-panvk JM 提交路径，移除本地 fault-hardening / draw / 诊断补丁。\r\n- MEM_IMPORT 按 24 / 40 / 32 / 48 / 56 字节探测，记住并复用华为内核接受的 32 字节。\r\n- 56 字节 `base_jd_atom_v2` 优"
     }
   ]
 }
