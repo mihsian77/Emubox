@@ -16,7 +16,7 @@
    "ludashi_score": "480872",
    "gpu_equiv": {
     "name": "NVIDIA GeForce GTX 1650 Ti 4GB",
-    "score": 141966,
+    "score": 141944,
     "est": 141151,
     "ratio": 0.294
    }
@@ -53,7 +53,7 @@
    "ludashi_score": "807517",
    "gpu_equiv": {
     "name": "NVIDIA GeForce RTX 2070 8GB",
-    "score": 336823,
+    "score": 336821,
     "est": 336151,
     "ratio": 0.416
    }
@@ -73,8 +73,8 @@
    "antutu_clusters": "(1x 3.3GHz Cortex-X4 & 3x 3.15GHz Cortex-A720 & 2x 2.96GHz Cortex-A720 & 2x 2.27GHz Cortex-A520)",
    "ludashi_score": "1062717",
    "gpu_equiv": {
-    "name": "NVIDIA GeForce RTX 2080 Ti 11GB",
-    "score": 539575,
+    "name": "AMD Radeon RX 560 12GB",
+    "score": 540633,
     "est": 557398,
     "ratio": 0.525
    }
@@ -95,7 +95,7 @@
    "ludashi_score": "1159763",
    "gpu_equiv": {
     "name": "AMD Radeon RX 7700 XT 12GB",
-    "score": 614779,
+    "score": 614743,
     "est": 627438,
     "ratio": 0.541
    }
@@ -115,7 +115,7 @@
    "ludashi_score": "1308603",
    "gpu_equiv": {
     "name": "NVIDIA GeForce RTX 4070 Ti 12GB",
-    "score": 714608,
+    "score": 714605,
     "est": 715821,
     "ratio": 0.547
    }
@@ -135,7 +135,7 @@
    "ludashi_score": "1385516",
    "gpu_equiv": {
     "name": "AMD Radeon RX 6900 XT 16GB",
-    "score": 817089,
+    "score": 817287,
     "est": 835410,
     "ratio": 0.603
    }
@@ -155,7 +155,7 @@
    "ludashi_score": "1467056",
    "gpu_equiv": {
     "name": "AMD Radeon RX 6950 XT 16GB",
-    "score": 859747,
+    "score": 859536,
     "est": 876830,
     "ratio": 0.598
    }
@@ -174,7 +174,7 @@
    "ludashi_score": "724435",
    "gpu_equiv": {
     "name": "AMD Radeon RX 5700 8GB",
-    "score": 328730,
+    "score": 328734,
     "est": 328913,
     "ratio": 0.454
    }
@@ -193,7 +193,7 @@
    "ludashi_score": "996259",
    "gpu_equiv": {
     "name": "NVIDIA TITAN V 12GB",
-    "score": 517589,
+    "score": 517733,
     "est": 522320,
     "ratio": 0.524
    }
@@ -255,7 +255,7 @@
    "ludashi_score": "602793",
    "gpu_equiv": {
     "name": "AMD Radeon R9 200 Series 8GB",
-    "score": 158361,
+    "score": 158402,
     "est": 159224,
     "ratio": 0.264
    }
@@ -275,7 +275,7 @@
    "ludashi_score": "787766",
    "gpu_equiv": {
     "name": "NVIDIA GeForce RTX 3060 Laptop GPU 12GB",
-    "score": 346662,
+    "score": 346670,
     "est": 348273,
     "ratio": 0.442
    }
@@ -295,7 +295,7 @@
    "ludashi_score": "922847",
    "gpu_equiv": {
     "name": "NVIDIA GeForce RTX 3080 Laptop GPU 16GB",
-    "score": 467973,
+    "score": 467861,
     "est": 464817,
     "ratio": 0.504
    }
@@ -334,7 +334,7 @@
    "ludashi_score": "1372822",
    "gpu_equiv": {
     "name": "NVIDIA GeForce RTX 3080 12GB",
-    "score": 738478,
+    "score": 738385,
     "est": 735001,
     "ratio": 0.535
    }
