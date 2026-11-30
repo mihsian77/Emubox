@@ -1,6 +1,6 @@
 {
  "version": "1.2.0",
- "updated_at": "2026-11-29T00:00:00Z",
+ "updated_at": "2026-11-30T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + Winlator-Mali-Community-Configs；官方层：入门配置指引）",
  "generated": true,
  "gpu_combos": {
@@ -707,7 +707,7 @@
    ]
   },
   "Adreno-735": {
-   "configs": 96,
+   "configs": 97,
    "top": [
     {
      "combo": [
@@ -729,7 +729,7 @@
       ]
      ],
      "count": 10,
-     "share": 10.4
+     "share": 10.3
     },
     {
      "combo": [
@@ -3391,7 +3391,7 @@
  },
  "mali_combos": {
   "Mali-G57": {
-   "configs": 184,
+   "configs": 185,
    "top": [
     {
      "combo": [
@@ -3417,7 +3417,7 @@
       ]
      ],
      "count": 59,
-     "share": 32.1
+     "share": 31.9
     },
     {
      "combo": [
@@ -3443,7 +3443,7 @@
       ]
      ],
      "count": 18,
-     "share": 9.8
+     "share": 9.7
     },
     {
      "combo": [
@@ -3469,12 +3469,12 @@
       ]
      ],
      "count": 15,
-     "share": 8.2
+     "share": 8.1
     }
    ]
   },
   "Mali-G720": {
-   "configs": 176,
+   "configs": 179,
    "top": [
     {
      "combo": [
@@ -3500,7 +3500,7 @@
       ]
      ],
      "count": 28,
-     "share": 15.9
+     "share": 15.6
     },
     {
      "combo": [
@@ -3526,7 +3526,7 @@
       ]
      ],
      "count": 20,
-     "share": 11.4
+     "share": 11.2
     },
     {
      "combo": [
@@ -3552,7 +3552,7 @@
       ]
      ],
      "count": 14,
-     "share": 8.0
+     "share": 7.8
     }
    ]
   },
@@ -3806,7 +3806,7 @@
    ]
   },
   "Mali-G68": {
-   "configs": 35,
+   "configs": 36,
    "top": [
     {
      "combo": [
@@ -3832,7 +3832,7 @@
       ]
      ],
      "count": 14,
-     "share": 40.0
+     "share": 38.9
     },
     {
      "combo": [
@@ -3858,7 +3858,7 @@
       ]
      ],
      "count": 5,
-     "share": 14.3
+     "share": 13.9
     },
     {
      "combo": [
@@ -3884,7 +3884,7 @@
       ]
      ],
      "count": 4,
-     "share": 11.4
+     "share": 11.1
     }
    ]
   },
