@@ -1,11 +1,11 @@
 {
  "version": "1.2.0",
- "updated_at": "2026-11-30T00:00:00Z",
+ "updated_at": "2026-12-01T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + Winlator-Mali-Community-Configs；官方层：入门配置指引）",
  "generated": true,
  "gpu_combos": {
   "Adreno-830": {
-   "configs": 353,
+   "configs": 355,
    "top": [
     {
      "combo": [
@@ -70,13 +70,13 @@
        "2.8"
       ]
      ],
-     "count": 18,
-     "share": 5.1
+     "count": 19,
+     "share": 5.4
     }
    ]
   },
   "Mali-G57": {
-   "configs": 231,
+   "configs": 232,
    "top": [
     {
      "combo": [
@@ -98,7 +98,7 @@
       ]
      ],
      "count": 33,
-     "share": 14.3
+     "share": 14.2
     },
     {
      "combo": [
@@ -494,7 +494,7 @@
    ]
   },
   "Mali-G720": {
-   "configs": 119,
+   "configs": 120,
    "top": [
     {
      "combo": [
@@ -516,7 +516,7 @@
       ]
      ],
      "count": 14,
-     "share": 11.8
+     "share": 11.7
     },
     {
      "combo": [
@@ -538,7 +538,7 @@
       ]
      ],
      "count": 12,
-     "share": 10.1
+     "share": 10.0
     },
     {
      "combo": [
@@ -560,7 +560,7 @@
       ]
      ],
      "count": 7,
-     "share": 5.9
+     "share": 5.8
     }
    ]
   },
@@ -707,7 +707,7 @@
    ]
   },
   "Adreno-735": {
-   "configs": 97,
+   "configs": 98,
    "top": [
     {
      "combo": [
@@ -729,7 +729,7 @@
       ]
      ],
      "count": 10,
-     "share": 10.3
+     "share": 10.2
     },
     {
      "combo": [
@@ -751,7 +751,7 @@
       ]
      ],
      "count": 5,
-     "share": 5.2
+     "share": 5.1
     },
     {
      "combo": [
@@ -769,7 +769,7 @@
       ]
      ],
      "count": 2,
-     "share": 2.1
+     "share": 2.0
     }
    ]
   },
@@ -1948,7 +1948,7 @@
    ]
   },
   "Adreno-540": {
-   "configs": 13,
+   "configs": 14,
    "top": [
     {
      "combo": [
@@ -1970,7 +1970,7 @@
       ]
      ],
      "count": 3,
-     "share": 23.1
+     "share": 21.4
     },
     {
      "combo": [
@@ -1992,7 +1992,7 @@
       ]
      ],
      "count": 2,
-     "share": 15.4
+     "share": 14.3
     },
     {
      "combo": [
@@ -2014,7 +2014,7 @@
       ]
      ],
      "count": 1,
-     "share": 7.7
+     "share": 7.1
     }
    ]
   },
@@ -3557,7 +3557,7 @@
    ]
   },
   "Mali-G615": {
-   "configs": 159,
+   "configs": 160,
    "top": [
     {
      "combo": [
@@ -3583,7 +3583,7 @@
       ]
      ],
      "count": 21,
-     "share": 13.2
+     "share": 13.1
     },
     {
      "combo": [
@@ -3635,7 +3635,7 @@
       ]
      ],
      "count": 9,
-     "share": 5.7
+     "share": 5.6
     }
    ]
   },
