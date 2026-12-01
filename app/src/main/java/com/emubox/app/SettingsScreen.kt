@@ -2,6 +2,7 @@ package com.emubox.app
 
 import android.content.Intent
 import android.net.Uri
+import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -360,7 +361,7 @@ fun SettingsScreen(
             item {
                 GithubTokenCard()
             }
-
+            updateAndFeedbackSection()
             item {
                 SettingsSectionHeader(
                     title = appString(R.string.about_section),
@@ -469,6 +470,116 @@ private fun GithubTokenCard() {
                 )
             }
         }
+    }
+}
+
+// ── 更新与反馈（D-32 / D-33 / D-34）────────────────────────────
+
+/** 「更新与反馈」分区两块：分组标题 + 卡片。抽出来是为了给 SettingsScreen 主函数瘦身（结构闸门）。 */
+private fun androidx.compose.foundation.lazy.LazyListScope.updateAndFeedbackSection() {
+    item {
+        SettingsSectionHeader(
+            title = appString(R.string.update_section),
+            subtitle = appString(R.string.update_section_desc)
+        )
+    }
+    item {
+        UpdateAndFeedbackCard()
+    }
+}
+
+/**
+ * 更新检查（手动触发；冷启动自动检查在 MainActivity，6 小时节流）+ 反馈/提交收录入口。
+ * 反馈走 Issue 预填 + 复制兜底，绝不把 token 打进 APK。弹窗状态就地持有。
+ */
+@Composable
+private fun UpdateAndFeedbackCard() {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var checking by remember { mutableStateOf(false) }
+    var channel by remember { mutableStateOf(UpdateManager.getChannel(context)) }
+    var pendingUpdate by remember { mutableStateOf<UpdateManager.AppUpdateInfo?>(null) }
+    var feedbackOpen by remember { mutableStateOf(false) }
+    var submitOpen by remember { mutableStateOf(false) }
+
+    pendingUpdate?.let { info ->
+        UpdateDialog(info = info, onDismiss = { pendingUpdate = null })
+    }
+    if (feedbackOpen) {
+        FeedbackDialog(mode = FeedbackManager.Type.FEATURE, onDismiss = { feedbackOpen = false })
+    }
+    if (submitOpen) {
+        FeedbackDialog(mode = FeedbackManager.Type.SUBMIT, onDismiss = { submitOpen = false })
+    }
+
+    // 提示文案在普通 lambda 里用（Toast/协程不是 Composable 上下文），提前取出
+    val upToDateMsg = appString(R.string.update_up_to_date)
+    val checkFailedMsg = appString(R.string.update_check_failed)
+
+    SettingGroup {
+        SettingRow(
+            title = appString(R.string.update_check),
+            subtitle = appString(
+                R.string.update_check_desc,
+                UpdateManager.currentVersionName(context),
+                channel
+            ),
+            onClick = {
+                if (!checking) {
+                    checking = true
+                    scope.launch {
+                        val result = UpdateManager.check(context, manual = true)
+                        checking = false
+                        when (result) {
+                            is UpdateManager.CheckResult.Available -> pendingUpdate = result.info
+                            UpdateManager.CheckResult.UpToDate -> Toast.makeText(
+                                context,
+                                upToDateMsg,
+                                Toast.LENGTH_SHORT
+                            ).show()
+
+                            UpdateManager.CheckResult.Error -> Toast.makeText(
+                                context,
+                                checkFailedMsg,
+                                Toast.LENGTH_SHORT
+                            ).show()
+                        }
+                    }
+                }
+            }
+        )
+        SettingChoiceRow(
+            title = appString(R.string.update_channel),
+            subtitle = appString(R.string.update_channel_desc)
+        ) {
+            Row {
+                listOf("pre" to appString(R.string.update_channel_pre),
+                    "stable" to appString(R.string.update_channel_stable)
+                ).forEach { (value, label) ->
+                    TextButton(onClick = {
+                        UpdateManager.setChannel(context, value)
+                        channel = value
+                    }) {
+                        Text(
+                            label,
+                            color = if (channel == value) MaterialTheme.colorScheme.primary
+                            else MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+        }
+        SettingRow(
+            title = appString(R.string.feedback_entry),
+            subtitle = appString(R.string.feedback_entry_desc),
+            onClick = { feedbackOpen = true }
+        )
+        SettingRow(
+            title = appString(R.string.submit_entry),
+            subtitle = appString(R.string.submit_entry_desc),
+            showDivider = false,
+            onClick = { submitOpen = true }
+        )
     }
 }
 

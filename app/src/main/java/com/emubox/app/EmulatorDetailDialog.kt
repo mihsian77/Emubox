@@ -63,7 +63,6 @@ internal fun EmulatorDetailDialog(
             onDismiss = { showVersionDiff = false }
         )
     }
-
     Dialog(onDismissRequest = onDismiss) {
         Card(
             shape = RoundedCornerShape(24.dp),
@@ -506,7 +505,34 @@ internal fun EmulatorDetailDialog(
                         Text(appString(R.string.close))
                     }
                 }
+                DetailFeedbackActions(entry = entry)
             }
         }
+    }
+}
+
+/**
+ * 详情页反馈/提交入口（D-33/D-34）：看到问题的当下就能反馈，不用退回设置页。
+ * 自动带入条目与分区。状态就地持有，给 EmulatorDetailDialog 主函数瘦身（结构闸门）。
+ */
+@Composable
+private fun DetailFeedbackActions(entry: EmulatorEntry) {
+    var feedbackMode by remember { mutableStateOf<FeedbackManager.Type?>(null) }
+    feedbackMode?.let { mode ->
+        FeedbackDialog(
+            mode = mode,
+            relatedEntry = entry.name,
+            relatedSection = entry.section,
+            onDismiss = { feedbackMode = null }
+        )
+    }
+    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        TextButton(onClick = { feedbackMode = FeedbackManager.Type.BUG }) {
+            Text(appString(R.string.report_issue), maxLines = 1)
+        }
+        TextButton(onClick = { feedbackMode = FeedbackManager.Type.SUBMIT }) {
+            Text(appString(R.string.submit_entry), maxLines = 1)
+        }
+        Spacer(Modifier.weight(1f))
     }
 }
