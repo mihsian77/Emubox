@@ -308,6 +308,8 @@ class MainActivity : ComponentActivity() {
                 }
                 val activeCount by remember { derivedStateOf { DownloadsManager.activeDownloads.size } }
 
+                AppUpdateAutoCheck()
+
                 // 模拟器清单远程刷新：官方 registry（版本/APK）+ 社区排行（下载量/日志），
                 // 磁盘缓存优先（秒开），后台刷新有更新才覆盖；失败保留缓存/内置
                 // 合并：registry 数据优先（官方 APK 直链），ranking 补充下载量/日志
@@ -1299,3 +1301,24 @@ private data class AppLoadResult(
 )
 
 
+
+/**
+ * App 自动推送更新（D-32）：冷启动 3 秒后静默检查一次，6 小时内不重复；
+ * 失败静默不打扰启动。发现新版本才弹窗，强制更新只在低于 minSupported 时启用。
+ */
+@Composable
+private fun AppUpdateAutoCheck() {
+    val context = LocalContext.current.applicationContext
+    var pendingUpdate by remember { mutableStateOf<UpdateManager.AppUpdateInfo?>(null) }
+    LaunchedEffect(Unit) {
+        if (!UpdateManager.shouldAutoCheck(context)) return@LaunchedEffect
+        delay(3000)
+        val result = UpdateManager.check(context, manual = false)
+        if (result is UpdateManager.CheckResult.Available) {
+            pendingUpdate = result.info
+        }
+    }
+    pendingUpdate?.let { info ->
+        UpdateDialog(info = info, onDismiss = { pendingUpdate = null })
+    }
+}

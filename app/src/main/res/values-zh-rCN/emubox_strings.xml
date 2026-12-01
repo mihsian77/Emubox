@@ -939,4 +939,45 @@
     <string name="source_bundle_title">来源级捆绑包</string>
     <string name="source_bundle_subtitle">一键下载各组件源最新一套文件，直观对比来源特色</string>
     <string name="source_bundle_btn">下载捆绑包</string>
+
+    <!-- 更新推送（D-32） -->
+    <string name="update_section">更新与反馈</string>
+    <string name="update_section_desc">App 更新检查、反馈与项目提交</string>
+    <string name="update_check">检查更新</string>
+    <string name="update_check_desc">当前 %1$s · 通道 %2$s</string>
+    <string name="update_channel">更新通道</string>
+    <string name="update_channel_desc">抢先体验新功能用 pre；稳定优先用 stable</string>
+    <string name="update_channel_pre">抢先版</string>
+    <string name="update_channel_stable">稳定版</string>
+    <string name="update_available_title">发现新版本 %1$s</string>
+    <string name="update_current_line">当前 %1$s · %2$s</string>
+    <string name="update_notes_title">本次更新</string>
+    <string name="update_full_notes">查看完整更新日志</string>
+    <string name="update_download_now">在线下载</string>
+    <string name="update_web_download">官网下载</string>
+    <string name="update_later">以后再说</string>
+    <string name="update_forced_hint">当前版本低于最低支持版本，请更新后再使用。</string>
+    <string name="update_up_to_date">已是最新版本</string>
+    <string name="update_check_failed">检查更新失败，请稍后重试</string>
+
+    <!-- 反馈 / 提交收录（D-33 / D-34） -->
+    <string name="feedback_entry">反馈与建议</string>
+    <string name="feedback_entry_desc">Bug 反馈、数据纠错、功能建议</string>
+    <string name="submit_entry">提交收录</string>
+    <string name="submit_entry_desc">推荐模拟器 / 移植 / 工具收录</string>
+    <string name="report_issue">报告问题</string>
+    <string name="feedback_type_label">类型</string>
+    <string name="feedback_type_bug">Bug 反馈</string>
+    <string name="feedback_type_submit">新项目推荐</string>
+    <string name="feedback_type_data">数据纠错</string>
+    <string name="feedback_type_feature">功能建议</string>
+    <string name="feedback_related_entry">条目：%1$s</string>
+    <string name="feedback_related_section">分区：%1$s</string>
+    <string name="feedback_title_label">标题</string>
+    <string name="feedback_detail_label">详情</string>
+    <string name="feedback_detail_hint">复现步骤、期望与实际…</string>
+    <string name="feedback_device_attach">自动附带设备信息</string>
+    <string name="feedback_submit">提交</string>
+    <string name="feedback_copy">复制反馈内容</string>
+    <string name="feedback_copied">已复制，可粘贴到 GitHub / B站 / 群里发给我们</string>
 </resources>
