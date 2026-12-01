@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-30T00:52:47Z",
+ "generated_at": "2026-12-01T08:56:17Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -192,7 +192,7 @@
    "modelName": "Thor Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 1642,
+   "listingsCount": 1643,
    "keys": [
     "thormax",
     "aynthormax"
@@ -214,7 +214,7 @@
    "modelName": "11 Pro",
    "brandName": "RedMagic",
    "socName": "Snapdragon 8 Elite Gen 5",
-   "listingsCount": 1514,
+   "listingsCount": 1517,
    "keys": [
     "11pro",
     "redmagic11pro"
@@ -236,7 +236,7 @@
    "modelName": "Pocket 5",
    "brandName": "Retroid",
    "socName": "Snapdragon 865",
-   "listingsCount": 1192,
+   "listingsCount": 1194,
    "keys": [
     "pocket5",
     "retroidpocket5"
@@ -280,7 +280,7 @@
    "modelName": "Pocket 6",
    "brandName": "Retroid",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 395,
+   "listingsCount": 397,
    "keys": [
     "pocket6",
     "retroidpocket6"
@@ -423,7 +423,7 @@
    "modelName": "Air X",
    "brandName": "MANGMI",
    "socName": "Snapdragon 662",
-   "listingsCount": 123,
+   "listingsCount": 127,
    "keys": [
     "airx",
     "mangmiairx"
@@ -1607,6 +1607,17 @@
    ]
   },
   {
+   "id": "fc42b86c-9455-4eb9-92c3-b009bb838a64",
+   "modelName": "Pocket Nova",
+   "brandName": "Retroid",
+   "socName": "Dragonwing QCS8550",
+   "listingsCount": 15,
+   "keys": [
+    "pocketnova",
+    "retroidpocketnova"
+   ]
+  },
+  {
    "id": "894a884c-a3af-4c1c-8838-7e8da28ecc7d",
    "modelName": "Galaxy A04",
    "brandName": "Samsung",
@@ -1692,17 +1703,6 @@
    "keys": [
     "pad3",
     "onepluspad3"
-   ]
-  },
-  {
-   "id": "fc42b86c-9455-4eb9-92c3-b009bb838a64",
-   "modelName": "Pocket Nova",
-   "brandName": "Retroid",
-   "socName": "Dragonwing QCS8550",
-   "listingsCount": 14,
-   "keys": [
-    "pocketnova",
-    "retroidpocketnova"
    ]
   },
   {
@@ -4984,6 +4984,17 @@
    ]
   },
   {
+   "id": "dcb352c9-f4ae-4afd-a48f-cb83943527e6",
+   "modelName": "Redmi 14C",
+   "brandName": "Xiaomi",
+   "socName": "Helio G81 Ultra",
+   "listingsCount": 2,
+   "keys": [
+    "redmi14c",
+    "xiaomiredmi14c"
+   ]
+  },
+  {
    "id": "c41d98cc-9a14-4fa9-9cc3-b334c7eed29e",
    "modelName": "Redmi Note 12 Pro 5G (8GB)",
    "brandName": "Xiaomi",
@@ -5600,6 +5611,17 @@
    ]
   },
   {
+   "id": "96ff15a3-709a-4dde-a9b2-ee54699a84c0",
+   "modelName": "12 Pro+",
+   "brandName": "RedMagic",
+   "socName": "Snapdragon 8 Elite Extreme Gen 6",
+   "listingsCount": 1,
+   "keys": [
+    "12pro",
+    "redmagic12pro"
+   ]
+  },
+  {
    "id": "75c7b968-9326-4f05-bc22-b1ab09bc6027",
    "modelName": "7 Pro",
    "brandName": "RedMagic",
@@ -5949,17 +5971,6 @@
    "keys": [
     "pocof4gt",
     "xiaomipocof4gt"
-   ]
-  },
-  {
-   "id": "dcb352c9-f4ae-4afd-a48f-cb83943527e6",
-   "modelName": "Redmi 14C",
-   "brandName": "Xiaomi",
-   "socName": "Helio G81 Ultra",
-   "listingsCount": 1,
-   "keys": [
-    "redmi14c",
-    "xiaomiredmi14c"
    ]
   },
   {
@@ -8075,17 +8086,6 @@
    ]
   },
   {
-   "id": "96ff15a3-709a-4dde-a9b2-ee54699a84c0",
-   "modelName": "12 Pro+",
-   "brandName": "RedMagic",
-   "socName": "Snapdragon 8 Elite Extreme Gen 6",
-   "listingsCount": 0,
-   "keys": [
-    "12pro",
-    "redmagic12pro"
-   ]
-  },
-  {
    "id": "f77c5ea5-2ae9-4ddc-b620-d440a61cefe1",
    "modelName": "6R",
    "brandName": "RedMagic",
@@ -9077,7 +9077,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6314,
+   "listings": 6315,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9090,7 +9090,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3431,
+   "listings": 3432,
    "description": ""
   },
   {
@@ -9103,7 +9103,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2032,
+   "listings": 2035,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -9116,7 +9116,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 1925,
+   "listings": 1926,
    "description": "Citron - Nintendo Homebrew Emulator 🍋 Welcome to Citron, a cutting-edge Nintendo Homebrew emulator designed to deliver an optimized experience for playing your favorite games and exploring new ones. Citron is a high-performance and easy-to-use emulator, tailored for enthusiasts a"
   },
   {
@@ -9129,7 +9129,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 1857,
+   "listings": 1858,
    "description": ""
   },
   {
@@ -9234,7 +9234,7 @@
    "systems": [
     "sony_playstation_vita"
    ],
-   "listings": 173,
+   "listings": 177,
    "description": ""
   },
   {
@@ -9339,7 +9339,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 62,
+   "listings": 63,
    "description": ""
   },
   {
@@ -9434,7 +9434,7 @@
    "systems": [
     "microsoft_xbox_360"
    ],
-   "listings": 22,
+   "listings": 24,
    "description": ""
   },
   {
@@ -9464,19 +9464,6 @@
    "description": ""
   },
   {
-   "id": "ec1ba56d-2da2-4d0f-8503-df3bdfe8176f",
-   "name": "Xemu",
-   "logo": "xemu.png",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_xbox"
-   ],
-   "listings": 10,
-   "description": ""
-  },
-  {
    "id": "d887dca2-3217-4e79-ae7f-35f876935271",
    "name": "ARMSX3",
    "logo": "armsx3.webp",
@@ -9485,6 +9472,19 @@
    "androidRepoUrl": "https://github.com/ARMSX2/ARMSX3",
    "systems": [
     "sony_playstation_3"
+   ],
+   "listings": 11,
+   "description": ""
+  },
+  {
+   "id": "ec1ba56d-2da2-4d0f-8503-df3bdfe8176f",
+   "name": "Xemu",
+   "logo": "xemu.png",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox"
    ],
    "listings": 10,
    "description": ""
