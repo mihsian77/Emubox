@@ -24,6 +24,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # 提交身份检查：个人邮箱（Gmail/QQ/163 等）禁入提交历史。
+      # 历史上有 8 条真实 Gmail 提交（.mailmap 只改显示），这里拦下一次复发。
+      - name: 检查提交身份邮箱
+        run: python3 scripts/check-commit-identities.py
       - name: 运行 i18n 校验
         run: python3 scripts/check-i18n.py
       # 文案规范：description 必须是中文一句话，不得夹带星数/日期/审核笔记；
