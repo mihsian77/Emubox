@@ -1,6 +1,6 @@
 {
  "version": "1.2.0",
- "updated_at": "2026-12-01T00:00:00Z",
+ "updated_at": "2026-12-02T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + Winlator-Mali-Community-Configs；官方层：入门配置指引）",
  "generated": true,
  "gpu_combos": {
@@ -76,7 +76,7 @@
    ]
   },
   "Mali-G57": {
-   "configs": 232,
+   "configs": 234,
    "top": [
     {
      "combo": [
@@ -98,7 +98,7 @@
       ]
      ],
      "count": 33,
-     "share": 14.2
+     "share": 14.1
     },
     {
      "combo": [
@@ -120,7 +120,7 @@
       ]
      ],
      "count": 22,
-     "share": 9.5
+     "share": 9.4
     },
     {
      "combo": [
@@ -138,12 +138,12 @@
       ]
      ],
      "count": 5,
-     "share": 2.2
+     "share": 2.1
     }
    ]
   },
   "Adreno-840": {
-   "configs": 231,
+   "configs": 234,
    "top": [
     {
      "combo": [
@@ -165,7 +165,7 @@
       ]
      ],
      "count": 23,
-     "share": 10.0
+     "share": 9.8
     },
     {
      "combo": [
@@ -187,7 +187,7 @@
       ]
      ],
      "count": 8,
-     "share": 3.5
+     "share": 3.4
     },
     {
      "combo": [
@@ -209,12 +209,12 @@
       ]
      ],
      "count": 5,
-     "share": 2.2
+     "share": 2.1
     }
    ]
   },
   "Adreno-825": {
-   "configs": 207,
+   "configs": 208,
    "top": [
     {
      "combo": [
@@ -2436,6 +2436,77 @@
     }
    ]
   },
+  "Mali": {
+   "configs": 9,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 3,
+     "share": 33.3
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.10.3-arm64ec-async"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "3.1-0"
+      ]
+     ],
+     "count": 1,
+     "share": 11.1
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.1"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.9"
+      ]
+     ],
+     "count": 1,
+     "share": 11.1
+    }
+   ]
+  },
   "Mali-G715": {
    "configs": 8,
    "top": [
@@ -2500,73 +2571,6 @@
       [
        "VKD3D",
        "2.8"
-      ]
-     ],
-     "count": 1,
-     "share": 12.5
-    }
-   ]
-  },
-  "Mali": {
-   "configs": 8,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 3,
-     "share": 37.5
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.1"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.9"
-      ]
-     ],
-     "count": 1,
-     "share": 12.5
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "1.10.3"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.12"
       ]
      ],
      "count": 1,
@@ -3474,7 +3478,7 @@
    ]
   },
   "Mali-G720": {
-   "configs": 179,
+   "configs": 180,
    "top": [
     {
      "combo": [
@@ -3526,7 +3530,7 @@
       ]
      ],
      "count": 20,
-     "share": 11.2
+     "share": 11.1
     },
     {
      "combo": [
@@ -3557,7 +3561,7 @@
    ]
   },
   "Mali-G615": {
-   "configs": 160,
+   "configs": 161,
    "top": [
     {
      "combo": [
@@ -3583,7 +3587,7 @@
       ]
      ],
      "count": 21,
-     "share": 13.1
+     "share": 13.0
     },
     {
      "combo": [
@@ -3609,7 +3613,7 @@
       ]
      ],
      "count": 15,
-     "share": 9.4
+     "share": 9.3
     },
     {
      "combo": [
@@ -3889,7 +3893,7 @@
    ]
   },
   "Mali-G925": {
-   "configs": 18,
+   "configs": 19,
    "top": [
     {
      "combo": [
@@ -3915,7 +3919,7 @@
       ]
      ],
      "count": 4,
-     "share": 22.2
+     "share": 21.1
     },
     {
      "combo": [
@@ -3941,7 +3945,7 @@
       ]
      ],
      "count": 2,
-     "share": 11.1
+     "share": 10.5
     },
     {
      "combo": [
@@ -3967,7 +3971,7 @@
       ]
      ],
      "count": 2,
-     "share": 11.1
+     "share": 10.5
     }
    ]
   },
