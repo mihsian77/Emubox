@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T08:56:17Z",
+ "generated_at": "2026-12-02T15:29:30Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -199,6 +199,17 @@
    ]
   },
   {
+   "id": "993f35ef-5c9c-413e-863a-228d850868a0",
+   "modelName": "11 Pro",
+   "brandName": "RedMagic",
+   "socName": "Snapdragon 8 Elite Gen 5",
+   "listingsCount": 1520,
+   "keys": [
+    "11pro",
+    "redmagic11pro"
+   ]
+  },
+  {
    "id": "17af1679-b07b-4f9a-86af-46a1994691a0",
    "modelName": "Galaxy S25 Ultra  (SD)",
    "brandName": "Samsung",
@@ -207,17 +218,6 @@
    "keys": [
     "galaxys25ultra",
     "samsunggalaxys25ultra"
-   ]
-  },
-  {
-   "id": "993f35ef-5c9c-413e-863a-228d850868a0",
-   "modelName": "11 Pro",
-   "brandName": "RedMagic",
-   "socName": "Snapdragon 8 Elite Gen 5",
-   "listingsCount": 1517,
-   "keys": [
-    "11pro",
-    "redmagic11pro"
    ]
   },
   {
@@ -280,7 +280,7 @@
    "modelName": "Pocket 6",
    "brandName": "Retroid",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 397,
+   "listingsCount": 399,
    "keys": [
     "pocket6",
     "retroidpocket6"
@@ -9077,7 +9077,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6315,
+   "listings": 6316,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9103,7 +9103,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2035,
+   "listings": 2036,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -9116,7 +9116,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 1926,
+   "listings": 1927,
    "description": "Citron - Nintendo Homebrew Emulator 🍋 Welcome to Citron, a cutting-edge Nintendo Homebrew emulator designed to deliver an optimized experience for playing your favorite games and exploring new ones. Citron is a high-performance and easy-to-use emulator, tailored for enthusiasts a"
   },
   {
@@ -9129,7 +9129,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 1858,
+   "listings": 1859,
    "description": ""
   },
   {
@@ -9234,7 +9234,7 @@
    "systems": [
     "sony_playstation_vita"
    ],
-   "listings": 177,
+   "listings": 178,
    "description": ""
   },
   {
