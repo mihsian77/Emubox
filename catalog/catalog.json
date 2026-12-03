@@ -26,7 +26,7 @@
         ]
       },
       "updatedAt": 1795543602000,
-      "stars": 1408
+      "stars": 1418
     },
     {
       "id": "whitebelyash",
@@ -67,7 +67,7 @@
         ]
       },
       "updatedAt": 1768398883000,
-      "stars": 5217
+      "stars": 5218
     },
     {
       "id": "mrpurple",
@@ -88,7 +88,7 @@
         ]
       },
       "updatedAt": 1786970281000,
-      "stars": 987
+      "stars": 991
     },
     {
       "id": "banner",
@@ -124,7 +124,7 @@
         ]
       },
       "updatedAt": 1796210115000,
-      "stars": 280
+      "stars": 281
     },
     {
       "id": "s1mptom",
@@ -214,7 +214,7 @@
         ]
       },
       "updatedAt": 1795664247000,
-      "stars": 154
+      "stars": 157
     },
     {
       "id": "panvk-g720",
@@ -247,7 +247,7 @@
       "filters": [
         "Qualcomm"
       ],
-      "stars": 1408,
+      "stars": 1418,
       "updatedAt": 1795543602000
     },
     {
@@ -260,7 +260,7 @@
         "Qualcomm Driver",
         "Qualcomm"
       ],
-      "stars": 5217,
+      "stars": 5218,
       "updatedAt": 1768398883000
     },
     {
@@ -291,7 +291,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/nicholasx417/WinNative-Components/refs/heads/main/contents.json",
       "description": "WinNative 与 Winlator 的自动构建组件，含 Sarek 与 GPLAsync 分支。",
       "experimental": true,
-      "updatedAt": 1796159732000
+      "updatedAt": 1796264522000
     },
     {
       "id": "banner-components",

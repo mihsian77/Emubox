@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-02T15:29:30Z",
+ "generated_at": "2026-12-03T20:10:57Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -192,7 +192,7 @@
    "modelName": "Thor Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 1643,
+   "listingsCount": 1644,
    "keys": [
     "thormax",
     "aynthormax"
@@ -203,7 +203,7 @@
    "modelName": "11 Pro",
    "brandName": "RedMagic",
    "socName": "Snapdragon 8 Elite Gen 5",
-   "listingsCount": 1520,
+   "listingsCount": 1523,
    "keys": [
     "11pro",
     "redmagic11pro"
@@ -313,7 +313,7 @@
    "modelName": "Odin 3 Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Elite",
-   "listingsCount": 227,
+   "listingsCount": 228,
    "keys": [
     "odin3max",
     "aynodin3max"
@@ -9077,7 +9077,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6316,
+   "listings": 6317,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9103,7 +9103,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2036,
+   "listings": 2037,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -9116,7 +9116,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 1927,
+   "listings": 1928,
    "description": "Citron - Nintendo Homebrew Emulator 🍋 Welcome to Citron, a cutting-edge Nintendo Homebrew emulator designed to deliver an optimized experience for playing your favorite games and exploring new ones. Citron is a high-performance and easy-to-use emulator, tailored for enthusiasts a"
   },
   {
@@ -9129,7 +9129,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 1859,
+   "listings": 1860,
    "description": ""
   },
   {
@@ -9339,7 +9339,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 63,
+   "listings": 64,
    "description": ""
   },
   {

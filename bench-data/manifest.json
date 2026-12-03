@@ -6,14 +6,14 @@
         "antutu_level1": 271,
         "antutu_level2": 271,
         "antutu_level3": 48,
-        "phone": 100,
-        "soc": 100,
-        "desktop_cpu": 500,
-        "desktop_gpu": 500,
-        "laptop_cpu": 500
+        "ludashi_phone": 100,
+        "ludashi_soc": 100,
+        "ludashi_desktop_cpu": 500,
+        "ludashi_desktop_gpu": 499,
+        "ludashi_laptop_cpu": 500
       },
       "status": "ok",
-      "fetched_at": "2026-12-02T15:29:55.261Z",
+      "fetched_at": "2026-12-03T20:11:24.200Z",
       "note": "单页全量渲染，页码导航为页面干扰，无数据丢失"
     },
     "ludashi": {
@@ -22,22 +22,21 @@
         "antutu_level1": 271,
         "antutu_level2": 271,
         "antutu_level3": 48,
-        "phone": 100,
-        "soc": 100,
-        "desktop_cpu": 500,
-        "desktop_gpu": 500,
-        "laptop_cpu": 500
+        "ludashi_phone": 100,
+        "ludashi_soc": 100,
+        "ludashi_desktop_cpu": 500,
+        "ludashi_desktop_gpu": 499,
+        "ludashi_laptop_cpu": 500
       },
-      "status": "stale",
-      "fetched_at": "2026-11-30T00:53:35.873Z",
-      "note": "各榜均无\"加载更多\"，全量",
-      "stale_days": 2
+      "status": "ok",
+      "fetched_at": "2026-12-03T20:11:49.351Z",
+      "note": "各榜均无\"加载更多\"，全量"
     },
     "socpk": {
       "status": "phase2",
       "note": "数值通道未完成（WASM codec / tooltip 采集）"
     }
   },
-  "fetched_at": "2026-12-02T15:29:55.261Z",
-  "integrity": "partial"
+  "fetched_at": "2026-12-03T20:11:24.200Z",
+  "integrity": "ok"
 }
