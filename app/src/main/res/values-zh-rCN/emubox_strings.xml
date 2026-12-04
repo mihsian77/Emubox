@@ -940,7 +940,7 @@
     <string name="source_bundle_subtitle">一键下载各组件源最新一套文件，直观对比来源特色</string>
     <string name="source_bundle_btn">下载捆绑包</string>
 
-    <!-- 更新推送（D-32） -->
+    <!-- 更新推送 -->
     <string name="update_section">更新与反馈</string>
     <string name="update_section_desc">App 更新检查、反馈与项目提交</string>
     <string name="update_check">检查更新</string>
@@ -960,7 +960,7 @@
     <string name="update_up_to_date">已是最新版本</string>
     <string name="update_check_failed">检查更新失败，请稍后重试</string>
 
-    <!-- 反馈 / 提交收录（D-33 / D-34） -->
+    <!-- 反馈 / 提交收录 -->
     <string name="feedback_entry">反馈与建议</string>
     <string name="feedback_entry_desc">Bug 反馈、数据纠错、功能建议</string>
     <string name="submit_entry">提交收录</string>

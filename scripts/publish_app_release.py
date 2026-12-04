@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""发版到独立发布仓 mihsian77/Emubox-releases（D-32）。
+"""发版到独立发布仓 mihsian77/Emubox-releases。
 
 流程：上传 APK 到 app-latest release → 算 sha256/size → 更新 version.json 对应通道。
-只发 pre 构建；正式版 release 等明确指令（D-32 边界）。
+只发 pre 构建；正式版 release 待发布安排。
 
 用法：
     python3 scripts/publish_app_release.py \

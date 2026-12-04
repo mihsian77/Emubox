@@ -1303,7 +1303,7 @@ private data class AppLoadResult(
 
 
 /**
- * App 自动推送更新（D-32）：冷启动 3 秒后静默检查一次，6 小时内不重复；
+ * App 自动推送更新：冷启动 3 秒后静默检查一次，6 小时内不重复；
  * 失败静默不打扰启动。发现新版本才弹窗，强制更新只在低于 minSupported 时启用。
  */
 @Composable

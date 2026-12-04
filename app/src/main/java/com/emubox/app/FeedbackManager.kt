@@ -9,7 +9,7 @@ import android.os.Build
 import android.widget.Toast
 
 /**
- * 反馈 / 提交收录通道（D-33 / D-34）。
+ * 反馈 / 提交收录通道。
  *
  * 走 GitHub Issue 预填 URL（零后端），并强制提供「复制反馈内容」兜底——
  * 国内安卓玩家大多没有 GitHub 账号，复制后发 B 站/群也一样能到。

@@ -941,7 +941,7 @@ Continuing means you understand the above.</string>
     <string name="bench_emu_source">EmuReady community reports · %1$d platforms</string>
     <string name="bench_emu_no_data">No community reports for this chip yet — no estimate is shown rather than guessing.</string>
 
-    <!-- 更新推送（D-32） -->
+    <!-- 更新推送 -->
     <string name="update_section">Updates &amp; feedback</string>
     <string name="update_section_desc">App update check, feedback and project submission</string>
     <string name="update_check">Check for updates</string>
@@ -961,7 +961,7 @@ Continuing means you understand the above.</string>
     <string name="update_up_to_date">Already up to date</string>
     <string name="update_check_failed">Update check failed — try again later</string>
 
-    <!-- 反馈 / 提交收录（D-33 / D-34） -->
+    <!-- 反馈 / 提交收录 -->
     <string name="feedback_entry">Feedback &amp; suggestions</string>
     <string name="feedback_entry_desc">Bug reports, data corrections, feature ideas</string>
     <string name="submit_entry">Submit a project</string>

@@ -28,7 +28,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 
 /**
- * 反馈 / 提交收录表单（D-33 / D-34）。
+ * 反馈 / 提交收录表单。
  *
  * 提交 = 打开 GitHub Issue 预填页；旁边永远有「复制反馈内容」兜底，
  * 没有 GitHub 账号的用户复制后发 B 站/群也能到。三处入口共用本表单：

@@ -512,8 +512,8 @@ internal fun EmulatorDetailDialog(
 }
 
 /**
- * 详情页反馈/提交入口（D-33/D-34）：看到问题的当下就能反馈，不用退回设置页。
- * 自动带入条目与分区。状态就地持有，给 EmulatorDetailDialog 主函数瘦身（结构闸门）。
+ * 详情页反馈/提交入口：看到问题的当下就能反馈，不用退回设置页。
+ * 自动带入条目与分区。状态就地持有，给主函数瘦身。
  */
 @Composable
 private fun DetailFeedbackActions(entry: EmulatorEntry) {

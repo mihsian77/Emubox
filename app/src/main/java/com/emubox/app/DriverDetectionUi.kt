@@ -56,7 +56,7 @@ internal fun DriverDetectionList(
     // 实测跑分结果（fork 子进程加载驱动，崩溃隔离）
     var benchmarkResults by remember { mutableStateOf<Map<String, BenchmarkResult>>(emptyMap()) }
     var benchmarkingId by remember { mutableStateOf<String?>(null) }
-    // AdrenoTools 实测（M4）：以模拟器同款加载路径（namespace 绕过+GPU 映射导入）
+    // AdrenoTools 实测：以模拟器同款加载路径（namespace 绕过+GPU 映射导入）
     // 加载 turnip/panvk，采集实例/设备扩展并跑分——替代裸 dlopen（App 内必然失败）。
     var adrenotoolsResults by remember { mutableStateOf<Map<String, Pair<VulkanInfoPayload, BenchmarkResult>>>(emptyMap()) }
     var renderResults by remember { mutableStateOf<Map<String, org.json.JSONObject>>(emptyMap()) }
@@ -668,7 +668,7 @@ private fun DriverAdrenoToolsSection(
     adrenotoolsResults: Map<String, Pair<VulkanInfoPayload, BenchmarkResult>>,
     renderResults: Map<String, org.json.JSONObject>
 ) {
-    // ── AdrenoTools 实测结果（M4）：实例/设备扩展、设备属性、兼容、跑分 ──
+    // ── AdrenoTools 实测结果：实例/设备扩展、设备属性、兼容、跑分 ──
     // 加载路径与 Winlator/GameHub/Eden 一致，是当前最接近模拟器内真实
     // 行为的 App 内驱动验证方式。
     val adtTest = adrenotoolsResults[download.id]
@@ -1099,7 +1099,7 @@ private fun DriverCompareToggle(
     download: DownloadsManager.CompletedDownload,
     compareSelection: SnapshotStateList<String>
 ) {
-    // ── 双选实测对比（M4）：勾选本驱动参与 AdrenoTools 并排实测 ──
+    // ── 双选实测对比：勾选本驱动参与 AdrenoTools 并排实测 ──
     Spacer(Modifier.height(8.dp))
     val inCompare = download.id in compareSelection
     OutlinedButton(
@@ -1138,7 +1138,7 @@ private fun DriverComparePanel(
     testWithAdrenoTools: (String, String) -> Unit,
     onMetaParsed: (String, DriverMetaParser.DriverMeta?) -> Unit
 ) {
-    // ── AdrenoTools 双选实测对比（M4）：同机同条件并排比跑分/扩展 ──
+    // ── AdrenoTools 双选实测对比：同机同条件并排比跑分/扩展 ──
     if (compareSelection.size == 2) {
         val idA = compareSelection[0]
         val idB = compareSelection[1]

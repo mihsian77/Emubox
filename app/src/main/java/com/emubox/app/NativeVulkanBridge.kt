@@ -43,7 +43,7 @@ object NativeVulkanBridge {
         return BenchmarkResult.fromJson(benchmarkVulkan(null))
     }
 
-    // ── AdrenoTools 实测（M4）──────────────────────────────────────────────
+    // ── AdrenoTools 实测──────────────────────────────────────────────
     // 以 Winlator/GameHub/Eden 同款加载路径（linker namespace 绕过 + GPU 映射
     // 导入）加载自定义 turnip/panvk 驱动，采集实例扩展/设备属性并跑分。
     // 全部在 fork 子进程中执行，驱动崩溃不会带崩 App。

@@ -9,13 +9,13 @@ import okhttp3.Request
 import org.json.JSONObject
 
 /**
- * App 自动推送更新（D-32 / 11-16 方案四章）。
+ * App 自动推送更新。
  *
  * 数据源是独立发布仓 mihsian77/Emubox-releases 的 version.json 静态文件，
  * 不走 GitHub API（匿名 60 次/小时会被限流）。拉取走 MirrorHub 加速节点
  * （Accelerator.rewriteUrl，失败回落直连），检查失败一律静默。
  *
- * 发布纪律（D-01 / D-32）：只发 pre 构建到发布仓；正式版 release 等明确指令。
+ * 发布通道：只发 pre 构建到发布仓；正式版 release 待发布安排。
  * 因此当前默认通道是 pre，stable 首发后由设置项切回。
  */
 object UpdateManager {

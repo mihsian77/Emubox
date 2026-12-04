@@ -5,8 +5,7 @@ import android.content.Intent
 import java.io.File
 
 /**
- * 驱动检测「没等到结果」的归因。放在独立文件里，不占 DriverDetectionUi 的行数预算
- * （结构闸门要求那个文件只许变小）。
+ * 驱动检测「没等到结果」的归因。放在独立文件里，不占 DriverDetectionUi 的行数预算。
  *
  * 背景：25 秒轮询超时只说明没有结果文件，不能直接断言「驱动崩溃」。低端机加载
  * 大驱动、系统 IO 抖动时进程活得好好的。此前把「慢」和「死」塞进同一个判据
