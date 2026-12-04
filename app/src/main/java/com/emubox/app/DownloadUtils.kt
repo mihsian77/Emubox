@@ -311,7 +311,7 @@ suspend fun downloadEmulatorAsset(context: Context, emulatorName: String, url: S
 }
 
 /**
- * 下载 App 自身的更新包（D-32）。存入 Download/EmuBox/，
+ * 下载 App 自身的更新包。存入 Download/EmuBox/，
  * sha256 由下载层校验（version.json 提供指纹，不匹配自动重试一次后报错）。
  */
 suspend fun downloadAppUpdateApk(context: Context, url: String, fileName: String, expectedSha256: String?) {
