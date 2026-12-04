@@ -27,7 +27,7 @@ EmuBox 脱胎于 [Rodrig02005/EmuHub-APP](https://github.com/Rodrig02005/EmuHub-
 
 > **官网** — [mihsian77.github.io/Emubox](https://mihsian77.github.io/Emubox/)：功能介绍、界面截图与常见问题。
 >
-> **不想装 App？** 可用[网页版备选](https://mihsian77.github.io/EmuHub/)（EmuHub 导航站，独立仓库，已归档只读）在浏览器内直接下载常用驱动与组件。网页版功能有限，完整体验请使用 App。
+> **不想装 App？** 可用[网页版备选](https://mihsian77.github.io/EmuHub/)（EmuHub 导航站，独立仓库）在浏览器内直接下载常用驱动与组件。网页版功能有限，完整体验请使用 App。
 
 ---
 
