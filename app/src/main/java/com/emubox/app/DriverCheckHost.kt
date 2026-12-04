@@ -77,7 +77,7 @@ data class DriverTarget(
  */
 /**
  * 失败细节三行：失败步骤（为空时回退全部步骤）、缺失依赖、已加载依赖。
- * 从 DriverRenderCheckCard 提出，正文只管调用，函数行数闸门（≤300）不放宽。
+ * 从 DriverRenderCheckCard 提出，正文只管调用，函数行数上限（≤300）不放宽。
  */
 @Composable
 private fun DriverFailureDetails(report: RenderReport) {
