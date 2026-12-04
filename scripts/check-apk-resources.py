@@ -49,7 +49,7 @@ def collect_references() -> dict:
     """扫描 Kotlin/Java 源码，返回 {string 键: [引用位置, ...]}。
 
     只认代码里的 R.string.<key>，不认 XML 里的 @string/<key>（XML 引用
-    由 aapt2 静态解析，收缩器不会误删，无需纳入闸门）。
+    由 aapt2 静态解析，收缩器不会误删，无需纳入检查）。
     """
     pattern = re.compile(r"\bR\.string\.([A-Za-z0-9_]+)")
     refs: dict = {}

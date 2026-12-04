@@ -12,7 +12,7 @@ import java.util.concurrent.ConcurrentHashMap
 /**
  * 在线翻译引擎：把英文更新日志 / 新闻正文译成简体中文。
  *
- * 旧实现的两个硬伤（用户反馈"超 500 字符就翻译错误"的根因）：
+ * 旧实现的两个问题（用户反馈"超 500 字符就翻译错误"的根因）：
  *  1. 只按换行分块。一整段没有换行的长日志（GitHub release 极常见）被当成"短文本"
  *     走单次请求，直接撞上 MyMemory 的 500 字符上限，返回警告串——而旧代码只比对
  *     `translatedText == "MYMEMORY WARNING"`，实际警告后面还跟着一长句说明，

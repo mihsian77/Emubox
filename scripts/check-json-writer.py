@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""闸门：scripts/ 下不允许直接调 json.dump 写文件。
+"""检查：scripts/ 下不允许直接调 json.dump 写文件。
 
 背景
 ----
