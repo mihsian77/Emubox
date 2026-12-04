@@ -23,7 +23,7 @@ import org.robolectric.annotation.GraphicsMode
 import java.io.File
 
 /**
- * 下载页运行时实证（D-10 复合键的渲染层证据）：
+ * 下载页运行时实证：
  * 造两个同名不同目录的真实下载任务，看界面到底显示几个、完成其一另一张是否还在。
  *
  * 管理器层断言在 [DownloadsActiveKeyTest]；这里补的是「界面真的各占一个卡」——

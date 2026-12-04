@@ -89,7 +89,7 @@ python3 scripts/check-i18n.py
 
 ## CI
 
-push / PR 到 main 时，`ci.yml` 依次跑 i18n 校验、文案规范、长字段行数闸门、代码结构闸门、Android Lint、单元测试，再编译 Debug / Release，校验 APK 资源完整性；产物只挂在 Actions 的 `emubox-apks` 里，**不发 Release**。对外发布是显式动作：推 `vx.y.0-pre` 触发 `prerelease.yml` 出预发布，推 `v*`（不含 `pre` / `rc`）触发 `release.yml` 出正式版。
+push / PR 到 main 时，`ci.yml` 依次跑 i18n 校验、文案规范、长字段行数检查、代码结构检查、Android Lint、单元测试，再编译 Debug / Release，校验 APK 资源完整性；产物只挂在 Actions 的 `emubox-apks` 里，**不发 Release**。对外发布是显式动作：推 `vx.y.0-pre` 触发 `prerelease.yml` 出预发布，推 `v*`（不含 `pre` / `rc`）触发 `release.yml` 出正式版。
 
 发预发布：
 

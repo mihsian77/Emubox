@@ -473,9 +473,9 @@ private fun GithubTokenCard() {
     }
 }
 
-// ── 更新与反馈（D-32 / D-33 / D-34）────────────────────────────
+// ── 更新与反馈 ────────────────────────────
 
-/** 「更新与反馈」分区两块：分组标题 + 卡片。抽出来是为了给 SettingsScreen 主函数瘦身（结构闸门）。 */
+/** 「更新与反馈」分区两块：分组标题 + 卡片。抽出来是为了给主函数瘦身。 */
 private fun androidx.compose.foundation.lazy.LazyListScope.updateAndFeedbackSection() {
     item {
         SettingsSectionHeader(

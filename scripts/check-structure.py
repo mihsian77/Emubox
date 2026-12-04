@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-结构闸门：单文件行数、单函数行数、未用 import。
+结构检查：单文件行数、单函数行数、未用 import。
 
 为什么单独一个脚本：这三样编译器都不管。
 - 单文件膨胀（Screens.kt 曾到 15250 行）纯靠人自觉，拆完没人拦着重新堆回去；
@@ -234,7 +234,7 @@ def main():
         notes.extend(n)
 
     if problems:
-        print("结构闸门未通过：\n")
+        print("结构检查未通过：\n")
         for p in problems:
             print("  " + p)
         print(
@@ -253,7 +253,7 @@ def main():
             funcs.append((end - start + 1, f.relative_to(SRC).as_posix(), name))
     big_fun = max(funcs) if funcs else (0, '-', '-')
     print(
-        f"结构闸门通过：{len(files)} 个文件 {sum(s for s, _ in sizes)} 行，"
+        f"结构检查通过：{len(files)} 个文件 {sum(s for s, _ in sizes)} 行，"
         f"最大 {big_file[1]} {big_file[0]} 行（上限 {LIMIT_FILE}）；"
         f"{len(funcs)} 个函数，最大 {big_fun[2]} {big_fun[0]} 行"
         f"（上限 {LIMIT_FUN}；baseline 豁免 {len(base_files)} 文件 / {len(base_funs)} 函数）"
