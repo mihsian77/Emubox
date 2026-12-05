@@ -795,7 +795,7 @@
     <string name="translate_engine">翻译引擎</string>
     <string name="translate_engine_mymemory">MyMemory（免费）</string>
     <string name="translate_engine_deepseek">DeepSeek（需 Key）</string>
-    <string name="translate_engine_mymemory_note">免费，每台设备每天 5000 字符，国内直连不需要梯子。</string>
+    <string name="translate_engine_mymemory_note">免费接口，可用额度以上游服务为准。</string>
     <string name="translate_engine_deepseek_note">质量明显更好，按量计费极便宜。需要你自己的 API Key；失败时自动回退 MyMemory。</string>
     <string name="translate_email">MyMemory 联系邮箱（可选）</string>
     <string name="translate_email_desc">按官方建议填一个邮箱，每日免费额度从 5000 字符提到 50000 字符。</string>
@@ -923,7 +923,7 @@
     <string name="emuready_conf_low">低置信</string>
     <string name="emuready_src_soc">芯片级</string>
     <string name="emuready_src_device">设备级</string>
-    <string name="emuready_best_emu">最佳 %1$s</string>
+    <string name="emuready_best_emu">推荐 %1$s</string>
     <string name="emuready_listings">%1$d 条报告</string>
     <string name="emuready_expand_more">展开全部 %1$d 个平台</string>
     <string name="emuready_source_note">数据：EmuReady 社区报告，按同芯片机型聚合，不提供逐条详情；离线包 %1$s</string>
