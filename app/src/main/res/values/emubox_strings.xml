@@ -797,7 +797,7 @@ How to verify in emulator:
     <string name="translate_engine">Engine</string>
     <string name="translate_engine_mymemory">MyMemory (free)</string>
     <string name="translate_engine_deepseek">DeepSeek (key required)</string>
-    <string name="translate_engine_mymemory_note">Free, 5000 characters per device per day. Works in China without a VPN.</string>
+    <string name="translate_engine_mymemory_note">Free service; daily quota is set by the upstream provider.</string>
     <string name="translate_engine_deepseek_note">Far better quality and no per-character cost issue. Needs your own API key; falls back to MyMemory on failure.</string>
     <string name="translate_email">MyMemory email (optional)</string>
     <string name="translate_email_desc">Filling in a contact email raises the daily free quota from 5000 to 50000 characters, as the provider recommends.</string>
@@ -927,7 +927,7 @@ Continuing means you understand the above.</string>
     <string name="emuready_conf_low">low confidence</string>
     <string name="emuready_src_soc">SoC-level</string>
     <string name="emuready_src_device">device-level</string>
-    <string name="emuready_best_emu">best %1$s</string>
+    <string name="emuready_best_emu">Recommended: %1$s</string>
     <string name="emuready_listings">%1$d reports</string>
     <string name="emuready_expand_more">Show all %1$d platforms</string>
     <string name="emuready_source_note">Source: EmuReady community reports aggregated per chip; per-report details are not included. Bundled %1$s</string>
