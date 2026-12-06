@@ -1,14 +1,14 @@
 # 组件 / 运行库 / 驱动：三套数据各是什么
 
-> 最后一次核对：2026-11-08。下表数字是当时的规模，会随每日刷新变化。
+> 下表规模以对应数据文件当前内容为准，会随每日刷新变化。
 
 App 里三个分区看着相近，实际是三套互不相干的数据。
 
 | 分区 | 数据从哪来 | 谁在更新 | 条目规模 |
 |---|---|---|---|
-| **驱动** | `data/driver-registry.json` 登记仓库 + 各仓 GitHub releases | 仓库每天 02:40 | 52 个仓库 |
-| **组件** | 6 份社区 `contents.json` 清单，App 运行时直连 | 清单维护者发新构建 | 536 个版本名（去重） |
-| **运行库** | `The412Banner/winlator-contents` 的 `components.json` + 7 条官方直链 | **人工补录，不自动跟踪** | 124 条 |
+| **驱动** | `data/driver-registry.json` 登记仓库 + 各仓 GitHub releases | 仓库每天 02:40 | 以 registry 当前条目为准 |
+| **组件** | 6 份社区 `contents.json` 清单，App 运行时直连 | 清单维护者发新构建 | 以清单当前版本名为准 |
+| **运行库** | `The412Banner/winlator-contents` 的 `components.json` + 7 条官方直链 | **人工补录，不自动跟踪** | 以 `components.json` 当前条目为准 |
 
 组件清单来源（`SourceCatalog.kt` 的 `componentSources`）：
 
