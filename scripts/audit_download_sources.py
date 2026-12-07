@@ -112,7 +112,7 @@ def channel_of(e):
 
 
 def probe_gitea(entries):
-    """只探 Gitea：唯一在本沙箱可达、且有 download_count 的 A 档来源。"""
+    """只探 Gitea：唯一实测可达、且有 download_count 的 A 档来源。"""
     import urllib.request
     results = {}
     for e in entries:
