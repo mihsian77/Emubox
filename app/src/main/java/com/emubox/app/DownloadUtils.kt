@@ -782,7 +782,7 @@ private fun parseContentRangeTotal(contentRange: String?): Long {
 // 混合文件。有 sha256 的来源会校验失败白下一整轮；没有指纹的组件下载则直接
 // 当作成功装进去。
 //
-// 三道闸门：If-Range（让服务器自己拒绝）、Content-Range 起点比对（抓
+// 三道防线：If-Range（让服务器自己拒绝）、Content-Range 起点比对（抓
 // 忽略 If-Range 的代理）、响应 ETag 比对（抓 ETag 变了但仍返回 206 的实现）。
 
 /** 续传响应是否可用 */
@@ -828,7 +828,7 @@ internal fun etagSameContent(a: String?, b: String?): Boolean {
  * - 206 但 Content-Range 起点与请求偏移不符 → 数据是错位的，追加会写出畸形文件；
  * - 206 但 ETag 与首段记录的不同 → 这份文件换了内容，前段不能要了；
  * - 换了节点、本地有指纹、响应却没给指纹 → 无从证明是同一份，按最坏情况处理。
- *   这条是为"节点剥掉 ETag 头但仍照办 Range"的代理准备的：此时前两道闸门都失效。
+ *   这条是为"节点剥掉 ETag 头但仍照办 Range"的代理准备的：此时前两道防线都失效。
  */
 internal fun judgeResumeResponse(
     requestedOffset: Long,
@@ -971,7 +971,7 @@ private suspend fun transferExistingDownload(
             requestBuilder.header("Range", "bytes=$requestedOffset-")
             // If-Range：把首段的 ETag/Last-Modified 交回服务器。内容若是同一份，
             // 服务器回 206 续传；换了内容则回 200 全量，客户端据此从 0 重写。
-            // 这是三道闸门里唯一能省掉流量的一道——其余两道只能事后丢弃。
+            // 这是三道防线里唯一能省掉流量的一道——其余两道只能事后丢弃。
             ifRangeValue(state.etag, state.lastModified)?.let { validator ->
                 requestBuilder.header("If-Range", validator)
             }
@@ -1033,7 +1033,7 @@ private suspend fun transferExistingDownload(
 
             val body = response.body ?: throw IOException("No data received")
 
-            // 三道闸门的第 2、3 道：即使节点无视 If-Range 仍回了 206，
+            // 三道防线的第 2、3 道：即使节点无视 If-Range 仍回了 206，
             // 也要核对"给的确实是我要的那一段、而且还是同一份文件"。
             val verdict = judgeResumeResponse(
                 requestedOffset = requestedOffset,
