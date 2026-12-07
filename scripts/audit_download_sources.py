@@ -74,7 +74,7 @@ HOST_RULES = [
 
 
 def dl_of(e):
-    return e.get("downloads") or e.get("downloads_latest") or 0
+    return e.get("downloads_total") or e.get("downloads") or e.get("downloads_latest") or 0
 
 
 def host_of(url):

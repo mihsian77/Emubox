@@ -81,6 +81,11 @@ def api_fetch(repo, pages=2):
     return total, nrel, nas
 
 
+def lifetime_of(e):
+    """累计下载量：现行字段 downloads_total，老数据里可能还叫 downloads。"""
+    return e.get("downloads_total") or e.get("downloads") or 0
+
+
 def from_builds(emus):
     n = 0
     for e in emus:
@@ -88,9 +93,9 @@ def from_builds(emus):
         if s:
             e["downloads_latest"] = s
             n += 1
-        if not e.get("downloads") and s:
+        if not lifetime_of(e) and s:
             e["downloads_basis"] = "latest-lower-bound"   # 只有最新一版 → 是下限
-        elif e.get("downloads"):
+        elif lifetime_of(e):
             e["downloads_basis"] = "lifetime"
         else:
             e["downloads_basis"] = "none"
@@ -115,7 +120,7 @@ def main():
     if args.from_builds:
         n = from_builds(emus)
         print(f"[L1] 从 builds 聚合出下载数：{n} 条")
-        with_dl = sum(1 for e in emus if e.get("downloads_latest") or e.get("downloads"))
+        with_dl = sum(1 for e in emus if e.get("downloads_latest") or lifetime_of(e))
         print(f"     有任意下载数：{with_dl}/{len(emus)} ({with_dl/len(emus)*100:.0f}%)")
         save(REG, data)
 
@@ -146,8 +151,9 @@ def main():
             total, nrel, nas = r
             cache[repo] = {"lifetime": total, "releases": nrel, "assets": nas}
             if total:
-                e["downloads"] = total
-                e["downloads_lifetime"] = total
+                # 翻页窗口有限，本轮可能只覆盖最新两页；累计值只增不减
+                e["downloads_total"] = max(lifetime_of(e), total)
+                e["downloads_lifetime"] = e["downloads_total"]
                 e["downloads_basis"] = "lifetime"
             done += 1
             if i % 10 == 0:
