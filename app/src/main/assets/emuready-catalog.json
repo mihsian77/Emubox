@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-06T00:43:28Z",
+ "generated_at": "2026-12-07T00:50:22Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -214,7 +214,7 @@
    "modelName": "Galaxy S25 Ultra  (SD)",
    "brandName": "Samsung",
    "socName": "Snapdragon 8 Elite",
-   "listingsCount": 1518,
+   "listingsCount": 1519,
    "keys": [
     "galaxys25ultra",
     "samsunggalaxys25ultra"
@@ -236,7 +236,7 @@
    "modelName": "Pocket 5",
    "brandName": "Retroid",
    "socName": "Snapdragon 865",
-   "listingsCount": 1195,
+   "listingsCount": 1196,
    "keys": [
     "pocket5",
     "retroidpocket5"
@@ -280,10 +280,21 @@
    "modelName": "Pocket 6",
    "brandName": "Retroid",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 399,
+   "listingsCount": 406,
    "keys": [
     "pocket6",
     "retroidpocket6"
+   ]
+  },
+  {
+   "id": "7c640bb5-8091-4d55-8c92-78bdb1450934",
+   "modelName": "Pocket G2",
+   "brandName": "Retroid",
+   "socName": "Snapdragon G2 Gen 2",
+   "listingsCount": 250,
+   "keys": [
+    "pocketg2",
+    "retroidpocketg2"
    ]
   },
   {
@@ -298,22 +309,11 @@
    ]
   },
   {
-   "id": "7c640bb5-8091-4d55-8c92-78bdb1450934",
-   "modelName": "Pocket G2",
-   "brandName": "Retroid",
-   "socName": "Snapdragon G2 Gen 2",
-   "listingsCount": 249,
-   "keys": [
-    "pocketg2",
-    "retroidpocketg2"
-   ]
-  },
-  {
    "id": "3d2228cf-faa7-4496-b42d-345cbdfb185a",
    "modelName": "Odin 3 Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Elite",
-   "listingsCount": 230,
+   "listingsCount": 231,
    "keys": [
     "odin3max",
     "aynodin3max"
@@ -731,7 +731,7 @@
    "modelName": "Redmi 10C",
    "brandName": "Xiaomi",
    "socName": "Snapdragon 680",
-   "listingsCount": 48,
+   "listingsCount": 50,
    "keys": [
     "redmi10c",
     "xiaomiredmi10c"
@@ -947,6 +947,17 @@
    ]
   },
   {
+   "id": "b126ecd3-db3a-4d9e-b38e-b4beac749b73",
+   "modelName": "Galaxy A32 4G",
+   "brandName": "Samsung",
+   "socName": "Helio G80",
+   "listingsCount": 32,
+   "keys": [
+    "galaxya324g",
+    "samsunggalaxya324g"
+   ]
+  },
+  {
    "id": "67ef1cca-2e52-4643-b2f6-1d16a7ae8ec8",
    "modelName": "Xperia 1 V",
    "brandName": "Sony",
@@ -1101,17 +1112,6 @@
    ]
   },
   {
-   "id": "b126ecd3-db3a-4d9e-b38e-b4beac749b73",
-   "modelName": "Galaxy A32 4G",
-   "brandName": "Samsung",
-   "socName": "Helio G80",
-   "listingsCount": 26,
-   "keys": [
-    "galaxya324g",
-    "samsunggalaxya324g"
-   ]
-  },
-  {
    "id": "784c872b-61a5-4985-878d-8d4ea7ebe072",
    "modelName": "S24 FE",
    "brandName": "Samsung",
@@ -1149,7 +1149,7 @@
    "modelName": "Pocket S2",
    "brandName": "AYANEO",
    "socName": "Snapdragon G3 Gen 3",
-   "listingsCount": 23,
+   "listingsCount": 24,
    "keys": [
     "pockets2",
     "ayaneopockets2"
@@ -1409,6 +1409,17 @@
    ]
   },
   {
+   "id": "3b467c8c-da7d-4b23-95af-4a5459c2d0bd",
+   "modelName": "Redmi 12",
+   "brandName": "Xiaomi",
+   "socName": "Helio G88",
+   "listingsCount": 18,
+   "keys": [
+    "redmi12",
+    "xiaomiredmi12"
+   ]
+  },
+  {
    "id": "8ab65276-3acf-4852-ac20-15b40e9279ec",
    "modelName": "Hot 30",
    "brandName": "Infinix",
@@ -1483,17 +1494,6 @@
    "keys": [
     "pad6",
     "xiaomipad6"
-   ]
-  },
-  {
-   "id": "3b467c8c-da7d-4b23-95af-4a5459c2d0bd",
-   "modelName": "Redmi 12",
-   "brandName": "Xiaomi",
-   "socName": "Helio G88",
-   "listingsCount": 17,
-   "keys": [
-    "redmi12",
-    "xiaomiredmi12"
    ]
   },
   {
@@ -2597,6 +2597,17 @@
    ]
   },
   {
+   "id": "e5ce2a8a-0210-4386-ad67-63c09de5d2f9",
+   "modelName": "200 Pro",
+   "brandName": "Honor",
+   "socName": "Snapdragon 8s Gen 3",
+   "listingsCount": 7,
+   "keys": [
+    "200pro",
+    "honor200pro"
+   ]
+  },
+  {
    "id": "87c87a84-023e-4b88-b00a-451378a72c08",
    "modelName": "Magic 8 Lite",
    "brandName": "Honor",
@@ -2825,17 +2836,6 @@
    "keys": [
     "pixel7a",
     "googlepixel7a"
-   ]
-  },
-  {
-   "id": "e5ce2a8a-0210-4386-ad67-63c09de5d2f9",
-   "modelName": "200 Pro",
-   "brandName": "Honor",
-   "socName": "Snapdragon 8s Gen 3",
-   "listingsCount": 6,
-   "keys": [
-    "200pro",
-    "honor200pro"
    ]
   },
   {
@@ -5116,6 +5116,17 @@
    ]
   },
   {
+   "id": "40b9a5e2-501d-4169-84d7-b4e706c9dc90",
+   "modelName": "iPhone 11 Pro Max",
+   "brandName": "Apple",
+   "socName": "A13 Bionic",
+   "listingsCount": 1,
+   "keys": [
+    "iphone11promax",
+    "appleiphone11promax"
+   ]
+  },
+  {
    "id": "73747900-bbfb-4ca8-88ba-2f3beb792855",
    "modelName": "iPhone 13 Pro",
    "brandName": "Apple",
@@ -6323,17 +6334,6 @@
    "keys": [
     "iphone11pro",
     "appleiphone11pro"
-   ]
-  },
-  {
-   "id": "40b9a5e2-501d-4169-84d7-b4e706c9dc90",
-   "modelName": "iPhone 11 Pro Max",
-   "brandName": "Apple",
-   "socName": "A13 Bionic",
-   "listingsCount": 0,
-   "keys": [
-    "iphone11promax",
-    "appleiphone11promax"
    ]
   },
   {
@@ -9077,7 +9077,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6324,
+   "listings": 6336,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9090,7 +9090,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3433,
+   "listings": 3434,
    "description": ""
   },
   {
@@ -9103,7 +9103,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2042,
+   "listings": 2043,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -9116,7 +9116,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 1928,
+   "listings": 1929,
    "description": "Citron - Nintendo Homebrew Emulator 🍋 Welcome to Citron, a cutting-edge Nintendo Homebrew emulator designed to deliver an optimized experience for playing your favorite games and exploring new ones. Citron is a high-performance and easy-to-use emulator, tailored for enthusiasts a"
   },
   {
@@ -9365,7 +9365,7 @@
    "systems": [
     "sony_playstation_2"
    ],
-   "listings": 45,
+   "listings": 46,
    "description": "ARMSX2 is a new open source emulator for the PS2, it is based on the PCSX2 emulator and aims to be the next step in PS2 emulation on Android, as well as cross platform support for iOS and other ARM Platforms."
   },
   {
@@ -9399,6 +9399,19 @@
    "description": ""
   },
   {
+   "id": "b22a565e-183d-46dc-850c-3ab63190b05e",
+   "name": "Xenia",
+   "logo": "xenia.png",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox_360"
+   ],
+   "listings": 30,
+   "description": ""
+  },
+  {
    "id": "abecd984-ebf9-420a-8026-94f21d9dd81a",
    "name": "RPCS3",
    "logo": "rpcs3.png",
@@ -9425,19 +9438,6 @@
    "description": ""
   },
   {
-   "id": "b22a565e-183d-46dc-850c-3ab63190b05e",
-   "name": "Xenia",
-   "logo": "xenia.png",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_xbox_360"
-   ],
-   "listings": 24,
-   "description": ""
-  },
-  {
    "id": "57ce003e-0117-412b-a065-e71971dce8b0",
    "name": "MeloNX",
    "logo": "melonx.png",
@@ -9447,7 +9447,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 20,
+   "listings": 21,
    "description": ""
   },
   {
