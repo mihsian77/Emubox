@@ -18,7 +18,7 @@ import org.junit.Test
  * - 有 sha256 的来源（驱动下载）：校验失败，白下一整轮，用户看到"校验失败已删除"；
  * - 没有指纹的来源（组件下载）：直接当成功，坏文件被装进模拟器。
  *
- * 这几条断言钉住三道闸门的判定：If-Range 的值、Content-Range 起点、ETag 比对，
+ * 这几条断言钉住三道防线的判定：If-Range 的值、Content-Range 起点、ETag 比对，
  * 以及"没有指纹就不跨节点续传"这条保守策略。
  */
 class DownloadsResumeValidatorTest {

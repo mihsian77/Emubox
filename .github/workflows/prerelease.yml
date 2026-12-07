@@ -84,7 +84,7 @@ jobs:
       - name: 编译 Release APK
         run: ./gradlew assembleRelease --no-daemon -PemuboxVersionCode=${{ steps.ver.outputs.code }} -PemuboxVersionName=${{ steps.ver.outputs.name }}
 
-      # 闸门：R8 内联常量后资源收缩器会误判可达性，静默删掉仍在用的字符串；
+      # 检查：R8 内联常量后资源收缩器会误判可达性，静默删掉仍在用的字符串；
       # 编译与单测都拦不住（单测跑 debug 变体），只会在真机渲染时崩。
       - name: 校验 APK 资源完整性
         run: python3 scripts/check-apk-resources.py
