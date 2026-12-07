@@ -85,7 +85,7 @@ python3 scripts/check-i18n.py
 
 检查漏译 / 多译、占位符一致性、空翻译与 Kotlin 硬编码。
 
-改界面时还有三道本地闸门：`scripts/check-copy.py` 查文案规范（中英优先、不写内部视角说明），`scripts/check-truncation.py` 查长字段行数——文件名类字段至少给 3 行，版本号类至少 2 行，`scripts/check-structure.py` 查代码结构——单文件 1500 行、单函数 300 行、未用 import 清零；已超标项记在 `scripts/structure-baseline.json`，只许变小。
+改界面时还有三道本地检查：`scripts/check-copy.py` 查文案规范（中英优先、不写内部视角说明），`scripts/check-truncation.py` 查长字段行数——文件名类字段至少给 3 行，版本号类至少 2 行，`scripts/check-structure.py` 查代码结构——单文件 1500 行、单函数 300 行、未用 import 清零；已超标项记在 `scripts/structure-baseline.json`，只许变小。
 
 ## CI
 
