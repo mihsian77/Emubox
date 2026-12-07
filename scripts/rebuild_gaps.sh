@@ -28,4 +28,4 @@ mv 缺口清单.md  "/workspace/项目库缺口/项目库缺口清单-${DATE}.md
 mv 项目库缺口总表.html "/workspace/项目库缺口/项目库缺口总表-${DATE}.html" 2>/dev/null || true
 
 echo "done: /workspace/项目库缺口/
-# 产物一律搬到 /workspace，仓库根目录不留任何中间文件（见 AGENTS.md 仓库内容红线）
+# 产物一律搬到 /workspace，仓库根目录不留任何中间文件

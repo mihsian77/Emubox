@@ -1,8 +1,4 @@
-# 提交身份归一（仓库毒舌评审三硬伤之一：历史里有真实 Gmail）。
-# 作用：git log / shortlog 显示归一后的身份，不再把个人邮箱亮给查阅者。
-# 注意：.mailmap 只改显示，不改历史对象；彻底清除历史中的邮箱需要
-# filter-repo + force push + GitHub 支持清缓存（破坏性大，等明确指令，见 BACKLOG 二·16）。
-mihsian77 <mihsian77@users.noreply.github.com> moon279 <wkai42822@gmail.com>
+# 把同一作者的不同邮箱写法归并到 noreply 地址，便于查看历史。
 mihsian77 <mihsian77@users.noreply.github.com> moon279 <209595350+mihsian77@users.noreply.github.com>
 mihsian77 <mihsian77@users.noreply.github.com> moon279 <moon279@users.noreply.github.com>
 mihsian77 <mihsian77@users.noreply.github.com> moon279 <mihsian77@users.noreply.github.com>
