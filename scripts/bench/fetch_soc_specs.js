@@ -5,7 +5,7 @@
  * 输出：bench-data/soc_specs_wiki_raw.json（[{chip, process, gpu, year, vendor}]）
  *
  * 仅用原生 fetch（维基 API JSON），无浏览器依赖。
- * 注意：本地沙箱网络无法访问维基，本脚本设计为在 CI（GitHub Actions）运行验证。
+ * 注意：本地网络无法访问维基，本脚本设计为在 CI（GitHub Actions）运行验证。
  */
 const fs = require('fs');
 const path = require('path');
