@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-09T04:31:34Z",
+  "updated_at": "2026-12-09T04:34:25Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -127205,7 +127205,1228 @@
       "downloads_basis": "lifetime",
       "downloads_lifetime": 0,
       "downloads_total": 0
+    },
+    {
+      "id": "yorudev-ryland-wowforeverywhere",
+      "name": "WoW Forever",
+      "name_zh": "《魔兽世界》安卓运行",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "yorudev-ryland-wowforeverywhere",
+      "family_label": "WoW Forever（《魔兽世界》安卓运行）",
+      "owner": "YoruDev-Ryland",
+      "repo": "YoruDev-Ryland/WoWForeverywhere",
+      "repo_url": "https://github.com/YoruDev-Ryland/WoWForeverywhere",
+      "homepage": "",
+      "description": "在骁龙安卓掌机上运行《魔兽世界》，从战网安装游戏本体。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "translation",
+      "runtime": "winlator",
+      "stars": 128,
+      "pushed_at": "2026-12-06T06:27:08Z",
+      "releases": [
+        {
+          "tag": "v1.4.1",
+          "name": "WoW Foreverywhere v1.4.1",
+          "date": "2026-11-24T00:51:35Z",
+          "body": "Fixes for phones held upright.\n\n## Fixed\n\n- **The launcher stays clear of the camera cutout in portrait.** On phones with a punch-hole camera, like the Galaxy S26 Ultra, the top row of buttons sat under the camera. The game still uses the whole screen (#86).\n- **The Installed and Browse tabs no longer overlap** on narrow screens; before, Browse covered the Installed count.\n- **Category tags on an addon's page wrap to a new line** instead of squeezing the last one into a column of single letters.\n\n## Install\n\nDownload **WoW-Foreverywhere.apk** below, or use **Settings → Update app** inside the app. If you installed an earlier version from this page, it installs as an update and keeps your settings, saved login and addons.\n\nIf Android says the app \"conflicts with an existing package\", your current copy came from somewhere other than this page. Uninstall it first, then install this one. Your game files and addons stay on your storage.\n\nNew to the app? See the [README](https://github.com/YoruDev-Ryland/WoWForeverywhere#getting-started) for setup.\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WoW-Foreverywhere.apk",
+              "size": 95304287,
+              "url": "https://github.com/YoruDev-Ryland/WoWForeverywhere/releases/download/v1.4.1/WoW-Foreverywhere.apk"
+            },
+            {
+              "name": "WoW-Foreverywhere.apk.sha256",
+              "size": 88,
+              "url": "https://github.com/YoruDev-Ryland/WoWForeverywhere/releases/download/v1.4.1/WoW-Foreverywhere.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "v1.4.0",
+          "name": "WoW Foreverywhere v1.4.0",
+          "date": "2026-11-22T18:12:30Z",
+          "body": "Paste into the game, a progress bar while WoW starts, and the launcher fully in Chinese.\n\n## Added\n\n- **Paste into the game.** Copy text on your phone, click a text box in the game, then open the quick menu and tap **Paste**. The whole text goes in at once, like Ctrl+V on a PC, so long addon import strings (RestedXP guides, WeakAuras) no longer freeze the game. It takes a couple of seconds to land. Long pastes from the on-screen keyboard go in the same way (#84).\n- **See what's happening while WoW starts.** The start-up screen shows the game client and component downloads with a progress bar, instead of a still \"Launching game…\". Thanks @AreChen (#81).\n- **The launcher is fully translated into Simplified and Traditional Chinese,** including sign-in messages and launch steps. Thanks @AreChen (#80).\n\n## Fixed\n\n- **Cancelling a launch stops its downloads,** and starting again no longer runs over the cancelled one.\n- **Backing out of the automatic start** while the app checks for updates no longer launches the game anyway.\n- **Battle.net sign-in errors say what went wrong** again (login queue too long, connection dropped and so on) instead of a general failure message.\n\n## Install",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WoW-Foreverywhere.apk",
+              "size": 95303715,
+              "url": "https://github.com/YoruDev-Ryland/WoWForeverywhere/releases/download/v1.4.0/WoW-Foreverywhere.apk"
+            },
+            {
+              "name": "WoW-Foreverywhere.apk.sha256",
+              "size": 88,
+              "url": "https://github.com/YoruDev-Ryland/WoWForeverywhere/releases/download/v1.4.0/WoW-Foreverywhere.apk.sha256"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.4.1",
+      "latest_date": "2026-11-24T00:51:35Z",
+      "latest_body": "Fixes for phones held upright.\n\n## Fixed\n\n- **The launcher stays clear of the camera cutout in portrait.** On phones with a punch-hole camera, like the Galaxy S26 Ultra, the top row of buttons sat under the camera. The game still uses the whole screen (#86).\n- **The Installed and Browse tabs no longer overlap** on narrow screens; before, Browse covered the Installed count.\n- **Category tags on an addon's page wrap to a new line** instead of squeezing the last one into a column of single letters.\n\n## Install\n\nDownload **WoW-Foreverywhere.apk** below, or use **Settings → Update app** inside the app. If you installed an earlier version from this page, it installs as an update and keeps your settings, saved login and addons.\n\nIf Android says the app \"conflicts with an existing package\", your current copy came from somewhere other than this page. Uninstall it first, then install this one. Your game files and addons stay on your storage.\n\nNew to the app? See the [README](https://github.com/YoruDev-Ryland/WoWForeverywhere#getting-started) for setup.\n",
+      "channel": "stable",
+      "latest_apk_name": "WoW-Foreverywhere.apk",
+      "latest_apk_url": "https://github.com/YoruDev-Ryland/WoWForeverywhere/releases/download/v1.4.1/WoW-Foreverywhere.apk",
+      "latest_apk_size": 95304287,
+      "latest_apk_tag": "v1.4.1",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 2
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator",
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "squalle0nhart-winlator_ludashi_plus",
+      "name": "Winlator Ludashi Plus",
+      "name_zh": "Winlator Ludashi 增强版",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "squalle0nhart-winlator_ludashi_plus",
+      "family_label": "Winlator Ludashi Plus（Winlator Ludashi 增强版）",
+      "owner": "squalle0nhart",
+      "repo": "squalle0nhart/winlator_ludashi_plus",
+      "repo_url": "https://github.com/squalle0nhart/winlator_ludashi_plus",
+      "homepage": "",
+      "description": "基于 Wine 与 Box86/Box64 的 Windows 应用安卓运行构建。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "translation",
+      "runtime": "winlator",
+      "stars": 65,
+      "pushed_at": "2026-11-30T17:57:21Z",
+      "releases": [
+        {
+          "tag": "winlator-ludashi-plus/4.1",
+          "name": "Winlator Ludashi Plus 4.1 ",
+          "date": "2026-09-19T17:17:54Z",
+          "body": "Based on new Ludashi 4.1 from StevenMXZ\n\nChangelogs: \n - All features from 4.0 plus like Gyro Motion Aim, Store Front, Trigger Mode...carry over with new 4.1 code base \n - Improve LSFG and fix HUD is not working (FPS may show incorrect with framegen)\n\n\nBased on ludashi 4.1 from StevenMXZ: https://github.com/StevenMXZ/Winlator-Ludashi\n\nOther features was cherry-pick from:\nThe412Banner: https://github.com/The412Banner/Bannerlator\nWinNative: https://github.com/WinNative-Emu/WinNative\nGameNative: https://github.com/utkarshdalal/GameNative",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "winlator-ludashi-plus-4.1.apk",
+              "size": 612296417,
+              "url": "https://github.com/squalle0nhart/winlator_ludashi_plus/releases/download/winlator-ludashi-plus/4.1/winlator-ludashi-plus-4.1.apk"
+            }
+          ]
+        },
+        {
+          "tag": "ludashi-plus/4.0-update2",
+          "name": "Winlator Ludashi Plus 4.0 - Update 2",
+          "date": "2026-09-11T12:37:43Z",
+          "body": "Based on new Ludashi 4.0 from StevenMXZ\n\nUpdate 2: \n- Update latest LSFG-Native with Auto Refresh rate matching (From Bannerlator)\n- SGSR HQ upscaler (From Bannerlator) \n- Add Gyroscope with ability motion aim — tilt to aim (From Bannerlator)   \n- Bring back wrapper selection from ludashi 3.1 plus (untested)\n- Add Trigger mode (as Axis - Analog , as Button - Digital, or Both) to make l2, r2 work for some old FPS game like COD 4 MW... \n- Mutiple controller support, up to 4 controller at same time (untested)\n- Some other minor bugs fix related to crash\n\nAll credit is belong to origin author. I just cherry-pick and add some fix to make it work together. And it's a personal build, for my own use\n\nBased on ludashi 4.0 from StevenMXZ: https://github.com/StevenMXZ/Winlator-Ludashi\n\nOther features was cherry-pick from:\nThe412Banner: https://github.com/The412Banner/Bannerlator\nWinNative: https://github.com/WinNative-Emu/WinNative\nGameNative: https://github.com/utkarshdalal/GameNative",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "winlator-ludashi-plus-4.0-update2.apk",
+              "size": 606085955,
+              "url": "https://github.com/squalle0nhart/winlator_ludashi_plus/releases/download/ludashi-plus/4.0-update2/winlator-ludashi-plus-4.0-update2.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "winlator-ludashi-plus/4.1",
+      "latest_date": "2026-09-19T17:17:54Z",
+      "latest_body": "Based on new Ludashi 4.1 from StevenMXZ\n\nChangelogs: \n - All features from 4.0 plus like Gyro Motion Aim, Store Front, Trigger Mode...carry over with new 4.1 code base \n - Improve LSFG and fix HUD is not working (FPS may show incorrect with framegen)\n\n\nBased on ludashi 4.1 from StevenMXZ: https://github.com/StevenMXZ/Winlator-Ludashi\n\nOther features was cherry-pick from:\nThe412Banner: https://github.com/The412Banner/Bannerlator\nWinNative: https://github.com/WinNative-Emu/WinNative\nGameNative: https://github.com/utkarshdalal/GameNative",
+      "channel": "prerelease",
+      "latest_apk_name": "winlator-ludashi-plus-4.1.apk",
+      "latest_apk_url": "https://github.com/squalle0nhart/winlator_ludashi_plus/releases/download/winlator-ludashi-plus/4.1/winlator-ludashi-plus-4.1.apk",
+      "latest_apk_size": 612296417,
+      "latest_apk_tag": "winlator-ludashi-plus/4.1",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator",
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "michaelisomer-cyber-winlator-neuralscale",
+      "name": "Winlator NeuralScale",
+      "name_zh": "Winlator NeuralScale 版",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "michaelisomer-cyber-winlator-neuralscale",
+      "family_label": "Winlator NeuralScale（Winlator NeuralScale 版）",
+      "owner": "michaelisomer-cyber",
+      "repo": "michaelisomer-cyber/Winlator-NeuralScale",
+      "repo_url": "https://github.com/michaelisomer-cyber/Winlator-NeuralScale",
+      "homepage": "",
+      "description": "带可切换 FSR 超分的 Winlator 分支，支持 NPU 与 GPU 两路。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "translation",
+      "runtime": "winlator",
+      "stars": 45,
+      "pushed_at": "2026-12-05T03:31:48Z",
+      "releases": [
+        {
+          "tag": "v6",
+          "name": "Winlator NeuralScale v6",
+          "date": "2026-12-05T03:32:16Z",
+          "body": "## Winlator NeuralScale v6 (Stable)\n\nProduction release built with debug logging disabled, non-blocking GPU-event Async Hexagon NPU upscaling, 3-layer RAM-only KGSL thermal control, and full external controller fixes + in-game side-menu setup.\n\n### Highlights\n- **Non-Blocking GPU-Event Async Hexagon NPU (Sync Removed):**\n  - Replaced CPU-blocking `pthread_cond_timedwait` stalls in **FSR 4.1.1 Full NPU** and **FSR 4.1.2 Lite NPU** with GPU-side `vkCmdWaitEvents` / `vkCmdResetEvent` (`cpuWait = 0.00 ms`, GPU utilization **96–99%**).\n  - Removed legacy Sync mode from both Lite and Full across UI and native pipelines — Async is now always active.\n  - Batched Vulkan image layout barriers in FSR 4.1.1 Full (cutting 12 separate 1080p transitions/frame down to 2 batched barriers) and removed redundant `HOST->COMPUTE` barriers.\n- **3-Layer RAM-Only KGSL GPU Thermal Control (Optional Root, 100% RAM-Only):**\n  - Locks all 3 volatile KGSL ceiling nodes (`devfreq/max_freq` or `max_gpuclk`, `max_clock_mhz`, `max_pwrlevel`) and auto-restores all of them cleanly on exit.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winlator.NeuralScale.v6.apk",
+              "size": 852907138,
+              "url": "https://github.com/michaelisomer-cyber/Winlator-NeuralScale/releases/download/v6/Winlator.NeuralScale.v6.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v5.0-neuralscale-r5",
+          "name": "Winlator NeuralScale v5.0-r5 (Low-Power Async FSR 4.1 Full/Lite NPU + GPU Boost + Universal RAM-Only Anti-Throttling)",
+          "date": "2026-12-04T21:31:10Z",
+          "body": "## Winlator NeuralScale `v5.0-neuralscale-r5`\n\nProduction-ready release of **FSR 4.1.1 Full** & **FSR 4.1.2 Lite** on **Qualcomm Hexagon NPU (QNN HTP v81)** with **Root GPU Floor + Smart Anti-Throttling**, first-launch Root onboarding, and a simplified conflict-free upscaler UI.\n\n### Highlights\n- **Measured Root Performance & Anti-Throttling Gains (OnePlus 15 / Snapdragon 8 Elite Gen 5):**\n  - **Native OFF + Root GPU Floor:** `40.4 → 51.3–52.4 FPS` at `8.7–8.8 W` (`~6.0 FPS/W`, `+25–30%` FPS and `+37%` FPS/W by preventing Adreno GMU DCVS lazy parking).\n  - **FSR 4.1.1 Full NPU Async + Root:** `−1.6 to −2.4 W` lower battery draw (`13.3–13.9 W → 10.9–12.3 W`), `+13–17%` FPS/W, higher sustained hot FPS (`40.8 → 42.1–50.0 FPS`), and **zero OEM hard-throttle trips** (`cool[c=0,g=0]`).\n  - **Auto Bypass Charging** during gameplay and **100% RAM-only sysfs** control (reverts cleanly on exit or reboot).\n- **FSR 4.1.2 Lite on Hexagon NPU (`43.7 FPS` / `47.5` peak @ `3.44 FPS/W`):**\n  - `+25%` faster and more power-efficient than Lite on GPU (`29.7–34.9 FPS` @ `3.18 FPS/W`), with Ultra Performance (`426×240`) enabled.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "AI_AGENT_REPLICATION_GUIDE.md",
+              "size": 25101,
+              "url": "https://github.com/michaelisomer-cyber/Winlator-NeuralScale/releases/download/v5.0-neuralscale-r5/AI_AGENT_REPLICATION_GUIDE.md"
+            },
+            {
+              "name": "Winlator-NeuralScale-v5.0-r5-debug.apk",
+              "size": 867397958,
+              "url": "https://github.com/michaelisomer-cyber/Winlator-NeuralScale/releases/download/v5.0-neuralscale-r5/Winlator-NeuralScale-v5.0-r5-debug.apk"
+            },
+            {
+              "name": "Winlator_NeuralScale_User_Report.pdf",
+              "size": 712079,
+              "url": "https://github.com/michaelisomer-cyber/Winlator-NeuralScale/releases/download/v5.0-neuralscale-r5/Winlator_NeuralScale_User_Report.pdf"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v6",
+      "latest_date": "2026-12-05T03:32:16Z",
+      "latest_body": "## Winlator NeuralScale v6 (Stable)\n\nProduction release built with debug logging disabled, non-blocking GPU-event Async Hexagon NPU upscaling, 3-layer RAM-only KGSL thermal control, and full external controller fixes + in-game side-menu setup.\n\n### Highlights\n- **Non-Blocking GPU-Event Async Hexagon NPU (Sync Removed):**\n  - Replaced CPU-blocking `pthread_cond_timedwait` stalls in **FSR 4.1.1 Full NPU** and **FSR 4.1.2 Lite NPU** with GPU-side `vkCmdWaitEvents` / `vkCmdResetEvent` (`cpuWait = 0.00 ms`, GPU utilization **96–99%**).\n  - Removed legacy Sync mode from both Lite and Full across UI and native pipelines — Async is now always active.\n  - Batched Vulkan image layout barriers in FSR 4.1.1 Full (cutting 12 separate 1080p transitions/frame down to 2 batched barriers) and removed redundant `HOST->COMPUTE` barriers.\n- **3-Layer RAM-Only KGSL GPU Thermal Control (Optional Root, 100% RAM-Only):**\n  - Locks all 3 volatile KGSL ceiling nodes (`devfreq/max_freq` or `max_gpuclk`, `max_clock_mhz`, `max_pwrlevel`) and auto-restores all of them cleanly on exit.",
+      "channel": "stable",
+      "latest_apk_name": "Winlator.NeuralScale.v6.apk",
+      "latest_apk_url": "https://github.com/michaelisomer-cyber/Winlator-NeuralScale/releases/download/v6/Winlator.NeuralScale.v6.apk",
+      "latest_apk_size": 852907138,
+      "latest_apk_tag": "v6",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator",
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "happydemao-sai2-android-pen",
+      "name": "Winlator for SAI",
+      "name_zh": "SAI2 数位笔压版",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "happydemao-sai2-android-pen",
+      "family_label": "Winlator for SAI（SAI2 数位笔压版）",
+      "owner": "happydemao",
+      "repo": "happydemao/sai2-android-pen",
+      "repo_url": "https://github.com/happydemao/sai2-android-pen",
+      "homepage": "",
+      "description": "面向 PaintTool SAI 2 的 Winlator 构建，透传数位板笔压。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "translation",
+      "runtime": "winlator",
+      "stars": 22,
+      "pushed_at": "2026-11-22T11:44:47Z",
+      "releases": [
+        {
+          "tag": "v0.3.29",
+          "name": "v0.3.29 — 默认关闭鼠标捕获 / 屏幕分辨率 / 实际 DPI",
+          "date": "2026-11-21T13:16:21Z",
+          "body": "# Winlator for sai 0.3.29（包名：lator.forsai）\n\n## 默认值调整\n\n- **默认关闭“捕获外接鼠标指针”**：新装或未设置过该选项时为关闭。\n- **容器默认分辨率 = 屏幕分辨率**：新容器使用设备屏幕的长边 x 短边。\n- **DPI 按实际屏幕计算**：`ScreenInfo` 不再固定 `width/10`（254 DPI），改为\n  `pixels * 25.4 / xdpi`；SM-X810 约 275 DPI。\n- 当前容器分辨率修正为 `2560x1600`。\n\n## 保留\n\n- 包名 `lator.forsai`\n- SAI 走 0.3.10 兼容 WinTab 路径\n- 容器英文 locale\n- 输入日志默认关闭、按帧耗时抽稀\n- 大核绑定默认关闭\n\n安装：`Winlator-for-sai-0.3.29-lator.forsai.apk`\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winlator-for-sai-0.3.29-lator.forsai.apk",
+              "size": 182527756,
+              "url": "https://github.com/happydemao/sai2-android-pen/releases/download/v0.3.29/Winlator-for-sai-0.3.29-lator.forsai.apk"
+            },
+            {
+              "name": "Winlator-for-sai-0.3.29-lator.forsai.apk.idsig",
+              "size": 1447346,
+              "url": "https://github.com/happydemao/sai2-android-pen/releases/download/v0.3.29/Winlator-for-sai-0.3.29-lator.forsai.apk.idsig"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.28",
+          "name": "v0.3.28 — 包名 lator.forsai / SAI 顺滑路径 / 容器英文",
+          "date": "2026-11-21T13:09:07Z",
+          "body": "# Winlator for sai 0.3.28（包名：lator.forsai）\n\n## ⚠️ 包名变更\n\n从 0.3.28 起 APK 包名是 **`lator.forsai`**，不再是 `com.winlator`。\n\n- 新旧包可以共存；\n- 新包是全新数据目录，旧 `com.winlator` 的容器/SAI/注册表**不会自动迁移**；\n- 测试前请卸载或强制停止旧包，避免两个 SAI/两条输入路径同时存在。\n\n## 本版内容\n\n- SAI 单独走 0.3.10 兼容的 WinTab 路径（旧 WTInfo、固定 36 字节报文、POST_WINDOW=3）\n- FireAlpaca / Krita 继续使用完整 WTInfo、动态报文和 polling\n- 新包容器 locale 修复：`LC_ALL=en_US.UTF-8`，开始菜单/文件管理器保持英文\n- 笔输入日志默认关闭，不再逐事件同步写 `pb.log`\n- 按实际帧耗时 + 队列积压自适应丢点\n- 大核绑定默认关闭（实测在 SM-X810 上为负优化）\n\n## 安装\n\nAPK：`Winlator-for-sai-0.3.28-lator.forsai.apk`\n\n首次启动新包会重新解压 rootfs，约 1 分钟。  \nSAI 请使用有许可证的 `C:\\[PivInk]SAI Ver.2\\sai2.exe`。\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Winlator-for-sai-0.3.28-lator.forsai.apk",
+              "size": 182527756,
+              "url": "https://github.com/happydemao/sai2-android-pen/releases/download/v0.3.28/Winlator-for-sai-0.3.28-lator.forsai.apk"
+            },
+            {
+              "name": "Winlator-for-sai-0.3.28-lator.forsai.apk.idsig",
+              "size": 1447346,
+              "url": "https://github.com/happydemao/sai2-android-pen/releases/download/v0.3.28/Winlator-for-sai-0.3.28-lator.forsai.apk.idsig"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.3.29",
+      "latest_date": "2026-11-21T13:16:21Z",
+      "latest_body": "# Winlator for sai 0.3.29（包名：lator.forsai）\n\n## 默认值调整\n\n- **默认关闭“捕获外接鼠标指针”**：新装或未设置过该选项时为关闭。\n- **容器默认分辨率 = 屏幕分辨率**：新容器使用设备屏幕的长边 x 短边。\n- **DPI 按实际屏幕计算**：`ScreenInfo` 不再固定 `width/10`（254 DPI），改为\n  `pixels * 25.4 / xdpi`；SM-X810 约 275 DPI。\n- 当前容器分辨率修正为 `2560x1600`。\n\n## 保留\n\n- 包名 `lator.forsai`\n- SAI 走 0.3.10 兼容 WinTab 路径\n- 容器英文 locale\n- 输入日志默认关闭、按帧耗时抽稀\n- 大核绑定默认关闭\n\n安装：`Winlator-for-sai-0.3.29-lator.forsai.apk`\n",
+      "channel": "stable",
+      "latest_apk_name": "Winlator-for-sai-0.3.29-lator.forsai.apk",
+      "latest_apk_url": "https://github.com/happydemao/sai2-android-pen/releases/download/v0.3.29/Winlator-for-sai-0.3.29-lator.forsai.apk",
+      "latest_apk_size": 182527756,
+      "latest_apk_tag": "v0.3.29",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 2
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator",
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "moopuu-droid-recomp",
+      "name": "DroidRecomp",
+      "name_zh": "DroidRecomp 移植集合",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "moopuu-droid-recomp",
+      "family_label": "DroidRecomp（DroidRecomp 移植集合）",
+      "owner": "MooPuu",
+      "repo": "MooPuu/droid-recomp",
+      "repo_url": "https://github.com/MooPuu/droid-recomp",
+      "homepage": "",
+      "description": "安卓原生游戏重编译与模拟器的聚合前端，内置条目浏览。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "frontend",
+      "platforms": [
+        "multi"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "recomp",
+      "runtime": "android-native",
+      "stars": 21,
+      "pushed_at": "2026-12-04T06:41:37Z",
+      "releases": [
+        {
+          "tag": "v5.3.0",
+          "name": "DroidRecomp v5.3.0 — 4 Liquid Glass Themes, Verified Boxarts & Mobile UI Fixes",
+          "date": "2026-11-28T15:59:41Z",
+          "body": "Signed ARM64 Android release (version 5.3.0+53): 4 Frosted Liquid Glass themes, all 484 verified official boxarts bundled offline, fixed Hero/Library/Search/Emulator images, fixed Arabic RTL BiDi game title punctuation, fixed 2:3 Handheld Console Shelf ratio, and compact decluttered UI.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "DroidRecomp-v1.0.0-release.apk",
+              "size": 69166707,
+              "url": "https://github.com/MooPuu/droid-recomp/releases/download/v5.3.0/DroidRecomp-v1.0.0-release.apk"
+            },
+            {
+              "name": "DroidRecomp-v5.3.0-release.apk",
+              "size": 69166707,
+              "url": "https://github.com/MooPuu/droid-recomp/releases/download/v5.3.0/DroidRecomp-v5.3.0-release.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v3.0.0",
+          "name": "DroidRecomp v3.0.0 — Liquid Glass UI, Pure SVG Icons, 484 Verified Boxarts & 24+ Features",
+          "date": "2026-11-28T09:16:31Z",
+          "body": "v3.0 overhaul: verified download availability across all 484 catalog entries, 100% self-hosted & bundled official boxarts, ExodeUI Liquid Glass UI Kit theme replacing Light mode, 100% pure W3C SVG vector icons (including 60 custom SVG emulator emblems), and 24+ new companion features (Compare Matrix, Engine Explorer, Release Radar, Analytics SVG Charts, QR Share, BIOS Verifier, .m3u Generator, Live Telemetry, Home Shortcut Pinning, Collections, Backlog & more).",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "DroidRecomp-v1.0.0-release.apk",
+              "size": 69166707,
+              "url": "https://github.com/MooPuu/droid-recomp/releases/download/v3.0.0/DroidRecomp-v1.0.0-release.apk"
+            },
+            {
+              "name": "DroidRecomp-v3.0.0-release.apk",
+              "size": 67216311,
+              "url": "https://github.com/MooPuu/droid-recomp/releases/download/v3.0.0/DroidRecomp-v3.0.0-release.apk"
+            },
+            {
+              "name": "DroidRecomp-v5.3.0-release.apk",
+              "size": 69166707,
+              "url": "https://github.com/MooPuu/droid-recomp/releases/download/v3.0.0/DroidRecomp-v5.3.0-release.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 101,
+              "url": "https://github.com/MooPuu/droid-recomp/releases/download/v3.0.0/SHA256SUMS.txt"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v5.3.0",
+      "latest_date": "2026-11-28T15:59:41Z",
+      "latest_body": "Signed ARM64 Android release (version 5.3.0+53): 4 Frosted Liquid Glass themes, all 484 verified official boxarts bundled offline, fixed Hero/Library/Search/Emulator images, fixed Arabic RTL BiDi game title punctuation, fixed 2:3 Handheld Console Shelf ratio, and compact decluttered UI.",
+      "channel": "stable",
+      "latest_apk_name": "DroidRecomp-v1.0.0-release.apk",
+      "latest_apk_url": "https://github.com/MooPuu/droid-recomp/releases/download/v5.3.0/DroidRecomp-v1.0.0-release.apk",
+      "latest_apk_size": 69166707,
+      "latest_apk_tag": "v5.3.0",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 2,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 2
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "frontend",
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "frontmage-wowbox",
+      "name": "WoWBox",
+      "name_zh": "WoWBox 战网运行盒",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "frontmage-wowbox",
+      "family_label": "WoWBox（WoWBox 战网运行盒）",
+      "owner": "FrontMage",
+      "repo": "FrontMage/WoWBox",
+      "repo_url": "https://github.com/FrontMage/WoWBox",
+      "homepage": "",
+      "description": "基于 Winlator 的战网与《魔兽世界》安卓运行环境。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "translation",
+      "runtime": "winlator",
+      "stars": 10,
+      "pushed_at": "2026-11-09T07:36:07Z",
+      "releases": [
+        {
+          "tag": "v0.3.0",
+          "name": "WoW Box 0.3.0",
+          "date": "2026-11-09T07:41:21Z",
+          "body": "# WoW Box v0.3.0\n\n标准 Android 包 `com.winlator.llm`，versionCode 20；采用与已有公开版相同的签名。安装包包含日常运行资源，不包含战网安装器、游戏文件、账号数据或 `Lossless.dll`。\n\n## 变化\n\n- 新增 Vulkan 宿主合成路径，并为 D3D11/DXVK 与 D3D12/VKD3D 提供 `d3d11.cachedDynamicResources = vic` 和 `force_host_cached` 默认值。显式设置和运行时覆盖优先于默认值。\n- 红魔 NX809J / SM8850 的新安装及符合原版默认条件的既有安装采用 Turnip Gen8 V39；明确选择的其他驱动或图形环境保持优先。普通图形栈和其他设备的行为以实际设备及安装状态为准。\n- 红魔测试设备的战网启动增加 `--js-flags=--no-incremental-marking` 作为 CEF renderer 不稳定的临时缓解，已有显式 JS flags 优先。它不保证消除闪退。\n\n## 验证和限制\n\n- 红魔上的**隔离诊断包**经用户确认：V39 使此前战网登录页的彩色条纹消失；V39、Vulkan 宿主合成及两个缓存默认值共同启用时，WoW Forever 1.60.1.70862 的一个 D3D12 场景黑块消失。这是具体设备、场景的观察，不能单独归因某个改动，也不代表 D3D11、其他游戏或长期稳定性通过。\n- 用户随后仍报告战网和 WoW 闪退，日志曾记录 CEF renderer 在启用止血参数后重启；游戏的一次访问异常和 Box 退出几乎同时发生，根因尚未确认。CPU 频率波动伴随卡顿的问题也未完成归因。\n- Wine 包含 `RtlWaitOnAddress` 等待队列生命周期修复；它针对已识别的战网主进程竞态，不能单独证明 CEF renderer、其他闪退或卡顿已解决。更新旧版时，请在 Box 中完成运行环境升级；遇到提示时先退出游戏并完全停止 Box，再重新打开更新。\n- 在同一红魔上，标准包 0.2 测试副本升级到原 0.3 APK 后，spec、state、自定义 DXVK 覆盖及测试文件保持一致；9/9 层检查通过，TestD3D 进程实际映射 V39 并在 20 秒绘制 1,206 帧。前一候选还通过驱动缓存生成后的再次启动，并在模拟 V39 资源冲突后校验并回退原驱动；原 0.3 APK 的图形按钮也验证了后台检查和启动。这些是单设备短时测试，不代表正式包的 WoW 世界、长期使用或其他旧版升级均已验收。",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS",
+              "size": 389,
+              "url": "https://github.com/FrontMage/WoWBox/releases/download/v0.3.0/SHA256SUMS"
+            },
+            {
+              "name": "WoWBox-v0.3.0-arm64.apk",
+              "size": 476837766,
+              "url": "https://github.com/FrontMage/WoWBox/releases/download/v0.3.0/WoWBox-v0.3.0-arm64.apk"
+            },
+            {
+              "name": "WoWBox-v0.3.0-runtime-assets.tar.gz",
+              "size": 465605768,
+              "url": "https://github.com/FrontMage/WoWBox/releases/download/v0.3.0/WoWBox-v0.3.0-runtime-assets.tar.gz"
+            },
+            {
+              "name": "WoWBox-v0.3.0-runtime-sources.tar.gz",
+              "size": 146381914,
+              "url": "https://github.com/FrontMage/WoWBox/releases/download/v0.3.0/WoWBox-v0.3.0-runtime-sources.tar.gz"
+            },
+            {
+              "name": "WoWBox-v0.3.0-source.tar.gz",
+              "size": 8239324,
+              "url": "https://github.com/FrontMage/WoWBox/releases/download/v0.3.0/WoWBox-v0.3.0-source.tar.gz"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.0-preview",
+          "name": "WoW Box v0.2.0-preview",
+          "date": "2026-10-29T00:52:51Z",
+          "body": "# WoW Box v0.2.0-preview\n\n本次发布标准包 `com.winlator.llm`，版本码 18。沿用 v0.1.0 的签名，面向 ARM64 Android；UU 包的数据不会自动迁移。战网继续使用 Wine 路线，不启用战网 relay。\n\n## 更新\n\n- 集成 FrontMage Proton 主线的 Wine/FEX 和 MapleStory 相关兼容修复；标准包暂未提供 MapleStory 一键入口。\n- 修复 Wine 内置 DLL 恢复时可能回写旧缓存的问题。\n- 补充战网中文字形回退，繁体区域暂使用思源黑体 CN 风格字形。\n- 整体运行时升级保留已有用户数据，并校验 Wine、FEX 和输入桥资源。\n\n## 下载与升级\n\n- `WoWBox-v0.2.0-preview-arm64.apk`：安装包，包含日常运行资源。\n- `SHA256SUMS`：发布文件校验值。\n- `WoWBox-v0.2.0-preview-runtime-assets.tar.gz`：供源码构建使用的运行资源。\n- `WoWBox-v0.2.0-preview-source.tar.gz`：本版应用源码。\n- `WoWBox-v0.2.0-preview-runtime-sources.tar.gz`：已收集的 Wine、FEX、VulkanWrapper 等运行时源码资料。\n\n同签名 v0.1.0 用户可按 Android 常规更新方式保留数据升级。v0.1.0 继续保留。首次安装建议至少预留 8 GB，运行时升级建议至少预留 10 GB；游戏文件另需空间。泰坦服请在战网设置中选择游戏启动后保留战网。\n\n## 测试范围与已知限制\n\n- 基于同一组 APK 内容的候选通过模拟器 v0.1 升级、九层校验与 DirectWrite 中文字形探针；新 APK 的 956 个解压条目与该候选逐项 SHA-256 一致，但 APK 文件本身没有在设备上重复测试。\n- NOVA 的战网到泰坦服登录画面测试使用较早候选；战网中文恢复可读使用临时诊断映射。最终包尚未在 NOVA 完整重跑游戏或字体画面，未验证进入世界或长期稳定性。\n- Thor 未测试；本次不是 RP6 验收。完整战网安装器和最终包的设备旧 DLL 缓存回归尚未覆盖。",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "SHA256SUMS",
+              "size": 421,
+              "url": "https://github.com/FrontMage/WoWBox/releases/download/v0.2.0-preview/SHA256SUMS"
+            },
+            {
+              "name": "WoWBox-v0.2.0-preview-arm64.apk",
+              "size": 474114242,
+              "url": "https://github.com/FrontMage/WoWBox/releases/download/v0.2.0-preview/WoWBox-v0.2.0-preview-arm64.apk"
+            },
+            {
+              "name": "WoWBox-v0.2.0-preview-runtime-assets.tar.gz",
+              "size": 463320802,
+              "url": "https://github.com/FrontMage/WoWBox/releases/download/v0.2.0-preview/WoWBox-v0.2.0-preview-runtime-assets.tar.gz"
+            },
+            {
+              "name": "WoWBox-v0.2.0-preview-runtime-sources.tar.gz",
+              "size": 146388589,
+              "url": "https://github.com/FrontMage/WoWBox/releases/download/v0.2.0-preview/WoWBox-v0.2.0-preview-runtime-sources.tar.gz"
+            },
+            {
+              "name": "WoWBox-v0.2.0-preview-source.tar.gz",
+              "size": 7947210,
+              "url": "https://github.com/FrontMage/WoWBox/releases/download/v0.2.0-preview/WoWBox-v0.2.0-preview-source.tar.gz"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.3.0",
+      "latest_date": "2026-11-09T07:41:21Z",
+      "latest_body": "# WoW Box v0.3.0\n\n标准 Android 包 `com.winlator.llm`，versionCode 20；采用与已有公开版相同的签名。安装包包含日常运行资源，不包含战网安装器、游戏文件、账号数据或 `Lossless.dll`。\n\n## 变化\n\n- 新增 Vulkan 宿主合成路径，并为 D3D11/DXVK 与 D3D12/VKD3D 提供 `d3d11.cachedDynamicResources = vic` 和 `force_host_cached` 默认值。显式设置和运行时覆盖优先于默认值。\n- 红魔 NX809J / SM8850 的新安装及符合原版默认条件的既有安装采用 Turnip Gen8 V39；明确选择的其他驱动或图形环境保持优先。普通图形栈和其他设备的行为以实际设备及安装状态为准。\n- 红魔测试设备的战网启动增加 `--js-flags=--no-incremental-marking` 作为 CEF renderer 不稳定的临时缓解，已有显式 JS flags 优先。它不保证消除闪退。\n\n## 验证和限制\n\n- 红魔上的**隔离诊断包**经用户确认：V39 使此前战网登录页的彩色条纹消失；V39、Vulkan 宿主合成及两个缓存默认值共同启用时，WoW Forever 1.60.1.70862 的一个 D3D12 场景黑块消失。这是具体设备、场景的观察，不能单独归因某个改动，也不代表 D3D11、其他游戏或长期稳定性通过。\n- 用户随后仍报告战网和 WoW 闪退，日志曾记录 CEF renderer 在启用止血参数后重启；游戏的一次访问异常和 Box 退出几乎同时发生，根因尚未确认。CPU 频率波动伴随卡顿的问题也未完成归因。\n- Wine 包含 `RtlWaitOnAddress` 等待队列生命周期修复；它针对已识别的战网主进程竞态，不能单独证明 CEF renderer、其他闪退或卡顿已解决。更新旧版时，请在 Box 中完成运行环境升级；遇到提示时先退出游戏并完全停止 Box，再重新打开更新。\n- 在同一红魔上，标准包 0.2 测试副本升级到原 0.3 APK 后，spec、state、自定义 DXVK 覆盖及测试文件保持一致；9/9 层检查通过，TestD3D 进程实际映射 V39 并在 20 秒绘制 1,206 帧。前一候选还通过驱动缓存生成后的再次启动，并在模拟 V39 资源冲突后校验并回退原驱动；原 0.3 APK 的图形按钮也验证了后台检查和启动。这些是单设备短时测试，不代表正式包的 WoW 世界、长期使用或其他旧版升级均已验收。",
+      "channel": "stable",
+      "latest_apk_name": "WoWBox-v0.3.0-arm64.apk",
+      "latest_apk_url": "https://github.com/FrontMage/WoWBox/releases/download/v0.3.0/WoWBox-v0.3.0-arm64.apk",
+      "latest_apk_size": 476837766,
+      "latest_apk_tag": "v0.3.0",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 2,
+        "total": 5
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator",
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "disconnect0-p5r-android",
+      "name": "P5R Android",
+      "name_zh": "《女神异闻录5 皇家版》安卓移植",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "disconnect0-p5r-android",
+      "family_label": "P5R Android（《女神异闻录5 皇家版》安卓移植）",
+      "owner": "Disconnect0",
+      "repo": "Disconnect0/p5r-android",
+      "repo_url": "https://github.com/Disconnect0/p5r-android",
+      "homepage": "",
+      "description": "《女神异闻录5 皇家版》原生安卓移植，需自备游戏本体转储。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "recomp",
+      "runtime": "android-native",
+      "stars": 4,
+      "pushed_at": "2026-12-06T00:26:33Z",
+      "releases": [
+        {
+          "tag": "pers9",
+          "name": "P5R 0.5.13-pers9",
+          "date": "2026-11-29T12:02:20Z",
+          "body": "**Full Changelog**: https://github.com/Disconnect0/p5r-android/compare/pers7...pers9",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "p5r-v0.5.13-pers9-20261128-0999ddf.apk",
+              "size": 3778568,
+              "url": "https://github.com/Disconnect0/p5r-android/releases/download/pers9/p5r-v0.5.13-pers9-20261128-0999ddf.apk"
+            }
+          ]
+        },
+        {
+          "tag": "pers7",
+          "name": "P5R 0.5.13-pers7",
+          "date": "2026-11-27T13:38:31Z",
+          "body": "*ALL RELEASES ARE PERSONAL BUILDS, THIS MAY/NOT BE STABLE FOR YOUR DEVICE*\n***exynos***\n\n**SHA-256**: f06a45d0221c99a450b6d94ae9e5005a75ef1c97327e8121a1aa68f149f7faf2\n\n**Full Changelog**: https://github.com/Disconnect0/p5r-android/compare/pers5...pers7\n\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "p5r-v0.5.13-pers7-20261127-2d7a2f7.apk",
+              "size": 3778568,
+              "url": "https://github.com/Disconnect0/p5r-android/releases/download/pers7/p5r-v0.5.13-pers7-20261127-2d7a2f7.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "pers9",
+      "latest_date": "2026-11-29T12:02:20Z",
+      "latest_body": "**Full Changelog**: https://github.com/Disconnect0/p5r-android/compare/pers7...pers9",
+      "channel": "stable",
+      "latest_apk_name": "p5r-v0.5.13-pers9-20261128-0999ddf.apk",
+      "latest_apk_url": "https://github.com/Disconnect0/p5r-android/releases/download/pers9/p5r-v0.5.13-pers9-20261128-0999ddf.apk",
+      "latest_apk_size": 3778568,
+      "latest_apk_tag": "pers9",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "requires_original": true,
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "cowkillers-letsgo-pikachu-recomp-android",
+      "name": "LetsGo Android",
+      "name_zh": "《宝可梦 Let's Go 皮卡丘》安卓移植",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "cowkillers-letsgo-pikachu-recomp-android",
+      "family_label": "LetsGo Android（《宝可梦 Let's Go 皮卡丘》安卓移植）",
+      "owner": "CowKillers",
+      "repo": "CowKillers/letsgo-pikachu-recomp-android",
+      "repo_url": "https://github.com/CowKillers/letsgo-pikachu-recomp-android",
+      "homepage": "",
+      "description": "《宝可梦 Let's Go 皮卡丘》重编译安卓移植，含启动器。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "platforms": [
+        "switch"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "recomp",
+      "runtime": "android-native",
+      "stars": 4,
+      "pushed_at": "2026-11-26T12:54:24Z",
+      "releases": [
+        {
+          "tag": "v0.1",
+          "name": "Let's Go Launcher 0.1",
+          "date": "2026-11-26T12:54:24Z",
+          "body": "# Let's Go Launcher 0.1\n\nThis is the first release of Let's Go Launcher for Pikachu. It brings the game from barely playable on Mali to a real frame rate on weak devices, and fixes the boot failure that stopped the game from opening on some phones.\n\n## Measured performance (Galaxy S20+, Mali-G77, heavy scene)\n\nThe Pikachu build itself is still awaiting its on-device test. The numbers below were measured on the Eevee build with the **same runtime** (v0135), over a 73-second session in the heavy scene:\n\n- **~13.6 fps → 16–20 fps, average ~17.6, peak 20.1**\n- The game is now GPU-bound (~96% GPU busy, ~23% CPU) — the CPU is no longer the wall\n- With a warm pipeline cache, indoor battles reached 23–26 fps\n- No crashes in the test session\n\n## What's new in 0.1\n\n- **Boots where it didn't before** — the guest memory base moved from 0x60 to 0x50, fixing the launch failure on devices where that range is occupied\n- **Log viewer works on HarmonyOS** — when logcat returns nothing, \"Ver log\" now reads the log file the runtime writes (fix for issue #15)",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "LetsGoLauncher-v0019.apk",
+              "size": 193116845,
+              "url": "https://github.com/CowKillers/letsgo-pikachu-recomp-android/releases/download/v0.1/LetsGoLauncher-v0019.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.1",
+      "latest_date": "2026-11-26T12:54:24Z",
+      "latest_body": "# Let's Go Launcher 0.1\n\nThis is the first release of Let's Go Launcher for Pikachu. It brings the game from barely playable on Mali to a real frame rate on weak devices, and fixes the boot failure that stopped the game from opening on some phones.\n\n## Measured performance (Galaxy S20+, Mali-G77, heavy scene)\n\nThe Pikachu build itself is still awaiting its on-device test. The numbers below were measured on the Eevee build with the **same runtime** (v0135), over a 73-second session in the heavy scene:\n\n- **~13.6 fps → 16–20 fps, average ~17.6, peak 20.1**\n- The game is now GPU-bound (~96% GPU busy, ~23% CPU) — the CPU is no longer the wall\n- With a warm pipeline cache, indoor battles reached 23–26 fps\n- No crashes in the test session\n\n## What's new in 0.1\n\n- **Boots where it didn't before** — the guest memory base moved from 0x60 to 0x50, fixing the launch failure on devices where that range is occupied\n- **Log viewer works on HarmonyOS** — when logcat returns nothing, \"Ver log\" now reads the log file the runtime writes (fix for issue #15)",
+      "channel": "stable",
+      "latest_apk_name": "LetsGoLauncher-v0019.apk",
+      "latest_apk_url": "https://github.com/CowKillers/letsgo-pikachu-recomp-android/releases/download/v0.1/LetsGoLauncher-v0019.apk",
+      "latest_apk_size": 193116845,
+      "latest_apk_tag": "v0.1",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ],
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "iamwilmar-p5r-recomp",
+      "name": "P5R-Recomp",
+      "name_zh": "《女神异闻录5 皇家版》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "iamwilmar-p5r-recomp",
+      "family_label": "P5R-Recomp（《女神异闻录5 皇家版》安卓重编译）",
+      "owner": "IamWilmar",
+      "repo": "IamWilmar/p5r-recomp",
+      "repo_url": "https://github.com/IamWilmar/p5r-recomp",
+      "homepage": "",
+      "description": "《女神异闻录5 皇家版》静态重编译安卓版，面向 Retroid Pocket Flip 2。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "recomp",
+      "runtime": "android-native",
+      "stars": 1,
+      "pushed_at": "2026-11-23T02:33:57Z",
+      "releases": [
+        {
+          "tag": "v0.1.0",
+          "name": "P5R port v0.1.0",
+          "date": "2026-11-23T02:33:57Z",
+          "body": "## First public release\n\nA native Android port of the console version of **Persona 5 Royal** for the **Retroid Pocket 5** and the **Retroid Pocket Flip 2**, running from your own copy of the game.\n\n- **Early.** Tested on the Flip 2 with version 1.0.0: start-up, the intro video and the title screen, then a new game through the whole opening in the casino, including the first battle, up to the choice of difficulty. A locked 30 fps in handheld mode, with the GPU at about 17 ms per frame. It has not been played past the opening, so Shibuya, the palaces and later battles may still show problems.\n- **30 fps** is the game's own rate: it cannot be pushed to 60.\n- **Network question:** the game asks at start-up whether to connect to the network. Answer **No**; online features are not available.\n- **Setup screen.** The app asks for the folder with your extracted game files, checks them and starts the game. Prepared with 1.0.0; other versions are accepted with a notice.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "p5rport-v0.1.0.apk",
+              "size": 21873658,
+              "url": "https://github.com/IamWilmar/p5r-recomp/releases/download/v0.1.0/p5rport-v0.1.0.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.1.0",
+      "latest_date": "2026-11-23T02:33:57Z",
+      "latest_body": "## First public release\n\nA native Android port of the console version of **Persona 5 Royal** for the **Retroid Pocket 5** and the **Retroid Pocket Flip 2**, running from your own copy of the game.\n\n- **Early.** Tested on the Flip 2 with version 1.0.0: start-up, the intro video and the title screen, then a new game through the whole opening in the casino, including the first battle, up to the choice of difficulty. A locked 30 fps in handheld mode, with the GPU at about 17 ms per frame. It has not been played past the opening, so Shibuya, the palaces and later battles may still show problems.\n- **30 fps** is the game's own rate: it cannot be pushed to 60.\n- **Network question:** the game asks at start-up whether to connect to the network. Answer **No**; online features are not available.\n- **Setup screen.** The app asks for the folder with your extracted game files, checks them and starts the game. Prepared with 1.0.0; other versions are accepted with a notice.",
+      "channel": "stable",
+      "latest_apk_name": "p5rport-v0.1.0.apk",
+      "latest_apk_url": "https://github.com/IamWilmar/p5r-recomp/releases/download/v0.1.0/p5rport-v0.1.0.apk",
+      "latest_apk_size": 21873658,
+      "latest_apk_tag": "v0.1.0",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "wusui1325-dotcom-x86-in-android",
+      "name": "x86-in-android",
+      "name_zh": "x86 安卓原生运行",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "wusui1325-dotcom-x86-in-android",
+      "family_label": "x86-in-android（x86 安卓原生运行）",
+      "owner": "wusui1325-dotcom",
+      "repo": "wusui1325-dotcom/x86-in-android",
+      "repo_url": "https://github.com/wusui1325-dotcom/x86-in-android",
+      "homepage": "",
+      "description": "在安卓上原生运行 x86 软件的实验性方案。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "translation",
+      "runtime": "winlator",
+      "stars": 1,
+      "pushed_at": "2026-11-10T13:45:57Z",
+      "releases": [
+        {
+          "tag": "0.1.121",
+          "name": "0.1.121",
+          "date": "2026-11-10T13:43:16Z",
+          "body": "0.1.121 (vc123) tip — 39-bit V8/Electron huge MEM_RESERVE via Wine ntdll on-device patch.\n\n- tip `2adcc1a` / fix `35d1ab0` / branch `tip/0.1.121-va-reserve-39bit`\n- sha256 `d21ecac4c2e755d96bc63a217b4bbe9aab5c0c2e7ff5c1c31197f3ce54b16a88`\n- WINE_LAUNCH_STAMP=0.1.121  GIT_SHA≈35d1ab0\n- P0: Chromium/Electron huge MEM_RESERVE (1.34TB / 512GB / 256GB) failed on 39-bit Box64 and blocked the renderer / live App HWND. Wine ntdll.so is patched on device (same pattern as ANON_PE / GRAN_ALIGN): map_anon_area uses MAP_NORESERVE (flags 0x22→0x4022) so PROT_NONE reserves are sparse; 4GB-multiple alignment requests (1TB) are capped to 64KB so a 256GB fallback is not inflated past 39-bit VA. Do not assume 48-bit. 1.34TB and 512GB still cannot fit this device; success path is the 256GB V8-sandbox fallback mapping. Stamp NTDLL_VA_RESERVE / VA_RESERVE.\n- KEEP 120 SxS comctl32 v6 (no Microsoft official comctl32). KEEP 119 in-place launch (WS_LAUNCH in_place=1, no copy onto C:\\App\\app.exe, WINE_PE_SMOKE/settle skip). KEEP 118 THEME_LIGHT / FONT_SMOOTH / WS_APPS; KEEP 117 direct touch + pad cursor + INPUT_TOUCH + CJK; KEEP 116 visual BGRA composite. Not FF'd to main.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "x86-in-android-0.1.121.apk",
+              "size": 81020120,
+              "url": "https://github.com/wusui1325-dotcom/x86-in-android/releases/download/0.1.121/x86-in-android-0.1.121.apk"
+            }
+          ]
+        },
+        {
+          "tag": "0.1.120",
+          "name": "0.1.120",
+          "date": "2026-11-10T13:21:51Z",
+          "body": "0.1.120 (vc122) tip — seed Wine builtin comctl32 v6 into winsxs so Electron (Grok Bot) can load SxS common-controls.\n\n- tip `febc257` / fix `5ac947d` / branch `tip/0.1.120-sxs-comctl32`\n- sha256 `e3199765064c265017e5cdd09a8cef249214bbe6a7ef7eea622d9a325b0881de`\n- WINE_LAUNCH_STAMP=0.1.120  GIT_SHA≈5ac947d\n- P0-A seed Wine builtin comctl32_v6.dll as COMCTL32.dll into winsxs\\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.2600.2982_none_deadbeef (plus x86 / 6.0.0.0 adjacent names, assembly manifests, 6.0.0.0→6.0.2600.2982 publisher policy, system32/syswow64 comctl32_v6.dll). Stamp COMCTL32 / SXS_COMCTL path + ok/fail. Never bundle Microsoft official comctl32. system32 seed is not enough.\n- P0-B after SxS v6 actually loads, Electron can create a live App HWND; Present must follow Grok Bot, not empty explorer.\n- P1 ELECTRON_DISABLE_SANDBOX=1 (defense). INPUT_STYLE stamped at session start (default remains direct).\n- KEEP 119 in-place launch (WS_LAUNCH in_place=1, no copy onto C:\\App\\app.exe, WINE_PE_SMOKE/settle skip). KEEP 118 THEME_LIGHT / FONT_SMOOTH / WS_APPS; KEEP 117 direct touch + pad cursor + INPUT_TOUCH + CJK; KEEP 116 visual BGRA composite. Not FF'd to main.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "x86-in-android-0.1.120.apk",
+              "size": 81018892,
+              "url": "https://github.com/wusui1325-dotcom/x86-in-android/releases/download/0.1.120/x86-in-android-0.1.120.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "0.1.121",
+      "latest_date": "2026-11-10T13:43:16Z",
+      "latest_body": "0.1.121 (vc123) tip — 39-bit V8/Electron huge MEM_RESERVE via Wine ntdll on-device patch.\n\n- tip `2adcc1a` / fix `35d1ab0` / branch `tip/0.1.121-va-reserve-39bit`\n- sha256 `d21ecac4c2e755d96bc63a217b4bbe9aab5c0c2e7ff5c1c31197f3ce54b16a88`\n- WINE_LAUNCH_STAMP=0.1.121  GIT_SHA≈35d1ab0\n- P0: Chromium/Electron huge MEM_RESERVE (1.34TB / 512GB / 256GB) failed on 39-bit Box64 and blocked the renderer / live App HWND. Wine ntdll.so is patched on device (same pattern as ANON_PE / GRAN_ALIGN): map_anon_area uses MAP_NORESERVE (flags 0x22→0x4022) so PROT_NONE reserves are sparse; 4GB-multiple alignment requests (1TB) are capped to 64KB so a 256GB fallback is not inflated past 39-bit VA. Do not assume 48-bit. 1.34TB and 512GB still cannot fit this device; success path is the 256GB V8-sandbox fallback mapping. Stamp NTDLL_VA_RESERVE / VA_RESERVE.\n- KEEP 120 SxS comctl32 v6 (no Microsoft official comctl32). KEEP 119 in-place launch (WS_LAUNCH in_place=1, no copy onto C:\\App\\app.exe, WINE_PE_SMOKE/settle skip). KEEP 118 THEME_LIGHT / FONT_SMOOTH / WS_APPS; KEEP 117 direct touch + pad cursor + INPUT_TOUCH + CJK; KEEP 116 visual BGRA composite. Not FF'd to main.",
+      "channel": "stable",
+      "latest_apk_name": "x86-in-android-0.1.121.apk",
+      "latest_apk_url": "https://github.com/wusui1325-dotcom/x86-in-android/releases/download/0.1.121/x86-in-android-0.1.121.apk",
+      "latest_apk_size": 81020120,
+      "latest_apk_tag": "0.1.121",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator",
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "renelima-nativeayn",
+      "name": "NativeAYN",
+      "name_zh": "Switch 2 安卓重编译",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "renelima-nativeayn",
+      "family_label": "NativeAYN（Switch 2 安卓重编译）",
+      "owner": "renelima",
+      "repo": "renelima/NativeAYN",
+      "repo_url": "https://github.com/renelima/NativeAYN",
+      "homepage": "",
+      "description": "Switch 2 游戏 ARM64 原始代码在安卓重编译运行，需自备游戏。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "switch2"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "recomp",
+      "runtime": "android-native",
+      "stars": 0,
+      "pushed_at": "2026-11-10T01:03:24Z",
+      "releases": [
+        {
+          "tag": "v0.1.7",
+          "name": "NativeAYN 0.1.7",
+          "date": "2026-11-10T01:03:25Z",
+          "body": "NativeAYN 0.1.7 (build 8), pacote dev.nativeayn.android, agora COM packer no telefone (o botao Preparar funciona).\n\nNovo: Resolução da cena (Configuracoes do jogo do Zelda): Padrao do jogo ou 720p. 720p cria no telefone, a partir do RomFS do proprio dump, um overlay que corrige a paleta de resolucao dinamica do jogo (cena ~1275x717 com o upscale FSR 1 intacto); DM_ROMFS_OVERLAY no host; o selo do overlay refaz tudo sozinho se o jogo atualizar.\n\nContinua: FSR 1 EASU no upscale do Zelda, genlock, Zelda + Bananza.\n\nCertificado de assinatura (SHA-256): f81ff981ae51676847a259abd4fa62371ad207e606d4d9825a74d8557065395a\nSHA-256 do APK: 7a9f9eeb4329c0944891797170f6f0a6465c717ad84d3c425a776e3f857c323b",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "nativeayn-0.1.7.apk",
+              "size": 30307144,
+              "url": "https://github.com/renelima/NativeAYN/releases/download/v0.1.7/nativeayn-0.1.7.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.6",
+          "name": "NativeAYN 0.1.6",
+          "date": "2026-11-10T00:43:56Z",
+          "body": "NativeAYN 0.1.6 (build 7), pacote dev.nativeayn.android.\n\nMesmo codigo da 0.1.5 (FSR 1 EASU no Zelda + genlock; Ocarina of Time e Bananza). Release de migracao de pacote: a primeira instalacao e por arquivo (o Android nao atualiza entre pacotes diferentes, entao o app antigo dev.ankanative.android mostra Update not installed). Packs ao lado do dump sao achados sozinhos; saves migram na primeira execucao. A partir daqui, OTA normal para sempre.\n\nCertificado de assinatura (SHA-256): f81ff981ae51676847a259abd4fa62371ad207e606d4d9825a74d8557065395a\nSHA-256 do APK: 045106420cde320a5b4280325141625ba5f74317ea50ee02444b909466f3323a",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "nativeayn-0.1.6.apk",
+              "size": 6665652,
+              "url": "https://github.com/renelima/NativeAYN/releases/download/v0.1.6/nativeayn-0.1.6.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.1.7",
+      "latest_date": "2026-11-10T01:03:25Z",
+      "latest_body": "NativeAYN 0.1.7 (build 8), pacote dev.nativeayn.android, agora COM packer no telefone (o botao Preparar funciona).\n\nNovo: Resolução da cena (Configuracoes do jogo do Zelda): Padrao do jogo ou 720p. 720p cria no telefone, a partir do RomFS do proprio dump, um overlay que corrige a paleta de resolucao dinamica do jogo (cena ~1275x717 com o upscale FSR 1 intacto); DM_ROMFS_OVERLAY no host; o selo do overlay refaz tudo sozinho se o jogo atualizar.\n\nContinua: FSR 1 EASU no upscale do Zelda, genlock, Zelda + Bananza.\n\nCertificado de assinatura (SHA-256): f81ff981ae51676847a259abd4fa62371ad207e606d4d9825a74d8557065395a\nSHA-256 do APK: 7a9f9eeb4329c0944891797170f6f0a6465c717ad84d3c425a776e3f857c323b",
+      "channel": "prerelease",
+      "latest_apk_name": "nativeayn-0.1.7.apk",
+      "latest_apk_url": "https://github.com/renelima/NativeAYN/releases/download/v0.1.7/nativeayn-0.1.7.apk",
+      "latest_apk_size": 30307144,
+      "latest_apk_tag": "v0.1.7",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "requires_original": true,
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ],
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "leifung-exetoapk-android-wine-zh",
+      "name": "ExeToAPK Wine 中文版",
+      "name_zh": "ExeToAPK Wine 中文定制版",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "leifung-exetoapk-android-wine-zh",
+      "family_label": "ExeToAPK Wine 中文版（ExeToAPK Wine 中文定制版）",
+      "owner": "leifung",
+      "repo": "leifung/exetoapk-android-wine-zh",
+      "repo_url": "https://github.com/leifung/exetoapk-android-wine-zh",
+      "homepage": "",
+      "description": "基于 Winlator 的 Wine/Box64 兼容层中文轻量定制版。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "translation",
+      "runtime": "winlator",
+      "stars": 0,
+      "pushed_at": "2026-11-08T07:09:03Z",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "name": "exetoapk安卓wine模拟器汉化 v1.0",
+          "date": "2026-11-08T07:02:05Z",
+          "body": "## exetoapk安卓wine模拟器汉化 · v1.0\n\n基于 Winlator 11.2.0 的安卓 Wine/Box64 兼容层全中文定制版（轻量版）。\n\n- 应用名：`exetoapk安卓wine模拟器汉化`\n- 应用显示名：`exetoapk安卓wine模拟器汉化`\n- 文件：`exetoapk-android-wine-zh.apk`（153.8 MB）\n- SHA-256：`32d51edee1f980a7952fdd875dbb48d44acc26ef90a680a7a8e0f37ee136d1ef`\n- 签名：自签名 v2 + v3（与官方 Winlator 同包名，不能共存，需先卸载官方版）\n- 内含：Wine/Box64 运行时、401 条中文界面词表、容器模板修复、5 个示例快捷方式\n- **不含**：任何游戏 / 商业软件数据、EXE、DLL、MPQ、CD-KEY\n\n### 使用\n1. 安装后首次打开，先到「容器」页点右上角 + 新建容器，等待解压完成。\n2. 回到「快捷方式」页可见 5 个示例启动项（仅为路径示例，指向 `D://DiabloII`）。\n3. 容器建议：Box64 = Stability，图形驱动 VirGL，DX Wrapper = wined3d，分辨率 800x600。\n4. 要运行自己的 exe，请把程序放进手机 `Download/DiabloII/`，或按需修改快捷方式 Exec 路径。\n\n### 合规\nWinlator 11.2.0 采用 LGPL-2.1，本仓库提供全部改造脚本、中文词表与完整许可证声明，\n上游源码地址见 `NOTICE.txt` / `README.md`。第三方程序版权归各自权利人，请勿随包分发受版权保护的数据。\n\n> 名称中的 wine 指 Wine 兼容层。开发环境无安卓真机，尚未做真机启动验证。\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "exetoapk-android-wine-zh.apk",
+              "size": 161257249,
+              "url": "https://github.com/leifung/exetoapk-android-wine-zh/releases/download/v1.0.0/exetoapk-android-wine-zh.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.0.0",
+      "latest_date": "2026-11-08T07:02:05Z",
+      "latest_body": "## exetoapk安卓wine模拟器汉化 · v1.0\n\n基于 Winlator 11.2.0 的安卓 Wine/Box64 兼容层全中文定制版（轻量版）。\n\n- 应用名：`exetoapk安卓wine模拟器汉化`\n- 应用显示名：`exetoapk安卓wine模拟器汉化`\n- 文件：`exetoapk-android-wine-zh.apk`（153.8 MB）\n- SHA-256：`32d51edee1f980a7952fdd875dbb48d44acc26ef90a680a7a8e0f37ee136d1ef`\n- 签名：自签名 v2 + v3（与官方 Winlator 同包名，不能共存，需先卸载官方版）\n- 内含：Wine/Box64 运行时、401 条中文界面词表、容器模板修复、5 个示例快捷方式\n- **不含**：任何游戏 / 商业软件数据、EXE、DLL、MPQ、CD-KEY\n\n### 使用\n1. 安装后首次打开，先到「容器」页点右上角 + 新建容器，等待解压完成。\n2. 回到「快捷方式」页可见 5 个示例启动项（仅为路径示例，指向 `D://DiabloII`）。\n3. 容器建议：Box64 = Stability，图形驱动 VirGL，DX Wrapper = wined3d，分辨率 800x600。\n4. 要运行自己的 exe，请把程序放进手机 `Download/DiabloII/`，或按需修改快捷方式 Exec 路径。\n\n### 合规\nWinlator 11.2.0 采用 LGPL-2.1，本仓库提供全部改造脚本、中文词表与完整许可证声明，\n上游源码地址见 `NOTICE.txt` / `README.md`。第三方程序版权归各自权利人，请勿随包分发受版权保护的数据。\n\n> 名称中的 wine 指 Wine 兼容层。开发环境无安卓真机，尚未做真机启动验证。\n",
+      "channel": "stable",
+      "latest_apk_name": "exetoapk-android-wine-zh.apk",
+      "latest_apk_url": "https://github.com/leifung/exetoapk-android-wine-zh/releases/download/v1.0.0/exetoapk-android-wine-zh.apk",
+      "latest_apk_size": 161257249,
+      "latest_apk_tag": "v1.0.0",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator",
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "triplej160-winlator-ludashi-plus",
+      "name": "Winlator-Ludashi-Plus",
+      "name_zh": "Winlator Ludashi Plus 分支",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "triplej160-winlator-ludashi-plus",
+      "family_label": "Winlator-Ludashi-Plus（Winlator Ludashi Plus 分支）",
+      "owner": "TripleJ160",
+      "repo": "TripleJ160/Winlator-Ludashi-Plus",
+      "repo_url": "https://github.com/TripleJ160/Winlator-Ludashi-Plus",
+      "homepage": "",
+      "description": "基于 Wine 与 Box64 的 Windows 应用安卓运行构建，含多机型包。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "translation",
+      "runtime": "winlator",
+      "stars": 52,
+      "pushed_at": "2026-06-06T21:36:34Z",
+      "releases": [
+        {
+          "tag": "3.1-plus",
+          "name": "Ludashi 3.1-plus —  Latency HUD + 120 Hz fix",
+          "date": "2026-06-06T21:42:35Z",
+          "body": "What's new vs **3.1-plus**:\n\n\n## 🖥️ Compositor-latency HUD overlay\n\nNew **Latency (DAC)** checkbox in the sidebar HUD → live `LAT XX.Xms` readout in all three modes, measured with `VK_GOOGLE_display_timing` for an honest panel-lit-to-panel-lit number. On a 120 Hz panel: DAC ~3 ms vs the X11 path's tens of ms at the same FPS.\n\n## ⏱️ Adaptive panel-rate pacing (120 Hz fix)\n\nThe pacing was hardcoded to 60 Hz, capping DAC at 60 FPS on 90/120/144 Hz panels. It now measures the real vsync period from the Choreographer stream. Combined with the refresh-rate default changing to **Device Refresh Rate**, new containers hit the panel's native rate out of the box.\n\n## 🔄 Dynamic AHB pool resize\n\nGames that change resolution mid-run (menu → gameplay) used to fall back to the X11 path. The layer now renegotiates the AHB pool (`MSG_REALLOC` handshake) and stays on DAC across resolution changes.\n\n## 🛠️ Other fixes\n\n- Sidebar **Exit** no longer freezes the UI for ~1.5 s (the wait moved off the UI thread)\n- Unified the HUD FPS counter so DAC and Native report the same metric (Wine render rate)\n- `VK_SUBOPTIMAL_KHR` no longer suppressed Native-mode latency samples",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "bionic-vanilla.apk",
+              "size": 528464160,
+              "url": "https://github.com/TripleJ160/Winlator-Ludashi-Plus/releases/download/3.1-plus/bionic-vanilla.apk"
+            },
+            {
+              "name": "ludashi-bionic.apk",
+              "size": 528464160,
+              "url": "https://github.com/TripleJ160/Winlator-Ludashi-Plus/releases/download/3.1-plus/ludashi-bionic.apk"
+            },
+            {
+              "name": "Redmagic-build.apk",
+              "size": 528464160,
+              "url": "https://github.com/TripleJ160/Winlator-Ludashi-Plus/releases/download/3.1-plus/Redmagic-build.apk"
+            }
+          ]
+        },
+        {
+          "tag": "3.0-plus",
+          "name": "Ludashi 3.0+ — Direct Android Compositing",
+          "date": "2026-05-14T00:56:06Z",
+          "body": "What's new vs upstream Ludashi 3.0:\n\n## 🖥️ Direct Android Compositing (DAC) — Vulkan present path\n\nRoutes `DXVK → AHardwareBuffer → SurfaceControl → SurfaceFlinger` directly, bypassing the X11 server for Vulkan games. Lower latency, smoother motion, fewer compositor stages.\n\n## 🎚️ Graphics Pipeline dropdown — Container Settings + per-Shortcut\n\n- **Quality (Direct-Render)** — DXVK writes straight to AHB (default)\n- **Performance (Trojan-Blit)** — blit indirection for compatibility\n- **Native (X11)** — DAC disabled, classic Wine → X11 → Android path\n\n## 🛠️ Fixes\n\n- Vampire Survivors no longer freezes at start in Performance mode (FIFO image-count cap aligns acquire to trojan slot range)\n- Lock/unlock during gameplay no longer leaves black screen (compositor SC-recreate gate broadened for the DAC pipeline)\n- Shortcut-level Graphics Pipeline override now actually wins over legacy `WINLATOR_AHB_DIRECT_RENDER` lines in a shortcut's `envVars=` field\n\n## ⏱️ Pacing\n\nPhase-anchored `clock_nanosleep(CLOCK_MONOTONIC, TIMER_ABSTIME)` + Choreographer `MSG_VSYNC` anchor — substantially eliminates the historical Performance-mode jitter.\n\n## 📚 Docs",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "bionic-vanilla.apk",
+              "size": 528448486,
+              "url": "https://github.com/TripleJ160/Winlator-Ludashi-Plus/releases/download/3.0-plus/bionic-vanilla.apk"
+            },
+            {
+              "name": "ludashi-bionic.apk",
+              "size": 528448486,
+              "url": "https://github.com/TripleJ160/Winlator-Ludashi-Plus/releases/download/3.0-plus/ludashi-bionic.apk"
+            },
+            {
+              "name": "Redmagic-build.apk",
+              "size": 528448486,
+              "url": "https://github.com/TripleJ160/Winlator-Ludashi-Plus/releases/download/3.0-plus/Redmagic-build.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "3.1-plus",
+      "latest_date": "2026-06-06T21:42:35Z",
+      "latest_body": "What's new vs **3.1-plus**:\n\n\n## 🖥️ Compositor-latency HUD overlay\n\nNew **Latency (DAC)** checkbox in the sidebar HUD → live `LAT XX.Xms` readout in all three modes, measured with `VK_GOOGLE_display_timing` for an honest panel-lit-to-panel-lit number. On a 120 Hz panel: DAC ~3 ms vs the X11 path's tens of ms at the same FPS.\n\n## ⏱️ Adaptive panel-rate pacing (120 Hz fix)\n\nThe pacing was hardcoded to 60 Hz, capping DAC at 60 FPS on 90/120/144 Hz panels. It now measures the real vsync period from the Choreographer stream. Combined with the refresh-rate default changing to **Device Refresh Rate**, new containers hit the panel's native rate out of the box.\n\n## 🔄 Dynamic AHB pool resize\n\nGames that change resolution mid-run (menu → gameplay) used to fall back to the X11 path. The layer now renegotiates the AHB pool (`MSG_REALLOC` handshake) and stays on DAC across resolution changes.\n\n## 🛠️ Other fixes\n\n- Sidebar **Exit** no longer freezes the UI for ~1.5 s (the wait moved off the UI thread)\n- Unified the HUD FPS counter so DAC and Native report the same metric (Wine render rate)\n- `VK_SUBOPTIMAL_KHR` no longer suppressed Native-mode latency samples",
+      "channel": "stable",
+      "latest_apk_name": "bionic-vanilla.apk",
+      "latest_apk_url": "https://github.com/TripleJ160/Winlator-Ludashi-Plus/releases/download/3.1-plus/bionic-vanilla.apk",
+      "latest_apk_size": 528464160,
+      "latest_apk_tag": "3.1-plus",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 3,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 3
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator",
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
     }
   ],
-  "count": 741
+  "count": 754
 }
