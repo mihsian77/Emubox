@@ -836,6 +836,16 @@
       "caution": "",
       "generated": true
     },
+    "sinxzinho97-n-plus": {
+      "fit": "面向游戏性能、流畅度与兼容性的第三方 Turnip Vulkan 驱动构建（ThinLTO）。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "slaker222-wcp": {
       "fit": "Winlator 用 DXVK 等 WCP 组件仓。",
       "how": [

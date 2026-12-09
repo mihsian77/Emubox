@@ -1,6 +1,6 @@
 {
   "version": "1.1.2",
-  "updated_at": "2026-12-09T04:34:35Z",
+  "updated_at": "2026-12-09T04:34:41Z",
   "description": "EmuHub 驱动仓库注册表，按 GPU 厂商/架构/型号自动分类匹配",
   "repositories": [
     {
@@ -4500,6 +4500,53 @@
       "latest_tag": "panvk-27.0.0-devel-20261025-r1",
       "latest_date": "2026-12-05T04:44:49Z",
       "latest_body": "# PanVK (kbase) 27.0.0-devel-20261025 Revision 1\n\nThis release provides **PanVK (kbase)** drivers. Most of patches are from zenithblue-oss's repo: <https://github.com/zenithblue-oss/panvk-kbase-android/tree/cf70e02b918e1864cbcd746a7fefa57b96c673ce>\n\n**Credits:** <https://github.com/zenithblue-oss/panvk-kbase-android/tree/cf70e02b918e1864cbcd746a7fefa57b96c673ce#driver>\n\n## Changelog"
+    },
+    {
+      "id": "sinxzinho97-n-plus",
+      "name": "N-Plus GPU Drivers",
+      "owner": "sinxzinho97",
+      "repo": "N-Plus-GPU-Drivers",
+      "api_url": "https://api.github.com/repos/sinxzinho97/N-Plus-GPU-Drivers/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx"
+      ],
+      "gpu_models": [
+        "610",
+        "618",
+        "620",
+        "640",
+        "650",
+        "710",
+        "720",
+        "722",
+        "730",
+        "735",
+        "740",
+        "750",
+        "830",
+        "840",
+        "850"
+      ],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 16,
+      "description": "面向游戏性能、流畅度与兼容性的第三方 Turnip Vulkan 驱动构建（ThinLTO）。",
+      "notes": "社区构建，建议按机型试装。",
+      "companion": [],
+      "filters": {
+        "default": [
+          "Turnip"
+        ]
+      },
+      "updated_at": "2026-12-01T15:45:13Z",
+      "latest_tag": "v10",
+      "latest_date": "2026-12-01T15:45:13Z",
+      "latest_body": ""
     }
   ]
 }
