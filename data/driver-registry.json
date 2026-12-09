@@ -1,6 +1,6 @@
 {
   "version": "1.1.2",
-  "updated_at": "2026-12-09T04:34:25Z",
+  "updated_at": "2026-12-09T04:34:35Z",
   "description": "EmuHub 驱动仓库注册表，按 GPU 厂商/架构/型号自动分类匹配",
   "repositories": [
     {
@@ -4379,6 +4379,127 @@
       "latest_tag": "FEXCore-Nightly",
       "latest_date": "2026-04-09T21:19:10Z",
       "latest_body": "- Architecture: ARM64 host (Wine / MinGW) + 64-bit x86 guest\n\n- Current version: 2607-260705-[3f98202](https://github.com/FEX-Emu/FEX/commit/3f98202b0f17eac98e41975d6b702dd60aac8cbd)\n"
+    },
+    {
+      "id": "armsx2-turnip",
+      "name": "ARMSX2 Turnip",
+      "owner": "bmdhacks",
+      "repo": "armsx2-turnip",
+      "api_url": "https://api.github.com/repos/bmdhacks/armsx2-turnip/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "a6xx",
+        "a7xx"
+      ],
+      "gpu_models": [
+        "generic"
+      ],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "tar.gz",
+      "maturity": "mesa",
+      "stars": 31,
+      "description": "面向 ARMSX2 的 Turnip（Adreno Vulkan）驱动补丁构建。",
+      "notes": "随 release 提供 aarch64 与 android 包",
+      "companion": [],
+      "filters": [
+        "adreno"
+      ],
+      "updated_at": "2026-12-04T04:32:12Z",
+      "latest_tag": "axfl3-007",
+      "latest_date": "2026-12-04T04:32:12Z",
+      "latest_body": "The custom Turnip Vulkan driver built for ARMSX2, for Adreno 6xx, 7xx and 8xx GPUs.\n\n**What's new**\n\n- **Faster on Android.** This is the same driver as `axfl3-006`, now compiled with a profile of where it spends its time in real games (Jak 3, OutRun 2006 and Final Fantasy X, played in ARMSX2). In test scenes from other games too, frames take about 4% less time on the Adreno 613 (Anbernic RG 55G1) and about 2.5% less on the Adreno 722 (Retroid Pocket Duo)."
+    },
+    {
+      "id": "turbo-switch-vulkan",
+      "name": "Turbo Switch Vulkan",
+      "owner": "kkozhelin",
+      "repo": "turbo-switch-vulkan",
+      "api_url": "https://api.github.com/repos/kkozhelin/turbo-switch-vulkan/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [
+        "generic"
+      ],
+      "gpu_models": [
+        "switch-tegra-x1"
+      ],
+      "driver_type": "component",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "zip",
+      "maturity": "mesa-nvk",
+      "stars": 6,
+      "description": "面向 Nintendo Switch 的性能调优 NVK 静态 Vulkan 驱动。",
+      "notes": "libvulkan.a 静态库，需宿主环境自行链接",
+      "companion": [],
+      "filters": [
+        "nvidia-nvk"
+      ],
+      "updated_at": "2026-12-05T15:16:30Z",
+      "latest_tag": "v2.0",
+      "latest_date": "2026-12-05T15:16:30Z",
+      "latest_body": "# Turbo Switch Vulkan v2.0 (`Turbo v10`, Mesa 26.2.3 NVK)\n\nAuthor: [kkozhelin](https://github.com/kkozhelin)\n\n## Какой архив скачать / Which asset to download\n\n| Файл / Asset | Для чего / Purpose | Размер / Size | SHA-256 |\n|---|---|---:|---|\n| **`turbo-switch-vulkan-v2.0-standard.zip`** | **Обычный drop-in вариант (рекомендуется для большинства проектов)**: стандартный аллокатор, `lib/libvulkan.a`, заглушки `stubs/switch_elf_stubs.c`, `INSTALL.txt` | ~26.4 МиБ (`27 674 381` B) | `C3EB5C64E343FA"
+    },
+    {
+      "id": "nouveau-dkms",
+      "name": "Nouveau DKMS",
+      "owner": "Twilight0",
+      "repo": "nouveau-dkms",
+      "api_url": "https://api.github.com/repos/Twilight0/nouveau-dkms/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [
+        "generic"
+      ],
+      "gpu_models": [
+        "generic-nvidia"
+      ],
+      "driver_type": "component",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "deb",
+      "maturity": "linux-kernel",
+      "stars": 43,
+      "description": "树外 Nouveau DKMS 驱动与动态功耗/频率调节模块。",
+      "notes": "Linux 桌面内核模块，非安卓发行物",
+      "companion": [],
+      "filters": [
+        "nvidia-nouveau"
+      ],
+      "updated_at": "2026-12-05T18:18:36Z",
+      "latest_tag": "v3.1.0-rc11",
+      "latest_date": "2026-12-05T18:18:36Z",
+      "latest_body": "Release v3.1.0-rc11: Multi-kernel DKMS package (Linux 6.18 – 7.3)"
+    },
+    {
+      "id": "mesa-for-android-container",
+      "name": "Mesa for Android Container",
+      "owner": "lfdevs",
+      "repo": "mesa-for-android-container",
+      "api_url": "https://api.github.com/repos/lfdevs/mesa-for-android-container/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "generic"
+      ],
+      "gpu_models": [
+        "generic"
+      ],
+      "driver_type": "panvk",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "tar.gz",
+      "maturity": "mesa",
+      "stars": 402,
+      "description": "面向安卓容器（PRoot/Chroot/LXC）的 Mesa PanVK 构建集合。",
+      "notes": "按发行版分包的容器内安装包",
+      "companion": [],
+      "filters": [
+        "mali"
+      ],
+      "updated_at": "2026-12-05T04:44:49Z",
+      "latest_tag": "panvk-27.0.0-devel-20261025-r1",
+      "latest_date": "2026-12-05T04:44:49Z",
+      "latest_body": "# PanVK (kbase) 27.0.0-devel-20261025 Revision 1\n\nThis release provides **PanVK (kbase)** drivers. Most of patches are from zenithblue-oss's repo: <https://github.com/zenithblue-oss/panvk-kbase-android/tree/cf70e02b918e1864cbcd746a7fefa57b96c673ce>\n\n**Credits:** <https://github.com/zenithblue-oss/panvk-kbase-android/tree/cf70e02b918e1864cbcd746a7fefa57b96c673ce#driver>\n\n## Changelog"
     }
   ]
 }
