@@ -111,6 +111,16 @@
       ],
       "caution": "第三方汇总，遇到问题先换回主源同名版本对照"
     },
+    "armsx2-turnip": {
+      "fit": "面向 ARMSX2 的 Turnip（Adreno Vulkan）驱动补丁构建。",
+      "how": [
+        "下载 .adpkg / .zip 驱动包",
+        "模拟器「设置 → 驱动」里导入并选中",
+        "回到游戏重启（部分模拟器要重开容器）"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "balemunis-aurora": {
       "fit": "基于 Mesa 26.3 的优化定制 Turnip，分 ULTIMATE 与 Universal 两版",
       "how": [
@@ -503,6 +513,16 @@
       "caution": "",
       "generated": true
     },
+    "mesa-for-android-container": {
+      "fit": "面向安卓容器（PRoot/Chroot/LXC）的 Mesa PanVK 构建集合。",
+      "how": [
+        "下载驱动包",
+        "Winlator 容器「显卡驱动」里导入",
+        "重启容器生效"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "mesa-for-dimensity": {
       "fit": "天玑平台 Mali 的 Mesa 驱动构建。",
       "how": [
@@ -593,6 +613,16 @@
     },
     "nick-wcp-collections": {
       "fit": "Winlator 用 WCP 文件合集。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "nouveau-dkms": {
+      "fit": "树外 Nouveau DKMS 驱动与动态功耗/频率调节模块。",
       "how": [
         "下载 .wcp 组件包",
         "Winlator「组件」里导入",
@@ -982,6 +1012,16 @@
     },
     "tuning-mod-vpn": {
       "fit": "Winlator Tuning 的 VPN 通道模块。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "turbo-switch-vulkan": {
+      "fit": "面向 Nintendo Switch 的性能调优 NVK 静态 Vulkan 驱动。",
       "how": [
         "下载 zip 解压或直接导入",
         "模拟器「设置 → 驱动」里选中",
