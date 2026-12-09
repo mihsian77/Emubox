@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-09T08:34:29Z",
+  "updated_at": "2026-12-09T14:31:21Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -133140,107 +133140,6 @@
       "downloads_total": 0
     },
     {
-      "id": "harvi654-autodesk-inventor-for-linux",
-      "name": "Inventor for Linux",
-      "name_zh": "Inventor Linux 运行脚本",
-      "category": "前端与工具",
-      "section": "frontend-tool",
-      "family": "harvi654-autodesk-inventor-for-linux",
-      "family_label": "Inventor for Linux（Inventor Linux 运行脚本）",
-      "owner": "Harvi654",
-      "repo": "Harvi654/Autodesk-Inventor-for-Linux",
-      "repo_url": "https://github.com/Harvi654/Autodesk-Inventor-for-Linux",
-      "homepage": "",
-      "description": "Autodesk Inventor 在 Linux（Wine）下的一键运行脚本仓。",
-      "summary": "",
-      "official": false,
-      "source": "github",
-      "kind": "tool",
-      "platforms": [
-        "windows-pc"
-      ],
-      "hosts": [
-        "linux"
-      ],
-      "status": "active",
-      "needs_review": true,
-      "method": "translation",
-      "runtime": "desktop",
-      "stars": 31,
-      "pushed_at": "2026-12-06T00:36:15Z",
-      "releases": [
-        {
-          "tag": "v0.5.0",
-          "name": "v0.5.0 - AutoCAD 2027 (beta)",
-          "date": "2026-12-05T23:11:07Z",
-          "body": "# v0.5.0 - AutoCAD 2027 (beta)\n\n<!-- Release notes for the GitHub release of tag v0.5.0 (the maintainer creates the signed tag and the release; this text is its body). Each paragraph and list item is one line, so the file can be passed to `gh release create --notes-file` as it is. -->\n\nThis installer now installs a second Autodesk product: **AutoCAD 2027**, as a beta, from its own Create Installer and into its own prefix. Inventor installs and runs as before; Wine stays winum-11.23-1. Underneath, the installer, the prefix setup and the launcher became one core for every product, driven by product profiles - the base for AutoCAD now and Revit later.\n\n### New",
-          "prerelease": false,
-          "assets": []
-        },
-        {
-          "tag": "v0.4.5",
-          "name": "v0.4.5 - install from Autodesk's Create Installer",
-          "date": "2026-12-05T16:06:39Z",
-          "body": "# v0.4.5 - install from Autodesk's Create Installer\n\n<!-- Release notes for the GitHub release of tag v0.4.5 (the maintainer creates the signed tag and the release; this text is its body). Each paragraph and list item is one line, so the file can be passed to `gh release create --notes-file` as it is. -->\n\nThe way to install is now the one Autodesk offers for every product: **Products and Services → Inventor Professional → arrow next to Install → Download** gives one small file, `Create_Installer_INVPROSA_2027_2_English_WIN64.exe`, and the installer does the rest. Wine stays winum-11.23-1.\n\n### New\n- **Install from a Create Installer.** Give the installer (or the graphical installer, which finds it in Downloads) the Create Installer file: it runs Autodesk's download tool under Wine in a prefix of its own, builds the install image (10-30 minutes, no window, no sign-in) and installs from it, the update inside included. A download stopped halfway goes on from what was already downloaded; a tool a stopped run left running is stopped first. The README describes only this way now; the Browser download and an unpacked image still work.",
-          "prerelease": false,
-          "assets": []
-        },
-        {
-          "tag": "v0.4.4",
-          "name": "v0.4.4 - a sturdier installer: Autodesk's terms, the image's own update and language",
-          "date": "2026-12-04T19:41:55Z",
-          "body": "# v0.4.4 - a sturdier installer: Autodesk's terms, the image's own update and language\n\n<!-- Release notes for the GitHub release of tag v0.4.4 (the maintainer creates the signed tag and the release; this text is its body). Each paragraph and list item is one line, so the file can be passed to `gh release create --notes-file` as it is. -->\n\nThis release is about the installer. Inventor itself, Wine (winum-11.23-1) and what an existing prefix gets are unchanged: no new migration, nothing to reinstall.\n\n### New\n- **Autodesk's terms before installing**, as Autodesk's own installer asks on Windows: the terminal shows the link to Autodesk's terms and asks once per prefix (type `yes`); the graphical installer has a tick box. For unattended runs: `--accept-autodesk-terms`. The answer is recorded in the prefix.\n- **The update inside a Create Installer image is installed too.** An image made with Autodesk's Create Installer carries Inventor's base release and the chosen update (`WF5/Inventor_2027.2_Update.exe`); the installer now installs that update after the product, as on Windows, so one image gives Inventor 2027.2. `--no-image-updates` leaves it out.",
-          "prerelease": false,
-          "assets": []
-        },
-        {
-          "tag": "v0.4.3",
-          "name": "v0.4.3",
-          "date": "2026-12-03T16:52:06Z",
-          "body": "# v0.4.3 - winum-11.23-1: the Content Center filter no longer closes Inventor\n\n<!-- Release notes for the GitHub release of tag v0.4.3 (the maintainer creates the signed tag and the release; this text is its body). Each paragraph and list item is one line, so the file can be passed to `gh release create --notes-file` as it is. -->\n\nWine moves from winum-11.22-3 to **winum-11.23-1**: Wine 11.23 with winum's patches, among them the fix for the Content Center filter.\n\n### Fixed\n- **Changing a filter in Content Center** (Place from Content Center, the standard or category filter) could close Inventor ([#45](https://github.com/Harvi654/Autodesk-Inventor-for-Linux/issues/45)). Fixed in Wine's MSXML (`removeAll` on a node selection).\n- **Long text in Inventor's text boxes** can be scrolled to its end (RichEdit with a target device).\n- Two regressions of Wine 11.23 itself are fixed in winum before they reach you: the sketch HUD (values next to Line and Rectangle) keeps a transparent background under XWayland, and rows of a hidden Table View no longer show through in Content Center's ISO 4162 dialog.\n\n### Changed",
-          "prerelease": false,
-          "assets": []
-        },
-        {
-          "tag": "v0.4.2",
-          "name": "v0.4.2",
-          "date": "2026-12-02T02:37:28Z",
-          "body": "# v0.4.2 - installs in the download's language, winum-11.22-3, signed updates\n\nWine moves from winum-11.20-2 to **winum-11.22-3**. The installer now installs Inventor in the language of your download, and updates take only release tags signed by the maintainer.\n\n### Fixed\n- **A download in another language than English** (Spanish, Korean, ...) was installed as English (`en-US`): the language packages of the download were skipped, and Inventor quit at start (\"Could Not Load UTxRes\") or showed \"Failed to Initialize a component for accessing AutoCAD files\" (#53, #60). The installer now takes the language from the download; with several languages in one download it uses the earlier choice of the prefix, else English, else it asks for `INV_LANG`. **An installation made with v0.4.1 or older from a non-English download needs a new installation** (below).\n- **A download that was not unpacked again** after its media cache was left without an install image: the installer then skipped the install (#47). The cache is now used only while it still holds an install image; a failed `.7z` is reported with 7-Zip's error.",
-          "prerelease": false,
-          "assets": []
-        }
-      ],
-      "latest_tag": "v0.5.0",
-      "latest_date": "2026-12-05T23:11:07Z",
-      "latest_body": "# v0.5.0 - AutoCAD 2027 (beta)\n\n<!-- Release notes for the GitHub release of tag v0.5.0 (the maintainer creates the signed tag and the release; this text is its body). Each paragraph and list item is one line, so the file can be passed to `gh release create --notes-file` as it is. -->\n\nThis installer now installs a second Autodesk product: **AutoCAD 2027**, as a beta, from its own Create Installer and into its own prefix. Inventor installs and runs as before; Wine stays winum-11.23-1. Underneath, the installer, the prefix setup and the launcher became one core for every product, driven by product profiles - the base for AutoCAD now and Revit later.\n\n### New",
-      "channel": "stable",
-      "latest_apk_name": "",
-      "latest_apk_url": "",
-      "latest_apk_size": 0,
-      "latest_apk_tag": "",
-      "distribution": "desktop-build",
-      "artifacts": {
-        "apk": 0,
-        "android_zip": 0,
-        "ipa": 0,
-        "libretro_core": 0,
-        "desktop": 0,
-        "console": 0,
-        "source": 0,
-        "total": 0
-      },
-      "note": "PC 侧工具，无安卓直装包。",
-      "download_kind": "desktop-build",
-      "android_ready_source": "unknown",
-      "platform_families": [
-        "pc"
-      ],
-      "subcategory": "tool",
-      "downloads_basis": "lifetime",
-      "downloads_lifetime": 0,
-      "downloads_total": 0
-    },
-    {
       "id": "hashiqi12138-nxohos",
       "name": "nxohos",
       "name_zh": "Switch 游戏鸿蒙运行",
@@ -136115,104 +136014,6 @@
       "downloads_total": 0
     },
     {
-      "id": "marketkernel-html-disasm",
-      "name": "HTML Disasm",
-      "name_zh": "离线反汇编器",
-      "category": "前端与工具",
-      "section": "frontend-tool",
-      "family": "marketkernel-html-disasm",
-      "family_label": "HTML Disasm（离线反汇编器）",
-      "owner": "MarketKernel",
-      "repo": "MarketKernel/html-disasm",
-      "repo_url": "https://github.com/MarketKernel/html-disasm",
-      "homepage": "",
-      "description": "ARM/x86/Wasm/.NET 离线反汇编器（HTML 单文件）。",
-      "summary": "",
-      "official": false,
-      "source": "github",
-      "kind": "tool",
-      "platforms": [
-        "multi"
-      ],
-      "hosts": [
-        "windows",
-        "linux"
-      ],
-      "status": "active",
-      "needs_review": true,
-      "method": null,
-      "runtime": "desktop",
-      "stars": 69,
-      "pushed_at": "2026-10-20T06:07:11Z",
-      "releases": [
-        {
-          "tag": "v0.2.0",
-          "name": "Disassembler v0.2.0",
-          "date": "2026-10-20T05:55:02Z",
-          "body": "**Full Changelog**: https://github.com/MarketKernel/html-disasm/commits/v0.2.0",
-          "prerelease": false,
-          "assets": [
-            {
-              "name": "disassembler-v0.2.0.html",
-              "size": 1952517,
-              "url": "https://github.com/MarketKernel/html-disasm/releases/download/v0.2.0/disassembler-v0.2.0.html"
-            },
-            {
-              "name": "SHA256SUMS.txt",
-              "size": 93,
-              "url": "https://github.com/MarketKernel/html-disasm/releases/download/v0.2.0/SHA256SUMS.txt"
-            }
-          ]
-        },
-        {
-          "tag": "v0.1.0",
-          "name": "Disassembler v0.1.0",
-          "date": "2026-10-14T05:20:31Z",
-          "body": "**Full Changelog**: https://github.com/MarketKernel/html-disasm/commits/v0.1.0",
-          "prerelease": false,
-          "assets": [
-            {
-              "name": "disassembler-v0.1.0.html",
-              "size": 1282231,
-              "url": "https://github.com/MarketKernel/html-disasm/releases/download/v0.1.0/disassembler-v0.1.0.html"
-            },
-            {
-              "name": "SHA256SUMS.txt",
-              "size": 93,
-              "url": "https://github.com/MarketKernel/html-disasm/releases/download/v0.1.0/SHA256SUMS.txt"
-            }
-          ]
-        }
-      ],
-      "latest_tag": "v0.2.0",
-      "latest_date": "2026-10-20T05:55:02Z",
-      "latest_body": "**Full Changelog**: https://github.com/MarketKernel/html-disasm/commits/v0.2.0",
-      "channel": "stable",
-      "latest_apk_name": "",
-      "latest_apk_url": "",
-      "latest_apk_size": 0,
-      "latest_apk_tag": "",
-      "distribution": "desktop-build",
-      "artifacts": {
-        "apk": 0,
-        "android_zip": 0,
-        "ipa": 0,
-        "libretro_core": 0,
-        "desktop": 0,
-        "console": 0,
-        "source": 0,
-        "total": 2
-      },
-      "note": "PC 侧工具，无安卓直装包。",
-      "download_kind": "desktop-build",
-      "android_ready_source": "unknown",
-      "platform_families": [],
-      "subcategory": "tool",
-      "downloads_basis": "lifetime",
-      "downloads_lifetime": 0,
-      "downloads_total": 0
-    },
-    {
       "id": "monty786-dev-winlator-wine-look-changer-win4wine-android-",
       "name": "Winlator Look Changer",
       "name_zh": "Winlator 外观修改器",
@@ -137191,80 +136992,6 @@
       "platform_families": [
         "sony"
       ],
-      "downloads_basis": "lifetime",
-      "downloads_lifetime": 0,
-      "downloads_total": 0
-    },
-    {
-      "id": "pgsamila-smartdiskcleaner",
-      "name": "SmartDiskCleaner",
-      "name_zh": "macOS 磁盘清理器",
-      "category": "前端与工具",
-      "section": "frontend-tool",
-      "family": "pgsamila-smartdiskcleaner",
-      "family_label": "SmartDiskCleaner（macOS 磁盘清理器）",
-      "owner": "pgsamila",
-      "repo": "pgsamila/SmartDiskCleaner",
-      "repo_url": "https://github.com/pgsamila/SmartDiskCleaner",
-      "homepage": "",
-      "description": "面向开发者的 macOS 磁盘清理工具。",
-      "summary": "",
-      "official": false,
-      "source": "github",
-      "kind": "tool",
-      "platforms": [
-        "multi"
-      ],
-      "hosts": [
-        "macos"
-      ],
-      "status": "active",
-      "needs_review": true,
-      "method": null,
-      "runtime": "desktop",
-      "stars": 0,
-      "pushed_at": "2026-12-04T07:52:48Z",
-      "releases": [
-        {
-          "tag": "v1.0.0",
-          "name": "SmartDiskCleaner v1.0.0",
-          "date": "2026-12-04T07:19:18Z",
-          "body": "# 🚀 SmartDiskCleaner v1.0.0 — Initial Public Release\n\nWe are thrilled to introduce the first official open-source release of **SmartDiskCleaner**!\n\nSmartDiskCleaner is a transparent, safe, and native macOS utility designed specifically for developers and power users to reclaim gigabytes of hidden cache and temporary build files without risking personal data, login sessions, or system stability.\n\n---\n\n### 💡 Why SmartDiskCleaner?\n\nModern mobile, web, and creative development stacks quickly devour SSD storage—especially on **256GB Apple Silicon Mac mini and MacBook** configurations. Android emulator system images, Gradle daemons, Xcode `DerivedData`, abandoned simulators, and global package stores silently hoard **40 GB to 100+ GB** of space.\n\nCommercial cleaners often hide what they delete behind vague \"System Junk\" labels, require expensive recurring subscriptions, or accidentally wipe browser logins and cookies.\n\n**SmartDiskCleaner gives you 100% visibility and control over your storage.**\n\n---\n\n### ✨ What's New in v1.0.0\n\n- **🌲 3-Step Transparent Tree Workflow:**\n  - **Scan:** Rapidly enumerates developer and creative caches across your system.",
-          "prerelease": false,
-          "assets": [
-            {
-              "name": "SmartDiskCleaner-1.0.0.dmg",
-              "size": 3069803,
-              "url": "https://github.com/pgsamila/SmartDiskCleaner/releases/download/v1.0.0/SmartDiskCleaner-1.0.0.dmg"
-            }
-          ]
-        }
-      ],
-      "latest_tag": "v1.0.0",
-      "latest_date": "2026-12-04T07:19:18Z",
-      "latest_body": "# 🚀 SmartDiskCleaner v1.0.0 — Initial Public Release\n\nWe are thrilled to introduce the first official open-source release of **SmartDiskCleaner**!\n\nSmartDiskCleaner is a transparent, safe, and native macOS utility designed specifically for developers and power users to reclaim gigabytes of hidden cache and temporary build files without risking personal data, login sessions, or system stability.\n\n---\n\n### 💡 Why SmartDiskCleaner?\n\nModern mobile, web, and creative development stacks quickly devour SSD storage—especially on **256GB Apple Silicon Mac mini and MacBook** configurations. Android emulator system images, Gradle daemons, Xcode `DerivedData`, abandoned simulators, and global package stores silently hoard **40 GB to 100+ GB** of space.\n\nCommercial cleaners often hide what they delete behind vague \"System Junk\" labels, require expensive recurring subscriptions, or accidentally wipe browser logins and cookies.\n\n**SmartDiskCleaner gives you 100% visibility and control over your storage.**\n\n---\n\n### ✨ What's New in v1.0.0\n\n- **🌲 3-Step Transparent Tree Workflow:**\n  - **Scan:** Rapidly enumerates developer and creative caches across your system.",
-      "channel": "stable",
-      "latest_apk_name": "",
-      "latest_apk_url": "",
-      "latest_apk_size": 0,
-      "latest_apk_tag": "",
-      "distribution": "desktop-build",
-      "artifacts": {
-        "apk": 0,
-        "android_zip": 0,
-        "ipa": 0,
-        "libretro_core": 0,
-        "desktop": 1,
-        "console": 0,
-        "source": 0,
-        "total": 1
-      },
-      "note": "PC 侧工具，无安卓直装包。",
-      "download_kind": "desktop-build",
-      "android_ready": false,
-      "android_ready_source": "release",
-      "platform_families": [],
-      "subcategory": "tool",
       "downloads_basis": "lifetime",
       "downloads_lifetime": 0,
       "downloads_total": 0
@@ -143544,5 +143271,5 @@
       ]
     }
   ],
-  "count": 856
+  "count": 853
 }
