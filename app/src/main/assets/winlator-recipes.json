@@ -1,6 +1,6 @@
 {
  "version": "1.2.0",
- "updated_at": "2026-12-08T00:00:00Z",
+ "updated_at": "2026-12-09T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + Winlator-Mali-Community-Configs；官方层：入门配置指引）",
  "generated": true,
  "gpu_combos": {
@@ -564,6 +564,77 @@
     }
    ]
   },
+  "Mali-G52": {
+   "configs": 112,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 16,
+     "share": 14.3
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 7,
+     "share": 6.2
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.11.1-sarek"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "None"
+      ]
+     ],
+     "count": 5,
+     "share": 4.5
+    }
+   ]
+  },
   "Adreno-650": {
    "configs": 112,
    "top": [
@@ -632,77 +703,6 @@
      ],
      "count": 3,
      "share": 2.7
-    }
-   ]
-  },
-  "Mali-G52": {
-   "configs": 111,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 16,
-     "share": 14.4
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 7,
-     "share": 6.3
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "1.11.1-sarek"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 5,
-     "share": 4.5
     }
    ]
   },
@@ -1597,7 +1597,7 @@
    ]
   },
   "Adreno-660": {
-   "configs": 34,
+   "configs": 35,
    "top": [
     {
      "combo": [
@@ -1619,7 +1619,7 @@
       ]
      ],
      "count": 6,
-     "share": 17.6
+     "share": 17.1
     },
     {
      "combo": [
@@ -1641,7 +1641,7 @@
       ]
      ],
      "count": 2,
-     "share": 5.9
+     "share": 5.7
     },
     {
      "combo": [
@@ -2578,6 +2578,77 @@
     }
    ]
   },
+  "Adreno-616": {
+   "configs": 8,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.3.1-gplasync-1"
+      ],
+      [
+       "FEXCore",
+       "2601-aabdded"
+      ],
+      [
+       "GPU",
+       "Turnip-v26.1.0-R4"
+      ],
+      [
+       "VKD3D",
+       "2.12-0"
+      ]
+     ],
+     "count": 2,
+     "share": 25.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.3.1-gplasync-1"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "Turnip-v26.1.0-R4"
+      ],
+      [
+       "VKD3D",
+       "3.2-0"
+      ]
+     ],
+     "count": 2,
+     "share": 25.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.3.1-gplasync-1"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "Banners-AIO (all SoC) v27.0.0-20261205-r4"
+      ],
+      [
+       "VKD3D",
+       "3.2-0"
+      ]
+     ],
+     "count": 1,
+     "share": 12.5
+    }
+   ]
+  },
   "Mali-G72": {
    "configs": 5,
    "top": [
@@ -2847,77 +2918,6 @@
       [
        "VKD3D",
        "2.8"
-      ]
-     ],
-     "count": 1,
-     "share": 25.0
-    }
-   ]
-  },
-  "Adreno-616": {
-   "configs": 4,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.3.1-gplasync-1"
-      ],
-      [
-       "FEXCore",
-       "2601-aabdded"
-      ],
-      [
-       "GPU",
-       "Turnip-v26.1.0-R4"
-      ],
-      [
-       "VKD3D",
-       "2.12-0"
-      ]
-     ],
-     "count": 2,
-     "share": 50.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.3.1-0"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
-      ],
-      [
-       "GPU",
-       "Turnip Adreno Driver T27-toasted (@Mr_Purple_666)"
-      ],
-      [
-       "VKD3D",
-       "3.2-0"
-      ]
-     ],
-     "count": 1,
-     "share": 25.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.6.2-arm64ec-gplasync-0"
-      ],
-      [
-       "FEXCore",
-       "FEXCore-2608-stable-0"
-      ],
-      [
-       "GPU",
-       "Turnip MTR v1.9.0 Axxx Smart"
-      ],
-      [
-       "VKD3D",
-       "2.14.1-arm64ec-0"
       ]
      ],
      "count": 1,
@@ -3439,7 +3439,7 @@
  },
  "mali_combos": {
   "Mali-G57": {
-   "configs": 189,
+   "configs": 190,
    "top": [
     {
      "combo": [
@@ -3465,7 +3465,7 @@
       ]
      ],
      "count": 59,
-     "share": 31.2
+     "share": 31.1
     },
     {
      "combo": [
@@ -3605,7 +3605,7 @@
    ]
   },
   "Mali-G615": {
-   "configs": 164,
+   "configs": 165,
    "top": [
     {
      "combo": [
@@ -3631,7 +3631,7 @@
       ]
      ],
      "count": 22,
-     "share": 13.4
+     "share": 13.3
     },
     {
      "combo": [
