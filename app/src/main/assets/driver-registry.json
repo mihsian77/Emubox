@@ -1,6 +1,6 @@
 {
   "version": "1.1.2",
-  "updated_at": "2026-11-30T08:56:50Z",
+  "updated_at": "2026-12-09T04:31:34Z",
   "description": "EmuHub 驱动仓库注册表，按 GPU 厂商/架构/型号自动分类匹配",
   "repositories": [
     {
@@ -2510,6 +2510,1875 @@
       "latest_tag": "v1.0.0-jm",
       "latest_date": "2026-11-23T15:34:58Z",
       "latest_body": "# mali-jm 1.0.0 (Mesa 27.0.0-devel, JM v6/v7/v9)\n\n正式发布包：`mali-jm-27.0.0-devel.zip`\nSHA256：`a301caa77e78f39b38ebbf86d47e1f833e44c358ab2e331f4998f186bd3fcccf`\npackageVersion：`3`\n\n## 支持的机型（仅 JM 后端 GPU）\n\n| 后端 | GPU | 麒麟平台示例 |\n| --- | --- | --- |\n| v9 | Mali-G78 | Kirin 9000 / 9000E |\n| v7 | Mali-G76 / G77 / G57 | Kirin 990 / 990 5G / 985 / 980 / 820 |\n| v6 | Mali-G72 / G52 / G51 / G31 | Kirin 970 / 810 / 710 / 710F |"
+    },
+    {
+      "id": "gamehub-8elite",
+      "name": "GameHub 8 Elite Drivers",
+      "owner": "eden-emulator",
+      "repo": "GameHub-8Elite-Drivers",
+      "api_url": "https://api.github.com/repos/eden-emulator/GameHub-8Elite-Drivers/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "beta",
+      "stars": 55,
+      "description": "骁龙 8 Elite GPU 驱动，自 GameHub 提取。",
+      "notes": "自 GameHub 提取的 8 Elite 驱动包",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-10-27T02:54:33Z",
+      "latest_tag": "842.8",
+      "latest_date": "2025-10-27T02:54:33Z",
+      "latest_body": "GameHub's 842.8 Adreno 8xx Driver"
+    },
+    {
+      "id": "zyqdriversmali",
+      "name": "ZyqDriversMali",
+      "owner": "HaziqDanish211",
+      "repo": "ZyqDriversMali",
+      "api_url": "https://api.github.com/repos/HaziqDanish211/ZyqDriversMali/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "valhall"
+      ],
+      "gpu_models": [
+        "G57"
+      ],
+      "driver_type": "panvk",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "adpkg",
+      "maturity": "alpha",
+      "stars": 9,
+      "description": "Mali-G57 上的 PanVK 实验 Vulkan 驱动。",
+      "notes": "实验性驱动，仅供测试",
+      "companion": [],
+      "filters": {
+        "default": [
+          "adpkg",
+          "mali-panvk"
+        ]
+      },
+      "updated_at": "2026-12-04T14:24:18Z",
+      "latest_tag": "g57-0.1.0-devel",
+      "latest_date": "2026-12-04T14:24:18Z",
+      "latest_body": "## Experimental pre-release\n\nA provisional Android Vulkan ICD package for Mali-G57 (Valhall v9) devices using the kbase Job Manager. This is not a stable release or a replacement for the Android system driver.\n\n### Included\n\n- Mesa `feeadb5f55f4ba14a5c5ddc84ba20177e419cffb` with the audited eight-patch provisional core stack; 15 candidate patches remain excluded.\n- Build and patch provenance in `source-manifest.txt` and `driver/patches/fourfectvk-test9/manifest.txt`."
+    },
+    {
+      "id": "soulexit-panvk-bifrost",
+      "name": "soulexit PanVK Bifrost",
+      "owner": "soulexit",
+      "repo": "panvk-bifrost-soulexit",
+      "api_url": "https://api.github.com/repos/soulexit/panvk-bifrost-soulexit/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "bifrost"
+      ],
+      "gpu_models": [
+        "G52",
+        "G72",
+        "G76"
+      ],
+      "driver_type": "panvk",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "alpha",
+      "stars": 30,
+      "description": "Mali Bifrost（G52/G72/G76）的 PanVK Vulkan 驱动。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-16T17:40:52Z",
+      "latest_tag": "v1.0.004",
+      "latest_date": "2026-11-16T17:40:52Z",
+      "latest_body": "A speed update on top of 1.0.003, with a few fixes. Apps show it as **soulexit PanVK 1.0.004**.\n\n**Faster**\n- **Draw-heavy games on the Mali-G72** (Galaxy A51 and similar): the GPU gets fewer jobs per draw, and the driver spends less CPU time on each draw and each submit.\n  Need for Speed: Most Wanted in ARMSX2 on a Galaxy A51: **14 → 16–30 FPS**, depending on the area.\n- **Many small draws no longer wait for each other** on the GPU's vertex stage, on all Mali Bifrost GPUs."
+    },
+    {
+      "id": "panvk-g925-release",
+      "name": "PanVK Kbase G925",
+      "owner": "adesyaefull",
+      "repo": "panvk-kbase-android-g925-release",
+      "api_url": "https://api.github.com/repos/adesyaefull/panvk-kbase-android-g925-release/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "valhall"
+      ],
+      "gpu_models": [
+        "G925"
+      ],
+      "driver_type": "panvk",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "alpha",
+      "stars": 11,
+      "description": "Mali-G925 的 PanVK Kbase 安卓补丁构建。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-06T16:54:46Z",
+      "latest_tag": "v0.0.3-csf-20261206",
+      "latest_date": "2026-12-06T16:54:46Z",
+      "latest_body": "Android ADPKG rebuilt from the latest local Mesa source for Mali G925 (CSF).\n\n- Improves stability around Android system UI overlays in some game/app use cases.\n- Includes rendering fixes and updated Android/Vulkan support.\n- Vulkan device name: SyaVK G925.\n\nTesting was limited to selected configurations; other issues may remain under investigation.\n\nSHA-256: 9cf409a88001447da8a59d6e33c67d921640e59c36202179a657d7bca767bb38"
+    },
+    {
+      "id": "soulexit-panvk-exynos9611",
+      "name": "soulexit PanVK Exynos9611",
+      "owner": "soulexit",
+      "repo": "panvk-exynos9611",
+      "api_url": "https://api.github.com/repos/soulexit/panvk-exynos9611/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "bifrost"
+      ],
+      "gpu_models": [
+        "G72"
+      ],
+      "driver_type": "panvk",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "alpha",
+      "stars": 3,
+      "description": "三星 Exynos 9611（Galaxy A51）Mali-G72 的 PanVK 驱动。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-10-31T23:03:57Z",
+      "latest_tag": "v0.08",
+      "latest_date": "2026-10-31T23:03:57Z",
+      "latest_body": "Driver: JimVulkan/mali-panvk `d896b0a` + patches 0001–0022, reports `git-e88e525779`.\n\n### Options file (`panvk.env`) works in every app — patch 0022\n\n`panvk.env` holds `KEY=VALUE` lines that the driver turns into environment variables (it never\noverrides one already set), for apps that offer no way to set them. Before 0.08 it was only\nlooked for next to the loaded library, and that was never where users put it: AdrenoTools apps"
+    },
+    {
+      "id": "panvk-g615-vagner",
+      "name": "PanVK G615",
+      "owner": "VagnerSilva",
+      "repo": "panvk-g615",
+      "api_url": "https://api.github.com/repos/VagnerSilva/panvk-g615/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "valhall"
+      ],
+      "gpu_models": [
+        "G615"
+      ],
+      "driver_type": "panvk",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "so",
+      "maturity": "alpha",
+      "stars": 3,
+      "description": "Mali-G615 的 PanVK 驱动，含安卓 arm64 共享库。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-02T15:02:45Z",
+      "latest_tag": "2.0.0",
+      "latest_date": "2026-12-02T15:02:45Z",
+      "latest_body": "## What's Changed\n* chore(release): update asset naming conventions and versioning in scr… by @VagnerSilva in https://github.com/VagnerSilva/panvk-g615/pull/5\n* Feat/g615 memory and inst attrib by @VagnerSilva in https://github.com/VagnerSilva/panvk-g615/pull/7\n\n\n**Full Changelog**: https://github.com/VagnerSilva/panvk-g615/compare/1.0.0...2.0.0"
+    },
+    {
+      "id": "turnip-a650-patched",
+      "name": "Turnip A650 Patched",
+      "owner": "Tranquility6789",
+      "repo": "Turnip-A650-Patched-Drivers",
+      "api_url": "https://api.github.com/repos/Tranquility6789/Turnip-A650-Patched-Drivers/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx"
+      ],
+      "gpu_models": [
+        "650"
+      ],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "beta",
+      "stars": 16,
+      "description": "Adreno 650 防崩溃补丁版 Turnip 驱动。",
+      "notes": "为 A650 修复崩溃的补丁构建",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-06-04T18:49:37Z",
+      "latest_tag": "26.2.0-R5P-A650-Patched",
+      "latest_date": "2026-06-04T18:49:37Z",
+      "latest_body": "Fixes crashing issues present with Turnip drivers in the Adreno 650. Driver does now work on Winlator, but the patch itself may not work fully there, so the crashing issues may still be present there. Patch and driver were made by the NetherSX2Turnip devs (or I guess dev, specifically nckstwrt).\n\n[Turnip_v26.2.0_R5_patched-SD865.zip](https://github.com/user-attachments/files/28609152/Turnip_v26.2.0_R5_patched-SD865.zip)\n"
+    },
+    {
+      "id": "adreno-tools-magisk",
+      "name": "AdrenoTools Magisk",
+      "owner": "SEGAINDEED",
+      "repo": "Adreno-ToolsDriversMagisk",
+      "api_url": "https://api.github.com/repos/SEGAINDEED/Adreno-ToolsDriversMagisk/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx",
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "magisk",
+      "maturity": "beta",
+      "stars": 14,
+      "description": "适配 Skyline、Vita3K 与 Yuzu 安卓版的 Adreno 驱动 Magisk 模块。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-07-01T03:12:28Z",
+      "latest_tag": "25.R9-Magisk",
+      "latest_date": "2025-07-01T03:12:28Z",
+      "latest_body": "***\n\n### 🌷 For this edition, included three Driver Variants for User Choice:\n\n* `Turnip_v25.2.0_R9_Auto-MAGISK.zip`\n    * Uses Autotuner to dynamically switch between GMEM and SYSMEM for optimal graphics and stability.\n    * **Recommended for most devices.**\n\n* `Turnip_v25.2.0_R9_Gmem-MAGISK.zip`\n    * Forces GMEM (on-chip tile-based rendering) — can fix fullscreen artifacting on some GPUs (e.g., A710, A720, A732).\n    * Use if you experience in-game visual glitches."
+    },
+    {
+      "id": "adreno-3xx-dev",
+      "name": "Adreno 3xx Developer",
+      "owner": "multiwirth",
+      "repo": "adreno-3xx-developer-driver",
+      "api_url": "https://api.github.com/repos/multiwirth/adreno-3xx-developer-driver/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "3xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "qualcomm",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "magisk",
+      "maturity": "experimental",
+      "stars": 14,
+      "description": "把 Adreno 300 系驱动更新到开发预览版的 Magisk 模块。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2020-05-01T20:12:08Z",
+      "latest_tag": "1.0",
+      "latest_date": "2020-05-01T20:12:08Z",
+      "latest_body": ""
+    },
+    {
+      "id": "adreno-610-boosted",
+      "name": "Adreno 610 Boosted",
+      "owner": "Kolass2004",
+      "repo": "Adreno--610-BOOSTED-GPU-Drivers",
+      "api_url": "https://api.github.com/repos/Kolass2004/Adreno--610-BOOSTED-GPU-Drivers/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx"
+      ],
+      "gpu_models": [
+        "610"
+      ],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 5,
+      "description": "Adreno 610 增强版 GPU 驱动包。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": [
+          "zip"
+        ]
+      },
+      "updated_at": "2024-11-22T16:13:58Z",
+      "latest_tag": "v1.0",
+      "latest_date": "2024-11-22T16:13:58Z",
+      "latest_body": "New Boosted Adreno 610 GPU Drivers with Reduced Textures For Better Frame Rates in Games (REQUIRES ADRENO 610 RENDER ENGINGE TWEAKS MODULE to function ) Spoof to 8Gen1 Adreno 730 LPDDR5 3200MHz Xiaomi 12 pro X65 5G modem unlock all graphics settings on all games\n\nTested on Xiaomi Tapas [ Qualcomm Snapdragon 685 ]"
+    },
+    {
+      "id": "turnip-mv-f6",
+      "name": "Turnip MV F6",
+      "owner": "Shinigami-MV",
+      "repo": "Turnip-MV-F6",
+      "api_url": "https://api.github.com/repos/Shinigami-MV/Turnip-MV-F6/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "7xx"
+      ],
+      "gpu_models": [
+        "735"
+      ],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "beta",
+      "stars": 5,
+      "description": "POCO F6（Adreno 735）定制优化的 Turnip 驱动。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-08-23T08:27:22Z",
+      "latest_tag": "F6-R3_Performance",
+      "latest_date": "2026-08-23T08:27:22Z",
+      "latest_body": "Base Mesa updated from 26.1.4 → 26.3.0-devel (commit ebcfbe6)\nSame base that Banners-Turnip 26.3.0-20260822 uses (already confirmed working on POCO F6)\nKeeps explicit -O3 + section GC\nPackaging name: Turnip MV F6-R3 Performance\nBetter upstream Turnip improvements for A7xx\n[Turnip-MV-F6-R3-Performance.zip](https://github.com/user-attachments/files/31345298/Turnip-MV-F6-R3-Performance.zip)\n"
+    },
+    {
+      "id": "turnipmagisk",
+      "name": "TurnipMagisk",
+      "owner": "NightHammer1000",
+      "repo": "TurnipMagisk",
+      "api_url": "https://api.github.com/repos/NightHammer1000/TurnipMagisk/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx",
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "magisk",
+      "maturity": "beta",
+      "stars": 5,
+      "description": "自 Mesa 源码构建的 Turnip Vulkan 驱动 Magisk 模块。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-08-17T07:10:20Z",
+      "latest_tag": "nightly",
+      "latest_date": "2026-08-17T07:10:20Z",
+      "latest_body": "## Turnip Magisk — Nightly Build\n\n**Mesa version:** 26.3.0-devel\n**Built:** 2026-08-17 07:10 UTC\n**Vulkan:** 1.4 (enabled for all Adreno 6xx+) with beta extensions\n**A8xx:** Supported via Whitebelyash KGSL patch\n**Unsupported GPUs:** A710/A720 added via K11MCH1 patch\n**Target:** Android 13+ (API 33)\n\n### Downloads\n| File | Usage |\n|------|-------|\n| `TurnipMagisk_v26.3.0-devel_20260817.zip` | Flash in Magisk / KernelSU / APatch |"
+    },
+    {
+      "id": "turnip-a22-marl",
+      "name": "Turnip A22",
+      "owner": "marlupatrocinio",
+      "repo": "turnip-a22",
+      "api_url": "https://api.github.com/repos/marlupatrocinio/turnip-a22/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "7xx"
+      ],
+      "gpu_models": [
+        "22"
+      ],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "adpkg",
+      "maturity": "beta",
+      "stars": 5,
+      "description": "骁龙 G2 Gen 2（Adreno 22）的 Mesa Turnip 驱动包。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-27T15:15:09Z",
+      "latest_tag": "v26.3.1-a22.4",
+      "latest_date": "2026-11-27T15:15:09Z",
+      "latest_body": "# Turnip A22 26.3.1 (a22.4) - release notes\n\nStability release for the Retroid Pocket G2 (Snapdragon G2 Gen 2, Adreno A22).\nNo new tuning; FPS is unchanged in the titles tested.\n\n## What changed since a22.3\n\n**New base: Mesa 26.3.1** (upstream bug-fix release, sha256 `4e4e438e…`,\npinned and verified by the build). Fixes that apply to this GPU include:\n\n* ir3 (shader compiler): A7XX alias fixes - `don't emit alias.rt for\n  relative const movs`, `check src flags of aliased collects`, `don't"
+    },
+    {
+      "id": "rpg2-turnip",
+      "name": "RPG2 Turnip",
+      "owner": "Drakfix",
+      "repo": "rpg2-turnip",
+      "api_url": "https://api.github.com/repos/Drakfix/rpg2-turnip/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "7xx"
+      ],
+      "gpu_models": [
+        "22"
+      ],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "beta",
+      "stars": 7,
+      "description": "Retroid Pocket G2（Adreno 22）调优版 Turnip 驱动。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-04T18:14:45Z",
+      "latest_tag": "v6",
+      "latest_date": "2026-12-04T18:14:45Z",
+      "latest_body": "**Recommended driver for the Retroid Pocket G2** (Snapdragon G2 Gen 2 / Adreno A22). Same driver as [v6-rc2](https://github.com/Drakfix/rpg2-turnip/releases/tag/v6-rc2); only the display name changed.\n\n**What's new since v5**\n- **Compressed (UBWC) screen buffers.** The G2's panel is mounted rotated. With Turnip's uncompressed screen buffers, Android had to copy and rotate every 1920×1080 frame on the GPU. v6 asks for the same compressed buffers Qualcomm's driver uses, so the display hardware doe"
+    },
+    {
+      "id": "turnip-735-pocof6",
+      "name": "Turnip Adreno735 POCO F6",
+      "owner": "octavia-23",
+      "repo": "turnip-adreno735-pocof6",
+      "api_url": "https://api.github.com/repos/octavia-23/turnip-adreno735-pocof6/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "7xx"
+      ],
+      "gpu_models": [
+        "735"
+      ],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "beta",
+      "stars": 4,
+      "description": "Adreno 735（骁龙 8s Gen 3）POCO F6 定制 Turnip，含原厂对照包。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-26T20:22:36Z",
+      "latest_tag": "v1.4.0",
+      "latest_date": "2026-11-26T20:22:36Z",
+      "latest_body": "Release `v1.4.0` for Snapdragon 8s Gen 3 (`SM8635` / Adreno 735, Android 14+ / API 34).\n\n### Provenance\n- **Pinned Mesa Commit**: `4b914300a5490af77be994ca48b597268a51f1f5`\n- **Toolchain**: Android NDK `r27c` (`aarch64-linux-android34-clang`, `-O3 -march=armv8.2-a+dotprod+fp16 -mtune=cortex-a720`, ThinLTO)\n\n### Variants\n- **`turnip-adreno735-8sgen3-pocof6-tuned.zip`**: Includes the SM8635 patch stack (`PREFER_GMEM` autotuning default + 4-SP A7xx `ir3_sched.c` `sy` window cap at 6)."
+    },
+    {
+      "id": "ovsky-turnip",
+      "name": "Turnip Vulkan 驱动仓",
+      "owner": "ovsky",
+      "repo": "Vulkan-Turnip-Adreno-Driver",
+      "api_url": "https://api.github.com/repos/ovsky/Vulkan-Turnip-Adreno-Driver/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx",
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "beta",
+      "stars": 4,
+      "description": "Mesa Turnip Vulkan 驱动发布仓。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-10-07T18:43:31Z",
+      "latest_tag": "experimental",
+      "latest_date": "2026-10-07T18:43:31Z",
+      "latest_body": "Build with the latest experimental repository changes."
+    },
+    {
+      "id": "turnip-builds-eli",
+      "name": "Turnip Builds 合集",
+      "owner": "EliasTheGrandMasterOfMistakes",
+      "repo": "turnip-builds",
+      "api_url": "https://api.github.com/repos/EliasTheGrandMasterOfMistakes/turnip-builds/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx",
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 4,
+      "description": "Turnip 驱动构建合集，含 AdrenoTools 与通用包。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": [
+          "turnip"
+        ]
+      },
+      "updated_at": "2025-11-15T05:38:48Z",
+      "latest_tag": "workflow_84",
+      "latest_date": "2025-11-15T05:38:48Z",
+      "latest_body": "Turnip magisk module"
+    },
+    {
+      "id": "pipetto-adrenotools",
+      "name": "Pipetto AdrenoTools 驱动",
+      "owner": "Pipetto-crypto",
+      "repo": "Pipetto-crypto/Adrenotools-Drivers",
+      "api_url": "https://api.github.com/repos/Pipetto-crypto/Adrenotools-Drivers/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx",
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "beta",
+      "stars": 10,
+      "description": "作者自建并测试的 AdrenoTools Turnip 驱动合集。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-09-30T10:53:46Z",
+      "latest_tag": "v842.6",
+      "latest_date": "2025-09-30T10:53:46Z",
+      "latest_body": "Driver obtained from 8 Elite Gen 5, patched by me."
+    },
+    {
+      "id": "stevenmxz-freedreno",
+      "name": "Freedreno DRI3 构建",
+      "owner": "StevenMXZ",
+      "repo": "Freedreno",
+      "api_url": "https://api.github.com/repos/StevenMXZ/Freedreno/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx",
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 4,
+      "description": "面向 Winlator Bionic 的 Mesa Freedreno 构建。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-05T10:51:32Z",
+      "latest_tag": "freedreno-dri3-e9acab5-16-1",
+      "latest_date": "2026-12-05T10:51:32Z",
+      "latest_body": "Mesa 26.3.0-devel | revision: R8 | source: 26.3.0-perf @ e9acab5650dae06ef4e7b85192f24ee174ca1e7b. Import the ZIP through Ludashi Components, then select it under Freedreno OpenGL. Requires a compatible Winlator Bionic runtime."
+    },
+    {
+      "id": "droiddeck-drivers-ci",
+      "name": "DroidDeck Drivers",
+      "owner": "Droid-Deck",
+      "repo": "Drivers-CI",
+      "api_url": "https://api.github.com/repos/Droid-Deck/Drivers-CI/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx",
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "beta",
+      "stars": 4,
+      "description": "DroidDeck 系 Turnip 驱动发布，安卓与 Linux 打包。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-03T14:39:46Z",
+      "latest_tag": "DD-Turnip-v1.2.0",
+      "latest_date": "2026-12-03T14:39:46Z",
+      "latest_body": "**Mesa:** 27.0.0-devel @ [`8f10654105b7ed5af74f2d9885f1d8b62e1d66bf`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/8f10654105b7ed5af74f2d9885f1d8b62e1d66bf)\n**Recipe:** [`27d6917cf4`](https://github.com/Droid-Deck/Drivers/commit/27d6917cf4243f04775b243769bd3e0cf09b3bdc)\n**Previous release:** [DD-Turnip-v1.1.0](https://github.com/Droid-Deck/Drivers/releases/tag/DD-Turnip-v1.1.0)"
+    },
+    {
+      "id": "adreno-640-custom",
+      "name": "Custom Adreno 640",
+      "owner": "re440ck-create",
+      "repo": "Custom-Adreno-Driver-640-Driver-Magisk-KernelSU-",
+      "api_url": "https://api.github.com/repos/re440ck-create/Custom-Adreno-Driver-640-Driver-Magisk-KernelSU-/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx"
+      ],
+      "gpu_models": [
+        "640"
+      ],
+      "driver_type": "qualcomm",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "magisk",
+      "maturity": "beta",
+      "stars": 4,
+      "description": "骁龙 855/860（Adreno 640）定制 GPU 驱动 Magisk/KernelSU 模块。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-08-11T03:08:21Z",
+      "latest_tag": "8.3",
+      "latest_date": "2026-08-11T03:08:21Z",
+      "latest_body": "# Adreno Custom Driver v8R3 (Stable)\n\n```sh\n#!/system/bin/sh\n\n# 1. Force OpenGL apps to use the updated libraries\nresetprop -n ro.opengles.version 196610\nresetprop -n ro.lib.gles 3\nresetprop -n ro.hardware.egl adreno\n\n# 2. Fix crashes in BSG camera (compatibility adjustment)\nresetprop -n persist.camera.HAL3.enabled 1\nresetprop -n persist.vendor.camera.HAL3.enabled 1\nresetprop -n camera.disable_zsl_mode 1\n\n# 3. Lock GPU frequency to reduce stutter / improve 1% lows"
+    },
+    {
+      "id": "turnip-730-opt",
+      "name": "Turnip 730 Optimized",
+      "owner": "VanezZa-Driver",
+      "repo": "Turnip-730-Optimize",
+      "api_url": "https://api.github.com/repos/VanezZa-Driver/Turnip-730-Optimize/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "7xx"
+      ],
+      "gpu_models": [
+        "730"
+      ],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "beta",
+      "stars": 4,
+      "description": "Adreno 730 优化版 Turnip 驱动，适配 Winlator 与 Eden。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-07-15T15:15:46Z",
+      "latest_tag": "Turnip-Driver",
+      "latest_date": "2026-07-15T15:15:46Z",
+      "latest_body": "\n# Turnip Driver 25.1.0 R1\n\n## What's Changed\n\n### Build System\n- Updated Mesa source to **25.1.0 R1**\n- Updated Mesa download source\n- Migrated build script for Mesa 25.1.x compatibility\n- Removed deprecated Meson build options\n- Improved build stability\n- Improved build logging\n- Added automatic dependency verification\n- Added automatic dependency installation\n- Improved error reporting during compilation\n- Improved build output readability\n\n### Driver Configuration"
+    },
+    {
+      "id": "droiddeck-nonadreno",
+      "name": "DroidDeck Non-Adreno",
+      "owner": "The412Banner",
+      "repo": "droiddeck-nonadreno-drivers",
+      "api_url": "https://api.github.com/repos/The412Banner/droiddeck-nonadreno-drivers/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "bifrost",
+        "valhall"
+      ],
+      "gpu_models": [],
+      "driver_type": "panvk",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 49,
+      "description": "DroidDeck 的非 Adreno（PanVK/Mali）驱动包。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-10-30T20:38:52Z",
+      "latest_tag": "gamescope-3.16.29-p24-nonadreno",
+      "latest_date": "2026-10-30T20:38:52Z",
+      "latest_body": "gamescope 3.16.29 with tools/gamescope/patches from DroidDeck nad/r13-fixes @d13b9d88 (build run Droid-Deck/DroidDeck 41119284267): org main a5b035b2's patch set (now including main's 0121-0125: window override walk, host-event wake, commit fences, done at import, HUD frame times) plus the non-Adreno patches, renumbered 0920-0935 (were 0120-0135) so they apply after main's. No patch content changed; all 38 apply, gamescope's tests 2/2 OK. Component for the DroidDeck test APK. sha256 1d1088d49772"
+    },
+    {
+      "id": "k11-winlator-turnip",
+      "name": "Winlator Turnip Drivers",
+      "owner": "K11MCH1",
+      "repo": "WinlatorTurnipDrivers",
+      "api_url": "https://api.github.com/repos/K11MCH1/WinlatorTurnipDrivers/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx",
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "so",
+      "maturity": "beta",
+      "stars": 426,
+      "description": "Winlator 用 Mesa Turnip 驱动，直发共享库。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-02-17T12:54:46Z",
+      "latest_tag": "winlator_v25.1_r2",
+      "latest_date": "2025-02-17T12:54:46Z",
+      "latest_body": "# Winlator Turnip driver v25.1.0 Revision 2.\n\nWinlator glibc and non-glibc driver compiled from [Pipetto-crypto's repo](https://gitlab.freedesktop.org/Pipetto-crypto/mesa/-/tree/winlator_wsi-termux-x11?ref_type=heads).\n\nturnip-25.1.0-R2.wcp to install with the Content manager in Winlator glibc 7.1.2+.\nlibvulkan_freedreno.so are now zipped (cant upload with same name and cant rename directly). Unzip, and to install manually as per the video in the main page of this repo.\n\nBase commit: b00213a"
+    },
+    {
+      "id": "zoerakk-adreno",
+      "name": "Qualcomm Adreno Driver",
+      "owner": "zoerakk",
+      "repo": "qualcomm-adreno-driver",
+      "api_url": "https://api.github.com/repos/zoerakk/qualcomm-adreno-driver/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx",
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "qualcomm",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "beta",
+      "stars": 241,
+      "description": "高通 Adreno 驱动合集，多版本打包。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-10-17T16:38:40Z",
+      "latest_tag": "842.8",
+      "latest_date": "2025-10-17T16:38:40Z",
+      "latest_body": "Qualcomm Adreno Driver 842.6 (Snapdragon Elite, Elite 2, Gen 4)\nExtracted from Gamehub Lite v2"
+    },
+    {
+      "id": "droidvm-gpu-driver",
+      "name": "DroidVM GPU Driver",
+      "owner": "Gl1ch5",
+      "repo": "droidvm-win11-gpu-driver",
+      "api_url": "https://api.github.com/repos/Gl1ch5/droidvm-win11-gpu-driver/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "VirtIO-GPU",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 4,
+      "description": "DroidVM 内 Windows 11 ARM64 的 VirtIO-GPU 显示驱动构建。",
+      "notes": "虚拟机客户机驱动",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-03T03:49:43Z",
+      "latest_tag": "build-43",
+      "latest_date": "2026-11-03T03:49:43Z",
+      "latest_body": "**Неофициальная** сборка драйвера VirtIO-GPU для Windows 11 ARM64 (DroidVM).\nАвторы драйвера: anonymix007 и команда DroidVM. Лицензия AGPL-3.0, не для продажи.\n\n> Перед установкой сделайте клон диска ВМ. Подписано тестовым сертификатом\n> (`FF42E218B6E474FCE89CD3EE773F510E8E94EC2F`), установщик включает TESTSIGNING.\n\n- `DroidVM-GPU-Setup.exe` — установка (сертификат + драйвер, перезагрузка)"
+    },
+    {
+      "id": "mesa-for-dimensity",
+      "name": "Mesa for Dimensity",
+      "owner": "HicirTech",
+      "repo": "mesa-for-Dimensity",
+      "api_url": "https://api.github.com/repos/HicirTech/mesa-for-Dimensity/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "valhall"
+      ],
+      "gpu_models": [],
+      "driver_type": "panvk",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "alpha",
+      "stars": 4,
+      "description": "天玑平台 Mali 的 Mesa 驱动构建。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-16T12:28:30Z",
+      "latest_tag": "v0.2.0",
+      "latest_date": "2026-11-16T12:28:30Z",
+      "latest_body": "Fixes a lost device in STEINS;GATE RE:BOOT, whose picture froze about two seconds after its title screen appeared. Otherwise the same driver as 0.1.0: PanVK, Mesa's Vulkan driver for Arm Mali, running on the stock `mali_kbase` kernel driver of MediaTek Dimensity 9300 and 9300+ devices (Immortalis-G720) without root, packaged for adrenotools-style loaders such as GameNative.\n\n## What changed since 0.1.0"
+    },
+    {
+      "id": "mesa-turnip-builder",
+      "name": "Mesa Turnip Builder",
+      "owner": "rtiangha",
+      "repo": "rtiangha/Mesa-Turnip-Builder",
+      "api_url": "https://api.github.com/repos/rtiangha/Mesa-Turnip-Builder/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx",
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "turnip",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "beta",
+      "stars": 4,
+      "description": "Mesa Turnip 构建发布，含模拟器与 Magisk 版本。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": [
+          "EMULATOR",
+          "MAGISK"
+        ]
+      },
+      "updated_at": "2026-12-04T05:09:37Z",
+      "latest_tag": "v2026.11.25",
+      "latest_date": "2026-12-04T05:09:37Z",
+      "latest_body": ""
+    },
+    {
+      "id": "droiddeck-proton-wine",
+      "name": "DroidDeck Proton",
+      "owner": "The412Banner",
+      "repo": "proton-wine",
+      "api_url": "https://api.github.com/repos/The412Banner/proton-wine/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Proton",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 52,
+      "description": "GameNative 系 Proton Wine 的安卓构建，发 wcp 包。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-03T18:40:52Z",
+      "latest_tag": "build-bionic-layers-20261203-ogxbox",
+      "latest_date": "2026-12-03T18:40:52Z",
+      "latest_body": "DroidDeck-Proton 11.0-14.1 arm64ec (bionic) for **DroidDeck-Bionic**: the [`build-bionic-layers-20261124-v18`](https://github.com/The412Banner/proton-wine/releases/tag/build-bionic-layers-20261124-v18) layer (proton-wine `1a5735e7`, the Wine in DroidDeck-Bionic r89) plus the fixes Microsoft's original Xbox releases for PC need. Their emulator (`Emu.exe`) froze, deadlocked, crashed on its boot video and spun a core in its vblank wait."
+    },
+    {
+      "id": "winlar101",
+      "name": "Winlator101",
+      "owner": "K11MCH1",
+      "repo": "Winlator101",
+      "api_url": "https://api.github.com/repos/K11MCH1/Winlator101/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "WCP 合集",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "beta",
+      "stars": 406,
+      "description": "Winlator 用组件与 WCP 合集，含 Box64 等构建。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-12-25T11:47:40Z",
+      "latest_tag": "deps",
+      "latest_date": "2025-12-25T11:47:40Z",
+      "latest_body": "In this pack you will find dependencies such as vcredist, vulkanRT and net framework 40.\n\nSome games require these to run."
+    },
+    {
+      "id": "xnick-nightly-wcp",
+      "name": "Xnick Nightly WCP",
+      "owner": "Xnick417x",
+      "repo": "winlator-nightly-wcp",
+      "api_url": "https://api.github.com/repos/Xnick417x/winlator-nightly-wcp/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "WCP 合集",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 96,
+      "description": "Winlator 组件的夜间构建 WCP 发布仓。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-06T11:52:47Z",
+      "latest_tag": "fex-nightly-2612-25dc8d3a8",
+      "latest_date": "2026-12-06T11:52:47Z",
+      "latest_body": "Automated nightly build of FEXCore.\nCommit: https://github.com/FEX-Emu/FEX/commit/25dc8d3a8\n"
+    },
+    {
+      "id": "nick-wcp-collections",
+      "name": "Winlator WCP Collections",
+      "owner": "Nick088Official",
+      "repo": "Winlator-WCP-Collections",
+      "api_url": "https://api.github.com/repos/Nick088Official/Winlator-WCP-Collections/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "WCP 合集",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 18,
+      "description": "Winlator 用 WCP 文件合集。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-08-10T01:50:13Z",
+      "latest_tag": "box64",
+      "latest_date": "2025-08-10T01:50:13Z",
+      "latest_body": "This release contains a collection of `.wcp` files for stable versions of [**Box64**](https://github.com/ptitSeb/box64/?tab=readme-ov-file), Linux Userspace x86_64 Emulator with a twist, targeted at ARM64, RV64 and LoongArch Linux devices.\n\nThis will be only from v0.2.8 and upwards, since older ones have compiling issues."
+    },
+    {
+      "id": "ziad-winlator-contents",
+      "name": "Ziad Winlator Contents",
+      "owner": "ziad9267",
+      "repo": "ziad9267/Winlator-Contents",
+      "api_url": "https://api.github.com/repos/ziad9267/Winlator-Contents/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "WCP 合集",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 18,
+      "description": "Winlator 用 WCP 组件安装仓。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-08-21T23:13:47Z",
+      "latest_tag": "contents",
+      "latest_date": "2025-08-21T23:13:47Z",
+      "latest_body": ""
+    },
+    {
+      "id": "maxjivi-components",
+      "name": "Maxjivi Components",
+      "owner": "maxjivi05",
+      "repo": "Components",
+      "api_url": "https://api.github.com/repos/maxjivi05/Components/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "WCP 合集",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 16,
+      "description": "Winlator 组件合集，含 Wine 等 WCP。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-03-05T23:34:32Z",
+      "latest_tag": "Components",
+      "latest_date": "2026-03-05T23:34:32Z",
+      "latest_body": "Dependencies / Components"
+    },
+    {
+      "id": "moze30-wcp",
+      "name": "Moze30 WCP",
+      "owner": "moze30",
+      "repo": "winlator-wcp",
+      "api_url": "https://api.github.com/repos/moze30/winlator-wcp/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "WCP 合集",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 10,
+      "description": "Winlator glibc 版 WCP 在线更新仓。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-05-31T14:20:54Z",
+      "latest_tag": "Wine",
+      "latest_date": "2026-05-31T14:20:54Z",
+      "latest_body": "# Wine\n- wine-11.0-proton\n- wine-9.13-custom\n- wine-9.15-custom\n- wine-11.10-custom\n- wine-10.15-amd64"
+    },
+    {
+      "id": "slaker222-wcp",
+      "name": "WCP for Winlator",
+      "owner": "slaker222",
+      "repo": "wcp-for-winlator",
+      "api_url": "https://api.github.com/repos/slaker222/wcp-for-winlator/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "DXVK",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 4,
+      "description": "Winlator 用 DXVK 等 WCP 组件仓。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-07-30T15:59:48Z",
+      "latest_tag": "wcp",
+      "latest_date": "2025-07-30T15:59:48Z",
+      "latest_body": "dxvk - https://github.com/doitsujin/dxvk"
+    },
+    {
+      "id": "jade-wcp",
+      "name": "Jade WCP",
+      "owner": "JadeJade101LoL",
+      "repo": "JadeJade101LoL/Wcp-for-winlator",
+      "api_url": "https://api.github.com/repos/JadeJade101LoL/Wcp-for-winlator/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Box64",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 3,
+      "description": "Winlator 用 Box64 WCP 组件仓。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-05-11T14:15:04Z",
+      "latest_tag": "Box64",
+      "latest_date": "2025-05-11T14:15:04Z",
+      "latest_body": "For winlator Glibc (winlator bionic uses fex) "
+    },
+    {
+      "id": "winlarxr-contents",
+      "name": "WinlatorXR Contents",
+      "owner": "WinlatorXR",
+      "repo": "WinlatorXR/Winlator-Contents",
+      "api_url": "https://api.github.com/repos/WinlatorXR/Winlator-Contents/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "WCP 合集",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 3,
+      "description": "WinlatorXR 的 WCP 组件仓。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-09-24T18:02:14Z",
+      "latest_tag": "OXRWXR_&_OpenComposite",
+      "latest_date": "2026-09-24T18:02:14Z",
+      "latest_body": "Current Release versions of OXRWXR and OpenComposite PCVR runtimes. \n\nDirect transport PCVR option is only available with `proton-11.0-2-arm64ec-wxr-vr` \nall other proton versions will not expose Direct transport option and revert to Legacy PCVR implementation.\nPCVR available for use in WinlatorXR 'Dawn' and above.\n\nversions updated here will show up in the downloader section of Dawn, users will be notified of updates available in app."
+    },
+    {
+      "id": "dxvk-malleus",
+      "name": "DXVK Malleus",
+      "owner": "LexusYTG",
+      "repo": "DXVK-Malleus",
+      "api_url": "https://api.github.com/repos/LexusYTG/DXVK-Malleus/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "bifrost"
+      ],
+      "gpu_models": [
+        "G52"
+      ],
+      "driver_type": "component",
+      "component_type": "DXVK",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "alpha",
+      "stars": 0,
+      "description": "面向 Mali-G52 的 DXVK 构建，BC 纹理转码适配。",
+      "notes": "",
+      "companion": [
+        "pandxvk"
+      ],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-02T08:48:37Z",
+      "latest_tag": "v3.0.2-malleus.1",
+      "latest_date": "2026-12-02T08:48:37Z",
+      "latest_body": "Build x64 + x86 para Winlator. Sin probar todavia en dispositivo."
+    },
+    {
+      "id": "actagz-adrenotools",
+      "name": "Actagz AdrenoTools",
+      "owner": "actagz2134-blip",
+      "repo": "actagz2134-blip/AdrenoToolsDrivers",
+      "api_url": "https://api.github.com/repos/actagz2134-blip/AdrenoToolsDrivers/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "VKD3D",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 9,
+      "description": "AdrenoTools 系 VKD3D 等组件构建，标注高风险测试版。",
+      "notes": "作者标注高度不稳定",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-04T14:43:41Z",
+      "latest_tag": "vkd3d-v2.14.1-8elite-11",
+      "latest_date": "2026-12-04T14:43:41Z",
+      "latest_body": ""
+    },
+    {
+      "id": "proton-builder-lk",
+      "name": "Proton Builder",
+      "owner": "Lobanokivan11",
+      "repo": "proton-to-winlator-builder",
+      "api_url": "https://api.github.com/repos/Lobanokivan11/proton-to-winlator-builder/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Proton",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 8,
+      "description": "为 Winlator 构建 Proton WCP 包的工具仓。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-05T23:02:11Z",
+      "latest_tag": "proton-bleeding-edge-20261205",
+      "latest_date": "2026-12-05T23:02:11Z",
+      "latest_body": "# Proton Bleeding Edge WCP\n- **VERSION**: bleeding-edge-20261205\n- **AppID**: 1493710\n- **Compatibility**: Winlator (Bionic) & GameNative\n"
+    },
+    {
+      "id": "proton-builder-vsc",
+      "name": "Proton Builder (vscunha)",
+      "owner": "vscunha",
+      "repo": "vscunha/proton-to-winlator-builder",
+      "api_url": "https://api.github.com/repos/vscunha/proton-to-winlator-builder/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Proton",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 6,
+      "description": "Proton 转 Winlator WCP 构建分支。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-02-06T02:04:50Z",
+      "latest_tag": "proton-10.0",
+      "latest_date": "2026-02-06T02:04:50Z",
+      "latest_body": "# Proton 10.0 WCP Package\n\nAutomated build of Proton 10.0 converted to Winlator Custom Package format.\n\n## Installation\n1. Download the `.wcp` file\n2. Import it into Winlator on your Android device\n\n## Build Information\n- **Proton Version**: 10.0\n- **Steam App ID**: 3658110\n- **Workflow Run**: https://github.com/vscunha/proton-to-winlator-builder/actions/runs/21784988285\n"
+    },
+    {
+      "id": "waim908-wine",
+      "name": "Wine Winlator",
+      "owner": "Waim908",
+      "repo": "wine-winlator",
+      "api_url": "https://api.github.com/repos/Waim908/wine-winlator/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Wine",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 17,
+      "description": "Winlator proot 与 glibc 的 x86_64 补丁及 Wine WCP。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-08-21T18:06:54Z",
+      "latest_tag": "10.10-r0",
+      "latest_date": "2026-08-21T18:06:54Z",
+      "latest_body": "自动编译版本。\nRemake: r0\nUpdate Description: fix winebus test\n"
+    },
+    {
+      "id": "box64-for-winlator",
+      "name": "Box64 for Winlator",
+      "owner": "unf1xed",
+      "repo": "Box64-for-winlator",
+      "api_url": "https://api.github.com/repos/unf1xed/Box64-for-winlator/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Box64",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "tzst",
+      "maturity": "experimental",
+      "stars": 10,
+      "description": "Winlator 用 Box64 组件构建。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2024-10-21T14:30:53Z",
+      "latest_tag": "0.0.2",
+      "latest_date": "2024-10-21T14:30:53Z",
+      "latest_body": "Per PtitSeb: [ARM64_DYNAREC] More work around native flags handling\n\nCommit hash: ptitSeb/box64@fc7d204\n\nWith the mark (w7.1) it means specifically for Winlator 7.1\nAnd the sign (w8.0) is only for winlator 8.0 only\n\nRemove the existing mark in box64 to make it work.\n\nFor winlator 7.1 is still in beta phase\nI will test it further for winlator 7.1\n\nFor now I don't know if this box64 works or not, maybe you can try it.\n\nBox64 compiled by ryanfortner"
+    },
+    {
+      "id": "micewine-rat",
+      "name": "MiceWine Wine 运行时",
+      "owner": "Honkonx",
+      "repo": "Micewine.rat",
+      "api_url": "https://api.github.com/repos/Honkonx/Micewine.rat/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Wine",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "rat",
+      "maturity": "experimental",
+      "stars": 1,
+      "description": "MiceWine 用 Wine 运行时包。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-12-20T04:01:22Z",
+      "latest_tag": "Wine_txz",
+      "latest_date": "2025-12-20T04:01:22Z",
+      "latest_body": "Wine comprimido en tar-xz para la nueva versión de micewine"
+    },
+    {
+      "id": "micewine-box64",
+      "name": "MiceWine Box64 运行时",
+      "owner": "KreitinnSoftware",
+      "repo": "MiceWine-Repository",
+      "api_url": "https://api.github.com/repos/KreitinnSoftware/MiceWine-Repository/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Box64",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "rat",
+      "maturity": "experimental",
+      "stars": 0,
+      "description": "MiceWine 用 Box64 运行时包。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-10-28T16:45:16Z",
+      "latest_tag": "MiceWine-Packages",
+      "latest_date": "2026-10-28T16:45:16Z",
+      "latest_body": ""
+    },
+    {
+      "id": "metalvulkan",
+      "name": "MetalVulkan",
+      "owner": "metalsharp",
+      "repo": "MetalVulkan",
+      "api_url": "https://api.github.com/repos/metalsharp/MetalVulkan/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "DXVK",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "tzst",
+      "maturity": "experimental",
+      "stars": 6,
+      "description": "DXVK 与 VKD3D 的安卓侧组件构建。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-06T04:48:54Z",
+      "latest_tag": "v8.0",
+      "latest_date": "2026-12-06T04:48:54Z",
+      "latest_body": "MetalVulkan 8.0 makes games use less memory under pressure, load faster, and recover from crashes and damaged caches. It brings Mullion's memory-pressure governor, compiles more of each pipeline in parallel, builds DXVK pipelines ahead of their first draw, and sends Direct3D 12 compute shaders to Metal Shader Converter without a SPIR-V compile first.\n\nInstalling works as in 7.2: the packages and `install-metalvulkan.sh` are unchanged.\n\n### Install"
+    },
+    {
+      "id": "box64-glibc-moze30",
+      "name": "Box64 glibc 组件",
+      "owner": "afeimod",
+      "repo": "winlator-glibc7.1-moze30",
+      "api_url": "https://api.github.com/repos/afeimod/winlator-glibc7.1-moze30/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Box64",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "tzst",
+      "maturity": "experimental",
+      "stars": 4,
+      "description": "Winlator glibc 环境的 Box64 组件构建。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-06-05T01:21:05Z",
+      "latest_tag": "proton-proton_10.0-wow64",
+      "latest_date": "2026-06-05T01:21:05Z",
+      "latest_body": "# Proton proton_10.0 - WOW64 with Vulkan & GStreamer for Termux\n\n## 版本信息\n- **Proton 分支**: proton_10.0\n- **架构**: True WOW64 (同时支持 32 位和 64 位 Windows 应用程序)\n- **平台**: Termux (Android)\n- **图形 API**: Vulkan 支持已启用\n- **多媒体**: 完整 GStreamer 支持\n\n## 特性\n✓ 真正的 WOW64 架构\n✓ 同时支持 32 位和 64 位 Windows 应用程序\n✓ Vulkan 图形 API 支持\n✓ 完整的 GStreamer 支持\n✓ 中文环境支持\n✓ 基于 Valve Proton，专为游戏优化\n\n## 安装说明\n解压后，将 `proton-proton-wine-10.0-3-a47d47fbfd7-wow64` 文件夹放置在 Termux 的合适位置，并设置环境变量。\n\n## 构建信息\n- 构建时间:"
+    },
+    {
+      "id": "rootfs-glibc",
+      "name": "Winlator glibc RootFS",
+      "owner": "moze30",
+      "repo": "rootfs-winlator-glibc",
+      "api_url": "https://api.github.com/repos/moze30/rootfs-winlator-glibc/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "RootFS",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "tzst",
+      "maturity": "experimental",
+      "stars": 8,
+      "description": "Winlator glibc 版 rootfs 与 imagefs 制品。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-04-08T13:02:09Z",
+      "latest_tag": "rootfs-g7.1.6-1.1",
+      "latest_date": "2026-04-08T13:02:09Z",
+      "latest_body": "# 版本号\n<注意：此版本为手动发布版本>\nWinlator-Glibc=> 7.1.6\nxz=> v5.8.1\ngstreamer=> 1.28.1\nxkbcommon=> xkbcommon-1.13.0\nmangohud=> cmod\nimagefs-tag=> g7.1.6-1.1\n# 更新内容\n- 将glibc版本从2.39升级至最新的2.42\n- 将默认arm64ec的wine替换成10.14\n- 加入Termux-X11显示后端运行时所需要的依赖\n# 说明\n- 感谢[brunodev85](https://github.com/brunodev85)开源的glibc源码与头文件，这对我们编译最新版本的glibc库提供了巨大帮助，让我们得以成功升级rootfs的glibc库，winlator[原仓库](https://github.com/brunodev85/winlator)，再次致以感谢！！！"
+    },
+    {
+      "id": "droiddeck-proton",
+      "name": "DroidDeck Proton 运行时",
+      "owner": "Droid-Deck",
+      "repo": "DroidDeck-Proton",
+      "api_url": "https://api.github.com/repos/Droid-Deck/DroidDeck-Proton/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Proton",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "tzst",
+      "maturity": "experimental",
+      "stars": 35,
+      "description": "DroidDeck 用 Proton 与 Wine 运行时组件。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-05T11:13:17Z",
+      "latest_tag": "DroidDeck-Proton-11-14.4",
+      "latest_date": "2026-12-05T11:13:17Z",
+      "latest_body": "DroidDeck-Proton 11-14.4 for ARM64 (aarch64) Linux.\n\nInstall: extract into `compatibilitytools.d` and pick \"DroidDeck-Proton 11-14.4\" in Steam.\n\n| Pin | Value |\n|---|---|\n| GE-Proton (proton-ge-custom GE-Proton11-14) | `777d72b4ae50b3121ac46df2a7605bb2d6156840` |\n| Valve wine bleeding-edge | `a47c73f52fd7b2efafc1c560710f3a5099ae51e0` |\n| CachyOS (cachyos-11.0-20261015-slr) wine | `cachyos_11.0_20261014/main` @ `cd14106e4fc0f96006005b07985e49cc1517e9c0` |"
+    },
+    {
+      "id": "droiddeck-proton-banner",
+      "name": "DroidDeck Proton (Banner)",
+      "owner": "The412Banner",
+      "repo": "The412Banner/DroidDeck-Proton",
+      "api_url": "https://api.github.com/repos/The412Banner/DroidDeck-Proton/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Proton",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "tzst",
+      "maturity": "experimental",
+      "stars": 4,
+      "description": "DroidDeck Proton 构建，含构建信息校验。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-10-24T18:50:10Z",
+      "latest_tag": "DroidDeck-Proton-11-11.2",
+      "latest_date": "2026-10-24T18:50:10Z",
+      "latest_body": "DroidDeck-Proton 11-11.2 for ARM64 (aarch64) Linux.\n\nInstall: extract into `compatibilitytools.d` and pick \"DroidDeck-Proton 11-11.2\" in Steam.\n\n| Pin | Value |\n|---|---|\n| GE-Proton (proton-ge-custom GE-Proton11-11) | `c0c2ee35e6d4d3bff4d39c6246ac46636434feb8` |\n| Valve wine bleeding-edge | `c53678ab22a85f0fad3588dd34f0452a463bd015` |\n| CachyOS (cachyos-11.0-20261015-slr) wine | `cachyos_11.0_20261014/main` @ `cd14106e4fc0f96006005b07985e49cc1517e9c0` |"
+    },
+    {
+      "id": "proton-imagefs-bundle",
+      "name": "Proton 与 ImageFS 组件包",
+      "owner": "GunaCharanTeja",
+      "repo": "project-unamed",
+      "api_url": "https://api.github.com/repos/GunaCharanTeja/project-unamed/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Proton",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "txz",
+      "maturity": "experimental",
+      "stars": 1,
+      "description": "Proton 与 imagefs 运行时组件打包。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-08T19:48:38Z",
+      "latest_tag": "assets-v1",
+      "latest_date": "2026-11-08T19:48:38Z",
+      "latest_body": ""
+    },
+    {
+      "id": "stevenmxz-contents-cmod",
+      "name": "StevenMXZ Contents Cmod",
+      "owner": "StevenMXZ",
+      "repo": "Contents-Cmod",
+      "api_url": "https://api.github.com/repos/StevenMXZ/Contents-Cmod/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "DXVK",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 10,
+      "description": "Winlator 用 DXVK 等组件集。",
+      "notes": "已停更",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2025-08-21T15:16:38Z",
+      "latest_tag": "1.2.0",
+      "latest_date": "2025-08-21T15:16:38Z",
+      "latest_body": "Compatible with any Winlator bionic + Gamepad fix"
+    },
+    {
+      "id": "win-fg",
+      "name": "Win-FG",
+      "owner": "The412Banner",
+      "repo": "win-fg",
+      "api_url": "https://api.github.com/repos/The412Banner/win-fg/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "帧生成",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "so",
+      "maturity": "experimental",
+      "stars": 13,
+      "description": "面向安卓模拟的 Vulkan 原生帧生成组件。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-09-09T23:10:05Z",
+      "latest_tag": "v0.3.0",
+      "latest_date": "2026-09-09T23:10:05Z",
+      "latest_body": "**win-fg is now Win-FG Native.** The chain runs host-side, compiled into\n[Bannerlator](https://github.com/The412Banner/Bannerlator)'s own Vulkan compositor,\nand that is the form users get. The Vulkan layer build is still here and still\nshipped - training capture needs it - but it is no longer the delivery vehicle.\n\n### Read this first, if you are comparing binaries\n\n**The layer binary in this release is functionally unchanged from v0.2.1.** The"
+    },
+    {
+      "id": "seanaxxx-box64",
+      "name": "Box64 WCP Builds",
+      "owner": "SeaNaxxx",
+      "repo": "box64-wcp",
+      "api_url": "https://api.github.com/repos/SeaNaxxx/box64-wcp/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Box64",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 5,
+      "description": "Box64 的 WCP 构建发布。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-04T07:31:13Z",
+      "latest_tag": "box64-0.4.5-1-76a690cf",
+      "latest_date": "2026-12-04T07:31:13Z",
+      "latest_body": "## Box64 0.4.5-1\n\n**Commit:** [ptitSeb/box64@76a690cf](https://github.com/ptitSeb/box64/commit/76a690cf67ccdfd45900751873d972954001b12c)\n**Branch:** main\n**Built:** 2026-12-04 07:31 UTC\n\n---\n**Full Changelog:** https://github.com/ptitSeb/box64/commits/76a690cf67ccdfd45900751873d972954001b12c"
+    },
+    {
+      "id": "isygold-vegas",
+      "name": "VEGAS DXVK",
+      "owner": "isygold",
+      "repo": "Vegas",
+      "api_url": "https://api.github.com/repos/isygold/Vegas/releases",
+      "gpu_vendor": "adreno",
+      "gpu_arch": [
+        "6xx",
+        "7xx",
+        "8xx"
+      ],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "DXVK",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "alpha",
+      "stars": 4,
+      "description": "面向 Adreno 调优的 DXVK 分支构建。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-08-05T11:55:50Z",
+      "latest_tag": "v2.4.1-3137660",
+      "latest_date": "2026-08-05T11:55:50Z",
+      "latest_body": "[![Downloads](https://img.shields.io/github/downloads/isygold/vegas-releases/total?color=blue&style=flat-square)](https://github.com/isygold/vegas-releases/releases)\n[![Stars](https://img.shields.io/github/stars/isygold/vegas-releases?style=flat-square)](https://github.com/isygold/vegas-releases)\n[![Latest Release](https://img.shields.io/github/v/release/isygold/vegas-releases?style=flat-square)](https://github.com/isygold/vegas-releases/releases/latest)"
+    },
+    {
+      "id": "tuning-mod-stores",
+      "name": "Tuning 模块 Stores",
+      "owner": "palazos",
+      "repo": "tuning-mod-stores",
+      "api_url": "https://api.github.com/repos/palazos/tuning-mod-stores/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Winlator Tuning 模块",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 1,
+      "description": "Winlator Tuning 的商店集成模块。",
+      "notes": "",
+      "companion": [
+        "winlatorcmod"
+      ],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-01T18:21:49Z",
+      "latest_tag": "v0.1.4",
+      "latest_date": "2026-12-01T18:21:49Z",
+      "latest_body": "Resolve Steam, itch.io, and GOG icons by name so they stay correct after the app's resource ids change."
+    },
+    {
+      "id": "tuning-mod-fg-lsfg",
+      "name": "Tuning 模块 FG-LSFG",
+      "owner": "palazos",
+      "repo": "tuning-mod-fg-lsfg",
+      "api_url": "https://api.github.com/repos/palazos/tuning-mod-fg-lsfg/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Winlator Tuning 模块",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 1,
+      "description": "Winlator Tuning 的 LSFG 帧生成模块。",
+      "notes": "",
+      "companion": [
+        "winlatorcmod"
+      ],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-28T03:08:04Z",
+      "latest_tag": "v0.1.1",
+      "latest_date": "2026-11-28T03:08:04Z",
+      "latest_body": "Export the LSFG Vulkan entry points so the loader can keep the module, and bind the plugin's own dispatch table before creating the device.\n\nA legit Lossless.dll import failed on 0.1.0 because those symbols were hidden and the module was dropped. Starting a game then crashed on a null Vulkan call."
+    },
+    {
+      "id": "tuning-mod-steam",
+      "name": "Tuning 模块 SteamPatches",
+      "owner": "palazos",
+      "repo": "tuning-mod-steampatches",
+      "api_url": "https://api.github.com/repos/palazos/tuning-mod-steampatches/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Winlator Tuning 模块",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 0,
+      "description": "Winlator Tuning 的 Steam 补丁模块。",
+      "notes": "",
+      "companion": [
+        "winlatorcmod"
+      ],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-27T14:44:41Z",
+      "latest_tag": "v0.1.1",
+      "latest_date": "2026-11-27T14:44:41Z",
+      "latest_body": "The module now reports the games it can patch, so the Modules screen can list them."
+    },
+    {
+      "id": "tuning-mod-controller",
+      "name": "Tuning 模块 Controller",
+      "owner": "palazos",
+      "repo": "tuning-mod-controller-improves",
+      "api_url": "https://api.github.com/repos/palazos/tuning-mod-controller-improves/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Winlator Tuning 模块",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 0,
+      "description": "Winlator Tuning 的手柄改进模块。",
+      "notes": "",
+      "companion": [
+        "winlatorcmod"
+      ],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-12-02T19:47:44Z",
+      "latest_tag": "v0.1.2",
+      "latest_date": "2026-12-02T19:47:44Z",
+      "latest_body": "Returning from profile settings keeps the selected profile."
+    },
+    {
+      "id": "tuning-mod-touchsim",
+      "name": "Tuning 模块 TouchSim",
+      "owner": "palazos",
+      "repo": "tuning-mod-touchsim",
+      "api_url": "https://api.github.com/repos/palazos/tuning-mod-touchsim/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Winlator Tuning 模块",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 0,
+      "description": "Winlator Tuning 的触控模拟模块。",
+      "notes": "",
+      "companion": [
+        "winlatorcmod"
+      ],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-20T19:39:54Z",
+      "latest_tag": "v0.1.0",
+      "latest_date": "2026-11-20T19:39:54Z",
+      "latest_body": "First on-demand package for Tuning Modules. Install from the Library → Tuning Modules button.\n\nCatalog: https://raw.githubusercontent.com/palazos/tuning-modules/main/catalog.json"
+    },
+    {
+      "id": "tuning-mod-vpn",
+      "name": "Tuning 模块 VPN",
+      "owner": "palazos",
+      "repo": "tuning-mod-vpn",
+      "api_url": "https://api.github.com/repos/palazos/tuning-mod-vpn/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Winlator Tuning 模块",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 0,
+      "description": "Winlator Tuning 的 VPN 通道模块。",
+      "notes": "",
+      "companion": [
+        "winlatorcmod"
+      ],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-19T17:08:15Z",
+      "latest_tag": "v0.1.0",
+      "latest_date": "2026-11-19T17:08:15Z",
+      "latest_body": "First on-demand package for Tuning Modules. Install from the Library → Tuning Modules button."
+    },
+    {
+      "id": "tuning-mod-audio",
+      "name": "Tuning 模块 DirectAudio",
+      "owner": "palazos",
+      "repo": "tuning-mod-directaudio",
+      "api_url": "https://api.github.com/repos/palazos/tuning-mod-directaudio/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Winlator Tuning 模块",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 0,
+      "description": "Winlator Tuning 的直通音频模块。",
+      "notes": "",
+      "companion": [
+        "winlatorcmod"
+      ],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-30T16:50:26Z",
+      "latest_tag": "v0.1.3",
+      "latest_date": "2026-11-30T16:50:26Z",
+      "latest_body": "Buffer presets from low latency to stable, and an in-game audio panel that changes the buffer while the game is running."
+    },
+    {
+      "id": "tuning-mod-fg-wfg",
+      "name": "Tuning 模块 FG-WFG",
+      "owner": "palazos",
+      "repo": "tuning-mod-fg-wfg",
+      "api_url": "https://api.github.com/repos/palazos/tuning-mod-fg-wfg/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "Winlator Tuning 模块",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 0,
+      "description": "Winlator Tuning 的 WFG 帧生成模块。",
+      "notes": "",
+      "companion": [
+        "winlatorcmod"
+      ],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-11-20T13:10:18Z",
+      "latest_tag": "v0.1.0",
+      "latest_date": "2026-11-20T13:10:18Z",
+      "latest_body": "Initial on-demand Frame Gen module package."
+    },
+    {
+      "id": "banner-wcp-hub",
+      "name": "Banner WCP Hub",
+      "owner": "The412Banner",
+      "repo": "WinlatorWCPHub",
+      "api_url": "https://api.github.com/repos/The412Banner/WinlatorWCPHub/releases",
+      "gpu_vendor": "any",
+      "gpu_arch": [],
+      "gpu_models": [],
+      "driver_type": "component",
+      "component_type": "FEXCore",
+      "frontend": null,
+      "target_emulator": "winlator",
+      "package_format": "wcp",
+      "maturity": "experimental",
+      "stars": 5,
+      "description": "FEXCore 等 WCP 的自动构建分发仓。",
+      "notes": "",
+      "companion": [],
+      "filters": {
+        "default": []
+      },
+      "updated_at": "2026-04-09T21:19:10Z",
+      "latest_tag": "FEXCore-Nightly",
+      "latest_date": "2026-04-09T21:19:10Z",
+      "latest_body": "- Architecture: ARM64 host (Wine / MinGW) + 64-bit x86 guest\n\n- Current version: 2607-260705-[3f98202](https://github.com/FEX-Emu/FEX/commit/3f98202b0f17eac98e41975d6b702dd60aac8cbd)\n"
     }
   ]
 }

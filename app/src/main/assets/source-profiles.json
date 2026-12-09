@@ -3,12 +3,62 @@
   "updated_at": "2026-11-08",
   "note": "驱动/组件源的「给谁用 + 怎么装 + 注意」文案。只写能从源仓库 README 或发布说明里读到的事实，不猜机型、不编兼容性。sources 按 catalog.json 的源 id 索引，componentTypes 按组件类型名索引。",
   "sources": {
+    "actagz-adrenotools": {
+      "fit": "AdrenoTools 系 VKD3D 等组件构建，标注高风险测试版。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "adesyaefull-g925": {
       "fit": "Mali-G925 / Immortalis MC11 专用 Mesa PanVK（Mesa 27.0.0-devel，Kbase CSF 后端，Vulkan 1.4 报告值）",
       "how": [
         "下载 .adpkg / .zip 驱动包",
         "模拟器「设置 → 驱动」里导入并选中",
         "回到游戏重启（部分模拟器要重开容器）"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "adreno-3xx-dev": {
+      "fit": "把 Adreno 300 系驱动更新到开发预览版的 Magisk 模块。",
+      "how": [
+        "下载 Magisk 模块 zip",
+        "Magisk / KernelSU 刷入并重启",
+        "系统级生效，不需要在模拟器里导入"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "adreno-610-boosted": {
+      "fit": "Adreno 610 增强版 GPU 驱动包。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "adreno-640-custom": {
+      "fit": "骁龙 855/860（Adreno 640）定制 GPU 驱动 Magisk/KernelSU 模块。",
+      "how": [
+        "下载 Magisk 模块 zip",
+        "Magisk / KernelSU 刷入并重启",
+        "系统级生效，不需要在模拟器里导入"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "adreno-tools-magisk": {
+      "fit": "适配 Skyline、Vita3K 与 Yuzu 安卓版的 Adreno 驱动 Magisk 模块。",
+      "how": [
+        "下载 Magisk 模块 zip",
+        "Magisk / KernelSU 刷入并重启",
+        "系统级生效，不需要在模拟器里导入"
       ],
       "caution": "",
       "generated": true
@@ -88,6 +138,36 @@
       ],
       "caution": "夜间版不稳定，出问题先切回主线版本"
     },
+    "banner-wcp-hub": {
+      "fit": "FEXCore 等 WCP 的自动构建分发仓。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "box64-for-winlator": {
+      "fit": "Winlator 用 Box64 组件构建。",
+      "how": [
+        "下载 .tzst 包装层",
+        "Winlator 容器里作为 Wrapper 挂载",
+        "配合对应驱动一起用"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "box64-glibc-moze30": {
+      "fit": "Winlator glibc 环境的 Box64 组件构建。",
+      "how": [
+        "下载 .tzst 包装层",
+        "Winlator 容器里作为 Wrapper 挂载",
+        "配合对应驱动一起用"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "diskdvd-a8xx": {
       "fit": "Adreno 810/829 想试新补丁时用。基于 whitebelyash 的 gen8，额外加了 A8XX 补丁",
       "how": [
@@ -112,6 +192,76 @@
         "下载 zip 解压或直接导入",
         "模拟器「设置 → 驱动」里选中",
         "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "droiddeck-drivers-ci": {
+      "fit": "DroidDeck 系 Turnip 驱动发布，安卓与 Linux 打包。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "droiddeck-nonadreno": {
+      "fit": "DroidDeck 的非 Adreno（PanVK/Mali）驱动包。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "droiddeck-proton": {
+      "fit": "DroidDeck 用 Proton 与 Wine 运行时组件。",
+      "how": [
+        "下载 .tzst 包装层",
+        "Winlator 容器里作为 Wrapper 挂载",
+        "配合对应驱动一起用"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "droiddeck-proton-banner": {
+      "fit": "DroidDeck Proton 构建，含构建信息校验。",
+      "how": [
+        "下载 .tzst 包装层",
+        "Winlator 容器里作为 Wrapper 挂载",
+        "配合对应驱动一起用"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "droiddeck-proton-wine": {
+      "fit": "GameNative 系 Proton Wine 的安卓构建，发 wcp 包。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "droidvm-gpu-driver": {
+      "fit": "DroidVM 内 Windows 11 ARM64 的 VirtIO-GPU 显示驱动构建。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "dxvk-malleus": {
+      "fit": "面向 Mali-G52 的 DXVK 构建，BC 纹理转码适配。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
       ],
       "caution": "",
       "generated": true
@@ -186,6 +336,16 @@
       "caution": "",
       "generated": true
     },
+    "gamehub-8elite": {
+      "fit": "骁龙 8 Elite GPU 驱动，自 GameHub 提取。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "ghaelv-turnip-lemon-ade": {
       "fit": "Ghael-V Turnip 分支（Lemon 模拟器专用优化，含 Ade 修复）",
       "how": [
@@ -216,6 +376,16 @@
       "caution": "Magisk 模块格式，需要 root",
       "generated": true
     },
+    "isygold-vegas": {
+      "fit": "面向 Adreno 调优的 DXVK 分支构建。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "jade-mesa": {
       "fit": "GitHub Actions 每日从源码编译 Turnip，Winlator 可用",
       "how": [
@@ -226,12 +396,32 @@
       "caution": "",
       "generated": true
     },
+    "jade-wcp": {
+      "fit": "Winlator 用 Box64 WCP 组件仓。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "jimvulkan-panvk": {
       "fit": "Mesa 官方 PanVK 上游移植：Mali 全架构（Bifrost/Valhall/CSF）免 root 运行于原厂 kbase",
       "how": [
         "下载驱动包",
         "Winlator 容器「显卡驱动」里导入",
         "重启容器生效"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "k11-winlator-turnip": {
+      "fit": "Winlator 用 Mesa Turnip 驱动，直发共享库。",
+      "how": [
+        "下载 .so 驱动库",
+        "按 README 说明放进 Contents 对应目录",
+        "重启模拟器或容器"
       ],
       "caution": "",
       "generated": true
@@ -303,12 +493,82 @@
       "caution": "",
       "generated": true
     },
+    "maxjivi-components": {
+      "fit": "Winlator 组件合集，含 Wine 等 WCP。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "mesa-for-dimensity": {
+      "fit": "天玑平台 Mali 的 Mesa 驱动构建。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "mesa-turnip-builder": {
+      "fit": "Mesa Turnip 构建发布，含模拟器与 Magisk 版本。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "metalvulkan": {
+      "fit": "DXVK 与 VKD3D 的安卓侧组件构建。",
+      "how": [
+        "下载 .tzst 包装层",
+        "Winlator 容器里作为 Wrapper 挂载",
+        "配合对应驱动一起用"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "micewine-box64": {
+      "fit": "MiceWine 用 Box64 运行时包。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "micewine-rat": {
+      "fit": "MiceWine 用 Wine 运行时包。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "minegraph-panvk": {
       "fit": "Mesa 26.3.0 PanVK 多 Mali 型号（G610/G615/G710/G715/G720）kbase/CSF 构建，G610 含 vkd3d/D3D12 修复",
       "how": [
         "下载 zip 解压或直接导入",
         "模拟器「设置 → 驱动」里选中",
         "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "moze30-wcp": {
+      "fit": "Winlator glibc 版 WCP 在线更新仓。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
       ],
       "caution": "",
       "generated": true
@@ -331,12 +591,32 @@
       "caution": "",
       "generated": true
     },
+    "nick-wcp-collections": {
+      "fit": "Winlator 用 WCP 文件合集。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "noysz-g99": {
       "fit": "Helio G99/Mali-G57 MC2 JM 前端 PanVK，FourFectVK 构建",
       "how": [
         "下载驱动包",
         "Winlator 容器「显卡驱动」里导入",
         "重启容器生效"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "ovsky-turnip": {
+      "fit": "Mesa Turnip Vulkan 驱动发布仓。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
       ],
       "caution": "",
       "generated": true
@@ -361,6 +641,16 @@
       "caution": "",
       "generated": true
     },
+    "panvk-g615-vagner": {
+      "fit": "Mali-G615 的 PanVK 驱动，含安卓 arm64 共享库。",
+      "how": [
+        "下载 .so 驱动库",
+        "按 README 说明放进 Contents 对应目录",
+        "重启模拟器或容器"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "panvk-g720": {
       "fit": "只有 Mali-G720（天玑 9300/9200+ 系）用。把 Mesa PanVK 通过 Kbase/CSF 直接跑到 Mali 上",
       "how": [
@@ -369,6 +659,16 @@
         "内核需支持 Kbase/CSF，否则加载不了"
       ],
       "caution": "实验项目，README 明确警告可能卡死应用、GPU 故障、需要重启设备"
+    },
+    "panvk-g925-release": {
+      "fit": "Mali-G925 的 PanVK Kbase 安卓补丁构建。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
     },
     "panvk-jm-kirin": {
       "fit": "面向麒麟 Mali GPU 的 PanVK JM 后端驱动构建。",
@@ -390,6 +690,46 @@
       "caution": "",
       "generated": true
     },
+    "pipetto-adrenotools": {
+      "fit": "作者自建并测试的 AdrenoTools Turnip 驱动合集。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "proton-builder-lk": {
+      "fit": "为 Winlator 构建 Proton WCP 包的工具仓。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "proton-builder-vsc": {
+      "fit": "Proton 转 Winlator WCP 构建分支。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "proton-imagefs-bundle": {
+      "fit": "Proton 与 imagefs 运行时组件打包。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "ref4ik": {
       "fit": "备选合集，Adrenotools 场景下的 Wine / Box64 / DXVK 打包",
       "how": [
@@ -400,6 +740,26 @@
     },
     "reg-rutabaga-drivers": {
       "fit": "winlator-contents 的 rutabaga-drivers release：Turnip/Venus 驱动包（Adreno），与 wrapper 混装在同一仓库但独立 release",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "rootfs-glibc": {
+      "fit": "Winlator glibc 版 rootfs 与 imagefs 制品。",
+      "how": [
+        "下载 .tzst 包装层",
+        "Winlator 容器里作为 Wrapper 挂载",
+        "配合对应驱动一起用"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "rpg2-turnip": {
+      "fit": "Retroid Pocket G2（Adreno 22）调优版 Turnip 驱动。",
       "how": [
         "下载 zip 解压或直接导入",
         "模拟器「设置 → 驱动」里选中",
@@ -436,6 +796,46 @@
       "caution": "",
       "generated": true
     },
+    "seanaxxx-box64": {
+      "fit": "Box64 的 WCP 构建发布。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "slaker222-wcp": {
+      "fit": "Winlator 用 DXVK 等 WCP 组件仓。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "soulexit-panvk-bifrost": {
+      "fit": "Mali Bifrost（G52/G72/G76）的 PanVK Vulkan 驱动。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "soulexit-panvk-exynos9611": {
+      "fit": "三星 Exynos 9611（Galaxy A51）Mali-G72 的 PanVK 驱动。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "stevenmxz": {
       "fit": "骁龙全系首选。6xx/7xx 用 v26 稳定版，8xx 用 Gen8 / Rutabaga 包",
       "how": [
@@ -462,6 +862,26 @@
         "下载后按常规流程导入"
       ],
       "caution": "已停更，新设备不要用"
+    },
+    "stevenmxz-contents-cmod": {
+      "fit": "Winlator 用 DXVK 等组件集。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "stevenmxz-freedreno": {
+      "fit": "面向 Winlator Bionic 的 Mesa Freedreno 构建。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
     },
     "stevenmxz-qualcomm": {
       "fit": "想用高通官方闭源驱动（而不是开源 Turnip）时用。部分游戏在闭源驱动上兼容性更好",
@@ -490,8 +910,148 @@
       "caution": "",
       "generated": true
     },
+    "tuning-mod-audio": {
+      "fit": "Winlator Tuning 的直通音频模块。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "tuning-mod-controller": {
+      "fit": "Winlator Tuning 的手柄改进模块。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "tuning-mod-fg-lsfg": {
+      "fit": "Winlator Tuning 的 LSFG 帧生成模块。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "tuning-mod-fg-wfg": {
+      "fit": "Winlator Tuning 的 WFG 帧生成模块。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "tuning-mod-steam": {
+      "fit": "Winlator Tuning 的 Steam 补丁模块。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "tuning-mod-stores": {
+      "fit": "Winlator Tuning 的商店集成模块。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "tuning-mod-touchsim": {
+      "fit": "Winlator Tuning 的触控模拟模块。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "tuning-mod-vpn": {
+      "fit": "Winlator Tuning 的 VPN 通道模块。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "turnip-722-duo": {
       "fit": "针对 Adreno 722 调优的 Turnip 驱动（Duo 版），Mesa 基线较新",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "turnip-730-opt": {
+      "fit": "Adreno 730 优化版 Turnip 驱动，适配 Winlator 与 Eden。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "turnip-735-pocof6": {
+      "fit": "Adreno 735（骁龙 8s Gen 3）POCO F6 定制 Turnip，含原厂对照包。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "turnip-a22-marl": {
+      "fit": "骁龙 G2 Gen 2（Adreno 22）的 Mesa Turnip 驱动包。",
+      "how": [
+        "下载 .adpkg / .zip 驱动包",
+        "模拟器「设置 → 驱动」里导入并选中",
+        "回到游戏重启（部分模拟器要重开容器）"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "turnip-a650-patched": {
+      "fit": "Adreno 650 防崩溃补丁版 Turnip 驱动。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "turnip-builds-eli": {
+      "fit": "Turnip 驱动构建合集，含 AdrenoTools 与通用包。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "turnip-mv-f6": {
+      "fit": "POCO F6（Adreno 735）定制优化的 Turnip 驱动。",
       "how": [
         "下载 zip 解压或直接导入",
         "模拟器「设置 → 驱动」里选中",
@@ -506,6 +1066,16 @@
         "下载 zip 解压或直接导入",
         "模拟器「设置 → 驱动」里选中",
         "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "turnipmagisk": {
+      "fit": "自 Mesa 源码构建的 Turnip Vulkan 驱动 Magisk 模块。",
+      "how": [
+        "下载 Magisk 模块 zip",
+        "Magisk / KernelSU 刷入并重启",
+        "系统级生效，不需要在模拟器里导入"
       ],
       "caution": "",
       "generated": true
@@ -539,6 +1109,16 @@
       ],
       "caution": "调优只针对上面几款 GPU，其余 6xx/7xx/8xx 属于「上游支持范围」而非专用优化"
     },
+    "waim908-wine": {
+      "fit": "Winlator proot 与 glibc 的 x86_64 补丁及 Wine WCP。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "weab-turnip-ci": {
       "fit": "Weab-chan 的 Turnip CI 构建，每两周自动出一版 AdrenoTools 包",
       "how": [
@@ -557,6 +1137,36 @@
         "同一系列取日期最新的那个"
       ],
       "caution": "每月 1 日、15 日自动构建，未逐机型验证；A8XX 除 gralloc 外已接近上游可用，出问题换回 StevenMXZ 稳定版"
+    },
+    "win-fg": {
+      "fit": "面向安卓模拟的 Vulkan 原生帧生成组件。",
+      "how": [
+        "下载 .so 驱动库",
+        "按 README 说明放进 Contents 对应目录",
+        "重启模拟器或容器"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "winlar101": {
+      "fit": "Winlator 用组件与 WCP 合集，含 Box64 等构建。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "winlarxr-contents": {
+      "fit": "WinlatorXR 的 WCP 组件仓。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
     },
     "winlatorcomponents": {
       "fit": "Winlator 组件分发，含 VKD3D 与 Turnip 构建。",
@@ -723,6 +1333,16 @@
       ],
       "caution": "夜间构建，个别版本会起不来，留一个稳定版兜底"
     },
+    "xnick-nightly-wcp": {
+      "fit": "Winlator 组件的夜间构建 WCP 发布仓。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
     "xodios-g57": {
       "fit": "panvcake 原版构建（未打补丁），基于 Mesa 26.3.0，供 AdrenoTools 加载",
       "how": [
@@ -741,6 +1361,36 @@
         "重启模拟器或容器"
       ],
       "caution": "",
+      "generated": true
+    },
+    "ziad-winlator-contents": {
+      "fit": "Winlator 用 WCP 组件安装仓。",
+      "how": [
+        "下载 .wcp 组件包",
+        "Winlator「组件」里导入",
+        "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "zoerakk-adreno": {
+      "fit": "高通 Adreno 驱动合集，多版本打包。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "zyqdriversmali": {
+      "fit": "Mali-G57 上的 PanVK 实验 Vulkan 驱动。",
+      "how": [
+        "下载 .adpkg / .zip 驱动包",
+        "模拟器「设置 → 驱动」里导入并选中",
+        "回到游戏重启（部分模拟器要重开容器）"
+      ],
+      "caution": "实验性驱动，仅供测试",
       "generated": true
     }
   },
