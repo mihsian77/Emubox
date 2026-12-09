@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-09T07:55:32Z",
+  "updated_at": "2026-12-09T08:34:29Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -143317,7 +143317,224 @@
       "platform_families": [
         "pc"
       ]
+    },
+    {
+      "id": "hsjsjjfjdj4-web-floxemu",
+      "name": "FloxEmu",
+      "name_zh": "FloxEmu（Switch 模拟器）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "hsjsjjfjdj4-web-floxemu",
+      "family_label": "FloxEmu（FloxEmu（Switch 模拟器））",
+      "owner": "hsjsjjfjdj4-web",
+      "repo": "hsjsjjfjdj4-web/FloxEmu",
+      "repo_url": "https://github.com/hsjsjjfjdj4-web/FloxEmu",
+      "homepage": "",
+      "description": "安卓平台 Nintendo Switch 模拟器。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "switch"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "runtime": "android-native",
+      "stars": 1,
+      "pushed_at": "2026-12-04T00:00:00Z",
+      "releases": [
+        {
+          "tag": "1.0",
+          "name": "1.0",
+          "date": "2026-12-04T13:04:19Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "FloxEmu.apk",
+              "size": 25594181,
+              "url": "https://github.com/hsjsjjfjdj4-web/FloxEmu/releases/download/1.0/FloxEmu.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "1.0",
+      "latest_date": "2026-12-04T13:04:19Z",
+      "latest_body": "",
+      "channel": "stable",
+      "latest_apk_name": "FloxEmu.apk",
+      "latest_apk_url": "https://github.com/hsjsjjfjdj4-web/FloxEmu/releases/download/1.0/FloxEmu.apk",
+      "latest_apk_size": 25594181,
+      "latest_apk_tag": "1.0",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "note": null,
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ]
+    },
+    {
+      "id": "mohdziauddin2006-cloud-zai-bridge-os",
+      "name": "Zai Bridge OS",
+      "name_zh": "Zai Bridge 32 位兼容引擎",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "mohdziauddin2006-cloud-zai-bridge-os",
+      "family_label": "Zai Bridge OS（Zai Bridge 32 位兼容引擎）",
+      "owner": "mohdziauddin2006-cloud",
+      "repo": "mohdziauddin2006-cloud/zai-bridge-os",
+      "repo_url": "https://github.com/mohdziauddin2006-cloud/zai-bridge-os",
+      "homepage": "",
+      "description": "ARM32 到 ARM64 的安卓 32 位应用兼容引擎，GMS 与 Lite 双包，Zai Liquid Glass 界面。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "tool",
+      "platforms": [
+        "android"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "translation",
+      "runtime": "android-native",
+      "stars": 0,
+      "pushed_at": "2026-12-04T00:00:00Z",
+      "releases": [
+        {
+          "tag": "v6.0.0",
+          "name": "v6.0.0",
+          "date": "2026-12-04T07:23:32Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Zai-Bridge-v6.0.0-GMS-ARM64.apk",
+              "size": 38223945,
+              "url": "https://github.com/mohdziauddin2006-cloud/zai-bridge-os/releases/download/v6.0.0/Zai-Bridge-v6.0.0-GMS-ARM64.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v6.0.0",
+      "latest_date": "2026-12-04T07:23:32Z",
+      "latest_body": "",
+      "channel": "stable",
+      "latest_apk_name": "Zai-Bridge-v6.0.0-GMS-ARM64.apk",
+      "latest_apk_url": "https://github.com/mohdziauddin2006-cloud/zai-bridge-os/releases/download/v6.0.0/Zai-Bridge-v6.0.0-GMS-ARM64.apk",
+      "latest_apk_size": 38223945,
+      "latest_apk_tag": "v6.0.0",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "note": "双包分发（GMS/Lite），latest_apk 取 GMS 主包。",
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "tool"
+    },
+    {
+      "id": "ohrobertocarlos-rcsx2",
+      "name": "RCSX2",
+      "name_zh": "RCSX2（PS2 模拟器）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "ohrobertocarlos-rcsx2",
+      "family_label": "RCSX2（RCSX2（PS2 模拟器））",
+      "owner": "ohRobertoCarlos",
+      "repo": "ohRobertoCarlos/rcsx2",
+      "repo_url": "https://github.com/ohRobertoCarlos/rcsx2",
+      "homepage": "",
+      "description": "安卓平台 PlayStation 2 模拟器（Kotlin）。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "ps2"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "runtime": "android-native",
+      "stars": 2,
+      "pushed_at": "2026-12-08T00:00:00Z",
+      "releases": [
+        {
+          "tag": "v0.2.0",
+          "name": "v0.2.0",
+          "date": "2026-12-08T18:42:45Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "RCSX2-0.2.0.apk",
+              "size": 32967156,
+              "url": "https://github.com/ohRobertoCarlos/rcsx2/releases/download/v0.2.0/RCSX2-0.2.0.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.2.0",
+      "latest_date": "2026-12-08T18:42:45Z",
+      "latest_body": "",
+      "channel": "stable",
+      "latest_apk_name": "RCSX2-0.2.0.apk",
+      "latest_apk_url": "https://github.com/ohRobertoCarlos/rcsx2/releases/download/v0.2.0/RCSX2-0.2.0.apk",
+      "latest_apk_size": 32967156,
+      "latest_apk_tag": "v0.2.0",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "note": null,
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "sony"
+      ]
     }
   ],
-  "count": 853
+  "count": 856
 }
