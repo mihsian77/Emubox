@@ -81,7 +81,12 @@ HOW_WRAPPER = [
 
 def how_for(entry):
     dtype = entry.get("driverType") or ""
-    fmt = (entry.get("packageFormat") or "").lower()
+    fmt = entry.get("packageFormat") or ""
+    # 历史条目曾把多格式写成数组（如 ["deb","rpm"]），App 端按单字符串解析。
+    # 这里取第一个作代表值，保证任何写法都能生成装法而不崩。
+    if isinstance(fmt, list):
+        fmt = fmt[0] if fmt else ""
+    fmt = fmt.lower()
     target = (entry.get("targetEmulator") or "").lower()
     frontend = (entry.get("frontend") or "").lower()
     # 目标平台优先于通用格式：Winlator / Eden 的导入入口和模拟器不一样
