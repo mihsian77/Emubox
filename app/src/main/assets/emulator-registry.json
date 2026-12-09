@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-09T04:34:41Z",
+  "updated_at": "2026-12-09T07:55:32Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -143024,7 +143024,300 @@
       "downloads_basis": "lifetime",
       "downloads_lifetime": 0,
       "downloads_total": 0
+    },
+    {
+      "id": "elphari97-malipeanutgpt",
+      "name": "MaliPeanutGPT",
+      "name_zh": "Peanuts Native Mali版",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "elphari97-malipeanutgpt",
+      "family_label": "MaliPeanutGPT（Peanuts Native Mali版）",
+      "owner": "Elphari97",
+      "repo": "Elphari97/MaliPeanutGPT",
+      "repo_url": "https://github.com/Elphari97/MaliPeanutGPT",
+      "homepage": "",
+      "description": "Peanuts Native 的 Mali GPU 分支，用原生 Vulkan 驱动在 Mali 显卡掌机上运行 Switch 游戏，社区预览版含 153 个游戏配置。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "switch"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "runtime": "android-native",
+      "stars": 63,
+      "pushed_at": "2026-12-09T02:46:34Z",
+      "releases": [
+        {
+          "tag": "community-preview-1",
+          "name": "MaliPeanutGPT — Community Preview 1",
+          "date": "2026-12-08T02:05:50Z",
+          "body": "﻿# MaliPeanutGPT - Community Preview 1 Release Notes\r\n\r\n- **Release Title**: **MaliPeanutGPT - ” Community Preview 1**\r\n- **Version**: `0.22.0-community-preview.1` (`Pre-release`)\r\n- **APK File**: `MaliPeanutGPT-CommunityPreview-1.apk`\r\n- **Catalog**: `153/153` game profiles, Generic Host (`libnxhost.so`), on-device native shader/pack builder included.\r\n- **Note**: This is an experimental **Community Preview**, **not** a Stable 1.0 release.\r\n\r\n---\r\n\r\n## Project Introduction\r\n\r\n**MaliPeanutGPT** is an experimental fork of [Peanuts Native](https://github.com/igawa6/peanuts-native) (`v0.1.11-1`) focused on improving compatibility, stability, and performance on **ARM Mali GPUs** using the **stock Android Vulkan driver** (no root or custom GPU drivers required).\r\n\r\n---\r\n\r\n## Major Improvements\r\n\r\n- **Mali Stock-Driver Compatibility**: Copy-mode shadow buffer synchronization (`DM_VK_MALI_STAGING`) and virtual/sparse pool resolution for drivers without placed memory maps.\r\n- **FC27 Native 60 FPS Improvements**: Host-cached staging, dirty-chunk tracking, row-scoped GPU writeback sync, and descriptor caching.\r\n- **Mali Compatibility Controls (`Game Settings - Advanced - Mali Compatibility`)**:\r\n  - **Texel Buffer GPU Writeback** (`DM_VK_TBUF_GW`, default `OFF` on Mali)\r\n  - **G-buffer Recovery** (`DM_VK_MALI_PASS_DUP_NULL`, `\"BOTW needs this ON.\"`)\r\n  - **ClipDistance Emulation** (`DM_VK_MALI_CLIP_EMU`, experimental opt-in for Demon Slayer 2)\r\n- **Simplified Mali Texture Controls (`Game Settings - Advanced - Mali Texture`)**:\r\n  - `Mali backend profile` (`Auto`, `Compatibility`, `Balanced`, `Performance`)\r\n  - `BCn Decoder` (`CPU` / `GPU` / `Auto`)\r\n  - Simple ON/OFF toggles for **BCn Alias** and **ASTC Compression (4x4)**\r\n- **Graphics Settings (`ZeroFG` + `True Super Resolution`)**:\r\n  - **ZeroFG** is the sole user-facing Frame Generation engine (Fixed x2 & FluidMotion `40/45/50â†’60`).\r\n  - **True Super Resolution** (`FSR 1`, `SGSR 1`, `1.0x` Native bypass) and verified `",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "MaliPeanutGPT-CommunityPreview-1-source-08647d5c.tar.gz",
+              "size": 153607554,
+              "url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/community-preview-1/MaliPeanutGPT-CommunityPreview-1-source-08647d5c.tar.gz"
+            },
+            {
+              "name": "MaliPeanutGPT-CommunityPreview-1-source-08647d5c.tar.gz.sha256",
+              "size": 123,
+              "url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/community-preview-1/MaliPeanutGPT-CommunityPreview-1-source-08647d5c.tar.gz.sha256"
+            },
+            {
+              "name": "MaliPeanutGPT-CommunityPreview-1.apk",
+              "size": 118240273,
+              "url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/community-preview-1/MaliPeanutGPT-CommunityPreview-1.apk"
+            },
+            {
+              "name": "MaliPeanutGPT-CommunityPreview-1.apk.sha256",
+              "size": 104,
+              "url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/community-preview-1/MaliPeanutGPT-CommunityPreview-1.apk.sha256"
+            },
+            {
+              "name": "MaliPeanutGPT-CommunityPreview-1.build-manifest.md",
+              "size": 1978,
+              "url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/community-preview-1/MaliPeanutGPT-CommunityPreview-1.build-manifest.md"
+            },
+            {
+              "name": "NOTICE.md",
+              "size": 19840,
+              "url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/community-preview-1/NOTICE.md"
+            },
+            {
+              "name": "README.md",
+              "size": 7552,
+              "url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/community-preview-1/README.md"
+            }
+          ]
+        },
+        {
+          "tag": "v0.4-preview",
+          "name": "MaliPeanutGPT v0.4 Preview",
+          "date": "2026-11-28T16:54:12Z",
+          "body": "# MaliPeanutGPT v0.4 Preview\n\n🇻🇳 An experimental fork of Peanuts Native for ARM Mali GPUs using stock Vulkan drivers.\n\nThis preview release restores the **87-game upstream Switch 1 catalog** while preserving the Mali Vulkan compatibility and performance improvements from earlier previews.\n\n## Tested Games\n\nTested on **Xiaomi 15T Pro** (MediaTek Dimensity 9400+, ARM Immortalis-G925, stock Vulkan driver, **without Frame Generation**):\n\n| Game | Title ID | Supported Profile Version(s) | Native FPS (User-Reported) | Status |\n|---|---|---|---|---|\n| EA SPORTS FC 27 | `0100C49025D3E000` | `v458752` (1.8d.6523), `v524288` (1.8d.f570) | 55–60 | Playable |\n| Stray | `010075101EF84000` | `v0` (1.0.0) | 30 | Playable |\n| Mario Kart 8 Deluxe | `0100152000022000` | `v1441792` (4.0.0), `v1507328` (4.0.1) | 50–60 | Playable |\n| Other games (84 titles) | See `COMPATIBILITY.md` | Upstream profiles | — | Untested |\n\nFPS figures above are user-reported gameplay observations rather than formal synthetic benchmarks. Other Mali GPUs (such as Mali-G720, Mali-G715, Mali-G615, and Mali-G610) remain **unverified** — community compatibility reports are welcome!\n\n## What's Included\n\n- Complete 87-game upstream Switch 1 catalog restored (`COMPATIBILITY.md`).\n- In-game overlay branding updated to `Mali-Peanut-GPT` (preserving font, layout, and FPS counter).\n- Game-specific FPS targets and simulation timing preserved (no global 60 FPS force; FC 27 FPS patches remain restricted to FC 27 Title ID / Build IDs).\n- Build Shader, NUP build/import, and compatible prebuilt shader support preserved.\n- Selectable Mali backend profiles (`Basic Mali`, `FlowState`, `M6G`) in Game Settings; Frame Generation disabled by default.\n\n## Installation & Checksums\n\n- Package ID: `dev.nxnative.peanutmali.gpt` (compatible upgrade over `v0.3-preview`, preserving app data and saves).\n- Verify `MaliPeanutGPT-v0.4-Preview.apk` against `SHA256SUMS.txt` before installing.\n\n## Disclaimer\n\n> MaliPeanutGPT is an unofficial and i",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "MaliPeanutGPT-v0.4-Preview.apk",
+              "size": 93713087,
+              "url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/v0.4-preview/MaliPeanutGPT-v0.4-Preview.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 98,
+              "url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/v0.4-preview/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3-preview",
+          "name": "MaliPeanutGPT v0.3 Preview",
+          "date": "2026-11-28T11:39:23Z",
+          "body": "# MaliPeanutGPT v0.3 Preview\n\nFirst public release of MaliPeanutGPT, an experimental Mali-focused fork of Peanuts Native.\n\nCurrently, EA SPORTS FC 27 is the only supported game.\n\n## Tested on\n\n- Xiaomi 15T Pro\n- MediaTek Dimensity 9400+\n- ARM Immortalis-G925 MC12\n- Stock Vulkan driver\n\n## Changes\n\n- Mali Vulkan compatibility improvements.\n- Native gameplay up to 60 FPS (for FC 27 `v589824` / `1.8e.50bc`).\n- Reduced redundant GPU readback and memory uploads.\n- Mali-specific render-pass optimization.\n- Restored Build Shader functionality.\n- Support for both locally built and compatible prebuilt shaders and NUP files.\n\nThis is a personal project developed through 100% vibe coding with ChatGPT and Google Antigravity.\n\nThanks to Peanuts Native, Banana Native, nxnative and all original upstream developers.\n\nCompatibility with other devices, GPU models and games is not guaranteed.\n\nSee `README.md` for installation instructions and known issues.\n",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "MaliPeanutGPT-v0.3-Preview.apk",
+              "size": 38649502,
+              "url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/v0.3-preview/MaliPeanutGPT-v0.3-Preview.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 98,
+              "url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/v0.3-preview/SHA256SUMS.txt"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "community-preview-1",
+      "latest_date": "2026-12-08T02:05:50Z",
+      "latest_body": "﻿# MaliPeanutGPT - Community Preview 1 Release Notes\r\n\r\n- **Release Title**: **MaliPeanutGPT - ” Community Preview 1**\r\n- **Version**: `0.22.0-community-preview.1` (`Pre-release`)\r\n- **APK File**: `MaliPeanutGPT-CommunityPreview-1.apk`\r\n- **Catalog**: `153/153` game profiles, Generic Host (`libnxhost.so`), on-device native shader/pack builder included.\r\n- **Note**: This is an experimental **Community Preview**, **not** a Stable 1.0 release.\r\n\r\n---\r\n\r\n## Project Introduction\r\n\r\n**MaliPeanutGPT** ",
+      "channel": "prerelease",
+      "latest_apk_name": "MaliPeanutGPT-CommunityPreview-1.apk",
+      "latest_apk_url": "https://github.com/Elphari97/MaliPeanutGPT/releases/download/community-preview-1/MaliPeanutGPT-CommunityPreview-1.apk",
+      "latest_apk_size": 118240273,
+      "latest_apk_tag": "community-preview-1",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 3,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 1,
+        "total": 11
+      },
+      "note": "Peanuts Native 的 Mali 显卡分支（社区预览版）。",
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ]
+    },
+    {
+      "id": "zwaetschge-resident-evil-2-android",
+      "name": "RE2 Android Lazy JIT",
+      "name_zh": "《生化危机2》安卓移植",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "zwaetschge-resident-evil-2-android",
+      "family_label": "RE2 Android Lazy JIT（《生化危机2》安卓移植）",
+      "owner": "zwaetschge",
+      "repo": "zwaetschge/resident-evil-2-android",
+      "repo_url": "https://github.com/zwaetschge/resident-evil-2-android",
+      "homepage": "",
+      "description": "《生化危机2》PC Steam 版的 clean-room 安卓 arm64 Lazy JIT 移植，需自备游戏文件。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "translation",
+      "runtime": "android-native",
+      "stars": 42,
+      "pushed_at": "2026-12-08T21:54:19Z",
+      "releases": [
+        {
+          "tag": "v0.3.5",
+          "name": "v0.3.5 — Mobile Thermal & Power Efficiency Update",
+          "date": "2026-12-08T21:54:40Z",
+          "body": "## What's New in v0.3.5 (versionCode 15)\n\n### Thermal & Power Efficiency Fixes (Especially for 8-Core Oryon / Flagship Phones at 30 FPS)\n- **Mobile Thermal CPU Cap (`runtime/src/k32_misc.c`):** On all-big 8-core SoCs (e.g. **Snapdragon 8 Elite / 8 Elite Gen 5** Oryon) and big.LITTLE SoCs with `> 4` perf cores (SD 8 Gen 2/3), `w64_reported_cpus()` now caps reported CPUs to **`4` at 30 FPS** (and max **`6` at 60 FPS**), preventing RE Engine from spinning 8 full-clock worker threads and driving sustained all-core boost.\n- **Adaptive Idle Backoff for `Sleep(0)` / `SwitchToThread()` & Leaner Wait Spins (`runtime/src/k32_sync.c`):** Replaced tight `sched_yield()` busy-spin loops (which return in `< 1 µs` on Linux/Android and keep cores pinned at max boost clocks) with a per-thread adaptive backoff (first 4 yields stay zero-latency, then escalate to `100–300 µs` `nanosleep()`) and reduced pre-futex spin counts (`512/256 → 64/32`) at 30 FPS so Android EAS drops CPU clocks and enters idle C-states cleanly.\n- **Zero-Spin 30 FPS Frame Pacer, 60 Hz Display Hint & Lean DXVK Threads (`gfx/hp_d3d11.cpp`, `Re2Activity.java`, `android_main.c`):**\n  - Removed the `400 µs` per-frame `mono_ns()` busy-spin tail at `<= 30 FPS` (pure `clock_nanosleep`) and trimmed the 60 FPS tail to `150 µs`.\n  - Requests `60 Hz` (exact 2× integer divider) instead of `30 Hz` when `fpsCap <= 30` so 120 Hz OLED panels don't fall back to 120 Hz.\n  - Sets `dxvk.numCompilerThreads = 2` and `dxgi.maxFrameLatency = 2` at 30 FPS (`3` / `3` at 60 FPS).\n\n### Hardware-Verified Before/After (Samsung Galaxy Tab S8 Ultra · SD 8 Gen 1 · 1080p Balanced · 30 FPS)\n- **Big Gold Core Clocks:** `2496 / 2496 / 2419 MHz` → **`1440 / 1209 / 1440 MHz` (`-42%` to `-52%`)**\n- **Background Worker Peak CPU:** `76.9%` → **`15.6%`** (`-80%`)\n- **Main Render Thread CPU Time:** `10.15 s` → **`7.82 s` (`-23%`)**\n- **Stability:** Smooth `29.5–30.0 fps`, `1000+` presents, `0/1000` AAudio underruns.\n- **Clean-Room Audits:** `0` lifted symbol",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "ResidentEvil2-Android-Lazy-0.3.5.apk",
+              "size": 8361340,
+              "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.5/ResidentEvil2-Android-Lazy-0.3.5.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 103,
+              "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.5/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.4",
+          "name": "v0.3.4 — 117–119 MB Locale Crash Fix, XAudio2.9 Wwise Callbacks, Right Analog Stick & Boot JIT Progress",
+          "date": "2026-12-08T21:30:03Z",
+          "body": "## What's New in v0.3.4 (versionCode 14)\n\n### Fixed Startup Crash on ~117–119 MB DX11 Non-RT `re2.exe` Builds (Issues #2, #4, #5, #8, #9, #11, #13, #15)\n- Fixed `msvcp_ret_sret_loc_()` in `runtime/src/ue5_compat.c` to populate **both** `sr + 0x00` and `sr + 0x08` (`std::locale::_Ptr` in MSVC x64 ABI), fixing the `SIGSEGV (addr=0x30e800000002d9)` crash at `??Bid@locale@std@@QEAA_KXZ` (`rip 0x1400481e8`).\n- Properly initialized `g_msvcp_locimp` (`vtable`, `_Refs=1`, 32-entry `_Facetvec`, `_Facetcount=32`), `g_msvcp_facet` (`vtable` with dtor/`_Incref`/`_Decref`), and 16-byte `g_msvcp_locale_obj[2]` for `_Ploc`/`_Plocale`.\n- Exported `MSVCP140.dll!?_Getfacet@locale@std@@QEBAPEBVfacet@12@_K@Z` and `MSVCP140.dll!?get@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAAHXZ`.\n\n### XAudio2.9 Wwise Processing-Pass Callbacks (Issue #13)\n- Implemented `IXAudio2::RegisterForCallbacks` / `UnregisterForCallbacks` and invoked `OnProcessingPassStart`/`End` + `OnVoiceProcessingPassStart`/`End` per audio quantum in `runtime/src/xaudio2.c` so Wwise on 117 MB `re2.exe` builds receives audio callbacks instead of looping `XAudio2Create`.\n\n### Touch Controls & First-Boot UX (Issues #10, #12, #16)\n- **Dedicated Right Analog Stick (`PadView.java`):** Added a visible Right Analog Stick + `RS` button driving XInput camera look alongside free touch-drag look on empty screen space.\n- **Live First-Boot JIT Progress Overlay (`Re2Activity.java`):** Shows a bilingual EN/DE progress indicator with live compiled/cached JIT function counts during cold first-boot compilation and auto-hides immediately on the first Vulkan `Present`.\n\n### CI / Self-Build Fixes (Issue #13)\n- Auto-fetch `third_party/stb/stb_vorbis.c` in `tools/fetch_deps.sh` and fixed `SHA256SUMS.txt` permissions in `.github/workflows/build-lazy-apk.yml`.\n\n### Verification & Audits\n- Hardware-verified on **Samsung Galaxy Tab S8 Ultra (Adreno 730, Android 16)**: boot JIT overlay displays cleanly & auto-hides on first Vulkan frame, Right Analog",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "ResidentEvil2-Android-Lazy-0.3.4.apk",
+              "size": 8361340,
+              "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.4/ResidentEvil2-Android-Lazy-0.3.4.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 103,
+              "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.4/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.3",
+          "name": "v0.3.3 — Startup Crash Fix for Classic ~119 MB DX11 Non-RT Builds (Issues #2–#8)",
+          "date": "2026-12-08T10:43:09Z",
+          "body": "### What's Fixed in `v0.3.3`\n- **Startup Crash Fix for ~119 MB DX11 Non-RT `re2.exe` Builds (Fixes Issues `#2`–`#8` across Adreno 6xx/7xx/8xx & Mali):**\n  - Users running the ~119 MB `dx11_non-rt` `re2.exe` build (`0x7777000` / `0x7731000`, `542 imports`) previously hit an immediate `SIGSEGV (addr=0x4)` during early C++ runtime initialization before Vulkan even started, due to missing wide-character (`wchar_t`) `MSVCP140.dll` iostream imports (`basic_ios<wchar_t>`, `basic_streambuf<wchar_t>`, `basic_ostream<wchar_t>`, `basic_istream<wchar_t>`, `setg`).\n  - Added ~130 compiler-verified MSVC x64 `wchar_t` (`_W`) `MSVCP140.dll` exports (`basic_ios`, `basic_streambuf`, `basic_ostream`, `basic_istream`, `basic_iostream`, `ctype`, `codecvt`, `ios_base`) + stream data imports (`wcout`/`wcerr`/`wclog`/`wcin`/`cout`/`clog`/`cin`, `ctype<wchar_t>::id`, vtables/vbtables).\n  - Fixed MSVC x64 `_MostDerived != 0` virtual-base `vbptr` + `basic_ios` vtable initialization in `basic_ostream`/`basic_istream`/`basic_iostream` constructors (`{0, 8}` / `{0, 16}` / `{0, 24}`), eliminating the null-`vbptr` dereference on standalone stack streams.\n\n### Verification\n- Behavioral unit test replaying the exact `#2`–`#8` crash sequence (`basic_streambuf<_W>` + `setg` + `basic_istream<_W>` with `_MostDerived=1` + extraction + `basic_ostream<_W>` output): **PASS (`466` exports)**.\n- Clean-room ARM64 APK (`versionCode 13`, `0` lifted symbols, 16-KiB `PT_LOAD` & zipalign, v2+v3 signed, no `.idsig`, `audit_clean_tree.py` PASS on 116 files).\n- Bring your own legal PC copy of *Resident Evil 2 / Biohazard RE:2* (Steam `dx11_non-rt` branch).",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "RE2_SHA256SUMS.txt",
+              "size": 103,
+              "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.3/RE2_SHA256SUMS.txt"
+            },
+            {
+              "name": "ResidentEvil2-Android-Lazy-0.3.3.apk",
+              "size": 8357244,
+              "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.3/ResidentEvil2-Android-Lazy-0.3.3.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.2",
+          "name": "v0.3.2 — 1080p Balanced @ 30 fps on Tab S8 Ultra, DXVK TBDR & RP-Safe Flush, Zero-Syscall _setjmp, Dual-Mode AOT & Log Export",
+          "date": "2026-12-07T21:39:28Z",
+          "body": "## Resident Evil 2 Android v0.3.2 (Clean-Room Lazy JIT · `versionCode 12`)\n\n### Highlights\n- **Zero-Syscall `_setjmp`/`_longjmp` & Waiter-Tracked `WakeByAddress`:** On Android Bionic, standard `setjmp()`/`longjmp()` follows BSD semantics (`sigsetjmp(buf, 1)`), issuing a `SYS_rt_sigprocmask` kernel syscall on every C++ EH function entry and every RE Engine `longjmp` fiber switch. Switching all JIT/EH/thread paths to POSIX `_setjmp`/`_longjmp` and adding a 64-bucket waiter hash table to `WakeByAddressSingle`/`All` cut kernel `sys` CPU by **-79%** (`224% -> 145%`, `-42%` to `-73%` `stime` per worker) and tripled idle CPU headroom (`86% -> 248%`).\n- **DXVK Mobile TBDR & Render-Pass-Aware Implicit Flush (`HP_DXVK_RP_SAFE_FLUSH=1`):**\n  - Fixed `m_hpFsOpaqueHint` fullscreen `LOAD_OP_DONT_CARE` detection (`optLc: 1 -> 14-15` per frame) with exact `VkFormat` channel masks and `draw`/`drawIndexed` coverage.\n  - Added selective deferred clear flushing (`clrS: 6 -> 0`, `clrM: 3 -> 7`) so compute dispatches & SRV binds no longer flush unrelated G-buffer clears into standalone 0-draw RAM-write passes.\n  - Added Render-Pass-Aware Implicit Flush so timer-driven `FlushImplicit()` never splits an active render pass mid-draw (consolidating all 527 4-MRT G-buffer draws into 1 pass and all 269 shadow draws into 1 pass) while submitting immediately at natural pass boundaries (`rps: 88 -> 51-62`, `loadC: 64 -> 29-36`, `loadD: 46 -> 19-25`).\n  - Expanded read-only depth/stencil `VK_ATTACHMENT_STORE_OP_NONE_QCOM` and rate-limited `D3D11: CopyImage` FUSE log spam (`runtime.log` `>1 MB -> 25 KB`).\n- **1080p Resolution, 16:10 Exact Modes, Mesa Cache & Upgraded 8 GB Defaults (`.cfg_re2_v7`):**\n  - Added **1080p (`1920 px`)** launcher resolution (`540p | 720p | 900p | 1080p | Native`), exact `1600x1000` (16:10) display mode, and internal `getCacheDir()/mesa_cache` for Mesa Turnip shader caching (included in Clear Cache).\n  - Upgraded `<= 8 GB` RAM defaults from `720p Low` to **`1080p Balanced`*",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "ResidentEvil2-Android-Lazy-0.3.2.apk",
+              "size": 8344956,
+              "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.2/ResidentEvil2-Android-Lazy-0.3.2.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 103,
+              "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.2/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.1",
+          "name": "v0.3.1 — Locked 30 fps on Galaxy Tab S8 Ultra (Adreno 730 · Mesa Turnip 26)",
+          "date": "2026-12-07T17:58:33Z",
+          "body": "## Resident Evil 2 Android v0.3.1 (Clean-Room Lazy JIT · `versionCode 11`)\n\n### Highlights\n- **Fixed Bundled Mesa Turnip 26 Loading on Android 15/16:** Preserved `libvulkan_turnip.so` via `keepDebugSymbols` so AGP's `llvm-strip` no longer misaligns `patchelf`'s `.dynstr` `PT_LOAD` segment.\n- **Auto-Turnip for Legacy-Vulkan Adreno 7xx:** Automatically selects bundled **Mesa Turnip 26 (`25.99.99`, Vulkan `1.4.335`)** on Adreno 7xx devices whose stock driver ships Vulkan `< 1.3` (e.g. Samsung Galaxy Tab S8 / S8+ / S8 Ultra / S22 Adreno 730 on Qualcomm `512.615.98` Vulkan `1.1.128`), eliminating severe green-bloom & doubled-image corruption while saving ~400 MB PSS. Adreno 7xx `>= 1.3`, Adreno 8xx (Odin 3), and Mali stay on System Vulkan.\n- **Big.LITTLE Performance-Core Reporting & Lock-Free Win32 Sync:** Reports performance cores (`>= 50%` `cpu_capacity`) on big.LITTLE SoCs (`4/8` on Snapdragon 8 Gen 1; all `8/8` kept on Snapdragon 8 Elite) and replaces mutex+condvar `H_EVENT` and recursive `CRITICAL_SECTION` with lock-free atomic + Linux `FUTEX_PRIVATE` paths, cutting kernel `sys` CPU load by ~65% (`273% -> 96%`).\n- **DXVK Mobile TBDR & Shader Optimizations:** Enabled read-only depth `VK_ATTACHMENT_STORE_OP_NONE`, opaque fullscreen `LOAD_OP_DONT_CARE`, subpass dependency narrowing, Android default `NO_ROBUST` (keeping `nullDescriptor`) + `NO_INVPOS`, and opt-in `HP_GPU_PROF=1` hardware timestamp profiler.\n- **Single-Source Precision 30/60 FPS Pacer & 8 GB RAM Defaults:** Monotonic `clock_nanosleep` pacer prevents 150–340 fps menu thermal spikes on 120 Hz displays; `<= 9 GiB` devices report `3072 MiB` VRAM, use lean texture pools, enable RE Engine native temporal **Interlaced** reconstruction on `Low`, and pre-select `Low · 720p · 30 FPS` out of the box.\n\n### Hardware-Verified (Samsung Galaxy Tab S8 Ultra · SM-X900 · Adreno 730 · 8 GB RAM · Android 16)\n- **720p (`1280×800`) Low · Interlaced · 30 FPS (Default, Auto Mesa Turnip 26):** **Locked `30.0 fps`** across **1,200",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "ResidentEvil2-Android-Lazy-0.3.1.apk",
+              "size": 7669116,
+              "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.1/ResidentEvil2-Android-Lazy-0.3.1.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 103,
+              "url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.1/SHA256SUMS.txt"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.3.5",
+      "latest_date": "2026-12-08T21:54:40Z",
+      "latest_body": "## What's New in v0.3.5 (versionCode 15)\n\n### Thermal & Power Efficiency Fixes (Especially for 8-Core Oryon / Flagship Phones at 30 FPS)\n- **Mobile Thermal CPU Cap (`runtime/src/k32_misc.c`):** On all-big 8-core SoCs (e.g. **Snapdragon 8 Elite / 8 Elite Gen 5** Oryon) and big.LITTLE SoCs with `> 4` perf cores (SD 8 Gen 2/3), `w64_reported_cpus()` now caps reported CPUs to **`4` at 30 FPS** (and max **`6` at 60 FPS**), preventing RE Engine from spinning 8 full-clock worker threads and driving sus",
+      "channel": "stable",
+      "latest_apk_name": "ResidentEvil2-Android-Lazy-0.3.5.apk",
+      "latest_apk_url": "https://github.com/zwaetschge/resident-evil-2-android/releases/download/v0.3.5/ResidentEvil2-Android-Lazy-0.3.5.apk",
+      "latest_apk_size": 8361340,
+      "latest_apk_tag": "v0.3.5",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 5,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 10
+      },
+      "note": "需自备 PC Steam 版游戏文件（BYOG），版权边界标 needs_review。",
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ]
     }
   ],
-  "count": 851
+  "count": 853
 }
