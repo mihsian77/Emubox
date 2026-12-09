@@ -13925,9 +13925,9 @@
       "stars": 617,
       "forks": 0,
       "watchers": 0,
-      "downloads_total": 0,
+      "downloads_total": 218992,
       "downloads_latest": 218992,
-      "downloads_basis": "latest-lower-bound",
+      "downloads_basis": "lifetime",
       "distribution": "release-apk",
       "builds": [
         {
@@ -13988,7 +13988,8 @@
         "nintendo"
       ],
       "latest_apk_tag": "2026-04-27",
-      "android_ready_source": "release"
+      "android_ready_source": "release",
+      "downloads_lifetime": 218992
     },
     {
       "id": "cleverdee-pop-ww-android",
@@ -27797,9 +27798,9 @@
       "stars": 40,
       "forks": 0,
       "watchers": 0,
-      "downloads_total": 0,
+      "downloads_total": 77,
       "downloads_latest": 77,
-      "downloads_basis": "latest-lower-bound",
+      "downloads_basis": "lifetime",
       "distribution": "no-artifact",
       "builds": [
         {
@@ -27835,7 +27836,8 @@
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
       "note": "仓库已删除或转为私有（GitHub 404）",
       "latest_apk_tag": "",
-      "android_ready_source": "unknown"
+      "android_ready_source": "unknown",
+      "downloads_lifetime": 77
     },
     {
       "id": "eden-sx2a-moceure",
@@ -53504,9 +53506,9 @@
       "stars": 662,
       "forks": 0,
       "watchers": 0,
-      "downloads_total": 0,
+      "downloads_total": 1102,
       "downloads_latest": 1102,
-      "downloads_basis": "latest-lower-bound",
+      "downloads_basis": "lifetime",
       "distribution": "release-apk",
       "builds": [
         {
@@ -53579,7 +53581,8 @@
       "note": "仓库已删除或转为私有（GitHub 404）",
       "latest_apk_tag": "",
       "download_kind": "github-release",
-      "android_ready_source": "release"
+      "android_ready_source": "release",
+      "downloads_lifetime": 1102
     },
     {
       "id": "mgba",
@@ -57170,8 +57173,8 @@
       "stars": 339,
       "forks": 50,
       "watchers": 9,
-      "downloads_total": null,
-      "downloads_basis": "latest-lower-bound",
+      "downloads_total": 675,
+      "downloads_basis": "lifetime",
       "builds": [
         {
           "host": "windows",
@@ -57217,7 +57220,8 @@
       "note": "仓库已删除或转为私有（GitHub 404）",
       "latest_apk_tag": "",
       "download_kind": "source-only",
-      "android_ready_source": "release"
+      "android_ready_source": "release",
+      "downloads_lifetime": 675
     },
     {
       "id": "nfs3recompiled",
@@ -78152,7 +78156,7 @@
       ],
       "stars": 74,
       "downloads_latest": 44,
-      "downloads_basis": "latest-lower-bound",
+      "downloads_basis": "lifetime",
       "download_url": "https://github.com/jiaxinchen-max/termux-app/releases",
       "download_kind": "github-release",
       "distribution": "f-droid",
@@ -78184,7 +78188,9 @@
       "platform_families": [],
       "subcategory": "emulator",
       "latest_apk_tag": "v1.0.8.1",
-      "android_ready_source": "release"
+      "android_ready_source": "release",
+      "downloads_total": 44,
+      "downloads_lifetime": 44
     },
     {
       "id": "termux-kotlin",
@@ -78478,7 +78484,7 @@
       ],
       "stars": 24,
       "downloads_latest": 402,
-      "downloads_basis": "latest-lower-bound",
+      "downloads_basis": "lifetime",
       "download_url": "https://github.com/thejaustin/TermuxPlus/releases/download/v0.118.0/termux-plus-release-0.118.0.apk",
       "download_kind": "github-release",
       "distribution": "release-apk",
@@ -78510,7 +78516,9 @@
       "platform_families": [],
       "subcategory": "emulator",
       "latest_apk_tag": "v0.118.0",
-      "android_ready_source": "release"
+      "android_ready_source": "release",
+      "downloads_total": 402,
+      "downloads_lifetime": 402
     },
     {
       "id": "termux-proot-distro",
