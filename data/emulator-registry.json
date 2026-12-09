@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-09T04:34:35Z",
+  "updated_at": "2026-12-09T04:34:41Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -142468,7 +142468,563 @@
       "downloads_basis": "lifetime",
       "downloads_lifetime": 0,
       "downloads_total": 0
+    },
+    {
+      "id": "ghael-v-kiwi360",
+      "name": "Kiwi360",
+      "name_zh": "Kiwi360（Xbox 360 安卓模拟器）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "ghael-v-kiwi360",
+      "family_label": "Kiwi360（Kiwi360（Xbox 360 安卓模拟器））",
+      "owner": "Ghael-V",
+      "repo": "Ghael-V/Kiwi360",
+      "repo_url": "https://github.com/Ghael-V/Kiwi360",
+      "homepage": "",
+      "description": "Xenia Edge 内核的 Xbox 360 安卓模拟器，支持 arm64 真机。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "xbox360"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "runtime": "android-native",
+      "stars": 8,
+      "pushed_at": "2026-11-27T21:20:30Z",
+      "releases": [
+        {
+          "tag": "v0.2.0",
+          "name": "Kiwi360 v0.2.0",
+          "date": "2026-11-27T21:21:20Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Kiwi360-v0.2.0-lgpl-source.zip",
+              "size": 23153750,
+              "url": "https://github.com/Ghael-V/Kiwi360/releases/download/v0.2.0/Kiwi360-v0.2.0-lgpl-source.zip"
+            },
+            {
+              "name": "Kiwi360-v0.2.0.apk",
+              "size": 32913550,
+              "url": "https://github.com/Ghael-V/Kiwi360/releases/download/v0.2.0/Kiwi360-v0.2.0.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.2.0",
+      "latest_date": "2026-11-27T21:21:20Z",
+      "latest_body": "",
+      "channel": "stable",
+      "latest_apk_name": "Kiwi360-v0.2.0.apk",
+      "latest_apk_url": "https://github.com/Ghael-V/Kiwi360/releases/download/v0.2.0/Kiwi360-v0.2.0.apk",
+      "latest_apk_size": 32913550,
+      "latest_apk_tag": "v0.2.0",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 1,
+        "total": 2
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "microsoft"
+      ],
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "jhaizhou-ops-s2arm",
+      "name": "S2Arm",
+      "name_zh": "S2Arm（Switch 游戏原生运行框架）",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "jhaizhou-ops-s2arm",
+      "family_label": "S2Arm（S2Arm（Switch 游戏原生运行框架））",
+      "owner": "jhaizhou-ops",
+      "repo": "jhaizhou-ops/S2Arm",
+      "repo_url": "https://github.com/jhaizhou-ops/S2Arm",
+      "homepage": "",
+      "description": "在安卓、iOS、macOS、Windows 上以静态重编译方式原生运行自有 Switch 游戏的运行框架（Beta）。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "platforms": [
+        "switch"
+      ],
+      "hosts": [
+        "android",
+        "ios",
+        "macos",
+        "windows"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "runtime": "android-native",
+      "stars": 4694,
+      "pushed_at": "2026-12-08T05:22:05Z",
+      "releases": [
+        {
+          "tag": "v0.7.3",
+          "name": "v0.7.3",
+          "date": "2026-12-08T03:24:33Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "payload.pkg",
+              "size": 182751677,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/payload.pkg"
+            },
+            {
+              "name": "S2Arm-Android.apk",
+              "size": 61991989,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/S2Arm-Android.apk"
+            },
+            {
+              "name": "S2Arm-mac-arm64.dmg",
+              "size": 271032320,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/S2Arm-mac-arm64.dmg"
+            },
+            {
+              "name": "S2Arm-windows-x64-setup.exe",
+              "size": 244298911,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/S2Arm-windows-x64-setup.exe"
+            },
+            {
+              "name": "S2Arm-windows-x64.zip",
+              "size": 335637094,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/S2Arm-windows-x64.zip"
+            },
+            {
+              "name": "S2Arm.ipa",
+              "size": 23601346,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/S2Arm.ipa"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 506,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/SHA256SUMS.txt"
+            },
+            {
+              "name": "update-manifest.json",
+              "size": 14984,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/update-manifest.json"
+            },
+            {
+              "name": "update-manifest.json.sig",
+              "size": 64,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/update-manifest.json.sig"
+            }
+          ]
+        },
+        {
+          "tag": "v0.7.2",
+          "name": "v0.7.2",
+          "date": "2026-12-06T05:53:05Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "S2Arm-Android.apk",
+              "size": 60828745,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.2/S2Arm-Android.apk"
+            },
+            {
+              "name": "S2Arm-mac-arm64.dmg",
+              "size": 264062135,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.2/S2Arm-mac-arm64.dmg"
+            },
+            {
+              "name": "S2Arm-windows-x64-setup.exe",
+              "size": 237480309,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.2/S2Arm-windows-x64-setup.exe"
+            },
+            {
+              "name": "S2Arm-windows-x64.zip",
+              "size": 328475581,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.2/S2Arm-windows-x64.zip"
+            },
+            {
+              "name": "S2Arm.ipa",
+              "size": 23564576,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.2/S2Arm.ipa"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 352,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.2/SHA256SUMS.txt"
+            },
+            {
+              "name": "update-manifest.json",
+              "size": 9879,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.2/update-manifest.json"
+            },
+            {
+              "name": "update-manifest.json.sig",
+              "size": 64,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.2/update-manifest.json.sig"
+            }
+          ]
+        },
+        {
+          "tag": "v0.7.1",
+          "name": "v0.7.1",
+          "date": "2026-12-05T12:17:19Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "S2Arm-Android.apk",
+              "size": 60414573,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm-Android.apk"
+            },
+            {
+              "name": "S2Arm-mac-arm64.dmg",
+              "size": 260163290,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm-mac-arm64.dmg"
+            },
+            {
+              "name": "S2Arm-windows-x64-setup.exe",
+              "size": 233506575,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm-windows-x64-setup.exe"
+            },
+            {
+              "name": "S2Arm-windows-x64.zip",
+              "size": 324375887,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm-windows-x64.zip"
+            },
+            {
+              "name": "S2Arm.ipa",
+              "size": 23555856,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/S2Arm.ipa"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 352,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/SHA256SUMS.txt"
+            },
+            {
+              "name": "update-manifest.json",
+              "size": 1547,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/update-manifest.json"
+            },
+            {
+              "name": "update-manifest.json.sig",
+              "size": 64,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.1/update-manifest.json.sig"
+            }
+          ]
+        },
+        {
+          "tag": "v0.7.0",
+          "name": "v0.7.0",
+          "date": "2026-12-05T07:32:29Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "S2Arm-Android.apk",
+              "size": 60414573,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/S2Arm-Android.apk"
+            },
+            {
+              "name": "S2Arm-mac-arm64.dmg",
+              "size": 259438736,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/S2Arm-mac-arm64.dmg"
+            },
+            {
+              "name": "S2Arm-windows-x64-setup.exe",
+              "size": 233044446,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/S2Arm-windows-x64-setup.exe"
+            },
+            {
+              "name": "S2Arm-windows-x64.zip",
+              "size": 323894162,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/S2Arm-windows-x64.zip"
+            },
+            {
+              "name": "S2Arm.ipa",
+              "size": 23553682,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/S2Arm.ipa"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 352,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/SHA256SUMS.txt"
+            },
+            {
+              "name": "update-manifest.json",
+              "size": 21121,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/update-manifest.json"
+            },
+            {
+              "name": "update-manifest.json.sig",
+              "size": 64,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.0/update-manifest.json.sig"
+            }
+          ]
+        },
+        {
+          "tag": "v0.6.13",
+          "name": "v0.6.13",
+          "date": "2026-12-01T19:17:47Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "S2Arm-mac-arm64.dmg",
+              "size": 239018346,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/S2Arm-mac-arm64.dmg"
+            },
+            {
+              "name": "S2Arm-windows-x64-setup.exe",
+              "size": 214499042,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/S2Arm-windows-x64-setup.exe"
+            },
+            {
+              "name": "S2Arm-windows-x64.zip",
+              "size": 302485724,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/S2Arm-windows-x64.zip"
+            },
+            {
+              "name": "S2Arm.ipa",
+              "size": 23448798,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/S2Arm.ipa"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 268,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/SHA256SUMS.txt"
+            },
+            {
+              "name": "update-manifest.json",
+              "size": 8684,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/update-manifest.json"
+            },
+            {
+              "name": "update-manifest.json.sig",
+              "size": 64,
+              "url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.6.13/update-manifest.json.sig"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.7.3",
+      "latest_date": "2026-12-08T03:24:33Z",
+      "latest_body": "",
+      "channel": "stable",
+      "latest_apk_name": "S2Arm-Android.apk",
+      "latest_apk_url": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.3/S2Arm-Android.apk",
+      "latest_apk_size": 61991989,
+      "latest_apk_tag": "v0.7.3",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 1,
+        "libretro_core": 0,
+        "desktop": 3,
+        "console": 0,
+        "source": 0,
+        "total": 9
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ],
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "codepdbh-hotd3-android-evolved",
+      "name": "HOTD3 Evolved",
+      "name_zh": "《死亡之屋3》安卓移植",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "codepdbh-hotd3-android-evolved",
+      "family_label": "HOTD3 Evolved（《死亡之屋3》安卓移植）",
+      "owner": "codepdbh",
+      "repo": "codepdbh/hotd3-android-evolved",
+      "repo_url": "https://github.com/codepdbh/hotd3-android-evolved",
+      "homepage": "",
+      "description": "《死亡之屋3》PC 版静态重编译的安卓 ARM64 移植。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "runtime": "android-native",
+      "stars": 1,
+      "pushed_at": "2026-12-07T22:57:26Z",
+      "releases": [
+        {
+          "tag": "v0.1.2",
+          "name": "HOTD3 Android Evolved v0.1.2",
+          "date": "2026-12-07T22:57:26Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "HOTD3-Android-Evolved-v0.1.2-arm64.apk",
+              "size": 18445436,
+              "url": "https://github.com/codepdbh/hotd3-android-evolved/releases/download/v0.1.2/HOTD3-Android-Evolved-v0.1.2-arm64.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.1",
+          "name": "HOTD3 Android Evolved v0.1.1",
+          "date": "2026-12-03T21:06:45Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "HOTD3-Android-Evolved-v0.1.1-arm64.apk",
+              "size": 18445436,
+              "url": "https://github.com/codepdbh/hotd3-android-evolved/releases/download/v0.1.1/HOTD3-Android-Evolved-v0.1.1-arm64.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.0",
+          "name": "v0.1.0 — primera versión",
+          "date": "2026-12-03T20:24:42Z",
+          "body": "",
+          "prerelease": false,
+          "assets": []
+        }
+      ],
+      "latest_tag": "v0.1.2",
+      "latest_date": "2026-12-07T22:57:26Z",
+      "latest_body": "",
+      "channel": "stable",
+      "latest_apk_name": "HOTD3-Android-Evolved-v0.1.2-arm64.apk",
+      "latest_apk_url": "https://github.com/codepdbh/hotd3-android-evolved/releases/download/v0.1.2/HOTD3-Android-Evolved-v0.1.2-arm64.apk",
+      "latest_apk_size": 18445436,
+      "latest_apk_tag": "v0.1.2",
+      "distribution": "release-apk",
+      "artifacts": {
+        "apk": 1,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "download_kind": "github-release",
+      "android_ready": true,
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
+    },
+    {
+      "id": "ash01live-battlefield-2-modern-combat-recomp",
+      "name": "BF2MC Recomp",
+      "name_zh": "《战地2：现代战争》重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "ash01live-battlefield-2-modern-combat-recomp",
+      "family_label": "BF2MC Recomp（《战地2：现代战争》重编译）",
+      "owner": "Ash01Live",
+      "repo": "Ash01Live/Battlefield-2-Modern-Combat-Recomp",
+      "repo_url": "https://github.com/Ash01Live/Battlefield-2-Modern-Combat-Recomp",
+      "homepage": "",
+      "description": "《战地2：现代战争》静态重编译构建，发布为 zip 归档。",
+      "summary": "",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "platforms": [
+        "multi"
+      ],
+      "hosts": [
+        "windows",
+        "linux"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "recomp",
+      "runtime": "desktop",
+      "stars": 20,
+      "pushed_at": "2026-10-27T17:15:57Z",
+      "releases": [
+        {
+          "tag": "v0.1-beta",
+          "name": "BF2MC Recomp v0.1 beta",
+          "date": "2026-10-27T17:15:58Z",
+          "body": "",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "BF2MCrelease.zip",
+              "size": 69460787,
+              "url": "https://github.com/Ash01Live/Battlefield-2-Modern-Combat-Recomp/releases/download/v0.1-beta/BF2MCrelease.zip"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.1-beta",
+      "latest_date": "2026-10-27T17:15:58Z",
+      "latest_body": "",
+      "channel": "prerelease",
+      "latest_apk_name": "",
+      "latest_apk_url": "",
+      "latest_apk_size": 0,
+      "latest_apk_tag": "",
+      "distribution": "desktop-build",
+      "artifacts": {
+        "apk": 0,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 0,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "note": "PC 侧构建，无安卓直装包。",
+      "download_kind": "desktop-build",
+      "android_ready_source": "unknown",
+      "platform_families": [],
+      "downloads_basis": "lifetime",
+      "downloads_lifetime": 0,
+      "downloads_total": 0
     }
   ],
-  "count": 847
+  "count": 851
 }
