@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-09T14:31:21Z",
+  "updated_at": "2026-12-10T10:13:39Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -1682,8 +1682,8 @@
     {
       "id": "afeimod-linbox",
       "name": "Linbox",
-      "category": "主机模拟",
-      "section": "console-emulation",
+      "category": "前端与工具",
+      "section": "frontend-tool",
       "family": "afeimod-linbox",
       "family_label": "Linbox",
       "owner": "afeimod",
@@ -1694,10 +1694,10 @@
       "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/afeimod-linbox.png",
       "official": false,
       "source": "github",
-      "kind": "emulator",
+      "kind": "tool",
       "runtime": "desktop",
       "platforms": [
-        "windows-pc"
+        "terminal"
       ],
       "hosts": [
         "android"
@@ -1861,9 +1861,7 @@
       },
       "android_ready": false,
       "distribution": "source-only",
-      "platform_families": [
-        "pc"
-      ],
+      "platform_families": [],
       "downloads_lifetime": 6513,
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
       "download_url": "",
@@ -1872,13 +1870,14 @@
       "download_kind": "source-only",
       "android_ready_source": "release",
       "dead": true,
-      "dead_auto": true
+      "dead_auto": true,
+      "subcategory": "tool"
     },
     {
       "id": "afeimod-linbox-winemu",
       "name": "Linbox WinEmu",
-      "category": "主机模拟",
-      "section": "console-emulation",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
       "family": "afeimod-linbox-winemu",
       "family_label": "Linbox WinEmu",
       "owner": "afeimod",
@@ -2090,7 +2089,8 @@
       "latest_apk_tag": "Linbox-WinEmu-2.0test",
       "download_kind": "github-release",
       "android_ready_source": "release",
-      "downloads_total": 2601
+      "downloads_total": 2601,
+      "subcategory": "other-container"
     },
     {
       "id": "afeimod-nesstation",
@@ -13655,7 +13655,7 @@
       "dead_auto": true,
       "dead_reason": "源站因法律要求不可用（HTTP 451）",
       "download_url": "",
-      "note": "源站因法律要求不可用（HTTP 451）",
+      "note": "源站因法律要求不可用，构建已不可取",
       "android_ready_source": "unknown"
     },
     {
@@ -13687,12 +13687,12 @@
       "status": "dead",
       "needs_review": false,
       "method": "emulation",
-      "latest_tag": "2026-04-27",
+      "latest_tag": "",
       "latest_date": "2026-04-27T13:57:23Z",
       "channel": "stable",
       "latest_body": "TOMODACHI LIFE RENDERS SO PERFECTLY you may as well frolick in the citrus fields with meadow peace!\nnaturally this means the grass now renders 100% fine\nalso fixed a lot of crashes related to audio\nmore fw22 compatibility\nalso mip map level fixes wohooo\nffmpeg super updated now it's like better in every single way\nbunch of fixes to allow for full unity builds\nLONG LIVE THE UNITY BUILDS",
-      "latest_apk_name": "app-mainline-release.apk",
-      "latest_apk_url": "https://github.com/citron-neo/emulator/releases/download/2026-04-27/app-mainline-release.apk",
+      "latest_apk_name": "",
+      "latest_apk_url": "",
       "latest_apk_size": 22157733,
       "releases": [
         {
@@ -13968,11 +13968,11 @@
         }
       ],
       "dead": true,
-      "dead_reason": "上游停更",
+      "dead_reason": "主仓 404；CI 构建仓 HTTP 451（法律下架）",
       "pushed_at": "2026-11-06T11:24:52Z",
       "summary": "Citron Neo is an open-source emulator that continues the Citron codebase. It runs on Windows, Linux, macOS and Android (arm64). Development and maintenance",
       "download_url": "https://citronneo.org",
-      "download_kind": "github-release",
+      "download_kind": "official-site",
       "artifacts": {
         "apk": 2,
         "android_zip": 0,
@@ -13987,9 +13987,10 @@
       "platform_families": [
         "nintendo"
       ],
-      "latest_apk_tag": "2026-04-27",
+      "latest_apk_tag": "",
       "android_ready_source": "release",
-      "downloads_lifetime": 218992
+      "downloads_lifetime": 218992,
+      "note": "源站因法律要求不可用，历史构建不可再取"
     },
     {
       "id": "cleverdee-pop-ww-android",
@@ -27834,7 +27835,7 @@
       "dead": true,
       "dead_auto": true,
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
-      "note": "仓库已删除或转为私有（GitHub 404）",
+      "note": "GitHub 镜像已删，上游见 eden-nx2-takoroka",
       "latest_apk_tag": "",
       "android_ready_source": "unknown",
       "downloads_lifetime": 77
@@ -36733,8 +36734,8 @@
     {
       "id": "hitode-project-hitode",
       "name": "Hitode",
-      "category": "Windows 兼容层",
-      "section": "windows-compat",
+      "category": "视觉小说引擎",
+      "section": "vn-engine",
       "family": "hitode-project-hitode",
       "family_label": "Hitode",
       "owner": "hitode-project",
@@ -37079,7 +37080,6 @@
       "android_ready": false,
       "distribution": "release-apk",
       "platform_families": [],
-      "subcategory": "desktop",
       "downloads_lifetime": 2249,
       "latest_apk_tag": "v0.3.2",
       "download_kind": "github-release",
@@ -37393,8 +37393,8 @@
     {
       "id": "horizonemuteam-horizon-emu",
       "name": "Horizon Emu",
-      "category": "主机模拟",
-      "section": "console-emulation",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
       "family": "horizonemuteam-horizon-emu",
       "family_label": "Horizon Emu",
       "owner": "HorizonEmuTeam",
@@ -37490,7 +37490,8 @@
       "downloads_lifetime": 503633,
       "latest_apk_tag": "v4",
       "download_kind": "github-release",
-      "android_ready_source": "release"
+      "android_ready_source": "release",
+      "subcategory": "other-container"
     },
     {
       "id": "hostei33-winlator-cn",
@@ -42281,8 +42282,8 @@
     {
       "id": "jaycore-mobox-patched",
       "name": "Mobox Patched",
-      "category": "主机模拟",
-      "section": "console-emulation",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
       "family": "jaycore-mobox-patched",
       "family_label": "Mobox Patched",
       "owner": "jaycore",
@@ -42410,7 +42411,8 @@
       ],
       "downloads_lifetime": 22410,
       "latest_apk_tag": "",
-      "android_ready_source": "release"
+      "android_ready_source": "release",
+      "subcategory": "mobox"
     },
     {
       "id": "jayeldragon-pokemon-legends-arceus",
@@ -53129,7 +53131,7 @@
       "owner": "Odrannnn",
       "repo": "Odrannnn/MetroidPrimePort",
       "repo_url": "https://github.com/Odrannnn/MetroidPrimePort",
-      "homepage": "https://github.com/Odrannnn/MetroidPrimePort/releases/latest",
+      "homepage": "",
       "description": "《银河战士 Prime》的反编译移植，支持 Linux、Windows、Android。",
       "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/metroidprimeport.png",
       "official": true,
@@ -53578,7 +53580,7 @@
       "dead_auto": true,
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
       "download_url": "",
-      "note": "仓库已删除或转为私有（GitHub 404）",
+      "note": "官方仓与作者账号已消失，无构建产物可取",
       "latest_apk_tag": "",
       "download_kind": "github-release",
       "android_ready_source": "release",
@@ -57770,7 +57772,7 @@
       "owner": "Odrannnn",
       "repo": "Odrannnn/MetroidPrime2Port",
       "repo_url": "https://github.com/Odrannnn/MetroidPrime2Port",
-      "homepage": "https://github.com/Odrannnn/MetroidPrime2Port/releases/latest",
+      "homepage": "",
       "description": "《银河战士 Prime 2：回声》的原生移植，支持 Linux 与 Android。",
       "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/odrannnn-metroidprime2port.png",
       "official": true,
@@ -58233,7 +58235,7 @@
       "dead": true,
       "dead_auto": true,
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
-      "note": "仓库已删除或转为私有（GitHub 404）",
+      "note": "官方仓与作者账号已消失，无构建产物可取",
       "latest_apk_tag": "",
       "android_ready_source": "release"
     },
@@ -59434,8 +59436,8 @@
     {
       "id": "oxters168-pluvia",
       "name": "Pluvia",
-      "category": "主机模拟",
-      "section": "console-emulation",
+      "category": "前端与工具",
+      "section": "frontend-tool",
       "family": "oxters168-pluvia",
       "family_label": "Pluvia",
       "owner": "oxters168",
@@ -59446,10 +59448,10 @@
       "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/oxters168-pluvia.png",
       "official": false,
       "source": "github",
-      "kind": "emulator",
+      "kind": "tool",
       "runtime": "android-native",
       "platforms": [
-        "windows-pc"
+        "multi"
       ],
       "hosts": [
         "android"
@@ -59568,13 +59570,12 @@
         "total": 1
       },
       "android_ready": true,
-      "platform_families": [
-        "pc"
-      ],
+      "platform_families": [],
       "downloads_lifetime": 100869,
       "latest_apk_tag": "v1.3.2",
       "download_kind": "github-release",
-      "android_ready_source": "release"
+      "android_ready_source": "release",
+      "subcategory": "tool"
     },
     {
       "id": "p2000t-m2000",
@@ -89773,97 +89774,6 @@
       "subcategory": "winlator",
       "downloads_lifetime": 77599,
       "latest_apk_tag": "f0891a0",
-      "android_ready_source": "release"
-    },
-    {
-      "id": "winlatorbrasil-exiled-kingdoms-multiplayer",
-      "name": "Exiled Kingdoms Multiplayer",
-      "category": "主机模拟",
-      "section": "console-emulation",
-      "family": "winlator",
-      "family_label": "Winlator 系",
-      "owner": "gamehub-brasil",
-      "repo": "gamehub-brasil/Exiled-Kingdoms-Multiplayer",
-      "repo_url": "https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer",
-      "homepage": "",
-      "description": "《Exiled Kingdoms》的多人联机改版，含 PVP 与新增剧情。",
-      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/winlatorbrasil-exiled-kingdoms-multiplayer.png",
-      "official": false,
-      "source": "github",
-      "kind": "emulator",
-      "runtime": "android-native",
-      "platforms": [
-        "windows-pc"
-      ],
-      "hosts": [
-        "android"
-      ],
-      "status": "active",
-      "needs_review": false,
-      "method": "emulation",
-      "latest_tag": "Exiled-Kingdoms-Multiplayer-2.0",
-      "latest_date": "2026-04-24T23:48:07Z",
-      "channel": "stable",
-      "latest_body": "# 🛡️ [MOD] Exiled Kingdoms LAN Multiplayer — 2.0!\n\nHey everyone! Another update to the **LAN Multiplayer** mod for Exiled Kingdoms.\n\nHere's the full summary:\n\n---\n\n## ⚔️ NEW — LAN Multiplayer Bug Fixes\n\n### 🐛 Bug: Crash when entering Cities\n- **Problem:** When entering some cities, the game would crash and close.\n- **Fix:** Problem fixed, and you can now teleport and enter cities perfectly.\n\n### 🐛 Bug: Monsters ignored the CLIENT when the HOST was far away\n- **Problem:** Monsters only attacked when the HOST was nearby. If only the CLIENT approached, the monster would remain still.\n- **Fix:** Detection now compares the HOST and all CLIENTs present on the same map and returns the **closest** to the monster as the target.\n\n### 🐛 Bug: Incorrect monster level scaling in co-op\n- **Problem:** Monsters scaled based on 0+ (extra players). × 2), resulting in level 2 Goblins in a session with 2\n- **Correction:** Now uses the Bestiary's `minlevel` as a base before applying the LAN difficulty multiplier. Example: Goblin (base level 4) + 2 players = level 6. Yeti (base level 18) + 2 players = level 22.\n\n### 🐛 Bug: CLIENT couldn't reduce HOST's HP in the PVP Arena",
-      "latest_apk_name": "Exiled-Kingdoms-Multiplayer-PVP-v1-3-1218-mod.apk",
-      "latest_apk_url": "https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-2.0/Exiled-Kingdoms-Multiplayer-PVP-v1-3-1218-mod.apk",
-      "latest_apk_size": 381595189,
-      "releases": [
-        {
-          "tag": "Exiled-Kingdoms-Multiplayer-2.0",
-          "name": "Exiled-Kingdoms-Multiplayer-2.0",
-          "date": "2026-04-24T23:48:07Z",
-          "body": "# 🛡️ [MOD] Exiled Kingdoms LAN Multiplayer — 2.0!\n\nHey everyone! Another update to the **LAN Multiplayer** mod for Exiled Kingdoms.\n\nHere's the full summary:\n\n---\n\n## ⚔️ NEW — LAN Multiplayer Bug Fixes\n\n### 🐛 Bug: Crash when entering Cities\n- **Problem:** When entering some cities, the game would crash and close.\n- **Fix:** Problem fixed, and you can now teleport and enter cities perfectly.\n\n### 🐛 Bug: Monsters ignored the CLIENT when the HOST was far away\n- **Problem:** Monsters only attacked when the HOST was nearby. If only the CLIENT approached, the monster would remain still.\n- **Fix:** Detection now compares the HOST and all CLIENTs present on the same map and returns the **closest** to the monster as the target.\n\n### 🐛 Bug: Incorrect monster level scaling in co-op\n- **Problem:** Monsters scaled based on 0+ (extra players). × 2), resulting in level 2 Goblins in a session with 2\n- **Correction:** Now uses the Bestiary's `minlevel` as a base before applying the LAN difficulty multiplier. Example: Goblin (base level 4) + 2 players = level 6. Yeti (base level 18) + 2 players = level 22.\n\n### 🐛 Bug: CLIENT couldn't reduce HOST's HP in the PVP Arena",
-          "prerelease": false,
-          "assets": [
-            {
-              "name": "Exiled-Kingdoms-Multiplayer-PVP-v1-3-1218-mod.apk",
-              "size": 381595189,
-              "url": "https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-2.0/Exiled-Kingdoms-Multiplayer-PVP-v1-3-1218-mod.apk"
-            }
-          ]
-        },
-        {
-          "tag": "Exiled-Kingdoms-Multiplayer-1.0",
-          "name": "Exiled-Kingdoms-Multiplayer-1.0",
-          "date": "2026-04-18T10:53:40Z",
-          "body": "# ⚔️ Exiled Kingdoms — Multiplayer\n\nHoje estou lançando uma versão muito especial do meu projeto para **Exiled Kingdoms**: um mod focado em **multiplayer Wi-Fi/VPN aprimorado**, **Arena PVP**, **alguns conteúdos inéditos**, **nova interface medieval** e várias correções importantes.\n\nEssa release foi construída para entregar uma experiência mais divertida, mais estável e muito mais completa para quem sempre quis ver Exiled Kingdoms com um lado mais social e competitivo.\n\n---\n\n## 🔥 Destaques desta versão\n\n### 🎮 Multiplayer Wi-Fi/VPN muito mais sólido\nO sistema multiplayer foi retrabalhado para oferecer uma experiência melhor em coop, com:\n\n- sincronização de sprites em tempo real\n- movimentação remota mais suave\n- Companion AI funcionando para clientes Wi-Fi/VPN\n- chat funcional com suporte multilíngue\n- sons espaciais de combate por proximidade\n- limpeza correta de peers desconectados\n- proteção contra corrupção de save\n\n**MODO LAN NO CANTO SUPERIOR DIREITO**\n\n<img width=\"1571\" height=\"731\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a464cdd1-dc50-4a57-b426-b4e2f635c65d\" />",
-          "prerelease": false,
-          "assets": [
-            {
-              "name": "Exiled-Kingdoms-Multiplayer-v1-3-1218-mod.apk",
-              "size": 169516175,
-              "url": "https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-1.0/Exiled-Kingdoms-Multiplayer-v1-3-1218-mod.apk"
-            }
-          ]
-        }
-      ],
-      "stars": 11,
-      "forks": 0,
-      "watchers": 0,
-      "downloads_total": 1934,
-      "downloads_basis": "lifetime",
-      "distribution": "release-apk",
-      "pushed_at": "2026-04-24T23:48:07Z",
-      "summary": "Improved Wi-Fi/VPN Co-op, 1v1 PVP Arena, New Companions, new questline, redone loot and medieval interface Exclusive.",
-      "logo_source": "bundled",
-      "artifacts": {
-        "apk": 1,
-        "android_zip": 0,
-        "ipa": 0,
-        "libretro_core": 0,
-        "desktop": 0,
-        "console": 0,
-        "source": 0,
-        "total": 1
-      },
-      "android_ready": true,
-      "platform_families": [
-        "pc"
-      ],
-      "downloads_lifetime": 1934,
-      "latest_apk_tag": "Exiled-Kingdoms-Multiplayer-2.0",
-      "download_kind": "github-release",
       "android_ready_source": "release"
     },
     {
@@ -143269,6 +143179,80 @@
       "platform_families": [
         "sony"
       ]
+    },
+    {
+      "id": "eden-nx2-takoroka",
+      "name": "Eden NX2（Takoroka）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "eden",
+      "family_label": "Eden 系",
+      "owner": "Takoroka",
+      "repo": "eden-nx2",
+      "repo_url": "https://git.eden-emu.dev/Takoroka/eden-nx2",
+      "homepage": "https://git.eden-emu.dev/Takoroka/eden-nx2",
+      "description": "Eden 的 Switch 2 实验分支，托管于 Eden 自建 Gitea；仅一版 Windows 构建。",
+      "official": false,
+      "source": "gitea",
+      "kind": "emulator",
+      "runtime": "desktop",
+      "platforms": [
+        "switch",
+        "switch2"
+      ],
+      "hosts": [
+        "windows"
+      ],
+      "status": "stale",
+      "needs_review": false,
+      "method": "emulation",
+      "latest_tag": "nx2-2026-10-29",
+      "latest_date": "2026-10-29T23:39:33+01:00",
+      "channel": "prerelease",
+      "latest_body": "I can't reliably test any other platform since I'm only on windows, and WSL usually has inaccuracies, but the source is there if you want to convert it to linux\r\n\r\nexperimental switch 2 integration for eden\r\n\r\nneeds a lot of fixes but its something to start with,\r\nsome mesh is missing due to unimplemented shaders\r\n\r\nSource: branch `eden-nx2`. Built the way Eden's own CI builds Windows releases (clang-cl, Release, static Qt).\r\n\r\n### Download\r\n**Windows (x64):** `Eden-Windows-nx2-2026-10-29-amd64-msvc-standard.zip`, containing both apps:\r\n- `eden.exe`: the normal Eden app. Open the game with **File > Load File** and pick `exefs\\main` inside the game folder.\r\n- `eden-cli.exe`: the command-line version: `eden-cli.exe -g \"C:\\path\\to\\game folder\\exefs\\main\"`.\r\n\r\n\r\nRequirements: Windows 10/11 64-bit, the Microsoft Visual C++ Redistributable (x64), and a Vulkan GPU with 8 GB+ VRAM and 16 GB+ RAM.\r\n\r\nEden is licensed under the GNU GPL v3.\r\n",
+      "latest_apk_name": "",
+      "latest_apk_url": "",
+      "latest_apk_size": 0,
+      "releases": [
+        {
+          "tag": "nx2-2026-10-29",
+          "name": "NX2 release",
+          "date": "2026-10-29T23:39:33+01:00",
+          "body": "I can't reliably test any other platform since I'm only on windows, and WSL usually has inaccuracies, but the source is there if you want to convert it to linux\r\n\r\nexperimental switch 2 integration for eden\r\n\r\nneeds a lot of fixes but its something to start with,\r\nsome mesh is missing due to unimplemented shaders\r\n\r\nSource: branch `eden-nx2`. Built the way Eden's own CI builds Windows releases (clang-cl, Release, static Qt).\r\n\r\n### Download\r\n**Windows (x64):** `Eden-Windows-nx2-2026-10-29-amd64-msvc-standard.zip`, containing both apps:\r\n- `eden.exe`: the normal Eden app. Open the game with **File > Load File** and pick `exefs\\main` inside the game folder.\r\n- `eden-cli.exe`: the command-line version: `eden-cli.exe -g \"C:\\path\\to\\game folder\\exefs\\main\"`.\r\n\r\n\r\nRequirements: Windows 10/11 64-bit, the Microsoft Visual C++ Redistributable (x64), and a Vulkan GPU with 8 GB+ VRAM and 16 GB+ RAM.\r\n\r\nEden is licensed under the GNU GPL v3.\r\n",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Eden-Windows-nx2-2026-10-29-amd64-msvc-standard.zip",
+              "size": 36048730,
+              "url": "https://git.eden-emu.dev/Takoroka/eden-nx2/releases/download/nx2-2026-10-29/Eden-Windows-nx2-2026-10-29-amd64-msvc-standard.zip"
+            }
+          ]
+        }
+      ],
+      "stars": 94,
+      "downloads_basis": "none",
+      "distribution": "gitea-release",
+      "pushed_at": "2026-10-30T00:23:24+01:00",
+      "summary": "Eden 官方 Gitea 上的 Switch 2 实验分支（Takoroka），仅一版 Windows 构建。",
+      "artifacts": {
+        "apk": 0,
+        "android_zip": 0,
+        "ipa": 0,
+        "libretro_core": 0,
+        "desktop": 1,
+        "console": 0,
+        "source": 0,
+        "total": 1
+      },
+      "android_ready": false,
+      "platform_families": [
+        "nintendo"
+      ],
+      "logo_url": "",
+      "latest_apk_tag": "",
+      "download_kind": "gitea-release",
+      "android_ready_source": "release",
+      "note": "桌面构建无安卓包；Eden Gitea 实验分支"
     }
   ],
   "count": 853
