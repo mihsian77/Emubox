@@ -154,6 +154,8 @@ dependencies {
     implementation(libs.androidx.compose.material.icons.extended)
     implementation(libs.coil.compose)
     implementation(libs.androidx.documentfile)
+    // MirrorHub 节点清单 Ed25519 验签（纯 Java，兼容 minSdk 28）
+    implementation(libs.eddsa)
     // 自研驱动渲染实测内核（私有仓 emubox-drivercheck 构建的 AAR，闭源分发）
     implementation(files("libs/drivercheck.aar"))
 }

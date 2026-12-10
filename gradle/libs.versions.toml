@@ -21,6 +21,8 @@ okhttp = "5.4.0"
 orgJson = "20260522"
 materialIconsExtended = "1.7.8"
 documentfile = "1.1.0"
+# Ed25519 纯 Java 实现（minSdk 28 没有 java.security Ed25519），用于 MirrorHub 节点清单验签
+eddsa = "0.3.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -38,6 +40,7 @@ androidx-compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-
 androidx-compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
 androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
 coil-compose = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil" }
+eddsa = { group = "net.i2p.crypto", name = "eddsa", version.ref = "eddsa" }
 
 # JVM 单测：Robolectric 提供 Android 运行时，Roborazzi 把 Compose 画成 PNG
 robolectric = { group = "org.robolectric", name = "robolectric", version.ref = "robolectric" }
