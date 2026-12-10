@@ -116,6 +116,93 @@ object Accelerator {
     private const val REMOTE_NODES_URL =
         "https://raw.githubusercontent.com/mihsian77/MirrorHub/main/active-nodes.json"
 
+    /** 节点清单分离签名 URL（base64 Ed25519 签名，对 active-nodes.json 原始字节） */
+    private const val REMOTE_NODES_SIG_URL =
+        "https://raw.githubusercontent.com/mihsian77/MirrorHub/main/active-nodes.sig"
+
+    /**
+     * MirrorHub 数据签名公钥（Ed25519 裸 32 字节，base64）。
+     * 私钥仅存在于 MirrorHub 流水线 secret（DATA_SIGNING_KEY），每 6 小时给清单签名。
+     * 验签失败或签名缺失时整份清单作废、回退内置节点——防止节点表被篡改后投毒下载链路。
+     */
+    internal const val MIRRORHUB_ED25519_PUBKEY_B64 = "AZa3BeVVwumqkH5UztaF26bBNubH02t4SBAdMef3HYg="
+
+    /**
+     * 域名后缀（注册域）白名单：远程清单只接受这些注册域下的节点。
+     * 与 MirrorHub 的 scripts/domain_allowlist.json 同源同步维护。
+     * 签名解决「清单是谁发的」，白名单解决「即使真签名，域名也必须在已知公益镜像族内」
+     * （防自动收录流程把陌生域名带进清单）。新镜像接入时两处登记。
+     */
+    internal val DOMAIN_SUFFIX_ALLOWLIST = setOf(
+        "gh-proxy.org", "gh-proxy.com", "gh-proxy.net", "ghfast.top", "con.sh", "idayer.com",
+        "jsdelivr.net",
+        "871201.xyz", "880824.xyz", "198962.xyz", "788787.xyz", "996986.xyz", "404cafe.fun",
+        "zzrbk.xyz", "951959483.xyz", "imciel.com", "820828.xyz", "ddayh.com", "shiina-rimo.cafe",
+        "baguoyuyan.com", "ihnic.com", "boringhex.top", "xx.kg", "mlmle.cn", "nyc.mn"
+    )
+
+    /** 两级公共后缀（与 MirrorHub scripts/domain_utils.py 同口径）：这类后缀的注册域取三级 */
+    private val TWO_LEVEL_SUFFIXES = setOf(
+        "com.cn", "net.cn", "org.cn", "gov.cn", "edu.cn",
+        "co.uk", "org.uk", "ac.uk",
+        "com.hk", "com.tw", "com.sg", "com.au", "com.br", "com.ru",
+        "co.jp", "co.kr", "co.nz", "co.za"
+    )
+
+    /** 注册域：cdn.gh-proxy.org -> gh-proxy.org（与 MirrorHub domain_utils.apex 同口径） */
+    internal fun apexOf(domain: String): String {
+        val labels = domain.lowercase().trimEnd('.').split('.').filter { it.isNotEmpty() }
+        return when {
+            labels.size >= 3 && "${labels[labels.size - 2]}.${labels[labels.size - 1]}" in TWO_LEVEL_SUFFIXES ->
+                labels.subList(labels.size - 3, labels.size).joinToString(".")
+            labels.size >= 2 -> labels.takeLast(2).joinToString(".")
+            else -> domain.lowercase()
+        }
+    }
+
+    /**
+     * 域名后缀白名单校验：注册域必须在白名单内。
+     * 同时拒绝 IP 字面量、内网/保留后缀——节点必须是公网域名。
+     */
+    internal fun isDomainSuffixAllowed(raw: String): Boolean {
+        val domain = raw.trim().lowercase().trimEnd('.')
+        if (domain.isEmpty() || domain.length !in 4..253) return false
+        // IP 字面量（v4/v6）直接拒绝
+        if (domain.matches(Regex("^[0-9.]+$"))) return false
+        if (domain.startsWith("[")) return false
+        // 内网/保留后缀
+        val blocked = listOf(
+            "localhost", "local", "internal", "lan", "home", "corp",
+            "test", "example", "invalid", "onion"
+        )
+        val lastLabel = domain.substringAfterLast('.')
+        if (lastLabel in blocked) return false
+        return apexOf(domain) in DOMAIN_SUFFIX_ALLOWLIST
+    }
+
+    /**
+     * Ed25519 分离签名验证。data 为清单原始字节，sigB64 为 base64 签名。
+     * 任何异常一律按验证失败处理（fail-closed）。
+     */
+    internal fun verifyNodesSignature(data: ByteArray, sigB64: String): Boolean {
+        return try {
+            val pubRaw = java.util.Base64.getDecoder().decode(MIRRORHUB_ED25519_PUBKEY_B64)
+            val sig = java.util.Base64.getDecoder().decode(sigB64.trim())
+            val spec = net.i2p.crypto.eddsa.spec.EdDSANamedCurveTable.getByName("Ed25519")
+            val pubKey = net.i2p.crypto.eddsa.EdDSAPublicKey(
+                net.i2p.crypto.eddsa.spec.EdDSAPublicKeySpec(pubRaw, spec)
+            )
+            val engine = net.i2p.crypto.eddsa.EdDSAEngine()
+            engine.initVerify(pubKey)
+            engine.update(data)
+            engine.verify(sig)
+        } catch (e: Exception) {
+            // 纯函数化：不打日志（Android Log 在 JVM 单测不可用），统一返回 false，
+            // 失败原因由调用方记录
+            false
+        }
+    }
+
     /** 不加速（直连 GitHub），作为最后 fallback */
     val DIRECT_NODE = ProxyNode("direct", "不加速（直连）", "github.com")
 
@@ -307,6 +394,14 @@ object Accelerator {
             // 节点清单本身也走多通道取数：直连 raw 不通时，靠 jsDelivr/镜像把节点表拿回来，
             // 否则「加速器拉不到节点列表」会变成死循环，永远只能用内置的 6 个节点。
             val json = RemoteData.fetchText(REMOTE_NODES_URL) ?: return@withContext false
+            // 数据签名门：签名缺失或验签失败，整份清单作废（防篡改投毒），回退内置节点
+            val sigText = RemoteData.fetchText(REMOTE_NODES_SIG_URL)
+            val sigOk = !sigText.isNullOrBlank() &&
+                verifyNodesSignature(json.toByteArray(Charsets.UTF_8), sigText)
+            if (!sigOk) {
+                Log.w(TAG, "远程节点清单签名校验未通过（签名缺失/不匹配/异常），拒绝使用，回退内置节点")
+                return@withContext false
+            }
             run {
                 val obj = org.json.JSONObject(json)
                 // 验证来源：不匹配说明这份 JSON 不是 MirrorHub 发的，整份丢弃，
@@ -326,6 +421,11 @@ object Accelerator {
                         val name = nodeObj.optString("name", id)
                         val domain = nodeObj.optString("domain").let { isValidProxyDomain(it) }
                             ?: continue
+                        // 域名后缀白名单：注册域必须在已知公益镜像族内
+                        if (!isDomainSuffixAllowed(domain)) {
+                            Log.w(TAG, "节点域名不在后缀白名单内，跳过: $domain")
+                            continue
+                        }
                         val category = nodeObj.optString("category", "universal_proxy")
                         // 根据分类推断支持的流量类型。未知分类一律跳过：
                         // 宁可少一个节点，也不让写错/写怪的分类拿到"全部流量"的权限
@@ -338,10 +438,20 @@ object Accelerator {
                     }
                 }
                 if (nodes.isNotEmpty()) {
-                    remoteNodes = nodes
-                    Log.i(TAG, "远程节点更新成功：${nodes.size} 个在线节点 " +
-                            "(来源: $MIRRORHUB_SOURCE, 协议: $license, 更新于: $updatedAt)")
-                    true
+                    // 探活：并发测延迟剔除不可达节点；全部不可达按失败处理（回退内置）。
+                    // 清单 6 小时才刷新一次，节点随时可能关站，落地前探活避免选中死节点。
+                    val alive = nodes.map { node ->
+                        async { node to testLatency(node, timeoutMs = 4000L) }
+                    }.awaitAll().filter { it.second != null }.map { it.first }
+                    if (alive.isEmpty()) {
+                        Log.w(TAG, "远程节点探活全部失败（${nodes.size} 个），回退内置列表")
+                        false
+                    } else {
+                        remoteNodes = alive
+                        Log.i(TAG, "远程节点更新成功：${alive.size}/${nodes.size} 个在线节点探活通过 " +
+                                "(来源: $MIRRORHUB_SOURCE, 协议: $license, 更新于: $updatedAt)")
+                        true
+                    }
                 } else false
             }
         } catch (e: Exception) {
