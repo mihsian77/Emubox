@@ -33,6 +33,8 @@ REG = os.path.join(ROOT, "data/emulator-registry.json")
 OUT = os.path.join(ROOT, "data/ranking.json")
 HIST_DIR = os.path.join(ROOT, "data/ranking-history")
 HTML = os.path.join(ROOT, "ranking-board.html")
+# App 离线兜底：只带榜体，不带 families 大表（743 行明细 App 用不上，省 500KB+）
+OFFLINE = os.path.join(ROOT, "app", "src", "main", "assets", "ranking-offline.json")
 
 SECTION_ORDER = ["console-emulation", "windows-compat", "native-port", "vn-engine", "virtualization", "frontend-tool"]
 SECTION_LABEL = {
@@ -170,24 +172,60 @@ def write_snapshot(emus):
 
 
 def attach_deltas(rows, hist):
-    """按家族算下载增量。窗口取 14 天，与 the412banner 一致（社区习惯的「双周」）。"""
+    """按家族算下载增量。窗口取 14 天，与 the412banner 一致（社区习惯的「双周」）。
+
+    诚实口径（踩过的坑）：
+      ① 窗口必须真是 14 天。早期实现拿 hist[0]（可能是一个月前）当基线，
+         榜头写「近 14 天」实际算的是全窗口，口径对不上。
+      ② 计数回填 ≠ 增长。2026-11-27 scrcpy 的 downloads_total 从 0 回填到 3145 万
+         （字段先缺失后补上），若按端点相减会显示「14 天涨了 3200 万」。
+         现在逐段累加，并把「单段暴涨（>3 倍且 >5 万）」判为口径回填直接跳过——
+         宁可少报增长，也不把假数字放上涨得最快榜。
+    """
     if len(hist) < 2:
         return {"available": False, "need_days": 14, "have_days": len(hist)}
 
-    oldest_date, oldest = hist[0]
     latest_date, latest = hist[-1]
-    d_latest, d_oldest = parse_dt(latest_date), parse_dt(oldest_date)
+    d_latest = parse_dt(latest_date)
+    # 起点：距今 ≤14 天的最早快照；不足 14 天就用最早（由 short_window 决定是否出榜）
+    start_idx = 0
+    if d_latest is not None:
+        for i, (ds, _) in enumerate(hist):
+            d = parse_dt(ds)
+            if d is not None and (d_latest - d).days <= 14:
+                start_idx = i
+                break
+    oldest_date = hist[start_idx][0]
+    d_oldest = parse_dt(oldest_date)
     span = (d_latest - d_oldest).days if (d_latest and d_oldest) else 0
+    window = hist[start_idx:]
     for r in rows:
         delta = 0
+        base = None
         for mid in r["member_ids"]:
-            a = (oldest.get(mid) or {}).get("downloads") or 0
-            b = (latest.get(mid) or {}).get("downloads") or 0
-            delta += max(0, b - a)
+            series = [(snap.get(mid) or {}).get("downloads") or 0 for _, snap in window]
+            pos = [v for v in series if v > 0]
+            if len(pos) < 2:
+                continue  # 量不出增量：0→有数是回填/新收录，不是增长
+            if base is None:
+                base = 0
+            base += pos[0]
+            prev = pos[0]
+            for v in pos[1:]:
+                jump = v - prev
+                # 单段暴涨视为统计口径切换（字段从缺到补），不是真实增长。
+                # 「单段翻倍且 >5 万」是实测阈值：2026-12-08 批量回填 29 条
+                # （cemu ×2.9、pcsx2 ×213），阶跃前后都冻结成常量；
+                # 真实增长是小步连续（scrcpy 14 天仅 +1.8%），不会一夜翻倍。
+                # 宁可少报增长，也不把假数字放上涨得最快榜。
+                backfill = jump > prev and jump > 50_000
+                if jump > 0 and not backfill:
+                    delta += jump
+                prev = v
         r["downloads_delta"] = delta
         # 增长率先算在家族总量上，避免小基数爆表
-        base = sum((oldest.get(mid) or {}).get("downloads") or 0 for mid in r["member_ids"])
-        r["growth_pct"] = round(delta / base * 100, 1) if base >= 1000 else None
+        r["growth_pct"] = (round(delta / base * 100, 1)
+                           if base is not None and base >= 1000 else None)
     return {"available": True, "window_days": span, "from": oldest_date, "to": latest_date}
 
 
@@ -197,7 +235,7 @@ BOARDS = [
         "key": "rising",
         "label": "涨得最快",
         "metric": "downloads_delta",
-        "note": "近 14 天新增下载（家族合计）。只看 GitHub release 下载，官网/网盘分发的不参与。",
+        "note": "近 14 天新增下载（家族合计）。只看 GitHub release 下载；计数回填（单段暴涨）已剔除，官网/网盘分发不参与。",
         "need": lambda r: (r.get("downloads_delta") or 0) > 0,
         "keyfn": lambda r: (r.get("downloads_delta") or 0, r.get("growth_pct") or 0),
     },
@@ -307,6 +345,10 @@ def main():
         "families": rows,
     }
     save(OUT, payload)
+    # App 离线兜底：去掉 families 明细（App 榜单页只消费 boards/coverage/methodology）
+    slim = {k: v for k, v in payload.items() if k != "families"}
+    save(OFFLINE, slim)
+    print(f"offline    {OFFLINE}")
 
     print(f"家族 {len(rows)} 个（来自 {len(emus)} 条），下载可见 {with_dl} 条 "
           f"({payload['coverage']['downloads_visible_pct']}%)")

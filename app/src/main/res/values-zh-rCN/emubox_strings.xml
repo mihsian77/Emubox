@@ -980,4 +980,10 @@
     <string name="feedback_submit">提交</string>
     <string name="feedback_copy">复制反馈内容</string>
     <string name="feedback_copied">已复制，可粘贴到 GitHub / B站 / 群里发给我们</string>
+    <string name="emu_tab_boards">榜单</string>
+    <string name="ranking_empty">榜单数据暂不可用。</string>
+    <string name="ranking_coverage">收录 %1$d 条 · %2$d 个家族 · %3$.1f%% 有下载数</string>
+    <string name="ranking_methodology">口径：家族聚合，五轴各排各的，不做综合分。</string>
+    <string name="ranking_status_quiet">沉寂</string>
+    <string name="ranking_status_archived">已归档</string>
 </resources>
