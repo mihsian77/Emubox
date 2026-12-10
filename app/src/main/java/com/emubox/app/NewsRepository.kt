@@ -21,7 +21,9 @@ data class NewsItem(
     val section: String = "",  // 分区（emulator / device / tech），App 分区过滤用
     val channel: String = "",  // 一级栏目（软件之家 / Linux / Windows / 数码之家 等）
     val inlineImages: List<String> = emptyList(), // 正文内嵌图热链 URL（脚本入库；官方条目从 body 提取）
-    val source: String = ""   // 来源站名（资讯条目：IT之家），详情弹窗底部署名用
+    val source: String = "",  // 来源站名（资讯条目：IT之家），详情弹窗底部署名用
+    val author: String = "",       // 作者署名（脚本从详情页提取，可空）
+    val declaration: String = ""   // 免责声明（脚本从详情页提取，可空）
 ) {
     /** 分类展示名：资讯条目优先显示具体主题标签（tag），无 tag（官方条目）回退大类名 */
     val categoryLabel: String
@@ -83,7 +85,9 @@ object NewsRepository {
                                 val arr = o.optJSONArray("inlineImages")
                                 if (arr != null) for (j in 0 until arr.length()) add(arr.optString(j))
                             },
-                            source = o.optString("source", "")
+                            source = o.optString("source", ""),
+                            author = o.optString("author", ""),
+                            declaration = o.optString("declaration", "")
                         )
                     )
                 }
@@ -187,4 +191,34 @@ internal fun decodeHtmlEntities(raw: String): String {
             NAMED_ENTITIES[token.lowercase()] ?: m.value
         }
     }
+}
+
+/* ─────────────────────── 正文链接解析（纯函数，供单测） ─────────────────────── */
+
+/** 正文段：普通文本 或 可点链接（Markdown [文字](网址) 形态，refresh-news.py 抓取时保留） */
+sealed class BodySegment {
+    data class Text(val value: String) : BodySegment()
+    data class Link(val label: String, val url: String) : BodySegment()
+}
+
+private val BODY_LINK_RE = Regex("\\[([^\\]\\n]+)\\]\\((https?://[^)\\s]+)\\)")
+
+/**
+ * 把正文切成 文本/链接 段。只认 [文字](http(s)://…) 形态；其余方括号按原文当文本。
+ * 图片标记（![](...)）不在正文里出现（截图走 inlineImages），若残留按文本剔除。
+ */
+internal fun parseBodySegments(raw: String): List<BodySegment> {
+    if (raw.isBlank()) return emptyList()
+    val cleaned = raw.replace(Regex("!\\[[^\\]]*\\]\\([^)\\s]+\\)"), "")
+    val out = mutableListOf<BodySegment>()
+    var last = 0
+    for (m in BODY_LINK_RE.findAll(cleaned)) {
+        if (m.range.first > last) {
+            out.add(BodySegment.Text(cleaned.substring(last, m.range.first)))
+        }
+        out.add(BodySegment.Link(m.groupValues[1], m.groupValues[2]))
+        last = m.range.last + 1
+    }
+    if (last < cleaned.length) out.add(BodySegment.Text(cleaned.substring(last)))
+    return out.filterNot { it is BodySegment.Text && it.value.isEmpty() }
 }

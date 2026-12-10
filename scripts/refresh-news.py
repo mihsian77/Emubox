@@ -8,7 +8,7 @@
 
 输出：
   { version, updated_at, source, items: [{id, title, url, published_at, category, type?, summary,
-    body?, inlineImages?, source?}] }
+    body?, inlineImages?, source?, author?, declaration?}] }
 """
 import hashlib
 import datetime
@@ -466,18 +466,50 @@ def _fetch_text(url: str, timeout: int = 25, ua: str = None) -> str:
         return resp.read().decode("utf-8", "ignore")
 
 
+def _extract_meta(html_text: str):
+    """从详情页提取作者署名与免责声明。解析不出返 ("", "")。
+
+    IT之家署名形态：`<span class="author">xxx</span>` / 「作者：xxx」行内文；
+    免责声明是正文尾部的固定块（class 常带 statement / mzsm / disclaimer）。
+    """
+    author = ""
+    m = re.search(r'<span[^>]*class="[^"]*author[^"]*"[^>]*>([^<]{2,40})</span>', html_text, re.I)
+    if m:
+        author = clean_text(m.group(1))
+    if not author:
+        m = re.search(r'作者[：:]\s*([\w\-一-龥]{2,20})', html_text)
+        if m:
+            author = m.group(1).strip()
+    declaration = ""
+    m = re.search(
+        r'<div[^>]*class="[^"]*(?:statement|mzsm|disclaimer)[^"]*"[^>]*>(.*?)</div>',
+        html_text, re.I | re.S)
+    if m:
+        declaration = clean_text(re.sub(r"<[^>]+>", " ", m.group(1)))[:200]
+    if not declaration:
+        m = re.search(r'(免责声明[：:]?[^<]{0,180})', html_text)
+        if m:
+            declaration = clean_text(m.group(1))[:200]
+    return author, declaration
+
+
 def _extract_article_body(html_text: str):
-    """从 IT之家详情页提取正文纯文本与内嵌图 URL 列表。
+    """从 IT之家详情页提取正文、内嵌图、作者署名与免责声明。
 
     桌面版容器是 <div class="post_content" id="paragraph">，移动版是
     <div class="news-content">；正文尾部混着相关推荐、广告 iframe 与脚本，
-    切片时在这些节点前截断。返回 (body_text, inline_images)，解析不出返 ("", [])。
+    切片时在这些节点前截断。
+    返回 (body_text, inline_images, author, declaration)，解析不出正文返 ("", [], "", "")。
+
+    正文里的 <a href> 转成 [文字](链接) 保留——App 详情页渲染为可点链接；
+    此前直接剥掉标签会把链接毁成纯文本。
     """
+    author, declaration = _extract_meta(html_text)
     m = re.search(r'<div[^>]*id="paragraph"[^>]*>', html_text)
     if not m:
         m = re.search(r'<div[^>]*class="news-content[^"]*"[^>]*>', html_text)
     if not m:
-        return "", []
+        return "", [], author, declaration
     seg = html_text[m.end():]
     # 尾部杂项边界：相关推荐 / 广告 iframe / 脚本 / 评论区，先到先截
     stop = len(seg)
@@ -485,9 +517,23 @@ def _extract_article_body(html_text: str):
         k = seg.find(marker)
         if k >= 0:
             stop = min(stop, k)
+    # 截断点回退到最近的标签起始，避免把容器开标签留成 <div class=" 残渣
+    cut = seg.rfind("<", 0, stop)
+    if cut >= 0:
+        stop = cut
     seg = seg[:stop]
     # 去掉「感谢网友投递」的投稿提示块
     seg = re.sub(r"<div[^>]*class=['\"]tougao-user['\"][^>]*>.*?</div>", "", seg, flags=re.S)
+    # 锚点 → Markdown 链接（在去标签前转换，否则 href 先丢）
+    def _anchor_to_md(mm):
+        href = mm.group(1) or ""
+        text = clean_text(re.sub(r"<[^>]+>", "", mm.group(2))).strip()
+        if not text or not href.startswith(("http://", "https://", "//")):
+            return text
+        if href.startswith("//"):
+            href = "https:" + href
+        return f"[{text}]({href})"
+    seg = re.sub(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', _anchor_to_md, seg, flags=re.I | re.S)
     # 内嵌图：懒加载 data-original 优先，其次 src；协议相对地址补全 https:
     images = []
     for attr in ("data-original", "src"):
@@ -504,11 +550,11 @@ def _extract_article_body(html_text: str):
     text = strip_html(seg)
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n{3,}", "\n\n", text).strip()
-    return text, images
+    return text, images, author, declaration
 
 
 def fetch_article_body(url: str):
-    """抓详情页正文；任何失败都返 ("", [])，不拖垮主流程。"""
+    """抓详情页正文/作者/声明；任何失败都返 ("", [], "", "")，不拖垮主流程。"""
     try:
         req = urllib.request.Request(
             url, headers={"User-Agent": API_UA, "Referer": "https://m.ithome.com/"})
@@ -516,7 +562,7 @@ def fetch_article_body(url: str):
         return _extract_article_body(html_text)
     except Exception as e:
         print(f"  正文抓取失败 {url}: {e}", file=sys.stderr)
-        return "", []
+        return "", [], "", ""
 
 
 def _head_last_modified(url: str) -> int:
@@ -828,9 +874,13 @@ def main():
             continue
         if body_fetched >= BODY_FETCH_LIMIT:
             break
-        body_text, imgs = fetch_article_body(it["url"])
+        body_text, imgs, author, declaration = fetch_article_body(it["url"])
         it["body"] = body_text
         it["inlineImages"] = imgs
+        if author:
+            it["author"] = author
+        if declaration:
+            it["declaration"] = declaration
         body_fetched += 1
         time.sleep(BODY_REQUEST_INTERVAL)
     if body_fetched:

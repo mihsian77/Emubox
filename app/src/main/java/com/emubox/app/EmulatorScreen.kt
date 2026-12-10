@@ -31,7 +31,13 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.LinkAnnotation
+import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.withLink
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -479,11 +485,45 @@ private fun NewsDetailDialog(item: NewsItem, onDismiss: () -> Unit) {
                         Icon(Icons.Default.Close, contentDescription = appString(R.string.cancel))
                     }
                 }
-                Text(
-                    formatRelativeTimeMs(item.publishedAt * 1000L),
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
+                // 元信息行：时间 · 作者署名 · 评论数（沉浸式阅读页头部，替代原裸时间行）
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        buildString {
+                            append(formatRelativeTimeMs(item.publishedAt * 1000L))
+                            if (item.author.isNotBlank()) append(" · ").append(item.author)
+                            if (item.commentCount > 0) append(" · 评论 ").append(item.commentCount)
+                        },
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.weight(1f)
+                    )
+                    // 翻译改顶栏小图标（设计稿 6.2：不再占底部大按钮位）；只给官方英文 release 条目
+                    if (isOfficial && baseText.isNotBlank()) {
+                        IconButton(
+                            onClick = {
+                                if (translated == null) {
+                                    translating = true
+                                    scope.launch {
+                                        translated = translateText(baseText)
+                                        translating = false
+                                    }
+                                } else {
+                                    translated = null
+                                }
+                            },
+                            enabled = !translating
+                        ) {
+                            if (translating) {
+                                CircularProgressIndicator(modifier = Modifier.size(16.dp), strokeWidth = 2.dp)
+                            } else {
+                                Text(
+                                    if (translated != null) appString(R.string.show_original) else appString(R.string.translate),
+                                    style = MaterialTheme.typography.labelSmall
+                                )
+                            }
+                        }
+                    }
+                }
                 Spacer(Modifier.height(10.dp))
                 // 正文（可滚动）
                 Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
@@ -519,7 +559,24 @@ private fun NewsDetailDialog(item: NewsItem, onDismiss: () -> Unit) {
                                 if (transSnapshot != null) transSnapshot.trim()
                                 else cleanReleaseBody(baseText)
                             }
-                            Text(shownBody, style = MaterialTheme.typography.bodyMedium)
+                            // 分段渲染：普通文本 + 可点链接（正文里的 [文字](网址) 不再被拍平）
+                            val segments = remember(item.id, shownBody) { parseBodySegments(shownBody) }
+                            val linkColor = MaterialTheme.colorScheme.primary
+                            Text(
+                                text = buildAnnotatedString {
+                                    segments.forEach { seg ->
+                                        when (seg) {
+                                            is BodySegment.Text -> append(cleanReleaseBody(seg.value))
+                                            is BodySegment.Link -> {
+                                                withLink(LinkAnnotation.Url(seg.url)) {
+                                                    withStyle(SpanStyle(color = linkColor)) { append(seg.label) }
+                                                }
+                                            }
+                                        }
+                                    }
+                                },
+                                style = MaterialTheme.typography.bodyMedium
+                            )
                             // 正文内嵌图（GitHub user-attachments / <img>）：示例图、对比图都在这里，
                             // 只渲染文字等于丢掉一半内容；官方条目从 body 提取，资讯条目用脚本入库的数组
                             val inlineImgs = remember(item.id) {
@@ -551,42 +608,28 @@ private fun NewsDetailDialog(item: NewsItem, onDismiss: () -> Unit) {
                         modifier = Modifier.padding(top = 8.dp)
                     )
                 }
-                // 底部操作
+                // 免责声明（脚本从详情页提取；有才显示）
+                if (item.declaration.isNotBlank()) {
+                    Text(
+                        item.declaration,
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(top = 6.dp)
+                    )
+                }
+                // 底部操作：设计稿 6.2「删查看原文（防暴露信息源）」；翻译已挪顶栏小图标
                 Row(
                     modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    // 翻译只给官方英文 release 条目；中文资讯本来就是中文，翻译无意义
-                    if (isOfficial && baseText.isNotBlank()) {
-                        OutlinedButton(
-                            onClick = {
-                                if (translated == null) {
-                                    translating = true
-                                    scope.launch {
-                                        translated = translateText(baseText)
-                                        translating = false
-                                    }
-                                } else {
-                                    translated = null
-                                }
-                            },
-                            enabled = !translating
-                        ) {
-                            Text(
-                                when {
-                                    translating -> appString(R.string.translating)
-                                    translated != null -> appString(R.string.show_original)
-                                    else -> appString(R.string.translate)
-                                }
-                            )
-                        }
-                    }
-                    // 打开原文对所有条目可用：摘要/正文之后保留回原文链接
-                    if (item.url.isNotBlank()) {
-                        OutlinedButton(onClick = { openNewsLink(context, item.url) }) {
-                            Text(appString(R.string.view_original))
-                        }
+                    if (item.commentCount > 0) {
+                        // 评论折叠区位（上游评论接口不开放，先显计数——审查口径：上游硬性限制）
+                        Text(
+                            "评论 " + item.commentCount,
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
                     }
                     Spacer(Modifier.weight(1f))
                     TextButton(onClick = onDismiss) { Text(appString(R.string.close)) }
@@ -605,8 +648,8 @@ private fun cleanReleaseBody(raw: String): String {
     // 图片单独成区展示，正文里先摘掉，避免留下空括号
     t = t.replace(Regex("!\\[[^\\]]*\\]\\([^)\\s]+\\)"), "")
     t = t.replace(Regex("<img[^>]*>", RegexOption.IGNORE_CASE), "")
-    // [文字](链接) → 文字：正文里带一长串网址会让段落完全没法读
-    t = t.replace(Regex("\\[([^\\]]+)\\]\\([^)]*\\)"), "$1")
+    // [文字](链接) 保留原样：详情页渲染为可点链接（parseBodySegments 消费）；
+    // 裸网址在文本段里略读不畅，但链接段负责跳转，这里不再折叠成纯文字
     // 标题符号（行首 #）
     t = t.replace(Regex("(?m)^#{1,6}\\s*"), "")
     // 粗体 / 斜体 / 行内代码
