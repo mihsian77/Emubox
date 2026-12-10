@@ -32,6 +32,7 @@ COMPAT_RULES = [
     ("winlator", r"winlator|winlite|wb64|skynet"),
     ("gamehub", r"gamehub"),
     ("bannerhub", r"bannerhub|bannerlator"),
+    ("mobox", r"mobox"),
     ("other-container", r"gamenative|winnative|winhub|emucorep|steamlator|micewine|box64droid|exagear"),
     ("launcher-tool", r"droiddeck|malibridge|panplay|panprobe"),
 ]
@@ -40,6 +41,8 @@ COMPAT_RULES = [
 EXTRA_OTHER = {
     "worstpossibleuserlol-wincore", "cobrabm12-fexdroid", "tedin7-pons",
     "daryan044-tessera-linux", "beauty114514-trierarch-app", "droidtop-droidtop",
+    # 11-16 分类错位修复迁入（容器跑 Windows，正则无关键词）
+    "afeimod-linbox-winemu", "horizonemuteam-horizon-emu",
 }
 
 # 名字里不带 winlator 字样、但确实是 Winlator 分支的条目。
