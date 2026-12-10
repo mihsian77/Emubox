@@ -743,6 +743,7 @@ fun EmulatorScreen(
     modifier: Modifier = Modifier,
     entries: List<EmulatorEntry>,
     insights: EmulatorInsights = EmulatorInsights(),
+    ranking: RankingBoards = RankingBoards(),
     onDownload: (EmulatorEntry) -> Unit,
     /** 从设备页「可玩库」跳过来时带的平台值（ps2 / switch …）；n>0 才生效 */
     platformSeed: String = "",
@@ -863,7 +864,7 @@ fun EmulatorScreen(
     // 分区/平台切换在顶部两行 chips，列表直接平铺，不再用折叠区块
     val flatItems = filtered
 
-    // 模拟器页子分区：0 项目 / 1 推荐 / 2 动态
+    // 模拟器页子分区：0 项目 / 1 推荐 / 2 动态 / 3 榜单
     // 原来「推荐+动态+榜单+热度+配方」全塞进列表末尾一个默认收起的折叠条，
     // 用户根本看不到，也不该滑到最底才有内容。
     var emuTab by remember { mutableStateOf(0) }
@@ -874,6 +875,7 @@ fun EmulatorScreen(
             appString(R.string.emu_tab_projects),
             appString(R.string.emu_tab_picks),
             appString(R.string.emu_tab_dynamic),
+            appString(R.string.emu_tab_boards),
         ),
         selected = emuTab,
         onSelect = { emuTab = it },
@@ -1230,7 +1232,25 @@ if (emuTab == 0) item(key = "emulator_tools", span = { GridItemSpan(maxLineSpan)
         // 而不是先滚过英雄卡 + 简介 + 统计 + 排序说明才看到第一条。
         // 概览区（英雄卡 / 简介 / 统计 / 更新动态）与工具栏在列表非空时同样显示。
         // 旧实现把整块包在 flatItems.isEmpty() 里，真实数据一到位就全部消失。
-        if (emuTab != 0) item(key = "emulator_dynamic", span = { GridItemSpan(maxLineSpan) }) {
+        if (emuTab == 3) item(key = "emulator_ranking", span = { GridItemSpan(maxLineSpan) }) {
+            RankingBoardsPanel(
+                data = ranking,
+                modifier = Modifier.padding(top = 4.dp),
+                onOpenRepo = { row ->
+                    // 优先开本库条目详情；库里没有（家族代表来自 ranking）再退仓库外链
+                    val hit = entries.firstOrNull { it.id == row.repId || it.id == row.family }
+                    if (hit != null) detailEntry = hit
+                    else if (row.repoUrl.isNotBlank()) {
+                        runCatching {
+                            context.startActivity(
+                                Intent(Intent.ACTION_VIEW, android.net.Uri.parse(row.repoUrl))
+                            )
+                        }
+                    }
+                }
+            )
+        }
+        if (emuTab != 0 && emuTab != 3) item(key = "emulator_dynamic", span = { GridItemSpan(maxLineSpan) }) {
             Column {
                     Column(Modifier.padding(top = 4.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                         if (emuTab == 1) {

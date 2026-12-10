@@ -306,6 +306,10 @@ class MainActivity : ComponentActivity() {
                 var emulatorInsights by remember {
                     mutableStateOf(EmulatorInsights())
                 }
+                var rankingBoards by remember {
+                    // 首帧用 assets 离线榜单（五轴 + 口径），远程刷新后覆盖
+                    mutableStateOf(RankingBoardsRepository.builtIn(emulatorAppContext))
+                }
                 val activeCount by remember { derivedStateOf { DownloadsManager.activeDownloads.size } }
 
                 AppUpdateAutoCheck()
@@ -367,6 +371,7 @@ class MainActivity : ComponentActivity() {
                     }
                     rankingCache = ranking
                     emulatorInsights = EmulatorInsightsRepository.fetchRemoteInsights()
+                    rankingBoards = RankingBoardsRepository.fetch(emulatorAppContext)
                     emulatorEntries = mergeEmulators(registry, ranking)
                 }
 
@@ -1117,6 +1122,7 @@ class MainActivity : ComponentActivity() {
                                                                     val registry = EmulatorRegistryRepository.fetchRemoteRegistry(emulatorAppContext)
                                                                     val ranking = EmulatorRegistryRepository.fetchRemoteRanking(emulatorAppContext)
                                                                     emulatorInsights = EmulatorInsightsRepository.fetchRemoteInsights()
+                                                                    rankingBoards = RankingBoardsRepository.fetch(emulatorAppContext)
                                                                     val merged = registry.map { base ->
                                                                         val r = ranking.firstOrNull { it.id == base.id || it.repo == base.repo }
                                                                         if (r != null) {
@@ -1153,6 +1159,7 @@ class MainActivity : ComponentActivity() {
                                             modifier = Modifier.padding(padding),
                                             entries = emulatorEntries,
                                             insights = emulatorInsights,
+                                            ranking = rankingBoards,
                                             platformSeed = playableSeed,
                                             platformSeedNonce = playableSeedNonce,
                                             onDownload = { entry ->

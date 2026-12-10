@@ -981,4 +981,10 @@ Continuing means you understand the above.</string>
     <string name="feedback_submit">Submit</string>
     <string name="feedback_copy">Copy feedback text</string>
     <string name="feedback_copied">Copied — paste it into GitHub, Bilibili or a group chat</string>
+    <string name="emu_tab_boards">Rankings</string>
+    <string name="ranking_empty">Ranking data is not available yet.</string>
+    <string name="ranking_coverage">%1$d entries · %2$d families · %3$.1f%% show download counts</string>
+    <string name="ranking_methodology">Methodology: family-aggregated, five independent axes, no composite score.</string>
+    <string name="ranking_status_quiet">Quiet</string>
+    <string name="ranking_status_archived">Archived</string>
 </resources>
