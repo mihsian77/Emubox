@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T17:49:36+00:00",
+ "updated_at": "2026-12-11T18:03:38+00:00",
  "methodology": "family-aggregated / multi-axis / no-composite-score",
  "coverage": {
   "entries": 862,
@@ -488,7 +488,7 @@
      "rep_id": "producdevity-gamehub",
      "rep_name": "GameHub（官方）",
      "repo_url": "https://gamehub.xiaoji.com/zh-cn",
-     "logo_url": "",
+     "logo_url": "icons/producdevity-gamehub.png",
      "section": "windows-compat",
      "platforms": [
       "windows-pc"
@@ -1866,7 +1866,7 @@
      "stars_rep": 2580,
      "stars_max": 2580,
      "latest_date": "2026-08-25T17:54:43Z",
-     "days_since_release": 107,
+     "days_since_release": 108,
      "days_since_push": 9,
      "family_days_since_push": 9,
      "official": true,
@@ -2753,7 +2753,7 @@
      "rep_id": "producdevity-gamehub",
      "rep_name": "GameHub（官方）",
      "repo_url": "https://gamehub.xiaoji.com/zh-cn",
-     "logo_url": "",
+     "logo_url": "icons/producdevity-gamehub.png",
      "section": "windows-compat",
      "platforms": [
       "windows-pc"
@@ -3171,7 +3171,7 @@
      "stars_rep": 2580,
      "stars_max": 2580,
      "latest_date": "2026-08-25T17:54:43Z",
-     "days_since_release": 107,
+     "days_since_release": 108,
      "days_since_push": 9,
      "family_days_since_push": 9,
      "official": true,
@@ -9264,7 +9264,7 @@
    "stars_rep": 2580,
    "stars_max": 2580,
    "latest_date": "2026-08-25T17:54:43Z",
-   "days_since_release": 107,
+   "days_since_release": 108,
    "days_since_push": 9,
    "family_days_since_push": 9,
    "official": true,
@@ -9515,7 +9515,7 @@
    "stars_rep": 38,
    "stars_max": 156,
    "latest_date": "2026-06-01T19:57:41+02:00",
-   "days_since_release": 192,
+   "days_since_release": 193,
    "days_since_push": 39,
    "family_days_since_push": 0,
    "official": true,
@@ -12248,7 +12248,7 @@
    "stars_rep": 37,
    "stars_max": 37,
    "latest_date": "2026-11-27T17:56:54Z",
-   "days_since_release": 13,
+   "days_since_release": 14,
    "days_since_push": 13,
    "family_days_since_push": 13,
    "official": false,
@@ -14256,7 +14256,7 @@
    "rep_id": "fuse",
    "rep_name": "Fuse",
    "repo_url": "https://fuse-emulator.sourceforge.net/",
-   "logo_url": "",
+   "logo_url": "icons/fuse.png",
    "section": "console-emulation",
    "platforms": [
     "zx-spectrum"
@@ -14520,9 +14520,9 @@
    "stars_rep": 110,
    "stars_max": 110,
    "latest_date": "2026-12-09T17:51:42Z",
-   "days_since_release": 1,
-   "days_since_push": 1,
-   "family_days_since_push": 1,
+   "days_since_release": 2,
+   "days_since_push": 2,
+   "family_days_since_push": 2,
    "official": false,
    "status": "active",
    "downloads_delta": 1299,
@@ -15791,7 +15791,7 @@
    "rep_id": "producdevity-gamehub",
    "rep_name": "GameHub（官方）",
    "repo_url": "https://gamehub.xiaoji.com/zh-cn",
-   "logo_url": "",
+   "logo_url": "icons/producdevity-gamehub.png",
    "section": "windows-compat",
    "platforms": [
     "windows-pc"
@@ -15989,7 +15989,7 @@
    "stars_rep": 7,
    "stars_max": 7,
    "latest_date": "2026-10-30T17:57:07Z",
-   "days_since_release": 41,
+   "days_since_release": 42,
    "days_since_push": 41,
    "family_days_since_push": 41,
    "official": false,
@@ -17464,7 +17464,7 @@
    "rep_id": "mastergear",
    "rep_name": "MasterGear",
    "repo_url": "https://fms.komkon.org/MG/",
-   "logo_url": "",
+   "logo_url": "icons/mastergear.png",
    "section": "console-emulation",
    "platforms": [
     "master-system",
@@ -19002,7 +19002,7 @@
    "rep_id": "nyushu",
    "rep_name": "Nyushu",
    "repo_url": "https://nyushuemulator.org/",
-   "logo_url": "",
+   "logo_url": "icons/nyushu.png",
    "section": "console-emulation",
    "platforms": [
     "switch",
@@ -20548,7 +20548,7 @@
    "stars_rep": 87,
    "stars_max": 87,
    "latest_date": "2026-08-23T18:00:43Z",
-   "days_since_release": 109,
+   "days_since_release": 110,
    "days_since_push": 74,
    "family_days_since_push": 74,
    "official": false,
@@ -22791,7 +22791,7 @@
    "rep_id": "vice",
    "rep_name": "VICE",
    "repo_url": "https://vice-emu.sourceforge.io/",
-   "logo_url": "",
+   "logo_url": "icons/vice.png",
    "section": "console-emulation",
    "platforms": [
     "c64"
@@ -24836,7 +24836,7 @@
    "rep_id": "kiwi360",
    "rep_name": "Kiwi360",
    "repo_url": "https://git.lemon-emu.org/Kiwi360/Kiwi360",
-   "logo_url": "",
+   "logo_url": "icons/kiwi360.png",
    "section": "console-emulation",
    "platforms": [
     "xbox360"
@@ -31059,8 +31059,8 @@
    "stars_max": 65,
    "latest_date": "2026-09-19T17:17:54Z",
    "days_since_release": 83,
-   "days_since_push": 10,
-   "family_days_since_push": 10,
+   "days_since_push": 11,
+   "family_days_since_push": 11,
    "official": false,
    "status": "active",
    "downloads_delta": 0,

@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-11T17:49:35Z",
+  "updated_at": "2026-12-11T18:03:37Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -551,7 +551,8 @@
       "dead_auto": true,
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
       "download_url": "",
-      "note": "仓库已删除或转为私有（GitHub 404）"
+      "note": "仓库已删除或转为私有（GitHub 404）",
+      "logo_url": "icons/a2redweb-nx2android-native-port.png"
     },
     {
       "id": "abdellahduere-art-psx-nova",
@@ -29958,7 +29959,7 @@
       ],
       "downloads_lifetime": 15856,
       "latest_body": "## EmuFive 1.0.17: themes, animated avatars and a new-look browser\n\n### What's new\n- The Light and Midnight themes now work in the new home screen layout and all its pages, and the on-screen keyboard follows the theme too.\n- Share opens at once (it took over ten seconds) and its text is readable in every theme.\n- Animated avatars: animated emoji, or your own photos and GIFs from a USB drive or the PC's shared folder (My pictures; GIFs move). Settings, Appearance can stop the movement.\n- The Internet browser has the new look, in your theme and accent color.\n- Cartoon and photo avatars that fail to load are replaced by new ones.\n\n### Update\nSettings, System, Software update. No restart needed: the home screen reloads by itself.\n\nFrom 1.0.3 or earlier, start the update once by hand (see the README's Changelog).\n\n### New installs\nUse the `ps5-ps4-rootfs.tar.xz` of this release.\n\nAnimated emoji: Noto Emoji by Google (CC BY 4.0).\n",
-      "name_zh": "在 PS4 上运行 PS5 游戏",
+      "name_zh": "越狱 PS4 运行 PS5 游戏",
       "latest_apk_tag": "",
       "android_ready_source": "release",
       "subcategory": "sony"
@@ -33664,7 +33665,8 @@
       "latest_body": "",
       "android_ready_source": "unknown",
       "subcategory": "retro-computer",
-      "name_zh": "Fuse 模拟器"
+      "name_zh": "Fuse 模拟器",
+      "logo_url": "icons/fuse.png"
     },
     {
       "id": "gabrick75-fh2-recompiled",
@@ -47190,7 +47192,7 @@
       "homepage": "",
       "description": "Lichii 的增强版，内置超分与 mod 管理器。",
       "summary": "",
-      "logo_url": "",
+      "logo_url": "icons/lichii-enhanced.png",
       "official": false,
       "source": "github",
       "kind": "emulator",
@@ -50656,7 +50658,7 @@
       "homepage": "https://fms.komkon.org/MG/",
       "description": "Sega 8 位机模拟器，覆盖 Master System、Game Gear、SG-1000 等。",
       "summary": "",
-      "logo_url": "",
+      "logo_url": "icons/mastergear.png",
       "official": true,
       "source": "official-web",
       "kind": "emulator",
@@ -52089,7 +52091,8 @@
       "latest_body": "",
       "android_ready_source": "unknown",
       "subcategory": "arcade-handheld",
-      "name_zh": "多平台高精度模拟器"
+      "name_zh": "多平台高精度模拟器",
+      "logo_url": ""
     },
     {
       "id": "meefik-linuxdeploy",
@@ -52567,7 +52570,8 @@
       "dead_auto": true,
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
       "download_url": "",
-      "note": "仓库已删除或转为私有（GitHub 404）"
+      "note": "仓库已删除或转为私有（GitHub 404）",
+      "logo_url": "icons/meller2-pgr4-android.png"
     },
     {
       "id": "melocafe",
@@ -58423,7 +58427,8 @@
         "nintendo"
       ],
       "android_ready_source": "manual",
-      "subcategory": "nintendo"
+      "subcategory": "nintendo",
+      "logo_url": "icons/nyushu.png"
     },
     {
       "id": "odrannnn-metroidprime2port",
@@ -64270,7 +64275,7 @@
       "repo_url": "https://gamehub.xiaoji.com/zh-cn",
       "homepage": "https://gamehub.xiaoji.com/zh-cn",
       "description": "Android 上的 Windows 游戏启动器，闭源，仅经官网分发。",
-      "logo_url": "",
+      "logo_url": "icons/producdevity-gamehub.png",
       "official": true,
       "source": "official-web",
       "kind": "emulator",
@@ -85369,7 +85374,8 @@
       "latest_body": "",
       "android_ready_source": "unknown",
       "subcategory": "retro-computer",
-      "name_zh": "Commodore 64"
+      "name_zh": "Commodore 64",
+      "logo_url": "icons/vice.png"
     },
     {
       "id": "vinterus-spore-re",
@@ -100727,7 +100733,7 @@
         "total": 1
       },
       "requires_original": true,
-      "logo_url": "",
+      "logo_url": "icons/retrogameworld-forgotten-sands.png",
       "license": "GPL-3.0",
       "download_kind": "github-release",
       "android_ready": true,
@@ -101045,7 +101051,7 @@
         "total": 1
       },
       "requires_original": true,
-      "logo_url": "",
+      "logo_url": "icons/kiwi360.png",
       "license": "",
       "android_ready": true,
       "android_ready_source": "release",
@@ -109511,7 +109517,8 @@
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
       "download_url": "",
       "note": "仓库已删除或转为私有（GitHub 404）",
-      "subcategory": "pc"
+      "subcategory": "pc",
+      "logo_url": "icons/botchan-21-coffin-android.png"
     },
     {
       "id": "remixer-dec-mnbtool",
@@ -109893,7 +109900,8 @@
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
       "download_url": "",
       "note": "仓库已删除或转为私有（GitHub 404）",
-      "subcategory": "linux-env"
+      "subcategory": "linux-env",
+      "logo_url": "icons/mrzgamingv20-cyber-ezbox.png"
     },
     {
       "id": "fzn0x-fastemu",
@@ -115167,7 +115175,8 @@
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
       "download_url": "",
       "note": "仓库已删除或转为私有（GitHub 404）",
-      "subcategory": "multi"
+      "subcategory": "multi",
+      "logo_url": "icons/deli5150-pocketpal.png"
     },
     {
       "id": "getfoxed224-rgf-setup",
@@ -139721,7 +139730,8 @@
       "dead": true,
       "dead_auto": true,
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
-      "download_url": ""
+      "download_url": "",
+      "logo_url": "icons/monty786-dev-winlator-wine-look-changer-win4wine-android-.png"
     },
     {
       "id": "mrbaazzman-asphalt7-native",
@@ -147079,7 +147089,7 @@
       "platform_families": [
         "nintendo"
       ],
-      "logo_url": "",
+      "logo_url": "icons/eden-nx2-takoroka.png",
       "latest_apk_tag": "",
       "download_kind": "gitea-release",
       "android_ready_source": "release",
