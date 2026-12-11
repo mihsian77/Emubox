@@ -1,6 +1,6 @@
 {
  "version": "1.2.0",
- "updated_at": "2026-12-09T00:00:00Z",
+ "updated_at": "2026-12-11T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + Winlator-Mali-Community-Configs；官方层：入门配置指引）",
  "generated": true,
  "gpu_combos": {
@@ -76,7 +76,7 @@
    ]
   },
   "Adreno-840": {
-   "configs": 237,
+   "configs": 238,
    "top": [
     {
      "combo": [
@@ -214,7 +214,7 @@
    ]
   },
   "Adreno-825": {
-   "configs": 210,
+   "configs": 212,
    "top": [
     {
      "combo": [
@@ -236,7 +236,7 @@
       ]
      ],
      "count": 28,
-     "share": 13.3
+     "share": 13.2
     },
     {
      "combo": [
@@ -285,7 +285,7 @@
    ]
   },
   "Adreno-750": {
-   "configs": 195,
+   "configs": 202,
    "top": [
     {
      "combo": [
@@ -307,7 +307,7 @@
       ]
      ],
      "count": 13,
-     "share": 6.7
+     "share": 6.4
     },
     {
      "combo": [
@@ -328,35 +328,35 @@
        "2.8"
       ]
      ],
-     "count": 7,
-     "share": 3.6
+     "count": 8,
+     "share": 4.0
     },
     {
      "combo": [
       [
        "DXVK",
-       "2.4.1-1-gplasync-0"
+       "v3.1.1-binsem-gplasync-arm64ec-0"
       ],
       [
        "FEXCore",
-       "2603-0"
+       "FEXCore-2612-unix-0"
       ],
       [
        "GPU",
-       "Mesa Turnip Driver v25.3.0-R11"
+       "Banners-AIO (all SoC) v27.0.0-20261205"
       ],
       [
        "VKD3D",
-       "2.8"
+       "3.2-arm64ec-0"
       ]
      ],
-     "count": 3,
-     "share": 1.5
+     "count": 5,
+     "share": 2.5
     }
    ]
   },
   "Adreno-740": {
-   "configs": 178,
+   "configs": 179,
    "top": [
     {
      "combo": [
@@ -774,7 +774,7 @@
    ]
   },
   "Adreno-730": {
-   "configs": 82,
+   "configs": 85,
    "top": [
     {
      "combo": [
@@ -796,7 +796,7 @@
       ]
      ],
      "count": 8,
-     "share": 9.8
+     "share": 9.4
     },
     {
      "combo": [
@@ -818,7 +818,7 @@
       ]
      ],
      "count": 5,
-     "share": 6.1
+     "share": 5.9
     },
     {
      "combo": [
@@ -840,7 +840,7 @@
       ]
      ],
      "count": 4,
-     "share": 4.9
+     "share": 4.7
     }
    ]
   },
@@ -916,7 +916,7 @@
    ]
   },
   "Adreno-710": {
-   "configs": 60,
+   "configs": 62,
    "top": [
     {
      "combo": [
@@ -938,7 +938,7 @@
       ]
      ],
      "count": 5,
-     "share": 8.3
+     "share": 8.1
     },
     {
      "combo": [
@@ -960,7 +960,7 @@
       ]
      ],
      "count": 4,
-     "share": 6.7
+     "share": 6.5
     },
     {
      "combo": [
@@ -982,7 +982,7 @@
       ]
      ],
      "count": 3,
-     "share": 5.0
+     "share": 4.8
     }
    ]
   },
@@ -1317,7 +1317,7 @@
    ]
   },
   "Mali-G925": {
-   "configs": 39,
+   "configs": 40,
    "top": [
     {
      "combo": [
@@ -1339,7 +1339,7 @@
       ]
      ],
      "count": 5,
-     "share": 12.8
+     "share": 12.5
     },
     {
      "combo": [
@@ -1361,7 +1361,7 @@
       ]
      ],
      "count": 2,
-     "share": 5.1
+     "share": 5.0
     },
     {
      "combo": [
@@ -1379,7 +1379,7 @@
       ]
      ],
      "count": 2,
-     "share": 5.1
+     "share": 5.0
     }
    ]
   },
@@ -1668,7 +1668,7 @@
    ]
   },
   "Mali-G610": {
-   "configs": 33,
+   "configs": 34,
    "top": [
     {
      "combo": [
@@ -1690,7 +1690,7 @@
       ]
      ],
      "count": 5,
-     "share": 15.2
+     "share": 14.7
     },
     {
      "combo": [
@@ -1712,7 +1712,7 @@
       ]
      ],
      "count": 3,
-     "share": 9.1
+     "share": 8.8
     },
     {
      "combo": [
@@ -1734,7 +1734,7 @@
       ]
      ],
      "count": 3,
-     "share": 9.1
+     "share": 8.8
     }
    ]
   },
@@ -3438,6 +3438,89 @@
   }
  },
  "mali_combos": {
+  "Mali-G720": {
+   "configs": 200,
+   "top": [
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "proton-10-arm64ec"
+      ]
+     ],
+     "count": 28,
+     "share": 14.0
+    },
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper-leegao"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "proton-10-arm64ec"
+      ]
+     ],
+     "count": 20,
+     "share": 10.0
+    },
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "proton-9.0-x86_64"
+      ]
+     ],
+     "count": 14,
+     "share": 7.0
+    }
+   ]
+  },
   "Mali-G57": {
    "configs": 190,
    "top": [
@@ -3521,91 +3604,8 @@
     }
    ]
   },
-  "Mali-G720": {
-   "configs": 185,
-   "top": [
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
-       "wrapper"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2605"
-      ],
-      [
-       "Wine",
-       "proton-10-arm64ec"
-      ]
-     ],
-     "count": 28,
-     "share": 15.1
-    },
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
-       "wrapper-leegao"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2605"
-      ],
-      [
-       "Wine",
-       "proton-10-arm64ec"
-      ]
-     ],
-     "count": 20,
-     "share": 10.8
-    },
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
-       "wrapper"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2605"
-      ],
-      [
-       "Wine",
-       "proton-9.0-x86_64"
-      ]
-     ],
-     "count": 14,
-     "share": 7.6
-    }
-   ]
-  },
   "Mali-G615": {
-   "configs": 165,
+   "configs": 166,
    "top": [
     {
      "combo": [
@@ -3630,8 +3630,8 @@
        "proton-10-arm64ec"
       ]
      ],
-     "count": 22,
-     "share": 13.3
+     "count": 23,
+     "share": 13.9
     },
     {
      "combo": [
@@ -3657,7 +3657,7 @@
       ]
      ],
      "count": 15,
-     "share": 9.1
+     "share": 9.0
     },
     {
      "combo": [
@@ -3683,12 +3683,12 @@
       ]
      ],
      "count": 9,
-     "share": 5.5
+     "share": 5.4
     }
    ]
   },
   "Mali-G52": {
-   "configs": 40,
+   "configs": 42,
    "top": [
     {
      "combo": [
@@ -3714,7 +3714,7 @@
       ]
      ],
      "count": 10,
-     "share": 25.0
+     "share": 23.8
     },
     {
      "combo": [
@@ -3740,7 +3740,7 @@
       ]
      ],
      "count": 3,
-     "share": 7.5
+     "share": 7.1
     },
     {
      "combo": [
@@ -3766,7 +3766,7 @@
       ]
      ],
      "count": 2,
-     "share": 5.0
+     "share": 4.8
     }
    ]
   },
