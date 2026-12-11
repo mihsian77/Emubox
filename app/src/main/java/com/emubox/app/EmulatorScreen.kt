@@ -430,7 +430,7 @@ internal fun NewsRowItem(item: NewsItem) {
                 if (item.commentCount > 0) {
                     Spacer(Modifier.width(6.dp))
                     Text(
-                        "· ${item.commentCount} 条评论",
+                        appString(R.string.emu_comment_count, item.commentCount),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -637,7 +637,7 @@ private fun NewsDetailDialog(item: NewsItem, onDismiss: () -> Unit) {
                     if (item.commentCount > 0) {
                         // 评论折叠区位（上游评论接口不开放，先显计数——审查口径：上游硬性限制）
                         Text(
-                            "评论 " + item.commentCount,
+                            appString(R.string.emu_comments) + " " + item.commentCount,
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -713,14 +713,14 @@ internal fun NewsPager(
             enabled = page > 0,
             contentPadding = PaddingValues(horizontal = 8.dp)
         ) {
-            Text("首页", style = MaterialTheme.typography.labelSmall)
+            Text(appString(R.string.emu_pager_first), style = MaterialTheme.typography.labelSmall)
         }
         TextButton(
             onClick = { onPage((page - 1).coerceAtLeast(0)) },
             enabled = page > 0,
             contentPadding = PaddingValues(horizontal = 8.dp)
         ) {
-            Text("上一页", style = MaterialTheme.typography.labelSmall)
+            Text(appString(R.string.emu_pager_prev), style = MaterialTheme.typography.labelSmall)
         }
         Text(
             "${page + 1} / $maxPage",
@@ -732,7 +732,7 @@ internal fun NewsPager(
             enabled = page < maxPage - 1,
             contentPadding = PaddingValues(horizontal = 8.dp)
         ) {
-            Text("下一页", style = MaterialTheme.typography.labelSmall)
+            Text(appString(R.string.emu_pager_next), style = MaterialTheme.typography.labelSmall)
         }
     }
 }
@@ -913,7 +913,7 @@ fun EmulatorScreen(
                         modifier = Modifier.weight(1f)
                     )
                     Text(
-                        "${entries.size} 款",
+                        appString(R.string.emu_count_models, entries.size),
                         fontSize = 12.sp,
                         color = Fusion.OnSurfaceFainter
                     )

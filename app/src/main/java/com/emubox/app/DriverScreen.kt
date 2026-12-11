@@ -383,7 +383,7 @@ fun DriverScreen(
                     updatedAtMap = driverSourceUpdatedAt,
                     remoteStars = driverSourceStars,
                     expandTrigger = expandTrigger?.takeIf { it.startsWith("panvk:") },
-                    title = "PanVK 驱动专区",
+                    title = appString(R.string.drv_panvk_zone),
                     description = "Mesa Panfrost 开源 Mali 驱动（G57–G720 全系），在 Winlator/Eden 等模拟器中为 Mali 设备提供 Vulkan 支持",
                     downloadLabel = appString(R.string.download_panvk)
                 )
@@ -431,7 +431,7 @@ fun DriverScreen(
                     updatedAtMap = driverSourceUpdatedAt,
                     remoteStars = driverSourceStars,
                     expandTrigger = expandTrigger?.takeIf { it.startsWith("xclipse:") },
-                    title = "三星 Xclipse 驱动专区",
+                    title = appString(R.string.drv_xclipse_zone),
                     description = "Mesa RADV / WinXclipse 驱动，为三星 Exynos（RDNA Xclipse GPU）在 Winlator 等模拟器提供 Vulkan 支持",
                     downloadLabel = appString(R.string.download_xclipse)
                 )

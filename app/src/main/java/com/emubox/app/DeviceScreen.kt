@@ -247,7 +247,7 @@ fun DeviceScreen(
                             InfoRow(appString(R.string.vulkan_driver_name), device.driverName)
                         }
                         Spacer(Modifier.height(12.dp))
-                        Text("关键特性", style = MaterialTheme.typography.titleSmall, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
+                        Text(appString(R.string.device_key_features), style = MaterialTheme.typography.titleSmall, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
                         Spacer(Modifier.height(4.dp))
                         VULKAN_KEY_FEATURES.forEach { (key, hint) ->
                             VulkanKeyFeatureRow(
@@ -257,7 +257,7 @@ fun DeviceScreen(
                             )
                         }
                         if (device.features2.isEmpty()) {
-                            Text("本机/驱动未上报 Vulkan 1.2+ 特性（旧 ROM 或旧驱动）", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Text(appString(R.string.device_no_vulkan12), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                     }
                 }
@@ -282,7 +282,14 @@ fun DeviceScreen(
                     VulkanDetailCard(
                         title = appString(R.string.vulkan_basic_info),
                         content = {
-                            Text("类型: ${device.deviceType}  ·  Vendor: 0x${"%04X".format(device.vendorId)}  ·  Device: 0x${"%04X".format(device.deviceId)}", style = MaterialTheme.typography.bodySmall)
+                            Text(
+                                appString(
+                                    R.string.device_props_line,
+                                    device.deviceType,
+                                    "%04X".format(device.vendorId)
+                                ) + "  ·  Device: 0x" + "%04X".format(device.deviceId),
+                                style = MaterialTheme.typography.bodySmall
+                            )
                             Spacer(Modifier.height(6.dp))
                             if (device.driverInfo.isNotEmpty()) {
                                 InfoRow(appString(R.string.vulkan_driver_info), device.driverInfo)
@@ -310,7 +317,7 @@ fun DeviceScreen(
                     val extSet = device.extensions.map { it.name }.toSet()
                     val hitCount = CRITICAL_DXVK_EXTS.count { it in extSet }
                     VulkanDetailCard(
-                        title = "关键扩展覆盖（DXVK/VKD3D）${hitCount}/${CRITICAL_DXVK_EXTS.size}",
+                        title = appString(R.string.device_ext_coverage_title, hitCount, CRITICAL_DXVK_EXTS.size),
                         content = {
                             CRITICAL_DXVK_EXTS.forEach { name ->
                                 VulkanKeyExtensionRow(
@@ -326,10 +333,10 @@ fun DeviceScreen(
                 item(key = "vulkan_features2") {
                     val f2 = device.features2
                     VulkanDetailCard(
-                        title = "Vulkan 1.2/1.3 特性（${f2.values.count { it }}/${f2.size}）",
+                        title = appString(R.string.device_feat_matrix_title, f2.values.count { it }, f2.size),
                         content = {
                             if (f2.isEmpty()) {
-                                Text("未上报（旧 ROM/驱动未导出 vkGetPhysicalDeviceFeatures2）", style = MaterialTheme.typography.bodySmall)
+                                Text(appString(R.string.device_feat_not_reported), style = MaterialTheme.typography.bodySmall)
                             } else {
                                 f2.toSortedMap().forEach { (key, value) ->
                                     VulkanKeyFeatureRow(enabled = value, label = key, hint = "")
@@ -341,14 +348,14 @@ fun DeviceScreen(
 
                 item(key = "vulkan_formats") {
                     VulkanDetailCard(
-                        title = "格式支持矩阵（${device.formats.size} 关键格式）",
+                        title = appString(R.string.device_fmt_matrix_title, device.formats.size),
                         content = {
                             if (device.formats.isEmpty()) {
-                                Text("未采集（驱动未导出 vkGetPhysicalDeviceFormatProperties）", style = MaterialTheme.typography.bodySmall)
+                                Text(appString(R.string.device_fmt_not_collected), style = MaterialTheme.typography.bodySmall)
                             } else {
                                 if (!device.formatFlags2) {
                                     Text(
-                                        "驱动未提供 VkFormatProperties3（Vulkan 1.3 / VK_KHR_format_feature_flags2）：\n下列仅含 32 位特性位，高位特性显示为「—」不代表设备真的不支持。",
+                                        appString(R.string.device_no_fmt_props3) + "：\n下列仅含 32 位特性位，高位特性显示为「—」不代表设备真的不支持。",
                                         style = MaterialTheme.typography.labelSmall,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant
                                     )

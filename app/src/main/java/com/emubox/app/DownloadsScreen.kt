@@ -240,18 +240,12 @@ fun DownloadsScreen(onBack: () -> Unit, showBack: Boolean = true) {
                                             color = MaterialTheme.colorScheme.onSecondaryContainer
                                         )
                                     }
-                                    AssistChip(
-                                        onClick = {},
-                                        enabled = false,
-                                        label = {
-                                            Text(
-                                                when (download.status) {
-                                                    DownloadStatus.PAUSED -> appString(R.string.paused)
-                                                    DownloadStatus.CANCELLING -> appString(R.string.stopping)
-                                                    DownloadStatus.CONNECTING -> appString(R.string.connecting_short)
-                                                    DownloadStatus.DOWNLOADING -> appString(R.string.active)
-                                                }
-                                            )
+                                    FusionTagChip(
+                                        text = when (download.status) {
+                                            DownloadStatus.PAUSED -> appString(R.string.paused)
+                                            DownloadStatus.CANCELLING -> appString(R.string.stopping)
+                                            DownloadStatus.CONNECTING -> appString(R.string.connecting_short)
+                                            DownloadStatus.DOWNLOADING -> appString(R.string.active)
                                         },
                                         leadingIcon = {
                                             Icon(
@@ -262,7 +256,8 @@ fun DownloadsScreen(onBack: () -> Unit, showBack: Boolean = true) {
                                                     DownloadStatus.DOWNLOADING -> Icons.Default.Downloading
                                                 },
                                                 contentDescription = null,
-                                                modifier = Modifier.size(16.dp)
+                                                modifier = Modifier.size(16.dp),
+                                                tint = Fusion.OnSurfaceFaint
                                             )
                                         }
                                     )
@@ -285,7 +280,7 @@ fun DownloadsScreen(onBack: () -> Unit, showBack: Boolean = true) {
 
                                 if (!download.lastError.isNullOrBlank()) {
                                     Text(
-                                        "失败原因: ${download.lastError}",
+                                        appStringFor(context, SettingsManager.getAppLanguage(), R.string.dl_fail_reason, download.lastError),
                                         style = MaterialTheme.typography.labelSmall,
                                         color = MaterialTheme.colorScheme.error
                                     )
@@ -611,7 +606,7 @@ fun DownloadsScreen(onBack: () -> Unit, showBack: Boolean = true) {
                                                         if (!deleted) {
                                                             Toast.makeText(
                                                                 context,
-                                                                "文件已删除失败（权限不足），但已从列表移除，可重新下载",
+                                                                appStringFor(context, SettingsManager.getAppLanguage(), R.string.dl_delete_failed_perm),
                                                                 Toast.LENGTH_LONG
                                                             ).show()
                                                         }

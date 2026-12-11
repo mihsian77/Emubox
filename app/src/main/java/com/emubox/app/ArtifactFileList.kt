@@ -98,7 +98,7 @@ internal fun ArtifactFileList(assets: List<EmulatorAsset>, modifier: Modifier = 
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    "其他平台 ${others.size} 个",
+                    appString(R.string.artifact_other_platforms, others.size),
                     style = MaterialTheme.typography.labelMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )

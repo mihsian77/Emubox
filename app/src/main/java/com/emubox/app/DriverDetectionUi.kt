@@ -679,7 +679,7 @@ private fun DriverAdrenoToolsSection(
         val (adtCollect, adtBench) = adtTest
         if (adtCollect.success) {
             Text(
-                "AdrenoTools 实测",
+                appString(R.string.det_adrenotools_bench),
                 style = MaterialTheme.typography.bodySmall,
                 fontWeight = androidx.compose.ui.text.font.FontWeight.Bold,
                 color = MaterialTheme.colorScheme.primary
@@ -704,7 +704,7 @@ private fun DriverAdrenoToolsSection(
                     ) {
                         Column(Modifier.padding(10.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                             Text(
-                                "缺失关键扩展 ${missingCritical.size}/${CRITICAL_DXVK_EXTS.size}（影响转译层功能）",
+                                appString(R.string.det_missing_critical_ext, missingCritical.size, CRITICAL_DXVK_EXTS.size),
                                 style = MaterialTheme.typography.labelSmall,
                                 fontWeight = androidx.compose.ui.text.font.FontWeight.Bold,
                                 color = MaterialTheme.colorScheme.onErrorContainer
@@ -730,23 +730,23 @@ private fun DriverAdrenoToolsSection(
                 Spacer(Modifier.height(6.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Text(
-                        "综合 ${adtBench.totalScore}",
+                        appString(R.string.det_total_score, adtBench.totalScore),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.primary,
                         fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold
                     )
                     Text(
-                        "带宽 ${"%.1f".format(adtBench.fillBandwidthGBs)} GB/s",
+                        appString(R.string.det_bandwidth, "%.1f".format(adtBench.fillBandwidthGBs) + " GB/s"),
                         style = MaterialTheme.typography.bodySmall
                     )
                     Text(
-                        "拷贝 ${"%.1f".format(adtBench.copyBandwidthGBs)} GB/s",
+                        appString(R.string.det_copy_speed, "%.1f".format(adtBench.copyBandwidthGBs) + " GB/s"),
                         style = MaterialTheme.typography.bodySmall
                     )
                 }
             } else {
                 Text(
-                    "跑分失败：${adtBench.errorCode ?: "?"} ${adtBench.errorMessage ?: ""}",
+                    appString(R.string.det_bench_failed, (adtBench.errorCode ?: "?") + " " + (adtBench.errorMessage ?: "")),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.error
                 )
@@ -759,7 +759,7 @@ private fun DriverAdrenoToolsSection(
                     val mode = renderRes.optString("mode", "graphics")
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         Text(
-                            "渲染测试 ${"%.1f".format(renderRes.optDouble("fps", 0.0))} FPS",
+                            appString(R.string.det_render_test, "%.1f".format(renderRes.optDouble("fps", 0.0)) + " FPS"),
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.primary,
                             fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold
@@ -767,18 +767,18 @@ private fun DriverAdrenoToolsSection(
                         val avgMs = renderRes.optDouble("avgFrameMs", 0.0)
                         if (avgMs > 0.0) {
                             Text(
-                                "帧耗时 ${"%.2f".format(avgMs)} ms",
+                                appString(R.string.det_frame_time, "%.2f".format(avgMs) + " ms"),
                                 style = MaterialTheme.typography.bodySmall
                             )
                         }
                         val frames = renderRes.optInt("frameCount", -1)
                         if (frames > 0) {
-                            Text("${frames} 帧", style = MaterialTheme.typography.bodySmall)
+                            Text(appString(R.string.det_frames, frames), style = MaterialTheme.typography.bodySmall)
                         }
                         val gbs = renderRes.optDouble("copyBandwidthGBs", 0.0)
                         if (gbs > 0.0) {
                             Text(
-                                "拷贝 ${"%.1f".format(gbs)} GB/s",
+                                appString(R.string.det_copy_bw, "%.1f".format(gbs) + " GB/s"),
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.primary
                             )
@@ -786,14 +786,14 @@ private fun DriverAdrenoToolsSection(
                     }
                     if (mode == "copy-render") {
                         Text(
-                            "兼容模式：fill+copy 渲染链验证（turnip graphics pipeline 编译崩溃，已绕开），读回校验 " +
-                                (if (renderRes.optBoolean("readbackOk", false)) "通过" else "失败"),
+                            appString(R.string.det_compat_mode_note) + " " +
+                                (if (renderRes.optBoolean("readbackOk", false)) appString(R.string.common_pass) else appString(R.string.common_fail)),
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     } else {
                         Text(
-                            "离屏渲染 256×256 彩色三角形（vktest 同款图形管线，每帧同步提交）",
+                            appString(R.string.det_offscreen_note),
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -802,7 +802,7 @@ private fun DriverAdrenoToolsSection(
                     var renderErrExpanded by remember { mutableStateOf(false) }
                     val renderErrMsg = renderRes.optString("errorMessage", "")
                     Text(
-                        "渲染测试失败：${renderRes.optString("errorCode", "?")} $renderErrMsg",
+                        appString(R.string.det_render_failed, (renderRes.optString("errorCode", "?")) + " " + renderErrMsg),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.error,
                         maxLines = if (renderErrExpanded) Int.MAX_VALUE else 2,
@@ -813,7 +813,7 @@ private fun DriverAdrenoToolsSection(
                     )
                     if (!renderErrExpanded && renderErrMsg.length > 48) {
                         Text(
-                            "点击展开完整内容",
+                            appString(R.string.det_expand_full),
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.primary,
                             modifier = Modifier.clickable { renderErrExpanded = true }
@@ -837,9 +837,9 @@ private fun DriverAdrenoToolsSection(
             )
             Column(Modifier.padding(top = 4.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text("游戏支持评估", style = MaterialTheme.typography.labelMedium, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
+                    Text(appString(R.string.det_game_support_eval), style = MaterialTheme.typography.labelMedium, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
                     Spacer(Modifier.width(6.dp))
-                    Text("基于驱动能力静态评估，非实测运行", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(appString(R.string.det_static_eval_note), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 evals.forEach { e ->
                     Row(Modifier.padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -911,32 +911,32 @@ private fun DriverBenchmarkSection(
             val br = brForId
             if (br.success) {
                 Text(
-                    "该驱动实测（${br.deviceName}）",
+                    appString(R.string.det_this_device_bench, br.deviceName),
                     style = MaterialTheme.typography.bodySmall,
                     fontWeight = androidx.compose.ui.text.font.FontWeight.Bold
                 )
                 Spacer(Modifier.height(2.dp))
                 Text(
-                    "fork 隔离直载驱动跑分；失败多为 SELinux 限制 GPU 节点访问",
+                    appString(R.string.det_fork_isolated_note),
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
                 Spacer(Modifier.height(4.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Text(
-                        "综合 ${br.totalScore}",
+                        appString(R.string.det_total_score, br.totalScore),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.primary,
                         fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold
                     )
                     Text(
-                        "带宽 ${"%.1f".format(br.fillBandwidthGBs)} GB/s",
+                        appString(R.string.det_bandwidth, "%.1f".format(br.fillBandwidthGBs) + " GB/s"),
                         style = MaterialTheme.typography.bodySmall
                     )
                 }
             } else {
                 Text(
-                    "实测失败：${br.errorCode ?: "?"} ${br.errorMessage ?: ""}",
+                    appString(R.string.det_bench_failed2, (br.errorCode ?: "?") + " " + (br.errorMessage ?: "")),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.error
                 )
@@ -1157,14 +1157,14 @@ private fun DriverComparePanel(
             ) {
                 Column(Modifier.padding(14.dp)) {
                     Text(
-                        "驱动对比",
+                        appString(R.string.det_driver_compare),
                         style = MaterialTheme.typography.titleSmall,
                         fontWeight = androidx.compose.ui.text.font.FontWeight.Bold,
                         color = MaterialTheme.colorScheme.primary
                     )
                     Spacer(Modifier.height(4.dp))
                     Text(
-                        "有实测结果时并排展示采集+跑分；实测不可用时回退 meta.json 静态对比",
+                        appString(R.string.det_compare_desc),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -1198,10 +1198,10 @@ private fun DriverComparePanel(
                             val winner = when {
                                 scoreA > scoreB -> shortName(dlA.fileName)
                                 scoreB > scoreA -> shortName(dlB.fileName)
-                                else -> "持平"
+                                else -> appString(R.string.common_tie)
                             }
                             Text(
-                                "综合跑分更高：$winner",
+                                appString(R.string.det_winner_prefix, winner),
                                 style = MaterialTheme.typography.bodySmall,
                                 fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold,
                                 color = MaterialTheme.colorScheme.tertiary
@@ -1228,7 +1228,7 @@ private fun DriverComparePanel(
                             CompareRow("驱动类型", typeLabel(metaA.driverType()), typeLabel(metaB.driverType()))
                         } else {
                             Text(
-                                "驱动包 meta.json 信息待解析（点击下方按钮触发解析+实测）",
+                                appString(R.string.det_meta_pending),
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
@@ -1254,16 +1254,16 @@ private fun DriverComparePanel(
                             if (running) {
                                 CircularProgressIndicator(modifier = Modifier.size(16.dp), strokeWidth = 2.dp)
                                 Spacer(Modifier.width(8.dp))
-                                Text("实测中…", style = MaterialTheme.typography.bodySmall)
+                                Text(appString(R.string.det_benchmarking), style = MaterialTheme.typography.bodySmall)
                             } else {
                                 Icon(Icons.Default.CompareArrows, contentDescription = null, modifier = Modifier.size(16.dp))
                                 Spacer(Modifier.width(6.dp))
-                                Text("解析+实测对比", style = MaterialTheme.typography.bodySmall)
+                                Text(appString(R.string.det_parse_and_bench), style = MaterialTheme.typography.bodySmall)
                             }
                         }
                         Spacer(Modifier.height(4.dp))
                         Text(
-                            "实测受 App 进程环境限制（SELinux/glibc），失败时以上 meta 静态对比仍可作为版本/作者/类型依据；性能请在模拟器内验证",
+                            appString(R.string.det_env_limit_note),
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             maxLines = 3
@@ -1271,7 +1271,7 @@ private fun DriverComparePanel(
                     }
                     Spacer(Modifier.height(6.dp))
                     TextButton(onClick = { compareSelection.clear() }) {
-                        Text("清除选择", style = MaterialTheme.typography.bodySmall)
+                        Text(appString(R.string.det_clear_selection), style = MaterialTheme.typography.bodySmall)
                     }
                 }
             }
@@ -1540,7 +1540,7 @@ internal fun DriverNewsCard(
                 Spacer(Modifier.weight(1f))
                 if (items.isNotEmpty()) {
                     Text(
-                        "${shown.size} 条",
+                        appString(R.string.det_shown_count, shown.size),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )

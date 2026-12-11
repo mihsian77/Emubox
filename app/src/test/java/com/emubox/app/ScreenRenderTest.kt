@@ -19,6 +19,7 @@ import com.emubox.app.ui.theme.EmuBoxTheme
 import com.github.takahirom.roborazzi.captureRoboImage
 import org.json.JSONArray
 import org.json.JSONObject
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -127,6 +128,12 @@ class ScreenRenderTest {
         latestBody = o.optString("latest_body"),
         logoUrl = o.optString("logo_url"),
         note = o.optString("note"),
+        // 中文名/简介/状态/品类：详情页状态胶囊、Winlator 提示、中文名行全靠它们
+        nameZh = o.optString("name_zh"),
+        summary = o.optString("summary"),
+        status = o.optString("status", ""),
+        kind = o.optString("kind", ""),
+        runtime = o.optString("runtime", ""),
         // 平台标签、筛选都靠这两个字段，之前测试夹具漏了，
         // 导致「卡片上到底有没有平台标签」这件事在截图里根本验不出来。
         platforms = o.optJSONArray("platforms")?.let { a ->
@@ -579,5 +586,73 @@ class ScreenRenderTest {
                 }
             )
         }
+    }
+
+    /**
+     * 五轴榜单：模拟器区「榜单」子页的轴切换 + 榜头口径 + 家族行。
+     * 之前 ScreenRenderTest 只覆盖设备/模拟器/设置/下载/运行库/驱动六屏，
+     * 榜单这个新 tab 在 JVM 渲染层零覆盖——R8 后的资源缺失、轴切换崩溃
+     * 只能靠真机发现。数据用仓库真实的 data/ranking.json，不造。
+     *
+     * 一个测试只允许 setContent 一次，所以整面板 + 逐轴面板全部铺进同一次组合：
+     * 五根轴各有各的量值口径（万/k/天前/+增量%），每根轴的行布局都会被组合一遍。
+     */
+    @Test
+    fun renderRankingBoards() {
+        val raw = repoFile("data/ranking.json").readText()
+        val data = parseRankingBoards(raw)
+        println("榜单轴数: ${data.boards.size}，轴名: ${data.boards.joinToString { it.label }}")
+        assertTrue("榜单至少要有 1 根有数据的轴", data.boards.any { it.rows.isNotEmpty() })
+
+        compose.setContent {
+            ProvideAppLanguage(AppLanguage.CHINESE) {
+                EmuBoxTheme(themeMode = ThemeMode.LIGHT, colorTheme = ColorTheme.EMUHUB) {
+                    Surface(Modifier.fillMaxSize()) {
+                        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                            Text("整面板（轴切换条 + 默认轴）", style = MaterialTheme.typography.labelMedium)
+                            RankingBoardsPanel(data = data)
+                            HorizontalDivider()
+                            data.boards.forEach { board ->
+                                Text("单轴：${board.label}", style = MaterialTheme.typography.labelMedium)
+                                RankingBoardsPanel(data = data.copy(boards = listOf(board)))
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        save("14-ranking-boards.png")
+    }
+
+    /**
+     * 详情页状态胶囊 + 「需 Winlator 运行」提示：
+     * 卡片/列表行已做（D-70），详情弹窗是用户决定下不下的最后一站，
+     * 这里缺位等于把坑留到安装后。夹具刻意同时打上 stale 与 port/desktop，
+     * 两条提示一次验完。
+     */
+    @Test
+    fun renderDetailStatusWinlator() {
+        val base = loadEmulators(80).firstOrNull { it.latestApkName.isNotBlank() }
+            ?: loadEmulators(1).first()
+        val entry = base.copy(
+            status = "stale",
+            kind = "port",
+            runtime = "desktop",
+            nameZh = "示例中文名（状态胶囊与 Winlator 提示校验）"
+        )
+        compose.setContent {
+            ProvideAppLanguage(AppLanguage.CHINESE) {
+                EmuBoxTheme(themeMode = ThemeMode.LIGHT, colorTheme = ColorTheme.EMUHUB) {
+                    Surface(Modifier.fillMaxSize()) {
+                        EmulatorDetailDialog(
+                            initialEntry = entry,
+                            onDismiss = {},
+                            onDownloadAsset = { _, _ -> }
+                        )
+                    }
+                }
+            }
+        }
+        save("15-detail-status-winlator.png")
     }
 }

@@ -508,7 +508,7 @@ private fun WinlatorConfigRecsCard(deviceInfo: DeviceInfo?) {
                         }
                         Spacer(Modifier.height(2.dp))
                         Text(
-                            "社区配置 ${rec.count} 次 · 占比 ${rec.share}%",
+                            appString(R.string.guide_combo_stats, rec.count, rec.share),
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -727,8 +727,10 @@ private fun GuideTopicCard(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
-                        SuggestionChip(onClick = {}, label = { Text(appString(topic.categoryRes)) })
-                        AssistChip(onClick = {}, label = { Text(appString(topic.badgeRes)) })
+                        // 标签 chip 走 FusionTagChip：SuggestionChip/AssistChip 是 Material
+                        // 默认色板，和全库 chip 双样式并存的来源之一
+                        FusionTagChip(appString(topic.categoryRes), accent = true)
+                        FusionTagChip(appString(topic.badgeRes))
                     }
                     HorizontalDivider()
                     GuideDetailBlock(appString(R.string.what_it_is), appString(topic.whatItIsRes), Icons.Default.Info)
@@ -1021,7 +1023,7 @@ private fun DeviceGuideComponentRec(deviceInfo: DeviceInfo?) {
                 Icon(Icons.Default.Extension, null, tint = MaterialTheme.colorScheme.onSecondaryContainer)
                 Spacer(Modifier.width(8.dp))
                 Text(
-                    "组件类型推荐（按当前设备）",
+                    appString(R.string.guide_component_rec_title),
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold
                 )

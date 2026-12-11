@@ -22,6 +22,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.emubox.app.ui.theme.Fusion
+import com.emubox.app.ui.theme.MedalColors
 
 /**
  * 模拟器区「榜单」子页：五轴切换 + 家族行。
@@ -196,13 +197,8 @@ internal fun RankingRowCard(
             modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            // 名次：前三金银铜，与详情页社区榜徽章同一套色
-            val rankColor = when (rank) {
-                1 -> Color0xFFE0A82E
-                2 -> Color0xFFA8B4C4
-                3 -> Color0xFFC0764A
-                else -> Fusion.OnSurfaceFaint
-            }
+            // 名次：前三金银铜，与详情页社区榜徽章同一套色（MedalColors 唯一点）
+            val rankColor = MedalColors.of(rank) ?: Fusion.OnSurfaceFaint
             Box(
                 modifier = Modifier
                     .width(30.dp)
@@ -268,22 +264,5 @@ internal fun RankingRowCard(
 
 @Composable
 private fun RankingChip(text: String, accent: Boolean = false) {
-    Surface(
-        shape = RoundedCornerShape(6.dp),
-        color = if (accent) Fusion.Primary.copy(alpha = 0.12f) else Fusion.SurfaceAlt,
-    ) {
-        Text(
-            text,
-            modifier = Modifier.padding(horizontal = 5.dp, vertical = 1.dp),
-            style = MaterialTheme.typography.labelSmall,
-            color = if (accent) Fusion.Primary else Fusion.OnSurfaceFaint,
-            maxLines = 1,
-            softWrap = false,
-        )
-    }
+    FusionTagChip(text = text, accent = accent)
 }
-
-// 前三名金银铜：与 EmulatorRankBadge 同源，抽成常量避免两处漂移
-private val Color0xFFE0A82E = androidx.compose.ui.graphics.Color(0xFFE0A82E)
-private val Color0xFFA8B4C4 = androidx.compose.ui.graphics.Color(0xFFA8B4C4)
-private val Color0xFFC0764A = androidx.compose.ui.graphics.Color(0xFFC0764A)

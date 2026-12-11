@@ -124,6 +124,8 @@ internal fun EmulatorDetailDialog(
                             )
                         }
                     }
+                    // 状态胶囊与卡片口径一致（stale/dead/archived），不显 active
+                    EmulatorStatusBadge(entry.status, Modifier.padding(start = 6.dp))
                 }
                 // 中文名/中文作品名：详情页放在标题下面一行，不抢标题的位置
                 if (entry.nameZh.isNotBlank()) {
@@ -158,6 +160,24 @@ internal fun EmulatorDetailDialog(
                         )
                     }
                 }
+                // 与卡片同口径：runtime=desktop 且 kind=port 要提示「需 Winlator 运行」。
+                // 详情页是用户决定「下不下」的最后一站，这里缺位等于把坑留到安装后。
+                if (entry.kind == "port" && entry.runtime == "desktop") {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            Icons.Default.Info,
+                            contentDescription = null,
+                            modifier = Modifier.size(14.dp),
+                            tint = MaterialTheme.colorScheme.tertiary
+                        )
+                        Spacer(Modifier.width(4.dp))
+                        Text(
+                            appString(R.string.emulator_needs_winlator),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.tertiary
+                        )
+                    }
+                }
                 // EmuReady 社区数据入口（按模拟器名匹配，命中才显示）
                 // 快照：emuReadyInfo 是状态委托，两次读取间可能被后台协程置空
                 val erInfo = emuReadyInfo
@@ -182,9 +202,9 @@ internal fun EmulatorDetailDialog(
                             Icon(Icons.Default.Search, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
                             Spacer(Modifier.width(10.dp))
                             Column(modifier = Modifier.weight(1f)) {
-                                Text("EmuReady 社区数据", style = MaterialTheme.typography.titleSmall)
+                                Text(appString(R.string.emu_emuready_title), style = MaterialTheme.typography.titleSmall)
                                 Text(
-                                    "该模拟器在 EmuReady 有 ${erInfo.listingsCount} 条兼容性报告 · 点击查看推荐设置",
+                                    appString(R.string.emu_emuready_desc, erInfo.listingsCount),
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                                     maxLines = 2,
