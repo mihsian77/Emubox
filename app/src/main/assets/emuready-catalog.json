@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-09T04:04:44Z",
+ "generated_at": "2026-12-11T09:37:09Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -8,7 +8,7 @@
   "brands": 56,
   "socs": 210,
   "systems": 21,
-  "emulators": 50
+  "emulators": 52
  },
  "brands": [
   "ABXYLUTE",
@@ -192,7 +192,7 @@
    "modelName": "Thor Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 1645,
+   "listingsCount": 1646,
    "keys": [
     "thormax",
     "aynthormax"
@@ -236,7 +236,7 @@
    "modelName": "Pocket 5",
    "brandName": "Retroid",
    "socName": "Snapdragon 865",
-   "listingsCount": 1197,
+   "listingsCount": 1200,
    "keys": [
     "pocket5",
     "retroidpocket5"
@@ -247,7 +247,7 @@
    "modelName": "Thor Pro",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 626,
+   "listingsCount": 628,
    "keys": [
     "thorpro",
     "aynthorpro"
@@ -269,7 +269,7 @@
    "modelName": "Pocket 6",
    "brandName": "Retroid",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 412,
+   "listingsCount": 414,
    "keys": [
     "pocket6",
     "retroidpocket6"
@@ -463,6 +463,17 @@
    ]
   },
   {
+   "id": "1388de81-b4a8-4d0b-b0db-2b66a0ee8b66",
+   "modelName": "Odin 3 Pro",
+   "brandName": "AYN",
+   "socName": "Snapdragon 8 Elite",
+   "listingsCount": 99,
+   "keys": [
+    "odin3pro",
+    "aynodin3pro"
+   ]
+  },
+  {
    "id": "49886e75-a787-4800-8a52-f9164dfa53a2",
    "modelName": "Galaxy S23 (SD)",
    "brandName": "Samsung",
@@ -482,17 +493,6 @@
    "keys": [
     "steamdeck",
     "valvesteamdeck"
-   ]
-  },
-  {
-   "id": "1388de81-b4a8-4d0b-b0db-2b66a0ee8b66",
-   "modelName": "Odin 3 Pro",
-   "brandName": "AYN",
-   "socName": "Snapdragon 8 Elite",
-   "listingsCount": 98,
-   "keys": [
-    "odin3pro",
-    "aynodin3pro"
    ]
   },
   {
@@ -1035,6 +1035,17 @@
    ]
   },
   {
+   "id": "2ca3620b-54cc-4ac8-a9dc-36eb301f7adc",
+   "modelName": "9 Pro",
+   "brandName": "RedMagic",
+   "socName": "Snapdragon 8 Gen 3",
+   "listingsCount": 29,
+   "keys": [
+    "9pro",
+    "redmagic9pro"
+   ]
+  },
+  {
    "id": "39dd5045-3fe1-430e-aabe-19ef0b78a078",
    "modelName": "Galaxy S21 Ultra",
    "brandName": "Samsung",
@@ -1076,17 +1087,6 @@
    "keys": [
     "v60thinq",
     "lgv60thinq"
-   ]
-  },
-  {
-   "id": "2ca3620b-54cc-4ac8-a9dc-36eb301f7adc",
-   "modelName": "9 Pro",
-   "brandName": "RedMagic",
-   "socName": "Snapdragon 8 Gen 3",
-   "listingsCount": 27,
-   "keys": [
-    "9pro",
-    "redmagic9pro"
    ]
   },
   {
@@ -1233,6 +1233,17 @@
    ]
   },
   {
+   "id": "b30c5ddb-2ffe-41f1-aa26-1b8d126b1a5a",
+   "modelName": "Redmi Turbo 4 Pro",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 8s Gen 4",
+   "listingsCount": 21,
+   "keys": [
+    "redmiturbo4pro",
+    "xiaomiredmiturbo4pro"
+   ]
+  },
+  {
    "id": "07498bd9-3613-4ed9-b730-f147b6b80e94",
    "modelName": "Pocket Mini V2",
    "brandName": "Retroid",
@@ -1299,17 +1310,6 @@
    ]
   },
   {
-   "id": "b30c5ddb-2ffe-41f1-aa26-1b8d126b1a5a",
-   "modelName": "Redmi Turbo 4 Pro",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 8s Gen 4",
-   "listingsCount": 20,
-   "keys": [
-    "redmiturbo4pro",
-    "xiaomiredmiturbo4pro"
-   ]
-  },
-  {
    "id": "52221737-8369-4d4c-a9a8-1ed27e9c58a6",
    "modelName": "ROG Phone 9",
    "brandName": "ASUS",
@@ -1365,6 +1365,17 @@
    ]
   },
   {
+   "id": "871b1dc3-98d8-4ff6-9a77-b0e83ffe0b12",
+   "modelName": "Poco X3 Pro",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 860",
+   "listingsCount": 19,
+   "keys": [
+    "pocox3pro",
+    "xiaomipocox3pro"
+   ]
+  },
+  {
    "id": "00e2fdf2-2f2d-4a07-80ce-469523f3cfd3",
    "modelName": "Retro Mini PC AM01S (8745HS)",
    "brandName": "AYANEO",
@@ -1395,17 +1406,6 @@
    "keys": [
     "x7b",
     "honorx7b"
-   ]
-  },
-  {
-   "id": "871b1dc3-98d8-4ff6-9a77-b0e83ffe0b12",
-   "modelName": "Poco X3 Pro",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 860",
-   "listingsCount": 18,
-   "keys": [
-    "pocox3pro",
-    "xiaomipocox3pro"
    ]
   },
   {
@@ -1530,6 +1530,17 @@
    ]
   },
   {
+   "id": "894a884c-a3af-4c1c-8838-7e8da28ecc7d",
+   "modelName": "Galaxy A04",
+   "brandName": "Samsung",
+   "socName": "Helio P35",
+   "listingsCount": 16,
+   "keys": [
+    "galaxya04",
+    "samsunggalaxya04"
+   ]
+  },
+  {
    "id": "e2ce5d7f-6a5e-4598-b2da-dce108fab46f",
    "modelName": "Galaxy A54 5G",
    "brandName": "Samsung",
@@ -1626,17 +1637,6 @@
    "keys": [
     "pocketnova",
     "retroidpocketnova"
-   ]
-  },
-  {
-   "id": "894a884c-a3af-4c1c-8838-7e8da28ecc7d",
-   "modelName": "Galaxy A04",
-   "brandName": "Samsung",
-   "socName": "Helio P35",
-   "listingsCount": 15,
-   "keys": [
-    "galaxya04",
-    "samsunggalaxya04"
    ]
   },
   {
@@ -2839,6 +2839,17 @@
    ]
   },
   {
+   "id": "b7c4d540-f5e2-4e01-a972-b4fb5a959460",
+   "modelName": "Pixel 9 Pro XL",
+   "brandName": "Google",
+   "socName": "Tensor G4",
+   "listingsCount": 6,
+   "keys": [
+    "pixel9proxl",
+    "googlepixel9proxl"
+   ]
+  },
+  {
    "id": "5611ade2-9d01-4341-ae02-9712226065c3",
    "modelName": "Moto G200",
    "brandName": "Motorola",
@@ -3122,17 +3133,6 @@
    "keys": [
     "pixel6pro",
     "googlepixel6pro"
-   ]
-  },
-  {
-   "id": "b7c4d540-f5e2-4e01-a972-b4fb5a959460",
-   "modelName": "Pixel 9 Pro XL",
-   "brandName": "Google",
-   "socName": "Tensor G4",
-   "listingsCount": 5,
-   "keys": [
-    "pixel9proxl",
-    "googlepixel9proxl"
    ]
   },
   {
@@ -3422,6 +3422,17 @@
    ]
   },
   {
+   "id": "93510a1b-526e-49d3-9b4f-6bdcac60d949",
+   "modelName": "iPad A16",
+   "brandName": "Apple",
+   "socName": "A16 Bionic",
+   "listingsCount": 4,
+   "keys": [
+    "ipada16",
+    "appleipada16"
+   ]
+  },
+  {
    "id": "3555a69f-86ac-4e76-94a3-46cd907aa9da",
    "modelName": "iPhone 12 Pro",
    "brandName": "Apple",
@@ -3587,6 +3598,17 @@
    ]
   },
   {
+   "id": "575a678a-c703-4738-8c17-e51aa4ecd075",
+   "modelName": "Galaxy S26",
+   "brandName": "Samsung",
+   "socName": "Exynos 2600",
+   "listingsCount": 4,
+   "keys": [
+    "galaxys26",
+    "samsunggalaxys26"
+   ]
+  },
+  {
    "id": "1ff5ccc0-036f-46fa-8631-3790a0bec0a6",
    "modelName": "Galaxy Tab S6",
    "brandName": "Samsung",
@@ -3639,6 +3661,17 @@
    "keys": [
     "smartpro",
     "trimuismartpro"
+   ]
+  },
+  {
+   "id": "eb039b37-6f1e-416a-915b-3b41aa2542c3",
+   "modelName": "iQOO 15R",
+   "brandName": "Vivo",
+   "socName": "Snapdragon 8 Gen 5",
+   "listingsCount": 4,
+   "keys": [
+    "iqoo15r",
+    "vivoiqoo15r"
    ]
   },
   {
@@ -3771,17 +3804,6 @@
    "keys": [
     "rgcubexx",
     "anbernicrgcubexx"
-   ]
-  },
-  {
-   "id": "93510a1b-526e-49d3-9b4f-6bdcac60d949",
-   "modelName": "iPad A16",
-   "brandName": "Apple",
-   "socName": "A16 Bionic",
-   "listingsCount": 3,
-   "keys": [
-    "ipada16",
-    "appleipada16"
    ]
   },
   {
@@ -4060,17 +4082,6 @@
    ]
   },
   {
-   "id": "575a678a-c703-4738-8c17-e51aa4ecd075",
-   "modelName": "Galaxy S26",
-   "brandName": "Samsung",
-   "socName": "Exynos 2600",
-   "listingsCount": 3,
-   "keys": [
-    "galaxys26",
-    "samsunggalaxys26"
-   ]
-  },
-  {
    "id": "b6d28773-95eb-4af0-b94a-53f72acd7f56",
    "modelName": "Galaxy Tab A7",
    "brandName": "Samsung",
@@ -4145,17 +4156,6 @@
    "keys": [
     "v30",
     "vivov30"
-   ]
-  },
-  {
-   "id": "eb039b37-6f1e-416a-915b-3b41aa2542c3",
-   "modelName": "iQOO 15R",
-   "brandName": "Vivo",
-   "socName": "Snapdragon 8 Gen 5",
-   "listingsCount": 3,
-   "keys": [
-    "iqoo15r",
-    "vivoiqoo15r"
    ]
   },
   {
@@ -9077,7 +9077,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6346,
+   "listings": 6351,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9090,7 +9090,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3434,
+   "listings": 3437,
    "description": ""
   },
   {
@@ -9103,7 +9103,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2045,
+   "listings": 2047,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -9116,7 +9116,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 1933,
+   "listings": 1935,
    "description": "Citron - Nintendo Homebrew Emulator 🍋 Welcome to Citron, a cutting-edge Nintendo Homebrew emulator designed to deliver an optimized experience for playing your favorite games and exploring new ones. Citron is a high-performance and easy-to-use emulator, tailored for enthusiasts a"
   },
   {
@@ -9182,7 +9182,7 @@
    "systems": [
     "nintendo_3ds"
    ],
-   "listings": 263,
+   "listings": 266,
    "description": "Azahar is an open-source 3DS emulator project based on Citra. It was created from the merging of PabloMK7's Citra fork and the Lime3DS project, both of which emerged shortly after Citra was taken down. The goal of this project is to be the de-facto platform for future development"
   },
   {
@@ -9339,7 +9339,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 66,
+   "listings": 67,
    "description": ""
   },
   {
@@ -9451,6 +9451,19 @@
    "description": ""
   },
   {
+   "id": "d887dca2-3217-4e79-ae7f-35f876935271",
+   "name": "ARMSX3",
+   "logo": "armsx3.webp",
+   "repositoryUrl": "https://github.com/ARMSX2/ARMSX3",
+   "officialUrl": "https://github.com/ARMSX2/ARMSX3",
+   "androidRepoUrl": "https://github.com/ARMSX2/ARMSX3",
+   "systems": [
+    "sony_playstation_3"
+   ],
+   "listings": 18,
+   "description": ""
+  },
+  {
    "id": "fb7d52ac-3461-4b0e-a2c1-b2b71c60f552",
    "name": "Skyline",
    "logo": "skyline.png",
@@ -9461,19 +9474,6 @@
     "nintendo_switch"
    ],
    "listings": 17,
-   "description": ""
-  },
-  {
-   "id": "d887dca2-3217-4e79-ae7f-35f876935271",
-   "name": "ARMSX3",
-   "logo": "armsx3.webp",
-   "repositoryUrl": "https://github.com/ARMSX2/ARMSX3",
-   "officialUrl": "https://github.com/ARMSX2/ARMSX3",
-   "androidRepoUrl": "https://github.com/ARMSX2/ARMSX3",
-   "systems": [
-    "sony_playstation_3"
-   ],
-   "listings": 16,
    "description": ""
   },
   {
@@ -9701,6 +9701,32 @@
    "description": ""
   },
   {
+   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
+   "name": "touchHLE",
+   "logo": "touchhle.webp",
+   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
+   "officialUrl": "https://github.com/touchHLE/touchHLE",
+   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
+   "systems": [
+    "apple_ios"
+   ],
+   "listings": 0,
+   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
+  },
+  {
+   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
+   "name": "Xendroid+",
+   "logo": "xendroid-plus.webp",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox_360"
+   ],
+   "listings": 0,
+   "description": ""
+  },
+  {
    "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
    "name": "NX",
    "logo": "nx.webp",
@@ -9715,17 +9741,17 @@
    "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
   },
   {
-   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
-   "name": "touchHLE",
-   "logo": "touchhle.webp",
-   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
-   "officialUrl": "https://github.com/touchHLE/touchHLE",
-   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
+   "id": "d50f4cbd-baaf-47a0-a1e4-b1bf93e0edcf",
+   "name": "XenDroid",
+   "logo": "xendroid.webp",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
    "systems": [
-    "apple_ios"
+    "microsoft_xbox_360"
    ],
    "listings": 0,
-   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
+   "description": ""
   }
  ]
 }
