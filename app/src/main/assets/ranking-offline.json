@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:49:36+00:00",
+  "updated_at": "2026-12-11T18:03:38+00:00",
   "methodology": "family-aggregated / multi-axis / no-composite-score",
   "coverage": {
     "entries": 862,
@@ -488,7 +488,7 @@
           "rep_id": "producdevity-gamehub",
           "rep_name": "GameHub（官方）",
           "repo_url": "https://gamehub.xiaoji.com/zh-cn",
-          "logo_url": "",
+          "logo_url": "icons/producdevity-gamehub.png",
           "section": "windows-compat",
           "platforms": [
             "windows-pc"
@@ -1866,7 +1866,7 @@
           "stars_rep": 2580,
           "stars_max": 2580,
           "latest_date": "2026-08-25T17:54:43Z",
-          "days_since_release": 107,
+          "days_since_release": 108,
           "days_since_push": 9,
           "family_days_since_push": 9,
           "official": true,
@@ -2753,7 +2753,7 @@
           "rep_id": "producdevity-gamehub",
           "rep_name": "GameHub（官方）",
           "repo_url": "https://gamehub.xiaoji.com/zh-cn",
-          "logo_url": "",
+          "logo_url": "icons/producdevity-gamehub.png",
           "section": "windows-compat",
           "platforms": [
             "windows-pc"
@@ -3171,7 +3171,7 @@
           "stars_rep": 2580,
           "stars_max": 2580,
           "latest_date": "2026-08-25T17:54:43Z",
-          "days_since_release": 107,
+          "days_since_release": 108,
           "days_since_push": 9,
           "family_days_since_push": 9,
           "official": true,
