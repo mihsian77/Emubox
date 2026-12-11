@@ -36,7 +36,8 @@ HTML = os.path.join(ROOT, "ranking-board.html")
 # App 离线兜底：只带榜体，不带 families 大表（743 行明细 App 用不上，省 500KB+）
 OFFLINE = os.path.join(ROOT, "app", "src", "main", "assets", "ranking-offline.json")
 
-SECTION_ORDER = ["console-emulation", "windows-compat", "native-port", "vn-engine", "virtualization", "frontend-tool"]
+SECTION_ORDER = ["console-emulation", "windows-compat", "native-port", "vn-engine",
+                 "virtualization", "frontend-tool", "terminal-env"]
 SECTION_LABEL = {
     "console-emulation": "主机模拟",
     "windows-compat": "Windows 兼容层",
@@ -44,6 +45,7 @@ SECTION_LABEL = {
     "vn-engine": "视觉小说引擎",
     "virtualization": "虚拟机",
     "frontend-tool": "前端与工具",
+    "terminal-env": "终端与 Linux 环境",
 }
 
 

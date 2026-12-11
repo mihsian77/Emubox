@@ -72,6 +72,19 @@ HOSTS = {"android", "windows", "macos", "linux", "ios",
          "switch2", "ps4"}
 STATUS = {"active", "stale", "dead", "archived", "community"}
 KINDS = {"emulator", "port", "frontend", "tool", "engine"}
+
+# section / category：分区枚举（S2-4 起新增 terminal-env「终端与 Linux 环境」）。
+# 只对 emulator-registry.json 强校验——emulator-ranking.json 是旧社区榜，
+# category 用的是英文专区名（Winlator / PC Emulator …），不在本枚举内。
+SECTIONS = {"console-emulation", "windows-compat", "native-port",
+            "frontend-tool", "terminal-env", "vn-engine"}
+CATEGORIES = {"主机模拟", "Windows 兼容层", "原生移植", "前端与工具",
+              "终端与 Linux 环境", "视觉小说引擎"}
+
+# platforms 值域以 derive_platform_families.py 为唯一源（硬件家族键 + 形态/题材值），
+# 新增平台 slug 先在那边登记，这里自动跟上，避免枚举漂移。
+from derive_platform_families import FAMILIES as _PF_FAMILIES, NON_PLATFORM as _PF_NON  # noqa: E402
+PLATFORM_SLUGS = {p for _, (_, _ps) in _PF_FAMILIES.items() for p in _ps} | set(_PF_NON)
 # download_kind 曾是三对近义方言并存（github-releases / github-release、
 # play / official-play / google-play、official-site / official-web）+ 341 条空值。
 # 2026-11-20 由 scripts/derive_download_kind.py 统一为「链接指向哪种获取方式」，
@@ -145,6 +158,23 @@ def check_entry(path, i, e):
     for h in e.get("hosts") or []:
         if h not in HOSTS:
             p.append(f"{where}: hosts 含未知值 {h!r}")
+    for pv in e.get("platforms") or []:
+        if pv not in PLATFORM_SLUGS:
+            p.append(f"{where}: platforms 含未知值 {pv!r}（新增 slug 先登记 "
+                     f"scripts/derive_platform_families.py）")
+    if path.endswith("emulator-registry.json"):
+        sec = e.get("section")
+        if sec is not None and sec not in SECTIONS:
+            p.append(f"{where}: section={sec!r} 不在 {sorted(SECTIONS)}")
+        cat = e.get("category")
+        if cat is not None and cat not in CATEGORIES:
+            p.append(f"{where}: category={cat!r} 不在 {sorted(CATEGORIES)}")
+        # S2-4 起的完备性硬约束：二级分类与平台轴不允许留白
+        # （platforms 推不出时手工指定，推不出就查上游 README，别留空）
+        if not e.get("subcategory"):
+            p.append(f"{where}: 缺 subcategory（跑 scripts/derive_subcategory.py 派生）")
+        if not e.get("platforms"):
+            p.append(f"{where}: 缺 platforms（跑什么游戏/主机必须有值，空值会让分类与筛选失真）")
     rt = e.get("runtime")
     if rt is not None and rt not in RUNTIMES:
         p.append(f"{where}: runtime={rt!r} 不在 {sorted(RUNTIMES)}")
