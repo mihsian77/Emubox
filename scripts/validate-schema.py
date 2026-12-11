@@ -276,6 +276,13 @@ def main():
             continue
         ems = d.get("emulators") or []
         total += len(ems)
+        # 顶层 count 必须与数组一致：陈旧 count（停在 853 而数组 860）曾误导
+        # 分析方按 count/updated_at 判源新鲜度（2026-12-11 条数对账事故）。
+        # 入库后跑 scripts/refresh_registry_meta.py 刷新。
+        if "count" in d and "emulators" in d and d["count"] != len(ems):
+            problems.append(
+                f"{path}: count={d['count']} 与 emulators 数组 {len(ems)} 不一致"
+                f"（跑 scripts/refresh_registry_meta.py）")
         seen = set()
         for i, e in enumerate(ems):
             problems += check_entry(path, i, e)
