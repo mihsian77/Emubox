@@ -405,7 +405,7 @@ private suspend fun ensureFileNotExists(context: Context, desiredName: String, s
         withContext(Dispatchers.Main) {
             Toast.makeText(
                 context,
-                "文件已存在：$desiredName（如需重新下载请先删除旧文件）",
+                appStringFor(context, SettingsManager.getAppLanguage(), R.string.dl_file_exists, desiredName),
                 Toast.LENGTH_LONG
             ).show()
         }
@@ -1138,7 +1138,7 @@ private suspend fun transferExistingDownload(
                         )
                         Toast.makeText(
                             context,
-                            "校验失败，已删除：$fileName",
+                            appStringFor(context, SettingsManager.getAppLanguage(), R.string.dl_verify_failed_deleted, fileName),
                             Toast.LENGTH_LONG
                         ).show()
                     }
@@ -1385,7 +1385,7 @@ private suspend fun downloadFileWithProgress(
             val backoffMs = (1L shl (attempt - 1)) * 1000L
             Log.i(TAG, "下载失败，${backoffMs / 1000}s 后重试（第 ${attempt + 1}/$MAX_ATTEMPTS 次）")
             withContext(Dispatchers.Main) {
-                Toast.makeText(context, "下载中断，${backoffMs / 1000}s 后自动重试（${attempt + 1}/$MAX_ATTEMPTS）", Toast.LENGTH_SHORT).show()
+                Toast.makeText(context, appStringFor(context, SettingsManager.getAppLanguage(), R.string.dl_retry_in, (backoffMs / 1000).toInt(), attempt + 1, MAX_ATTEMPTS), Toast.LENGTH_SHORT).show()
             }
             delay(backoffMs)
         }

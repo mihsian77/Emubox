@@ -313,7 +313,7 @@ private fun ComponentBundleSection(sources: List<ComponentSource>) {
                                     } else if (r != null && r.failed.isNotEmpty()) {
                                         Toast.makeText(
                                             context,
-                                            "完成 ${r.success.size}，失败 ${r.failed.size} 个（可点击重试）",
+                                            appStringFor(context, SettingsManager.getAppLanguage(), R.string.comp_batch_done, r.success.size, r.failed.size),
                                             Toast.LENGTH_LONG
                                         ).show()
                                     }

@@ -157,7 +157,7 @@ jobs:
         id: ver
         run: |
           # 版本号由 gradle 里的基线派生（1.4.0-pre → v1.4.0-pre），只用于 Actions 产物命名；
-          # 真正对外发布在 prerelease.yml，那边从 tag 反解析版本，两边读数一致。
+          # 对外预发布走独立仓 Emubox-releases（version.json + UpdateManager），主仓只出 tag 前的校验包。
           # 构建序号只进 versionName，不进 tag —— 发布列表里不会堆出一串 pre.1 / pre.2 / pre.77。
           BASE=$(grep -oP '"\K[0-9]+\.[0-9]+\.[0-9]+(?=-pre")' app/build.gradle.kts | head -1)
           BASE=${BASE:-1.4.0}
@@ -191,5 +191,5 @@ jobs:
             app/build/outputs/apk/release/*.apk
 
 # 预发布不在这里发了：推 main 只做校验和编译，产物留在 Actions 的 emubox-apks。
-# 发布改成只认 tag（见 prerelease.yml）——以前每次 push 都强制移动 v1.4.0-pre 并重传 APK，
-# 用户正好在下载中途赶上换包，就会拼出「前半段旧包 + 后半段新包」的坏文件。
+# 对外发布两条线：预发布走独立仓 Emubox-releases（version.json）；正式版打 v* tag 见 release.yml。
+# 不跟每次 push 换包的原因：用户正好在下载中途赶上替换，会拼出「前半段旧包 + 后半段新包」的坏文件。

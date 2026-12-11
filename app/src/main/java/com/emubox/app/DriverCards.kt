@@ -111,7 +111,7 @@ internal fun DriverRecommendationCard(
                 TurnipSupport.NONE -> MaterialTheme.colorScheme.onSecondaryContainer
             }
             Text(
-                "主推 ${route.primaryRoute} · 备选 ${route.secondaryRoute}",
+                appString(R.string.drv_route_line, route.primaryRoute, route.secondaryRoute),
                 style = MaterialTheme.typography.bodySmall,
                 color = routeColor
             )
@@ -365,7 +365,7 @@ private fun DriverRecommendRow(
                 }
                 if (onOpenDriverFiles != null) {
                     TextButton(onClick = { onOpenDriverFiles(entry.id) }) {
-                        Text("全部版本与说明", style = MaterialTheme.typography.labelMedium)
+                        Text(appString(R.string.drv_all_versions), style = MaterialTheme.typography.labelMedium)
                     }
                 }
             }
@@ -759,53 +759,38 @@ internal fun SourcePickerCard(
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis
                         )
-                        // 优先级标签（推荐 / 专属 / 通用），停更优先显示停更
+                        // 优先级标签（推荐 / 专属 / 通用），停更优先显示停更。
+                        // 统一走 FusionTagChip，不再各挂一套 Material SuggestionChip 色板。
                         if (!currentArchived && currentCategory == "recommended") {
                             Spacer(Modifier.width(6.dp))
-                            SuggestionChip(
-                                onClick = {},
-                                label = { Text(appString(R.string.category_recommended)) },
-                                colors = SuggestionChipDefaults.suggestionChipColors(
-                                    containerColor = MaterialTheme.colorScheme.primaryContainer,
-                                    labelColor = MaterialTheme.colorScheme.onPrimaryContainer
-                                )
+                            FusionTagChip(
+                                appString(R.string.category_recommended),
+                                accent = true
                             )
                         }
                         if (!currentArchived && currentCategory == "exclusive") {
                             Spacer(Modifier.width(6.dp))
-                            SuggestionChip(
-                                onClick = {},
-                                label = { Text(appString(R.string.category_exclusive)) },
-                                colors = SuggestionChipDefaults.suggestionChipColors(
-                                    containerColor = MaterialTheme.colorScheme.tertiaryContainer,
-                                    labelColor = MaterialTheme.colorScheme.onTertiaryContainer
-                                )
+                            FusionTagChip(
+                                appString(R.string.category_exclusive),
+                                containerColor = MaterialTheme.colorScheme.tertiaryContainer,
+                                contentColor = MaterialTheme.colorScheme.onTertiaryContainer
                             )
                         }
                         if (!currentArchived && currentCategory == "general") {
                             Spacer(Modifier.width(6.dp))
-                            SuggestionChip(
-                                onClick = {},
-                                label = { Text(appString(R.string.category_general)) },
-                                colors = SuggestionChipDefaults.suggestionChipColors(
-                                    containerColor = MaterialTheme.colorScheme.surfaceVariant,
-                                    labelColor = MaterialTheme.colorScheme.onSurfaceVariant
-                                )
+                            FusionTagChip(
+                                appString(R.string.category_general),
+                                containerColor = MaterialTheme.colorScheme.surfaceVariant,
+                                contentColor = MaterialTheme.colorScheme.onSurfaceVariant
                             )
                         }
                         if (currentExperimental) {
                             Spacer(Modifier.width(6.dp))
-                            SuggestionChip(
-                                onClick = {},
-                                label = { Text(appString(R.string.experimental)) }
-                            )
+                            FusionTagChip(appString(R.string.experimental))
                         }
                         if (currentArchived) {
                             Spacer(Modifier.width(6.dp))
-                            SuggestionChip(
-                                onClick = {},
-                                label = { Text(appString(R.string.source_archived)) }
-                            )
+                            FusionTagChip(appString(R.string.source_archived))
                         }
                     }
                     if (currentDescription.isNotBlank()) {
@@ -1037,13 +1022,13 @@ private fun RutabagaDriverCard(
                 Icon(Icons.Default.Memory, null, tint = MaterialTheme.colorScheme.primary)
                 Spacer(Modifier.width(8.dp))
                 Text(
-                    "Rutabaga（Turnip 驱动，banner 社区源）",
+                    appString(R.string.drv_rutabaga_title),
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold
                 )
             }
             Text(
-                "Mesa Turnip 的 Rutabaga 实验构建，以 WCP 打包分发，Adreno 6xx/7xx 适用。版本随上游发布更新。",
+                appString(R.string.drv_rutabaga_desc),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(top = 6.dp, bottom = 10.dp)
@@ -1056,7 +1041,7 @@ private fun RutabagaDriverCard(
                     Text(c.verName, style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     Spacer(Modifier.weight(1f))
                     OutlinedButton(onClick = { onDownload(c) }, contentPadding = PaddingValues(horizontal = 10.dp, vertical = 2.dp)) {
-                        Text("下载", style = MaterialTheme.typography.labelSmall)
+                        Text(appString(R.string.drv_download), style = MaterialTheme.typography.labelSmall)
                     }
                 }
             }
@@ -1247,17 +1232,7 @@ private fun SourcePickerGridCard(
 /** 来源卡片/列表用的小标签 chip */
 @Composable
 private fun TagChip(text: String, color: Color) {
-    Surface(
-        shape = RoundedCornerShape(8.dp),
-        color = color.copy(alpha = 0.14f)
-    ) {
-        Text(
-            text,
-            style = MaterialTheme.typography.labelSmall,
-            color = color,
-            modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
-        )
-    }
+    FusionTagChip(text = text, containerColor = color.copy(alpha = 0.14f), contentColor = color)
 }
 
 @Composable

@@ -113,3 +113,22 @@ object Fusion {
     val Success get() = palette.success
     val OnSuccess get() = palette.onSuccess
 }
+
+/**
+ * 名次奖牌色（前三金银铜）：全库唯一点。
+ * EmulatorRankBadge（社区榜徽章）与 RankingBoardsUi（五轴榜单行）共用，
+ * 避免两处各写一份字面量后漂移。
+ */
+object MedalColors {
+    val Gold = Color(0xFFE0A82E)
+    val Silver = Color(0xFFA8B4C4)
+    val Bronze = Color(0xFFC0764A)
+
+    /** rank 1/2/3 → 金银铜；其余名次或不在榜（0）返回 null，由调用方决定中性色 */
+    fun of(rank: Int): Color? = when (rank) {
+        1 -> Gold
+        2 -> Silver
+        3 -> Bronze
+        else -> null
+    }
+}

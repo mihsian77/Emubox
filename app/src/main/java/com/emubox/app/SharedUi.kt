@@ -30,27 +30,74 @@ internal fun FusionFilterChip(
     label: String,
     selected: Boolean,
     onClick: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
 ) {
+    val active = selected && enabled
     Box(
         modifier = modifier
             .clip(RoundedCornerShape(10.dp))
             .background(
-                if (selected) Brush.linearGradient(colors = listOf(Fusion.GradientStart, Fusion.GradientEnd))
+                if (active) Brush.linearGradient(colors = listOf(Fusion.GradientStart, Fusion.GradientEnd))
                 else androidx.compose.ui.graphics.SolidColor(Fusion.SurfaceAlt)
             )
-            .border(1.dp, if (selected) Color.Transparent else Fusion.BorderAlt, RoundedCornerShape(10.dp))
-            .clickable(onClick = onClick)
+            .border(1.dp, if (active) Color.Transparent else Fusion.BorderAlt, RoundedCornerShape(10.dp))
+            .clickable(enabled = enabled, onClick = onClick)
             .padding(horizontal = 14.dp, vertical = 7.dp)
     ) {
         Text(
             label,
             fontSize = 13.sp,
-            color = if (selected) Color.White else Fusion.OnSurfaceDim,
-            fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal,
+            color = if (active) Color.White else Fusion.OnSurfaceDim.copy(alpha = if (enabled) 1f else 0.45f),
+            fontWeight = if (active) FontWeight.Bold else FontWeight.Normal,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis
         )
+    }
+}
+
+/**
+ * 标签 chip（只读）：驱动/组件/运行库/下载页的分类标签统一走这里，
+ * 不再各页各写一套 SuggestionChip / AssistChip / Surface 徽章。
+ * 样式与 RankingChip / EmulatorStatusBadge 同族：6dp 圆角 + 淡底 + 小号字。
+ *
+ * @param accent 真 = 主色淡底强调（推荐/选中语义）
+ * @param containerColor/contentColor 显式色对（推荐/专属/通用这类语义分档），
+ *   传了就盖过 accent 的默认取色；不传则回落 Fusion 色板。
+ */
+@Composable
+internal fun FusionTagChip(
+    text: String,
+    modifier: Modifier = Modifier,
+    accent: Boolean = false,
+    containerColor: Color? = null,
+    contentColor: Color? = null,
+    leadingIcon: (@Composable () -> Unit)? = null,
+) {
+    val bg = containerColor
+        ?: if (accent) Fusion.Primary.copy(alpha = 0.12f) else Fusion.SurfaceAlt
+    val fg = contentColor
+        ?: if (accent) Fusion.Primary else Fusion.OnSurfaceFaint
+    Surface(
+        modifier = modifier,
+        shape = RoundedCornerShape(6.dp),
+        color = bg,
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(4.dp),
+        ) {
+            leadingIcon?.invoke()
+            Text(
+                text,
+                style = MaterialTheme.typography.labelSmall,
+                color = fg,
+                maxLines = 1,
+                softWrap = false,
+                overflow = TextOverflow.Ellipsis,
+            )
+        }
     }
 }
 

@@ -271,34 +271,28 @@ fun DriverRenderCheckCard(
                         .horizontalScroll(rememberScrollState()),
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    FilterChip(
+                    // 驱动选择 chip 走 FusionFilterChip：Material FilterChip 默认色板
+                    // 与全库 chip 双样式并存，选中态还容易被 container 映射拖成灰底
+                    FusionFilterChip(
+                        label = appString(R.string.driver_check_use_system),
                         selected = selected == null,
                         onClick = {
                             selected = null
                             if (state !is DriverCheckState.Running) state = DriverCheckState.Idle
                         },
                         enabled = state !is DriverCheckState.Running,
-                        label = { Text(appString(R.string.driver_check_use_system), style = MaterialTheme.typography.labelSmall) },
-                        colors = FilterChipDefaults.filterChipColors(),
                     )
                     drivers.forEach { d ->
                         val blocked = verdictOf(d) != DriverDirectLoadGate.Verdict.LOADABLE
-                        FilterChip(
+                        FusionFilterChip(
+                            label = d.label,
                             selected = selected?.id == d.id,
                             onClick = {
-                                if (blocked) return@FilterChip
+                                if (blocked) return@FusionFilterChip
                                 selected = d
                                 if (state !is DriverCheckState.Running) state = DriverCheckState.Idle
                             },
                             enabled = state !is DriverCheckState.Running && !blocked,
-                            label = {
-                                Text(
-                                    d.label,
-                                    style = MaterialTheme.typography.labelSmall,
-                                    maxLines = 1,
-                                    overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
-                                )
-                            },
                         )
                     }
                 }
@@ -379,7 +373,7 @@ fun DriverRenderCheckCard(
                     BenchRow("综合分", "${b.totalScore}")
                 } else {
                     Text(
-                        "跑分未完成：${b.errorMessage ?: b.errorCode ?: "未知原因"}",
+                        appString(R.string.drv_bench_unfinished, b.errorMessage ?: b.errorCode ?: appString(R.string.common_unknown)),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.error,
                     )

@@ -34,6 +34,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.emubox.app.ui.theme.Fusion
+import com.emubox.app.ui.theme.MedalColors
 import kotlinx.coroutines.launch
 import java.util.*
 
@@ -826,12 +827,7 @@ private fun emulatorHostLabel(hosts: List<String>): String {
 @Composable
 internal fun EmulatorRankBadge(rank: Int, modifier: Modifier = Modifier) {
     if (rank !in 1..99) return
-    val rankColor = when (rank) {
-        1 -> Color(0xFFE0A82E)
-        2 -> Color(0xFFA8B4C4)
-        3 -> Color(0xFFC0764A)
-        else -> MaterialTheme.colorScheme.onSurfaceVariant
-    }
+    val rankColor = MedalColors.of(rank) ?: MaterialTheme.colorScheme.onSurfaceVariant
     Surface(
         modifier = modifier,
         shape = RoundedCornerShape(6.dp),
@@ -1759,7 +1755,7 @@ internal fun ArtifactSummaryBlock(entry: EmulatorEntry) {
                 ?.filterNot { isNoiseAsset(it.name) }.orEmpty()
             val totalCount = if (visible.isNotEmpty()) visible.size else a.displayTotal
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("发布文件", style = MaterialTheme.typography.titleSmall)
+                Text(appString(R.string.emu_release_files), style = MaterialTheme.typography.titleSmall)
                 Spacer(Modifier.weight(1f))
                 Text(
                     if (totalCount == 0) "无" else "共 $totalCount 个",

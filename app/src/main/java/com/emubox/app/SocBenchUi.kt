@@ -346,7 +346,7 @@ internal fun BenchEngineCard(context: Context, gpuModel: String = "") {
                             color = MaterialTheme.colorScheme.primaryContainer
                         ) {
                             Text(
-                                "安兔兔 ${info.antutuTotal}",
+                                appString(R.string.bench_antutu_total, info.antutuTotal),
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onPrimaryContainer,
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
@@ -363,7 +363,7 @@ internal fun BenchEngineCard(context: Context, gpuModel: String = "") {
                     val fmt = { v: Long -> String.format("%,d", v) }
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(
-                            "本机机型跑分",
+                            appString(R.string.bench_device_score),
                             style = MaterialTheme.typography.labelMedium,
                             fontWeight = androidx.compose.ui.text.font.FontWeight.Bold
                         )
@@ -387,10 +387,10 @@ internal fun BenchEngineCard(context: Context, gpuModel: String = "") {
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         db.cpuScore?.let { Text("CPU ${fmt(it)}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
                         db.gpuScore?.let { Text("GPU ${fmt(it)}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
-                        Text("配置 ${db.soc}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        Text(appString(R.string.bench_config_soc, db.soc), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
                     Text(
-                        "安兔兔 V10 手机榜按具体机型计分；处理器分为 SoC 天梯口径，两者口径不同",
+                        appString(R.string.bench_score_note),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.9f)
                     )
@@ -677,7 +677,7 @@ private fun BenchGenerationBars(data: List<Triple<String, String, Long>>) {
         }
         Spacer(Modifier.height(2.dp))
         Text(
-            "同家族 ${data.size} 代按发布年排序（分数条按总分归一化）",
+            appString(R.string.bench_family_generations, data.size),
             style = MaterialTheme.typography.labelSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )

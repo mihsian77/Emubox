@@ -61,18 +61,21 @@ private fun fusionScheme(dark: Boolean, accent: Accent? = null): ColorScheme {
     return base.copy(
         primary = accent?.primary ?: p.primary,
         onPrimary = if (dark) Color(0xFF06231F) else Color.White,
-        primaryContainer = accent?.primaryContainer ?: p.surfaceAlt,
-        onPrimaryContainer = p.onSurface,
+        // container 一族原先全部落回 surfaceAlt（灰）——FilledTonalButton、FilterChip
+        // 选中态、SuggestionChip 跟着发灰，这就是「主 CTA 灰底」的来源。
+        // 现在各用同色相的淡/深容器色，按钮和 chip 才能和 FusionFilterChip 的渐变蓝站同一队。
+        primaryContainer = accent?.primaryContainer ?: if (dark) Color(0xFF2B3A5C) else Color(0xFFD9E2FF),
+        onPrimaryContainer = if (dark) Color(0xFFD9E2FF) else Color(0xFF0B2A5A),
         secondary = accent?.secondary ?: p.secondary,
         onSecondary = if (dark) Color(0xFF1A1030) else Color.White,
-        secondaryContainer = p.surfaceAlt,
-        onSecondaryContainer = p.onSurface,
+        secondaryContainer = if (dark) Color(0xFF3A2F55) else Color(0xFFE8DDFF),
+        onSecondaryContainer = if (dark) Color(0xFFE8DDFF) else Color(0xFF2A1B4D),
         // tertiary 一族原来漏了映射 → 沿用 darkColorScheme() 的番茄紫，
         // 这就是「指南页图标盒是粉的、组件页卡片发紫」的来源。
         tertiary = accent?.tertiary ?: p.secondary,
         onTertiary = if (dark) Color(0xFF1A1030) else Color.White,
-        tertiaryContainer = accent?.tertiaryContainer ?: p.surfaceAlt,
-        onTertiaryContainer = p.onSurface,
+        tertiaryContainer = accent?.tertiaryContainer ?: if (dark) Color(0xFF3A2F55) else Color(0xFFF0E6FF),
+        onTertiaryContainer = if (dark) Color(0xFFF0E6FF) else Color(0xFF2A1B4D),
         background = p.background,
         onBackground = p.onSurface,
         surface = p.surface,
