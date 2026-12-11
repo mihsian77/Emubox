@@ -620,7 +620,10 @@ fun ComponentScreen(
     val discoveredComponentTypes = componentCatalogs.values
         .flatMap { it.keys }
         .distinct()
-        .filterNot { it in preferredComponentOrder || it.equals("Turnip", ignoreCase = true) }
+        // 大小写归一才不重名：manifest 若给 "fexcore" 而首选列表是 "FEXCore"，
+        // 精确 in 匹配漏过 → 列表尾部多出一行小写重复（FEXCore 重名的机制）。
+        // Turnip 早就是 equals(ignoreCase)，8 个首选类型此前漏了同样处理。
+        .filterNot { key -> preferredComponentOrder.any { it.equals(key, true) } || key.equals("Turnip", true) }
         .sorted()
     val componentOrder = preferredComponentOrder + discoveredComponentTypes
     val componentSourceSelections = remember { mutableStateMapOf<String, String>() }

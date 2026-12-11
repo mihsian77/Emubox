@@ -2300,7 +2300,7 @@
       "maturity": "beta",
       "stars": 162,
       "description": "三星 Xclipse 的 Vortek 驱动包，按 Exynos 机型分包，Winlator 直接加载",
-      "notes": "2.1（2026-06-06）起 release 直接发 MdiEx v3.2 包；与 avavo/MdiEx 同源，互为 companion。Nativo 包走原生路径，不经 Vortek",
+      "notes": "2.1（2026-06-06）起 release 直接发 MdiEx v3.2 包；与 avavo/MdiEx 同源，互为 companion。Nativo 包走原生路径，不经 Vortek gpu_models 记 Exynos SoC 型号（非 GPU 型号），与 940 口径不同源。",
       "companion": [
         "xclipse-mdix"
       ],
@@ -2341,7 +2341,7 @@
       "maturity": "experimental",
       "stars": 17,
       "description": "Xclipse 的实验性 Vulkan 兼容层，按 Exynos 机型分包，含 Nativo 原生路径",
-      "notes": "v3.6（2026-06-24）比 ExynosTools 2.1 新一版、机型多 4 个；两条同源，优先装这条",
+      "notes": "v3.6（2026-06-24）比 ExynosTools 2.1 新一版、机型多 4 个；两条同源，优先装这条 gpu_models 记 Exynos SoC 型号（非 GPU 型号），与 940 口径不同源。",
       "companion": [
         "xclipse-exynostools"
       ],

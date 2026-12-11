@@ -246,6 +246,11 @@ object DriverRegistryRepository {
                         // "匹配了 610"。命中值 + 支持总数，信息量不减又不误导。
                         val hitModel = if (vendorKey == "mali") maliModel else deviceInfo.gpuModel
                         reasons.add("精确匹配本机 GPU $hitModel（该源共支持 ${entry.gpuModels.size} 个型号）")
+                    } else if (vendorKey == "xclipse") {
+                        // Xclipse 条目存在两种型号口径：GPU 型号（940）与 Exynos SoC 型号
+                        // （2200/2400）。设备侧只能读到 GPU 型号，SoC 口径的条目永远
+                        // "不命中"——不扣分，只标注口径差异，避免被误判为「非本机型号」。
+                        reasons.add("支持 ${entry.gpuModels.joinToString("/")}（按 SoC 口径登记）")
                     } else {
                         score -= 20
                         reasons.add("支持 ${entry.gpuModels.joinToString("/")}（非本机型号）")

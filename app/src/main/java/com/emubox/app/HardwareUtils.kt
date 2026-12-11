@@ -95,6 +95,11 @@ fun detectGpuModel(gpuString: String): String {
     // Adreno: Adreno 740
     Regex("Adreno.*?(\\d{3,4})", RegexOption.IGNORE_CASE)
         .find(gpuString)?.groupValues?.get(1)?.let { return it }
+    // Xclipse（三星 Exynos 的 AMD RDNA GPU）：Xclipse 920 / Xclipse 940。
+    // 此前无此分支，Xclipse 设备全落到 "unknown"，registry 里带型号的条目
+    // （xclipse940-radv 的 ['940']）永远命中不了，被当「非本机型号」降分。
+    Regex("Xclipse[\\s-]*(\\d{3,4})", RegexOption.IGNORE_CASE)
+        .find(gpuString)?.groupValues?.get(1)?.let { return it }
     // Mali: Mali-G720, Mali G610, Immortalis-G720，也包括两位数的旧型号 G31/G52/G57/G76
     Regex("(?:Mali|Immortalis)[\\s-]*G(\\d{2,4})", RegexOption.IGNORE_CASE)
         .find(gpuString)?.groupValues?.get(1)?.let { return it }
@@ -195,7 +200,7 @@ fun detectGpuSocBrand(gpuModel: String, gpuVendor: GpuVendor): SocBrand = when (
     GpuVendor.ADRENO -> SocBrand("高通", 0xFF0A6ED1, "骁龙")
     GpuVendor.MALI -> SocBrand("ARM", 0xFF1B6AC7, "Mali")
     GpuVendor.POWERVR -> SocBrand("Imagination", 0xFF546E7A, "PowerVR")
-    GpuVendor.XCLIPSE -> SocBrand("展锐", 0xFF00A0E9, "展锐")
+    GpuVendor.XCLIPSE -> SocBrand("三星", 0xFF1428A0, "Exynos")
     GpuVendor.UNKNOWN -> SocBrand("SoC", 0xFF546E7A, gpuModel.take(24))
 }
 
