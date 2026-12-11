@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-11T09:37:06Z",
+  "updated_at": "2026-12-11T12:39:19Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -123947,7 +123947,7 @@
         "total": 2
       },
       "note": "GitHub 未提供安卓安装包，请从官网获取。",
-      "download_kind": "source-only",
+      "download_kind": "github-release",
       "android_ready_source": "unknown",
       "platform_families": [
         "pc"
@@ -147127,7 +147127,89 @@
       ],
       "latest_body": "**Full Changelog**: https://github.com/ZhymabekRoman/Exagear-For-Termux/compare/3.0...3.1",
       "latest_apk_tag": ""
+    },
+    {
+      "id": "zfitness-vk-driver-lab",
+      "name": "VkDriverLab",
+      "name_zh": "Vulkan 驱动实验室",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "zfitness-vk-driver-lab",
+      "family_label": "VkDriverLab（Vulkan 驱动实验室）",
+      "owner": "zFitness",
+      "repo": "zFitness/vk-driver-lab",
+      "repo_url": "https://github.com/zFitness/vk-driver-lab",
+      "homepage": "",
+      "description": "免 root 检视、对比与测试安卓 Vulkan GPU 驱动：设备信息、扩展解析、驱动导入对比。",
+      "official": false,
+      "source": "github",
+      "kind": "tool",
+      "runtime": "android-native",
+      "platforms": [
+        "android"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": null,
+      "latest_tag": "v0.1.1",
+      "latest_date": "2026-10-06T07:06:00Z",
+      "channel": "stable",
+      "latest_apk_name": "VkDriverLab-0.1.1.apk",
+      "latest_apk_url": "https://github.com/zFitness/vk-driver-lab/releases/download/v0.1.1/VkDriverLab-0.1.1.apk",
+      "latest_apk_size": 5330785,
+      "stars": 10,
+      "note": "免 root 驱动管理工具，配合 Winlator 系换驱动使用。",
+      "download_kind": "github-release",
+      "android_ready_source": "unknown",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "tool"
+    },
+    {
+      "id": "timqt-d2r-android",
+      "name": "D2R Android",
+      "name_zh": "暗黑破坏神 II 重制版 安卓兼容层",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "d2r-mobile",
+      "family_label": "《暗黑破坏神 II：重制版》安卓版",
+      "owner": "Timqt",
+      "repo": "Timqt/d2r-android",
+      "repo_url": "https://github.com/Timqt/d2r-android",
+      "homepage": "",
+      "description": "《暗黑破坏神 II：狱火重生》安卓兼容层：原生执行 Switch 版，NVN→Vulkan 自实现。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "switch"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": null,
+      "latest_tag": "main",
+      "latest_date": "2026-10-23T11:07:26Z",
+      "channel": null,
+      "latest_apk_name": "D2R-Android-port.apk",
+      "latest_apk_url": "https://raw.githubusercontent.com/Timqt/d2r-android/main/apk/D2R-Android-port.apk",
+      "latest_apk_size": 19802565,
+      "stars": 1,
+      "note": "Switch 版 NVN→Vulkan 兼容层，需自备游戏文件。",
+      "download_kind": "github-release",
+      "android_ready_source": "unknown",
+      "platform_families": [
+        "nintendo"
+      ],
+      "subcategory": "nintendo"
     }
   ],
-  "count": 860
+  "count": 862
 }

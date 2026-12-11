@@ -39,7 +39,11 @@ DEAD_SOURCES = {"yuzu-official", "citron-emulator",
                 "mrzgamingv20-cyber-ezbox", "deli5150-pocketpal",
                 # 2026-12-09：每日刷新标了 botchan-21/coffin-android（dead_auto）。
                 # 实测 API 404，搜索无同名新仓（非改名），确认删库或转私有，同步清单。
-                "botchan-21-coffin-android"}
+                "botchan-21-coffin-android",
+                # 2026-12-11：每日刷新又标了三条（dead_auto）没同步清单。逐个按
+                # registry 的 repo 全名实测 GitHub API 均 404，确认删库或转私有。
+                "meller2-pgr4-android", "retrogameworld-forgotten-sands",
+                "monty786-dev-winlator-wine-look-changer-win4wine-android-"}
 # 注意：这份清单是「已确认下架」的快照，不是判死规则。
 # afeimod-linbox 曾在这里，但 11-16 还在发新版（GitHub 当日 404 属于误判），
 # 已移出：清单只记「现在确实打不开」的，判死仍交给刷新脚本每日复核。
