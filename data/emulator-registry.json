@@ -143919,6 +143919,299 @@
       "android_ready_source": "release",
       "note": "桌面构建无安卓包；Eden Gitea 实验分支",
       "subcategory": "nintendo"
+    },
+    {
+      "id": "joeysretrohandhelds-joey64",
+      "name": "Joey64",
+      "name_zh": "",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "joeysretrohandhelds-joey64",
+      "family_label": "Joey64",
+      "owner": "JoeysRetroHandhelds",
+      "repo": "JoeysRetroHandhelds/Joey64",
+      "repo_url": "https://github.com/JoeysRetroHandhelds/Joey64",
+      "homepage": "",
+      "description": "面向安卓掌机的 N64 模拟器，手柄优先，含逐游戏修复、联网与 RetroArch 存档兼容。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "n64"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "emulation",
+      "latest_tag": "v0.2.15",
+      "latest_date": "2026-12-10T13:57:23Z",
+      "channel": "stable",
+      "latest_apk_name": "Joey64-0.2.15.apk",
+      "latest_apk_url": "https://github.com/JoeysRetroHandhelds/Joey64/releases/download/v0.2.15/Joey64-0.2.15.apk",
+      "latest_apk_size": 53698835,
+      "stars": 82,
+      "download_kind": "github-release",
+      "android_ready_source": "unknown",
+      "platform_families": [
+        "nintendo"
+      ],
+      "subcategory": "nintendo"
+    },
+    {
+      "id": "lazaer-yzy-ds3-recomp",
+      "name": "DS3 Recomp",
+      "name_zh": "《黑暗之魂 3》PS4 版安卓移植",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "lazaer-yzy-ds3-recomp",
+      "family_label": "DS3 Recomp（《黑暗之魂 3》安卓移植）",
+      "owner": "Lazaer-YZY",
+      "repo": "Lazaer-YZY/ds3-recomp",
+      "repo_url": "https://github.com/Lazaer-YZY/ds3-recomp",
+      "homepage": "",
+      "description": "《黑暗之魂 3》PS4 版静态重编译到安卓 ARM64，自实现 PS4 系统库与 GNM 到 Vulkan 翻译。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "ps4"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "recomp",
+      "latest_tag": "v0.3",
+      "latest_date": "2026-12-10T23:34:08Z",
+      "channel": "prerelease",
+      "latest_apk_name": "ds3-recomp-v0.3.apk",
+      "latest_apk_url": "https://github.com/Lazaer-YZY/ds3-recomp/releases/download/v0.3/ds3-recomp-v0.3.apk",
+      "latest_apk_size": 45264359,
+      "stars": 21,
+      "download_kind": "github-release",
+      "android_ready_source": "unknown",
+      "platform_families": [
+        "sony"
+      ],
+      "subcategory": "sony"
+    },
+    {
+      "id": "phys-winner-pc-decomp-pr-2k17",
+      "name": "Prey Recomp",
+      "name_zh": "《掠食》（2017）安卓移植",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "phys-winner-pc-decomp-pr-2k17",
+      "family_label": "Prey Recomp（《掠食》安卓移植）",
+      "owner": "phys-winner",
+      "repo": "phys-winner/pc_decomp_pr_2k17",
+      "repo_url": "https://github.com/phys-winner/pc_decomp_pr_2k17",
+      "homepage": "",
+      "description": "《掠食》（2017）PC 版静态重编译到安卓 ARM64，作者 pc_decomp 系列之一。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "recomp",
+      "latest_tag": "v0.1.1-dev",
+      "latest_date": "",
+      "channel": "prerelease",
+      "latest_apk_name": "prey-0.1.1-dev-2a4a4fce.apk",
+      "latest_apk_url": "https://github.com/phys-winner/pc_decomp_pr_2k17/releases/download/v0.1.1-dev/prey-0.1.1-dev-2a4a4fce.apk",
+      "latest_apk_size": 151500000,
+      "stars": 13,
+      "download_kind": "github-release",
+      "android_ready_source": "unknown",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "pc"
+    },
+    {
+      "id": "lsl330-box64droid-for-chinese",
+      "name": "Box64Droid 中文整合",
+      "name_zh": "",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "lsl330-box64droid-for-chinese",
+      "family_label": "Box64Droid 中文整合",
+      "owner": "lsl330",
+      "repo": "lsl330/Box64Droid-For-Chinese",
+      "repo_url": "https://github.com/lsl330/Box64Droid-For-Chinese",
+      "homepage": "",
+      "description": "Box64Droid 中文整合发行：安卓 x86_64 转译环境，附 Termux-X11 组件与中文说明。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "stale",
+      "needs_review": true,
+      "method": "translation",
+      "latest_tag": "termux-x11",
+      "latest_date": "2023-06-08T13:40:45Z",
+      "channel": "stable",
+      "latest_apk_name": "termux-x11-20230613.apk",
+      "latest_apk_url": "https://github.com/lsl330/Box64Droid-For-Chinese/releases/download/termux-x11/termux-x11-20230613.apk",
+      "latest_apk_size": 0,
+      "stars": 38,
+      "download_kind": "github-release",
+      "android_ready_source": "unknown",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "other-container"
+    },
+    {
+      "id": "ziad9267-winlator-contents",
+      "name": "Winlator Contents",
+      "name_zh": "Winlator 组件分发",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "ziad9267-winlator-contents",
+      "family_label": "Winlator Contents（组件分发）",
+      "owner": "ziad9267",
+      "repo": "ziad9267/Winlator-Contents",
+      "repo_url": "https://github.com/ziad9267/Winlator-Contents",
+      "homepage": "",
+      "description": "Winlator 组件分发仓，滚动发布 Proton/Wine 等 wcp 组件包。",
+      "official": false,
+      "source": "github",
+      "kind": "tool",
+      "runtime": "winlator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": null,
+      "latest_tag": "contents",
+      "latest_date": "2025-08-21T23:13:47Z",
+      "channel": "prerelease",
+      "latest_apk_name": "",
+      "latest_apk_url": "",
+      "latest_apk_size": 0,
+      "stars": 18,
+      "note": "wcp 是 Winlator 自封装容器，需在 Winlator 内导入。",
+      "download_kind": "github-release",
+      "android_ready_source": "unknown",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "tool",
+      "download_url": "https://github.com/ziad9267/Winlator-Contents/releases",
+      "builds": [
+        {
+          "host": "android",
+          "format": "wcp",
+          "name": "proton-10-arm64ec-dev-build.wcp",
+          "url": "https://github.com/ziad9267/Winlator-Contents/releases/download/contents/proton-10-arm64ec-dev-build.wcp",
+          "size": 248500000
+        }
+      ]
+    },
+    {
+      "id": "eclairsandcake-cremux",
+      "name": "CREMUX",
+      "name_zh": "安卓逆向工具链",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "eclairsandcake-cremux",
+      "family_label": "CREMUX（安卓逆向工具链）",
+      "owner": "ECLAIRSANDCAKE",
+      "repo": "ECLAIRSANDCAKE/CREMUX",
+      "repo_url": "https://github.com/ECLAIRSANDCAKE/CREMUX",
+      "homepage": "",
+      "description": "在手机上反编译、修补并重打包安卓应用的 Termux 工具链。",
+      "official": false,
+      "source": "github",
+      "kind": "tool",
+      "runtime": "android-native",
+      "platforms": [
+        "android"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": null,
+      "latest_tag": "v3.0.0",
+      "latest_date": "2026-12-10T03:56:48Z",
+      "channel": "stable",
+      "latest_apk_name": "Cremux-arm64-v8a.apk",
+      "latest_apk_url": "https://github.com/ECLAIRSANDCAKE/CREMUX/releases/download/v3.0.0/Cremux-arm64-v8a.apk",
+      "latest_apk_size": 36216381,
+      "stars": 1,
+      "note": "随附 Termux 本体包，需先装 Termux 环境再用工具链。",
+      "download_kind": "github-release",
+      "android_ready_source": "unknown",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "tool"
+    },
+    {
+      "id": "zhymabekroman-exagear-for-termux",
+      "name": "Exagear for Termux",
+      "name_zh": "",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "zhymabekroman-exagear-for-termux",
+      "family_label": "Exagear for Termux",
+      "owner": "ZhymabekRoman",
+      "repo": "ZhymabekRoman/Exagear-For-Termux",
+      "repo_url": "https://github.com/ZhymabekRoman/Exagear-For-Termux",
+      "homepage": "",
+      "description": "Exagear 非官方改版，面向 Termux 与 PRoot 环境运行 x86 应用。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "termux",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "stale",
+      "needs_review": true,
+      "method": "translation",
+      "latest_tag": "",
+      "latest_date": "",
+      "channel": "stable",
+      "latest_apk_name": "",
+      "latest_apk_url": "",
+      "latest_apk_size": 0,
+      "stars": 215,
+      "note": "基于商业软件 Exagear 改版，包在 Telegram 分发。",
+      "download_kind": "source-only",
+      "android_ready_source": "unknown",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "other-container"
     }
   ],
   "count": 853

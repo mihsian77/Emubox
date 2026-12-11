@@ -193,7 +193,10 @@
     <string name="emulator_channel_prerelease">Pre-release</string>
     <string name="emulator_hosts_desktop_only">Desktop only</string>
     <string name="emulator_badge_official">Official</string>
-    <string name="emulator_badge_dead">Discontinued</string>
+    <string name="emulator_badge_dead">Removed</string>
+    <string name="emulator_badge_stale">Stale</string>
+    <string name="emulator_badge_archived">Archived</string>
+    <string name="emulator_needs_winlator">Runs via Winlator</string>
     <string name="emulator_dead_banner">No longer maintained: %1$s</string>
     <string name="emulator_dead_unknown">repository removed or unreachable</string>
     <string name="asset_full_name">Complete file name</string>

@@ -870,6 +870,33 @@ internal fun EmulatorHostBadge(hosts: List<String>, modifier: Modifier = Modifie
     }
 }
 
+/**
+ * 状态胶囊：只在非 active 时显示，弱化色（设计稿：状态胶囊只在非 active 时显示）。
+ * stale=已停更 / dead=已下架 / archived=已归档；community 是来源性质不是健康度，不发胶囊。
+ * 回答设计稿第三问「这项目还活着吗」——2024 年的 Skyline 和 2026 年的是两回事。
+ */
+@Composable
+internal fun EmulatorStatusBadge(status: String, modifier: Modifier = Modifier) {
+    val label = when (status) {
+        "stale" -> appString(R.string.emulator_badge_stale)
+        "dead" -> appString(R.string.emulator_badge_dead)
+        "archived" -> appString(R.string.emulator_badge_archived)
+        else -> return
+    }
+    val fg = if (status == "dead") MaterialTheme.colorScheme.error
+    else MaterialTheme.colorScheme.onSurfaceVariant
+    Surface(modifier = modifier, shape = RoundedCornerShape(6.dp), color = fg.copy(alpha = 0.12f)) {
+        Text(
+            label,
+            modifier = Modifier.padding(horizontal = 4.dp, vertical = 1.dp),
+            style = MaterialTheme.typography.labelSmall,
+            color = fg,
+            maxLines = 1,
+            softWrap = false
+        )
+    }
+}
+
 @Composable
 internal fun EmulatorCard(
     entry: EmulatorEntry,
@@ -929,7 +956,8 @@ internal fun EmulatorCard(
             // 塞进标题行会重演「ShadPS4 被压成 ShadPS / 4」的逐字断行——
             // 半屏卡片只有 ~190dp，头像 + 名称 + 三个徽章放不下。
             val hostLabel = emulatorHostLabel(entry.hosts)
-            if (entry.rank in 1..99 || hostLabel.isNotBlank() || entry.official) {
+            val hasStatus = entry.status in setOf("stale", "dead", "archived")
+            if (entry.rank in 1..99 || hostLabel.isNotBlank() || entry.official || hasStatus) {
                 Spacer(Modifier.height(3.dp))
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
@@ -950,6 +978,7 @@ internal fun EmulatorCard(
                             )
                         }
                     }
+                    EmulatorStatusBadge(entry.status)
                 }
             }
             // 中文名只在这条目有译名时出现（原生移植项目居多），
@@ -983,6 +1012,18 @@ internal fun EmulatorCard(
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis
+                )
+            }
+            // 设计稿：runtime=desktop 且 kind=port 要提示「需 Winlator 运行」。
+            // 桌面构建的移植包不是「装不了」，是「换 Winlator 能跑」——提示缺位时
+            // 用户按「桌面模拟器装不了」理解，直接走人。48 条覆盖。
+            if (entry.kind == "port" && entry.runtime == "desktop") {
+                Spacer(Modifier.height(2.dp))
+                Text(
+                    appString(R.string.emulator_needs_winlator),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.tertiary,
+                    maxLines = 1
                 )
             }
             // 桌面模拟器在安卓端装不了，必须标出来；多生态保留，但不假装能装
@@ -1411,17 +1452,8 @@ internal fun EmulatorListRow(
                             )
                         }
                     }
-                    if (entry.dead) {
-                        Spacer(Modifier.width(4.dp))
-                        Surface(shape = RoundedCornerShape(6.dp), color = MaterialTheme.colorScheme.errorContainer) {
-                            Text(
-                                appString(R.string.emulator_badge_dead),
-                                modifier = Modifier.padding(horizontal = 4.dp, vertical = 1.dp),
-                                style = MaterialTheme.typography.labelSmall,
-                                color = MaterialTheme.colorScheme.onErrorContainer
-                            )
-                        }
-                    }
+                    // 状态胶囊三态（stale/dead/archived）——列表行原来只标 dead
+                    EmulatorStatusBadge(entry.status, Modifier.padding(start = 4.dp))
                     if (sourceLabel.isNotBlank()) {
                         Spacer(Modifier.width(4.dp))
                         Surface(shape = RoundedCornerShape(6.dp), color = MaterialTheme.colorScheme.surfaceVariant) {

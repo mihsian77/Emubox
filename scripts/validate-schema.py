@@ -65,7 +65,10 @@ ALLOWED = set(REQUIRED) | {
 #   channel  已把 alpha/beta/canary/experimental/archive/stable-unknown 归一成 prerelease/stable
 CHANNELS = {"stable", "prerelease"}
 RUNTIMES = {"android-native", "desktop", "winlator", "libretro",
-            "console-homebrew", "ps5-homebrew"}
+            "console-homebrew", "ps5-homebrew",
+            # Termux 脚本包（需先装 Termux）——设计稿 runtime 表有此项，
+            # 12-11 监控收 Exagear-For-Termux 时补登记（此前 schema 漏了）
+            "termux"}
 HOSTS = {"android", "windows", "macos", "linux", "ios",
          "ps5", "wii", "gamecube", "harmonyos",
          # 主机 homebrew 宿主：izpsx 跑 Switch 2、emufive 跑已越狱 PS4
