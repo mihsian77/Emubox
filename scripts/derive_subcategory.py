@@ -10,11 +10,16 @@
                           剩下 10 条被按「服务的主机」归类（PS5 工具落索尼系），语义错位
 
 所以二级轴按分区换：
-  console-emulation  平台家族（platform_families，已有，不动）
-  native-port        平台家族（同上，46 条里 4 族可用）
+  console-emulation  平台家族（platform_families 首家族；无家族退 platforms[0]）
+  native-port        平台家族（同上）
   windows-compat     容器方案（winlator / gamehub / bannerhub / 其他容器 / 启动器工具 / 桌面版）
   frontend-tool      类型（frontend / tool / emulator）
-  vn-engine          不设二级（3 条）
+  terminal-env       提供什么（终端应用 / Linux 环境 / 显示服务，TERMINAL_RULES）
+  vn-engine          类型（engine / emulator，直接用 kind——量小不另造词）
+
+S2-4 起全覆盖 853 条：主机模拟/原生移植原来留空（二级用 platformFamilies 列表），
+现在也写主家族进 subcategory，让「二级分类」字段成为完整的单值分类标签
+（平台家族列表仍在 platform_families，供 UI 多家族 chips 使用）。
 
 windows-compat 的归组靠 id+name 正则，命中不了就按 runtime 落桌面版；
 正则覆盖不到的新条目会在末尾报「未归组」，不静默塞进 other。
@@ -53,6 +58,25 @@ EXTRA_WINLATOR = {"avavo-winxclipse"}
 # frontend-tool：直接用 kind，不另造词
 FRONTEND_KINDS = {"frontend", "tool", "emulator"}
 
+# vn-engine：同样直接用 kind（量小，引擎/运行器两类够用）
+VN_KINDS = {"engine", "emulator", "tool"}
+
+# terminal-env：按「提供什么」分三组。id+name 正则，顺序即优先级；
+# 都命不中的是 Termux 系本体（终端应用），默认落 terminal-app。
+# 显示服务先于 Linux 环境判：termux-x11 不要落进 proot 组。
+TERMINAL_RULES = [
+    ("display-svc", r"x11|wayland|anland"),
+    ("linux-env", r"proot|chroot|linuxdeploy|ubuntu|ezbox|ternux|droiddeck|linuxhub"),
+]
+
+
+def terminal_group(e):
+    s = f"{e.get('id', '')} {e.get('name', '')}".lower()
+    for key, pat in TERMINAL_RULES:
+        if re.search(pat, s):
+            return key
+    return "terminal-app"
+
 
 def compat_group(e):
     if e.get("id") in EXTRA_OTHER:
@@ -90,6 +114,26 @@ def main():
                 sub = kind
             else:
                 ungrouped.append(f"{e['id']} (kind={kind})")
+        elif section in ("console-emulation", "native-port"):
+            # 二级轴=平台家族。多家族条目取主家族（platform_families 按 platforms
+            # 顺序派生，首个即主家族）；无家族（multi/adventure 等形态值）退 platforms[0]。
+            fams = e.get("platform_families") or []
+            if fams:
+                sub = fams[0]
+            elif e.get("platforms"):
+                sub = e["platforms"][0]
+            else:
+                ungrouped.append(f"{e['id']} (无家族无平台)")
+        elif section == "terminal-env":
+            sub = terminal_group(e)
+        elif section == "vn-engine":
+            kind = e.get("kind")
+            if kind in VN_KINDS:
+                sub = kind
+            else:
+                ungrouped.append(f"{e['id']} (kind={kind})")
+        else:
+            ungrouped.append(f"{e['id']} (未知分区 {section})")
 
         if sub:
             e["subcategory"] = sub
@@ -107,7 +151,8 @@ def main():
     # （详见 derive_platform_families.py 注释）。
     save(REG, d)
 
-    print(f"已写入 {len(d['emulators'])} 条 subcategory（仅两个分区有值）")
+    filled = sum(1 for e in d["emulators"] if e.get("subcategory"))
+    print(f"已写入 {filled}/{len(d['emulators'])} 条 subcategory（全分区覆盖）")
     for (section, sub), n in sorted(stat.items(), key=lambda kv: (kv[0][0], -kv[1])):
         print(f"  {section:<18}{sub:<18}{n}")
 

@@ -137,6 +137,7 @@ internal fun emulatorPlatformLabel(platform: String): String = when (platform) {
     "java-me" -> "J2ME"
     "brew" -> "BREW"
     "symbian" -> "Symbian"
+    "bada" -> "三星 Bada"
     "windows-mobile" -> "Windows Mobile"
     "pico-8" -> "PICO-8"
     "adventure" -> "文字冒险"
@@ -147,7 +148,8 @@ internal fun emulatorPlatformLabel(platform: String): String = when (platform) {
 
 /** 用途分区顺序：与 registry 的 section 字段一致 */
 private val EMULATOR_SECTION_ORDER = listOf(
-    "console-emulation", "windows-compat", "native-port", "frontend-tool", "vn-engine"
+    "console-emulation", "windows-compat", "native-port", "frontend-tool",
+    "terminal-env", "vn-engine"
 )
 
 /** 分区标签：告诉用户「这一堆是什么」，比按主机名平铺更好找 */
@@ -156,6 +158,7 @@ private fun emulatorSectionLabel(section: String): String = when (section) {
     "windows-compat" -> "Windows 兼容"
     "native-port" -> "原生移植"
     "frontend-tool" -> "前端工具"
+    "terminal-env" -> "终端环境"
     "vn-engine" -> "视觉小说引擎"
     else -> section
 }
@@ -173,13 +176,14 @@ private val EMULATOR_FAMILY_ORDER = listOf(
  * 二级轴按分区换。统一套平台家族会让两个分区失效：
  * windows-compat 49/50 全落 pc 一族（二级被「少于 3 族隐藏」吞掉），
  * frontend-tool 22 条无家族、剩下 10 条按「服务的主机」归类（PS5 工具落索尼系）。
- * 所以这两个分区改按容器方案 / 类型分，键值由 scripts/derive_subcategory.py 派生。
+ * 所以这些分区改按容器方案 / 类型 / 提供什么分，键值由 scripts/derive_subcategory.py 派生。
  */
 private val SECTION_FAMILY_ORDER = mapOf(
     "windows-compat" to listOf(
-        "winlator", "gamehub", "bannerhub", "other-container", "launcher-tool", "desktop"
+        "winlator", "gamehub", "bannerhub", "mobox", "other-container", "launcher-tool", "desktop"
     ),
     "frontend-tool" to listOf("frontend", "tool", "emulator"),
+    "terminal-env" to listOf("terminal-app", "linux-env", "display-svc"),
 )
 
 /** 第三级「具体机型」只在这两个分区有意义；容器方案/类型分组下面没有机型可言 */
@@ -187,7 +191,7 @@ private val SECTION_WITH_PLATFORM_ROW = setOf("all", "console-emulation", "nativ
 
 private fun emulatorFamilyKeys(e: EmulatorEntry, section: String): List<String> =
     when (section) {
-        "windows-compat", "frontend-tool" ->
+        "windows-compat", "frontend-tool", "terminal-env", "vn-engine" ->
             listOfNotNull(e.subcategory.takeIf { it.isNotBlank() })
         else -> e.platformFamilies
     }
@@ -198,6 +202,7 @@ private fun emulatorFamilyLabel(section: String, family: String): String = when 
         "winlator" -> "Winlator 系"
         "gamehub" -> "GameHub 系"
         "bannerhub" -> "BannerHub 系"
+        "mobox" -> "Mobox 系"
         "other-container" -> "其他容器"
         "launcher-tool" -> "启动器与工具"
         "desktop" -> "桌面 / 主机端"
@@ -207,6 +212,12 @@ private fun emulatorFamilyLabel(section: String, family: String): String = when 
         "frontend" -> "前端启动器"
         "tool" -> "工具"
         "emulator" -> "独立模拟器"
+        else -> family
+    }
+    "terminal-env" -> when (family) {
+        "terminal-app" -> "终端应用"
+        "linux-env" -> "Linux 环境"
+        "display-svc" -> "显示服务"
         else -> family
     }
     else -> emulatorFamilyLabel(family)
@@ -250,7 +261,7 @@ private val EMULATOR_FAMILY_PLATFORMS: Map<String, Set<String>> = mapOf(
         "dos", "amiga", "c64", "msx", "apple2", "pc-98", "zx-spectrum",
         "atari-st", "pc-6001", "amstrad-cpc", "philips-p2000", "nc2000", "pico-8"
     ),
-    "mobile-legacy" to setOf("java-me", "symbian", "brew", "windows-mobile", "zeebo"),
+    "mobile-legacy" to setOf("java-me", "symbian", "brew", "windows-mobile", "zeebo", "bada"),
     "pc" to setOf("windows-pc", "ios", "web"),
 )
 

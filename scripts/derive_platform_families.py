@@ -42,7 +42,7 @@ FAMILIES = {
         "pico-8", "fm-1",
     }),
     "mobile-legacy": ("老移动系统", {
-        "java-me", "symbian", "brew", "windows-mobile", "zeebo",
+        "java-me", "symbian", "brew", "windows-mobile", "zeebo", "bada",
     }),
     "pc": ("PC 与移动端", {"windows-pc", "ios", "web", "android"}),
 }
