@@ -148,6 +148,16 @@ data class EmulatorEntry(
     val note: String = "",
     /** 来源分级：github/gitea/gitlab/notabug/official-web/official-play/community-archive */
     val source: String = "",
+    /**
+     * 健康状态：active / stale / dead / archived / community。
+     * 设计稿第三问「这项目还活着吗」——状态胶囊只在非 active 时显示。
+     * 与 [dead] 布尔并存：dead 是失效仓库快判，status 保留 stale/archived 粒度。
+     */
+    val status: String = "",
+    /** 品类：emulator / port / frontend / tool / engine（kind=port + runtime=desktop 要提示需 Winlator） */
+    val kind: String = "",
+    /** 运行环境：android-native / desktop / winlator / libretro / termux / console-homebrew / ps5-homebrew */
+    val runtime: String = "",
     /** DMCA/停更等失效仓库：UI 不跳转、隐藏下载 */
     val dead: Boolean = false,
     val deadReason: String = "",
@@ -324,6 +334,9 @@ object EmulatorRegistryRepository {
                             .takeIf { it > 0 } ?: obj.optLong("downloads_latest", 0L),
                         releases = parseReleases(obj),
                         source = obj.optString("source", ""),
+                        status = obj.optString("status", ""),
+                        kind = obj.optString("kind", ""),
+                        runtime = obj.optString("runtime", ""),
                         dead = obj.optBoolean("dead", false),
                         deadReason = obj.optString("dead_reason", ""),
                         downloadUrl = obj.optString("download_url"),

@@ -192,7 +192,10 @@
     <string name="emulator_channel_prerelease">预发布</string>
     <string name="emulator_hosts_desktop_only">仅桌面</string>
     <string name="emulator_badge_official">官方</string>
-    <string name="emulator_badge_dead">已停更</string>
+    <string name="emulator_badge_dead">已下架</string>
+    <string name="emulator_badge_stale">已停更</string>
+    <string name="emulator_badge_archived">已归档</string>
+    <string name="emulator_needs_winlator">需 Winlator 运行</string>
     <string name="emulator_dead_banner">已停止维护：%1$s</string>
     <string name="emulator_dead_unknown">仓库已失效/被移除</string>
     <string name="asset_full_name">完整文件名</string>

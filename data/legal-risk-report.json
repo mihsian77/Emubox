@@ -1,0 +1,450 @@
+{
+  "scanned": 860,
+  "tier_a": [
+    {
+      "id": "cherepavel-nfsu1-android",
+      "class": "reverse-engineered",
+      "repo": "cherepavel/nfsu1-android",
+      "needs_review": false,
+      "byo_disclaimer": false,
+      "hint": "《极品飞车：地下狂飙》Xbox 版到 Android 的移植，产物为 debug 签名的 APK。"
+    },
+    {
+      "id": "cheviman-tmnt-port",
+      "class": "reverse-engineered",
+      "repo": "cheviman/tmnt-port",
+      "needs_review": false,
+      "byo_disclaimer": true,
+      "hint": "《忍者神龟》1989 街机版移植，基于反编译工程，安卓包为压缩格式，需自备 MAME ROM。"
+    },
+    {
+      "id": "harbourmasters-ghostship",
+      "class": "reverse-engineered",
+      "repo": "HarbourMasters/Ghostship",
+      "needs_review": false,
+      "byo_disclaimer": false,
+      "hint": "《超级马力欧 64》的反编译 PC 移植。"
+    },
+    {
+      "id": "ilya114-box64droid",
+      "class": "game-data-pack",
+      "repo": "Ilya114/Box64Droid",
+      "needs_review": false,
+      "byo_disclaimer": false,
+      "hint": "在 Android 上通过脚本运行 x86_64 应用，整合 Box64、Wine 与 DXVK。"
+    },
+    {
+      "id": "metroidprimeport",
+      "class": "reverse-engineered",
+      "repo": "Odrannnn/MetroidPrimePort",
+      "needs_review": false,
+      "byo_disclaimer": false,
+      "hint": "《银河战士 Prime》的反编译移植，支持 Linux、Windows、Android。"
+    },
+    {
+      "id": "phys-winner-pc-decomp-ts2",
+      "class": "reverse-engineered",
+      "repo": "phys-winner/pc_decomp_ts2",
+      "needs_review": false,
+      "byo_disclaimer": false,
+      "hint": "《模拟人生 2》遗产合集版的静态反编译移植，面向 arm64 安卓设备。"
+    },
+    {
+      "id": "xhyn-ph-exagear-302",
+      "class": "proprietary-base",
+      "repo": "XHYN-PH/exagear-302",
+      "needs_review": false,
+      "byo_disclaimer": false,
+      "hint": "ExaGear 的修改版，在 Android 上运行 Windows 程序。"
+    },
+    {
+      "id": "akbarri-exagear-su",
+      "class": "proprietary-base",
+      "repo": "akbarri/ExaGear-SU",
+      "needs_review": true,
+      "byo_disclaimer": false,
+      "hint": "ExaGear Windows 模拟器的修改版，附 root 支持。"
+    },
+    {
+      "id": "hoi4mmmaker-hoi5mmmakit",
+      "class": "game-data-pack",
+      "repo": "HOI4MMMaker/HOI5MMMakit",
+      "needs_review": true,
+      "byo_disclaimer": false,
+      "hint": "HOI4 游戏数据与俄文模组打包（版权数据，使用者自担）。"
+    },
+    {
+      "id": "muffism-gta-vice-city-android-mods",
+      "class": "game-data-pack",
+      "repo": "muffism/gta-vice-city-android-mods",
+      "needs_review": true,
+      "byo_disclaimer": false,
+      "hint": "GTA Vice City 安卓模组与辅助插件包（版权数据，使用者自担）。"
+    },
+    {
+      "id": "piman-dev-winlator-experimentalgames",
+      "class": "game-data-pack",
+      "repo": "piman-dev/Winlator-ExperimentalGames",
+      "needs_review": true,
+      "byo_disclaimer": false,
+      "hint": "供 Winlator 类软件使用的实验游戏打包（版权数据，使用者自担）。"
+    },
+    {
+      "id": "piman-dev-winlator-preconfiguredgames",
+      "class": "game-data-pack",
+      "repo": "piman-dev/Winlator-PreconfiguredGames",
+      "needs_review": true,
+      "byo_disclaimer": false,
+      "hint": "为 Winlator/GameFusion/MiceWine 预配置的 PC 游戏合集（版权数据，使用者自担）。"
+    },
+    {
+      "id": "tlin-y-ninja-gaiden-2-sigma-mods-for-winlator",
+      "class": "game-data-pack",
+      "repo": "TLin-Y/Ninja-Gaiden-2-Sigma-Mods-for-Winlator",
+      "needs_review": true,
+      "byo_disclaimer": false,
+      "hint": "Ninja Gaiden 2 Sigma Winlator 模组包（版权数据，使用者自担）。"
+    },
+    {
+      "id": "eclairsandcake-cremux",
+      "class": "reverse-engineered",
+      "repo": "ECLAIRSANDCAKE/CREMUX",
+      "needs_review": true,
+      "byo_disclaimer": false,
+      "hint": "在手机上反编译、修补并重打包安卓应用的 Termux 工具链。"
+    },
+    {
+      "id": "zhymabekroman-exagear-for-termux",
+      "class": "proprietary-base",
+      "repo": "ZhymabekRoman/Exagear-For-Termux",
+      "needs_review": true,
+      "byo_disclaimer": false,
+      "hint": "Exagear 非官方改版，面向 Termux 与 PRoot 环境运行 x86 应用。"
+    }
+  ],
+  "tier_b": [
+    {
+      "id": "afeimod-eden-an",
+      "repo": "afeimod/eden-an",
+      "source": "github",
+      "status": "active",
+      "family": "eden"
+    },
+    {
+      "id": "azahar-emu-azahar",
+      "repo": "azahar-emu/azahar",
+      "source": "github",
+      "status": "active",
+      "family": "azahar"
+    },
+    {
+      "id": "azaharplus-main",
+      "repo": "AzaharPlus/AzaharPlus",
+      "source": "github",
+      "status": "active",
+      "family": "azahar"
+    },
+    {
+      "id": "azahartrigger-3ds",
+      "repo": "diegolix29/Azalon3-DS",
+      "source": "github",
+      "status": "active",
+      "family": "azahar"
+    },
+    {
+      "id": "borked3ds-3ds",
+      "repo": "Borked3DS/Borked3DS",
+      "source": "github",
+      "status": "stale",
+      "family": "borked3ds-3ds"
+    },
+    {
+      "id": "citra-mirror",
+      "repo": "citra-mirror/citra",
+      "source": "github",
+      "status": "archived",
+      "family": "citra"
+    },
+    {
+      "id": "citron-ci",
+      "repo": "citron-neo/ci",
+      "source": "github",
+      "status": "dead",
+      "family": "citron-ci"
+    },
+    {
+      "id": "citron-emulator",
+      "repo": "citron-neo/emulator",
+      "source": "github",
+      "status": "dead",
+      "family": "citron-emulator"
+    },
+    {
+      "id": "djihads80-eglantine",
+      "repo": "Eglantine-Community/Eglantine",
+      "source": "github",
+      "status": "active",
+      "family": "djihads80-eglantine"
+    },
+    {
+      "id": "eden-ci-nightly",
+      "repo": "eden-ci/nightly",
+      "source": "gitea",
+      "status": "active",
+      "family": "eden"
+    },
+    {
+      "id": "eden-emulator-releases",
+      "repo": "",
+      "source": "gitea",
+      "status": "active",
+      "family": "eden"
+    },
+    {
+      "id": "eden-ns2-android-vivsi",
+      "repo": "Vivsi1/Eden-NS2-Android",
+      "source": "github",
+      "status": "active",
+      "family": "eden"
+    },
+    {
+      "id": "eden-nx2-zuan",
+      "repo": "ZuanCrisp/Eden-NX2",
+      "source": "github",
+      "status": "dead",
+      "family": "eden"
+    },
+    {
+      "id": "eden-sx2a-moceure",
+      "repo": "",
+      "source": "gitea",
+      "status": "active",
+      "family": "eden"
+    },
+    {
+      "id": "hokkaido",
+      "repo": "pavelgajdo/Hokkaido",
+      "source": "github",
+      "status": "active",
+      "family": "hokkaido"
+    },
+    {
+      "id": "javiideveloper-eden-nx2-android",
+      "repo": "JaviiDeveloper/eden-nx2-android",
+      "source": "github",
+      "status": "active",
+      "family": null
+    },
+    {
+      "id": "kenji-nx-android-releases",
+      "repo": "",
+      "source": "gitea",
+      "status": "active",
+      "family": "kenji-nx-android-releases"
+    },
+    {
+      "id": "lime3ds-3ds",
+      "repo": "Lime3DS/lime3ds-archive",
+      "source": "github",
+      "status": "archived",
+      "family": "lime3ds"
+    },
+    {
+      "id": "mandarineneo-3ds",
+      "repo": "ptyfyre/mandarine-neo",
+      "source": "github",
+      "status": "dead",
+      "family": "mandarineneo-3ds"
+    },
+    {
+      "id": "melonx-ios",
+      "repo": "",
+      "source": "gitea",
+      "status": "active",
+      "family": "melonx-ios"
+    },
+    {
+      "id": "nextendonetwork-ryujinx-nextendo",
+      "repo": "NextendoNetwork/Ryujinx-Nextendo",
+      "source": "github",
+      "status": "dead",
+      "family": "nextendonetwork-ryujinx-nextendo"
+    },
+    {
+      "id": "nyushu",
+      "repo": "",
+      "source": "official-web",
+      "status": "active",
+      "family": "nyushu"
+    },
+    {
+      "id": "prospero-eden-encore",
+      "repo": "niakw/ProsperoEden-Encore",
+      "source": "github",
+      "status": "active",
+      "family": "eden"
+    },
+    {
+      "id": "prosperoeden-ps5",
+      "repo": "Swordpdf/ProsperoEden",
+      "source": "github",
+      "status": "dead",
+      "family": "prosperoeden-ps5"
+    },
+    {
+      "id": "reikatari-storm-3ds",
+      "repo": "ReiKatari/STORM_3DS",
+      "source": "github",
+      "status": "active",
+      "family": "storm-3ds"
+    },
+    {
+      "id": "reikatari-storm-switch",
+      "repo": "ReiKatari/STORM_SWITCH",
+      "source": "github",
+      "status": "active",
+      "family": "storm-switch"
+    },
+    {
+      "id": "ryubing-emulator",
+      "repo": "",
+      "source": "gitea",
+      "status": "active",
+      "family": "ryujinx"
+    },
+    {
+      "id": "ryudeck-steamdeck",
+      "repo": "deucebucket/ryudeck",
+      "source": "github",
+      "status": "active",
+      "family": "ryujinx"
+    },
+    {
+      "id": "ryujinx-benji-sc",
+      "repo": "",
+      "source": "gitea",
+      "status": "active",
+      "family": "ryujinx"
+    },
+    {
+      "id": "ryujinx-canary-ademola",
+      "repo": "ADEMOLA200/Ryujinx-Canary-Builds",
+      "source": "github",
+      "status": "stale",
+      "family": "ryujinx"
+    },
+    {
+      "id": "ryujinx-official",
+      "repo": "",
+      "source": "official-web",
+      "status": "dead",
+      "family": "ryujinx"
+    },
+    {
+      "id": "sj0404-collab-symbiosis",
+      "repo": "sj0404-collab/symbiosis",
+      "source": "github",
+      "status": "dead",
+      "family": "sj0404-collab-symbiosis"
+    },
+    {
+      "id": "skyline-official",
+      "repo": "skyline-emu/skyline",
+      "source": "github",
+      "status": "dead",
+      "family": "skyline"
+    },
+    {
+      "id": "skyline-pine",
+      "repo": "Bylsg888888/pine_CN",
+      "source": "github",
+      "status": "active",
+      "family": "skyline"
+    },
+    {
+      "id": "suyu-emulator",
+      "repo": "suyu-emu/suyu-main",
+      "source": "github",
+      "status": "active",
+      "family": "suyu-emulator"
+    },
+    {
+      "id": "torzu-emulator",
+      "repo": "litucks/torzu",
+      "source": "notabug",
+      "status": "dead",
+      "family": "torzu-emulator"
+    },
+    {
+      "id": "weihuoya-citra",
+      "repo": "weihuoya/citra",
+      "source": "github",
+      "status": "active",
+      "family": "citra"
+    },
+    {
+      "id": "yuzu-citrus",
+      "repo": "",
+      "source": "gitea",
+      "status": "community",
+      "family": "yuzu"
+    },
+    {
+      "id": "yuzu-official",
+      "repo": "",
+      "source": "community-archive",
+      "status": "dead",
+      "family": "yuzu"
+    },
+    {
+      "id": "zenith-panplay",
+      "repo": "zenithblue-oss/panplay",
+      "source": "github",
+      "status": "active",
+      "family": "zenith-panplay"
+    },
+    {
+      "id": "zenith-panprobe",
+      "repo": "zenithblue-oss/panprobe",
+      "source": "github",
+      "status": "active",
+      "family": "zenith-panprobe"
+    },
+    {
+      "id": "duck912-n2den",
+      "repo": "Duck912/n2den",
+      "source": "github",
+      "status": "active",
+      "family": "duck912-n2den"
+    },
+    {
+      "id": "eden-nx2-takoroka",
+      "repo": "eden-nx2",
+      "source": "gitea",
+      "status": "stale",
+      "family": "eden"
+    }
+  ],
+  "tier_c": [
+    {
+      "id": "citron-ci",
+      "dead_reason": "源站因法律要求不可用（HTTP 451）"
+    },
+    {
+      "id": "citron-emulator",
+      "dead_reason": "主仓 404；CI 构建仓 HTTP 451（法律下架）"
+    },
+    {
+      "id": "drastic",
+      "dead_reason": "2025-02 开发者自行下架，承诺开源未兑现，无官方分发渠道"
+    },
+    {
+      "id": "ryujinx-official",
+      "dead_reason": "2024-10 因 DMCA 停更，社区续接版见 Ryubing 条目"
+    },
+    {
+      "id": "torzu-emulator",
+      "dead_reason": "仓库已删除或转为私有（GitHub 404）"
+    }
+  ]
+}
