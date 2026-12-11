@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-11T17:24:05Z",
+  "updated_at": "2026-12-11T17:49:35Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -136802,7 +136802,7 @@
       "hosts": [
         "android"
       ],
-      "status": "dead",
+      "status": "active",
       "needs_review": true,
       "method": null,
       "runtime": "winlator",
@@ -136923,9 +136923,9 @@
       "downloads_basis": "lifetime",
       "downloads_lifetime": 0,
       "downloads_total": 0,
-      "dead": true,
-      "dead_reason": "分发版权游戏数据，法律暴露面下架",
-      "logo_url": "https://avatars.githubusercontent.com/u/362420850?v=4"
+      "dead": false,
+      "logo_url": "https://avatars.githubusercontent.com/u/362420850?v=4",
+      "note": null
     },
     {
       "id": "hugarebr-peanuts-native-linux",
@@ -139942,7 +139942,7 @@
       "hosts": [
         "android"
       ],
-      "status": "dead",
+      "status": "active",
       "needs_review": true,
       "method": null,
       "runtime": "winlator",
@@ -140021,8 +140021,7 @@
       "downloads_basis": "lifetime",
       "downloads_lifetime": 0,
       "downloads_total": 0,
-      "dead": true,
-      "dead_reason": "分发版权游戏数据，法律暴露面下架",
+      "dead": false,
       "logo_url": "https://avatars.githubusercontent.com/u/312291949?v=4"
     },
     {
@@ -140646,7 +140645,7 @@
       "hosts": [
         "android"
       ],
-      "status": "dead",
+      "status": "active",
       "needs_review": true,
       "method": null,
       "runtime": "winlator",
@@ -140838,8 +140837,7 @@
       "downloads_basis": "lifetime",
       "downloads_lifetime": 0,
       "downloads_total": 0,
-      "dead": true,
-      "dead_reason": "分发版权游戏数据，法律暴露面下架",
+      "dead": false,
       "logo_url": "https://avatars.githubusercontent.com/u/44730743?v=4"
     },
     {
@@ -140865,7 +140863,7 @@
       "hosts": [
         "android"
       ],
-      "status": "dead",
+      "status": "active",
       "needs_review": true,
       "method": null,
       "runtime": "winlator",
@@ -141057,8 +141055,7 @@
       "downloads_basis": "lifetime",
       "downloads_lifetime": 0,
       "downloads_total": 0,
-      "dead": true,
-      "dead_reason": "分发版权游戏数据，法律暴露面下架",
+      "dead": false,
       "logo_url": "https://avatars.githubusercontent.com/u/44730743?v=4"
     },
     {
@@ -143515,7 +143512,7 @@
       "hosts": [
         "android"
       ],
-      "status": "dead",
+      "status": "active",
       "needs_review": true,
       "method": null,
       "runtime": "winlator",
@@ -143565,9 +143562,9 @@
       "downloads_basis": "lifetime",
       "downloads_lifetime": 0,
       "downloads_total": 0,
-      "dead": true,
-      "dead_reason": "分发版权游戏数据，法律暴露面下架",
-      "logo_url": "https://avatars.githubusercontent.com/u/37301599?v=4"
+      "dead": false,
+      "logo_url": "https://avatars.githubusercontent.com/u/37301599?v=4",
+      "note": null
     },
     {
       "id": "tzeentchnet-sdf_macross",
