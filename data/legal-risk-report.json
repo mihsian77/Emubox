@@ -26,14 +26,6 @@
       "hint": "《超级马力欧 64》的反编译 PC 移植。"
     },
     {
-      "id": "ilya114-box64droid",
-      "class": "game-data-pack",
-      "repo": "Ilya114/Box64Droid",
-      "needs_review": false,
-      "byo_disclaimer": false,
-      "hint": "在 Android 上通过脚本运行 x86_64 应用，整合 Box64、Wine 与 DXVK。"
-    },
-    {
       "id": "metroidprimeport",
       "class": "reverse-engineered",
       "repo": "Odrannnn/MetroidPrimePort",
