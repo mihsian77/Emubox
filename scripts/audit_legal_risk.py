@@ -35,8 +35,9 @@ OUT = os.path.join(ROOT, "data/legal-risk-report.json")
 # 注意不收「自备游戏文件 / ISO 导入 / bring your own」——那是 BYO 合规免责模式
 # （数据由用户提供，分发的只是运行时），反而是低风险标志。
 TIER_A = [
-    # 数据再分发：包里带版权游戏数据/模组数据——最直接的侵权暴露
-    ("game-data-pack", r"版权数据|游戏合集|预配置|模组包|mod\s*包|preconfigured|games?[- ]?pack"),
+    # 数据再分发：包里带版权游戏数据/模组数据——最直接的侵权暴露。
+    # 「预配置」必须带游戏限定：Box64Droid 的 "preconfigured rootfs" 是运行环境不是游戏数据。
+    ("game-data-pack", r"版权数据|游戏合集|预配置.{0,4}游戏|模组包|mod\s*包|preconfigured\s+games?|games?[- ]?pack"),
     # 商业底座再分发：拿商业软件改版/重分发（Exagear 系）
     ("proprietary-base", r"基于商业软件|exagear"),
     # 逆向衍生：描述里明写反编译/decompiled 的条目——衍生作品风险，看是否 BYO 免责。
