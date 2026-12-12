@@ -23,11 +23,21 @@ runs:
           exit 1
         fi
         mkdir -p app/libs
-        # 私有仓 asset 必须走 API：github.com/releases/download 对私有仓不作为鉴权入口
+        # 私有仓 asset 必须走 API：github.com/releases/download 对私有仓不作为鉴权入口。
+        # 按名字选资产：aar-latest 上后来多了 lib-release.aar，assets[0] 顺序不保证，
+        # 取错文件 CI 到编译步才炸，不如这里就点名 drivercheck.aar。
         AID=$(curl -fsSL -H "Authorization: Bearer $DRIVERCHECK_TOKEN" \
                 -H "Accept: application/vnd.github+json" \
                 https://api.github.com/repos/mihsian77/emubox-drivercheck/releases/tags/aar-latest \
-              | python3 -c "import json,sys; print(json.load(sys.stdin)['assets'][0]['id'])")
+              | python3 -c "
+        import json,sys
+        d = json.load(sys.stdin)
+        for a in d.get('assets', []):
+            if a['name'] == 'drivercheck.aar':
+                print(a['id']); break
+        else:
+            sys.exit('aar-latest 上没有 drivercheck.aar：' + str([a['name'] for a in d.get('assets', [])]))") \
+          || { echo "::error::取资产失败——token 401 就是 secrets.DRIVERCHECK_TOKEN 失效，请换有效只读令牌"; exit 1; }
         curl -fsSL --retry 3 -H "Authorization: Bearer $DRIVERCHECK_TOKEN" \
           -H "Accept: application/octet-stream" -o app/libs/drivercheck.aar \
           "https://api.github.com/repos/mihsian77/emubox-drivercheck/releases/assets/$AID"
