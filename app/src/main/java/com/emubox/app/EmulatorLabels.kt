@@ -1,0 +1,293 @@
+package com.emubox.app
+
+// 模拟器标签/排序/搜索文本——从 EmulatorScreen.kt 整块搬出（结构闸门拆分）。
+// 逻辑逐行未改；跨文件调用的 private 提升为 internal。
+
+internal val EMULATOR_TOPIC_NOISE = setOf(
+    "android", "emulator", "emulators", "emulation", "windows", "linux", "macos",
+    "ios", "java", "kotlin", "cpp", "c", "python", "rust", "open-source",
+    "mit-license", "gpl-3.0", "game", "games", "gaming", "app", "tool", "tools"
+)
+
+/** 平台标签：数据里是 ps2 / switch 这种 key，界面要给中文 */
+internal fun emulatorPlatformLabel(platform: String): String = when (platform) {
+    "windows-pc" -> "Windows 游戏"
+    "switch" -> "Switch"
+    // Switch 2 单独一档：数据里 switch2 ⊂ switch，合并显示会让「Switch 2」
+    // 筛选里出现一堆只跑 Switch 1 的项目，反过来也容易被误当成能跑 NS2。
+    "switch2" -> "Switch 2"
+    "ps5" -> "PS5"
+    "ps4" -> "PS4"
+    "ps3" -> "PS3"
+    "ps2" -> "PS2"
+    "ps1" -> "PS1"
+    "psp" -> "PSP"
+    "psvita" -> "PS Vita"
+    "3ds" -> "3DS"
+    "nds" -> "NDS"
+    "gba" -> "GBA"
+    "gbc" -> "GBC"
+    "gb" -> "GB"
+    "n64" -> "N64"
+    "nes" -> "FC / NES"
+    "snes" -> "SFC / SNES"
+    "gamecube" -> "NGC"
+    "wii" -> "Wii"
+    "wii-u" -> "Wii U"
+    "dreamcast" -> "Dreamcast"
+    "saturn" -> "Saturn"
+    "xbox" -> "Xbox"
+    "xbox360" -> "Xbox 360"
+    "arcade" -> "街机"
+    "dos" -> "DOS"
+    "terminal" -> "终端"
+    "ios" -> "iOS"
+    "android" -> "安卓"
+    "visual-novel" -> "视觉小说"
+    "multi" -> "多平台"
+    // 以下为 2026-11-12 补齐：数据里在用、但此前落到 else 直接显示 key 的平台
+    "nc2000" -> "文曲星 NC2000"
+    "atari-st" -> "Atari ST"
+    "atari-2600" -> "Atari 2600"
+    "atari-jaguar" -> "Atari Jaguar"
+    "atari-lynx" -> "Atari Lynx"
+    "amiga" -> "Amiga"
+    "amstrad-cpc" -> "Amstrad CPC"
+    "apple2" -> "Apple II"
+    "c64" -> "C64"
+    "msx" -> "MSX"
+    "pc-88" -> "PC-88"
+    "pc-98" -> "PC-98"
+    "pc-6001" -> "PC-6001"
+    "pc-engine" -> "PC Engine"
+    "mega-drive" -> "Mega Drive"
+    "master-system" -> "Master System"
+    "game-gear" -> "Game Gear"
+    "sg-1000" -> "SG-1000"
+    "colecovision" -> "ColecoVision"
+    "neo-geo" -> "Neo Geo"
+    "neo-geo-pocket" -> "Neo Geo Pocket"
+    "wonderswan" -> "WonderSwan"
+    "virtual-boy" -> "Virtual Boy"
+    "pocketstation" -> "PocketStation"
+    "philips-p2000" -> "Philips P2000"
+    "zeebo" -> "Zeebo"
+    "zx-spectrum" -> "ZX Spectrum"
+    "model3" -> "Model 3"
+    "java-me" -> "J2ME"
+    "brew" -> "BREW"
+    "symbian" -> "Symbian"
+    "bada" -> "三星 Bada"
+    "windows-mobile" -> "Windows Mobile"
+    "pico-8" -> "PICO-8"
+    "adventure" -> "文字冒险"
+    "web" -> "网页"
+    "wiiu" -> "Wii U"
+    else -> platform
+}
+
+/** 用途分区顺序：与 registry 的 section 字段一致 */
+internal val EMULATOR_SECTION_ORDER = listOf(
+    "console-emulation", "windows-compat", "native-port", "frontend-tool",
+    "terminal-env", "vn-engine"
+)
+
+/** 分区标签：告诉用户「这一堆是什么」，比按主机名平铺更好找 */
+internal fun emulatorSectionLabel(section: String): String = when (section) {
+    "console-emulation" -> "主机模拟"
+    "windows-compat" -> "Windows 兼容"
+    "native-port" -> "原生移植"
+    "frontend-tool" -> "前端工具"
+    "terminal-env" -> "终端环境"
+    "vn-engine" -> "视觉小说引擎"
+    else -> section
+}
+
+/**
+ * 平台家族顺序：按条目数从多到少排（任天堂 89 / 索尼 46 在前），
+ * 让最常点的两组落在拇指够得着的左侧。
+ */
+internal val EMULATOR_FAMILY_ORDER = listOf(
+    "nintendo", "sony", "retro-computer", "sega",
+    "arcade-handheld", "pc", "microsoft", "mobile-legacy"
+)
+
+/**
+ * 二级轴按分区换。统一套平台家族会让两个分区失效：
+ * windows-compat 49/50 全落 pc 一族（二级被「少于 3 族隐藏」吞掉），
+ * frontend-tool 22 条无家族、剩下 10 条按「服务的主机」归类（PS5 工具落索尼系）。
+ * 所以这些分区改按容器方案 / 类型 / 提供什么分，键值由 scripts/derive_subcategory.py 派生。
+ */
+internal val SECTION_FAMILY_ORDER = mapOf(
+    "windows-compat" to listOf(
+        "winlator", "gamehub", "bannerhub", "mobox", "other-container", "launcher-tool", "desktop"
+    ),
+    "frontend-tool" to listOf("frontend", "tool", "emulator"),
+    "terminal-env" to listOf("terminal-app", "linux-env", "display-svc"),
+)
+
+/** 第三级「具体机型」只在这两个分区有意义；容器方案/类型分组下面没有机型可言 */
+internal val SECTION_WITH_PLATFORM_ROW = setOf("all", "console-emulation", "native-port")
+
+internal fun emulatorFamilyKeys(e: EmulatorEntry, section: String): List<String> =
+    when (section) {
+        "windows-compat", "frontend-tool", "terminal-env", "vn-engine" ->
+            listOfNotNull(e.subcategory.takeIf { it.isNotBlank() })
+        else -> e.platformFamilies
+    }
+
+/** 二级 chip 文案：同一套 key 在不同分区含义不同（frontend 在前端区是「启动器」，不是平台） */
+internal fun emulatorFamilyLabel(section: String, family: String): String = when (section) {
+    "windows-compat" -> when (family) {
+        "winlator" -> "Winlator 系"
+        "gamehub" -> "GameHub 系"
+        "bannerhub" -> "BannerHub 系"
+        "mobox" -> "Mobox 系"
+        "other-container" -> "其他容器"
+        "launcher-tool" -> "启动器与工具"
+        "desktop" -> "桌面 / 主机端"
+        else -> family
+    }
+    "frontend-tool" -> when (family) {
+        "frontend" -> "前端启动器"
+        "tool" -> "工具"
+        "emulator" -> "独立模拟器"
+        else -> family
+    }
+    "terminal-env" -> when (family) {
+        "terminal-app" -> "终端应用"
+        "linux-env" -> "Linux 环境"
+        "display-svc" -> "显示服务"
+        else -> family
+    }
+    else -> emulatorFamilyLabel(family)
+}
+
+/** 家族标签：一级分区太粗（主机模拟 223 条），家族是「先认厂商，再认机型」的中间层 */
+internal fun emulatorFamilyLabel(family: String): String = when (family) {
+    "sony" -> "索尼系"
+    "nintendo" -> "任天堂系"
+    "microsoft" -> "微软系"
+    "sega" -> "世嘉系"
+    "arcade-handheld" -> "街机与掌机"
+    "retro-computer" -> "复古电脑"
+    "mobile-legacy" -> "老移动系统"
+    "pc" -> "PC 与移动端"
+    else -> family
+}
+
+/**
+ * 家族 → 机型。用于「进了家族只看自家机型」：
+ * 一条多机型条目可能 platforms=[dreamcast, gb]，落 sega + nintendo 两个家族，
+ * 不按这张表过滤的话，「世嘉系」下面会冒出 GB，「微软系」下面会冒出 PS3。
+ * 与 scripts/derive_platform_families.py 的 FAMILIES 一一对应，改一边要改两边。
+ */
+internal val EMULATOR_FAMILY_PLATFORMS: Map<String, Set<String>> = mapOf(
+    "sony" to setOf("ps1", "ps2", "ps3", "ps4", "ps5", "psp", "psvita", "pocketstation"),
+    "nintendo" to setOf(
+        "nes", "snes", "n64", "gamecube", "wii", "wiiu", "switch", "switch2",
+        "gb", "gbc", "gba", "nds", "3ds", "virtual-boy"
+    ),
+    "microsoft" to setOf("xbox", "xbox360"),
+    "sega" to setOf(
+        "dreamcast", "saturn", "mega-drive", "master-system", "game-gear",
+        "sg-1000", "model3"
+    ),
+    "arcade-handheld" to setOf(
+        "arcade", "neo-geo", "neo-geo-pocket", "wonderswan", "pc-engine",
+        "atari-2600", "atari-jaguar", "atari-lynx", "colecovision"
+    ),
+    "retro-computer" to setOf(
+        "dos", "amiga", "c64", "msx", "apple2", "pc-98", "zx-spectrum",
+        "atari-st", "pc-6001", "amstrad-cpc", "philips-p2000", "nc2000", "pico-8"
+    ),
+    "mobile-legacy" to setOf("java-me", "symbian", "brew", "windows-mobile", "zeebo", "bada"),
+    "pc" to setOf("windows-pc", "ios", "web"),
+)
+
+/**
+ * 模拟器搜索文本：覆盖「用户实际会输入的东西」。
+ * 原来只匹配 name/summary/description，搜「EX-Emulators.zip」「世嘉」「ps2」
+ * 全部落空——用户以为库里没有，其实是没进匹配字段。
+ * 平台、家族、分区、分类都同时写英文 key 和中文标签，中英文都能搜到。
+ */
+internal fun emulatorSearchText(e: EmulatorEntry): String = buildString {
+    append(e.name).append(' ')
+    append(e.nameZh).append(' ')
+    append(e.summary).append(' ')
+    append(e.description).append(' ')
+    append(e.owner).append(' ')
+    append(e.repo).append(' ')
+    append(e.latestTag).append(' ')
+    append(e.latestApkName).append(' ')
+    e.platforms.forEach { append(it).append(' ').append(emulatorPlatformLabel(it)).append(' ') }
+    e.platformFamilies.forEach { append(it).append(' ').append(emulatorFamilyLabel(it)).append(' ') }
+    // Windows 兼容/前端工具的二级键（winlator / frontend…）也要能搜到中文标签
+    if (e.subcategory.isNotBlank()) {
+        append(e.subcategory).append(' ').append(emulatorFamilyLabel(e.section, e.subcategory)).append(' ')
+    }
+    append(e.section).append(' ').append(emulatorSectionLabel(e.section)).append(' ')
+    append(e.category).append(' ').append(emulatorCategoryLabel(e.category))
+}.lowercase()
+
+/** 驱动搜索文本：驱动包文件名（wrapper zip）是用户最常搜的东西，必须进匹配 */
+internal fun driverSearchText(d: DriverRegistryEntry): String = buildString {
+    append(d.name).append(' ')
+    append(d.description).append(' ')
+    append(d.notes).append(' ')
+    append(d.owner).append(' ')
+    append(d.repo).append(' ')
+    // gpu_vendor 存的是 adreno / mali / xclipse，用户会输入「骁龙」「高通」
+    append(
+        when (d.gpuVendor) {
+            "adreno" -> "adreno 高通 骁龙 snapdragon"
+            "mali" -> "mali arm 马里"
+            "xclipse" -> "xclipse 三星 samsung rdna"
+            else -> d.gpuVendor
+        }
+    ).append(' ')
+    append(d.driverType).append(' ')
+    append(d.packageFormat).append(' ')
+    append(d.frontend.orEmpty()).append(' ')
+    append(d.targetEmulator).append(' ')
+    append(d.latestTag).append(' ')
+    d.gpuModels.forEach { append(it).append(' ') }
+    d.gpuArch.forEach { append(it).append(' ') }
+}.lowercase()
+
+internal fun emulatorCategoryLabel(category: String): String = when (category) {
+    "Winlator" -> "Winlator 专区"
+    "GameHub" -> "GameHub 专区"
+    "PC Emulator" -> "PC 模拟器"
+    "GameNative" -> "GameNative 专区"
+    "All In One" -> "聚合前端"
+    "Nintendo 3DS" -> "任天堂 3DS"
+    "PSVITA" -> "PS Vita"
+    "Emulator PS2" -> "PS2 模拟"
+    "Emulator PS3" -> "PS3 模拟"
+    "Emulator PS5" -> "PS5 模拟"
+    "Wii U Emulator" -> "Wii U 模拟"
+    "Sega Dreamcast" -> "Dreamcast 模拟"
+    "Nintendo GameCube / Wii" -> "NGC / Wii 模拟"
+    "Xbox" -> "Xbox 模拟"
+    "Nintendo Switch Emulator" -> "Switch 模拟"
+    "GAME" -> "游戏"
+    "PlayStation 1 Emulator" -> "PS1 模拟"
+    "Nintendo DS Emulator" -> "NDS 模拟"
+    "Game Boy Advance Emulator" -> "GBA 模拟"
+    "Nintendo 64 Emulator" -> "N64 模拟"
+    "Arcade Emulator" -> "街机模拟"
+    "Symbian Emulator" -> "塞班模拟"
+    "Java Emulator" -> "Java 模拟"
+    "iOS Emulator" -> "iOS 模拟"
+    "Game Port" -> "游戏移植"
+    "Super Nintendo Emulator" -> "SFC 模拟"
+    "Sega Model 3 Emulator" -> "Model 3 模拟"
+    "Atari Emulator" -> "雅达利模拟"
+    "Brew Emulator" -> "Brew 模拟"
+    "Pico-8 Emulator" -> "Pico-8 模拟"
+    "terminal" -> "终端模拟"
+    "console" -> "主机模拟"
+    "multi" -> "多平台聚合"
+    else -> category
+}

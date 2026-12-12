@@ -182,38 +182,7 @@ internal fun EmulatorDetailDialog(
                 // 快照：emuReadyInfo 是状态委托，两次读取间可能被后台协程置空
                 val erInfo = emuReadyInfo
                 if (!emuReadyLoading && erInfo != null && erInfo.listingsCount > 0) {
-                    Surface(
-                        shape = RoundedCornerShape(12.dp),
-                        color = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.5f),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            modifier = Modifier
-                                .clickable {
-                                    runCatching {
-                                        context.startActivity(
-                                            Intent(Intent.ACTION_VIEW, Uri.parse("https://www.emuready.com/emulators"))
-                                        )
-                                    }
-                                }
-                                .padding(horizontal = 12.dp, vertical = 10.dp)
-                        ) {
-                            Icon(Icons.Default.Search, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
-                            Spacer(Modifier.width(10.dp))
-                            Column(modifier = Modifier.weight(1f)) {
-                                Text(appString(R.string.emu_emuready_title), style = MaterialTheme.typography.titleSmall)
-                                Text(
-                                    appString(R.string.emu_emuready_desc, erInfo.listingsCount),
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                    maxLines = 2,
-                                    overflow = TextOverflow.Ellipsis
-                                )
-                            }
-                            Icon(Icons.Default.ChevronRight, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
-                        }
-                    }
+                    EmuReadyEntryCard(erInfo)
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Text(
@@ -554,5 +523,43 @@ private fun DetailFeedbackActions(entry: EmulatorEntry) {
             Text(appString(R.string.submit_entry), maxLines = 1)
         }
         Spacer(Modifier.weight(1f))
+    }
+}
+
+/** EmuReady 社区数据入口卡（从详情弹窗整块抽出，渲染逻辑未改） */
+@Composable
+private fun EmuReadyEntryCard(erInfo: EmuReadyEmulator) {
+    val context = LocalContext.current
+    Surface(
+        shape = RoundedCornerShape(12.dp),
+        color = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.5f),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            modifier = Modifier
+                .clickable {
+                    runCatching {
+                        context.startActivity(
+                            Intent(Intent.ACTION_VIEW, Uri.parse("https://www.emuready.com/emulators"))
+                        )
+                    }
+                }
+                .padding(horizontal = 12.dp, vertical = 10.dp)
+        ) {
+            Icon(Icons.Default.Search, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+            Spacer(Modifier.width(10.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                Text(appString(R.string.emu_emuready_title), style = MaterialTheme.typography.titleSmall)
+                Text(
+                    appString(R.string.emu_emuready_desc, erInfo.listingsCount),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+            Icon(Icons.Default.ChevronRight, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
     }
 }

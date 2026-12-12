@@ -281,35 +281,7 @@ fun DeviceScreen(
                 item(key = "vulkan_basic") {
                     VulkanDetailCard(
                         title = appString(R.string.vulkan_basic_info),
-                        content = {
-                            Text(
-                                appString(
-                                    R.string.device_props_line,
-                                    device.deviceType,
-                                    "%04X".format(device.vendorId)
-                                ) + "  ·  Device: 0x" + "%04X".format(device.deviceId),
-                                style = MaterialTheme.typography.bodySmall
-                            )
-                            Spacer(Modifier.height(6.dp))
-                            if (device.driverInfo.isNotEmpty()) {
-                                InfoRow(appString(R.string.vulkan_driver_info), device.driverInfo)
-                            }
-                            if (device.pipelineCacheUUID.isNotEmpty()) {
-                                InfoRow(appString(R.string.vulkan_driver_fingerprint), device.pipelineCacheUUID)
-                            }
-                            InfoRow(appString(R.string.vulkan_formats), device.formats.size.toString())
-                            if (device.sparseProperties.isNotEmpty()) {
-                                val sparseOn = device.sparseProperties.count { it.value }
-                                InfoRow(
-                                    appString(R.string.vulkan_sparse_support),
-                                    "$sparseOn/${device.sparseProperties.size}"
-                                )
-                            }
-                            InfoRow(appString(R.string.vulkan_extensions), device.extensions.size.toString())
-                            InfoRow(appString(R.string.vulkan_memory_types), device.memoryTypes.size.toString())
-                            InfoRow(appString(R.string.vulkan_memory_heaps), device.memoryHeaps.size.toString())
-                            InfoRow(appString(R.string.vulkan_queue_families), device.queueFamilies.size.toString())
-                        }
+                        content = { VulkanBasicInfoRows(device) }
                     )
                 }
 
@@ -903,4 +875,36 @@ private fun BandwidthRow(label: String, valueGBs: Double) {
             )
         }
     }
+}
+
+/** Vulkan 基础信息行组（从 DeviceScreen 抽出，渲染逻辑未改） */
+@Composable
+private fun VulkanBasicInfoRows(device: VulkanDeviceInfo) {
+    Text(
+        appString(
+            R.string.device_props_line,
+            device.deviceType,
+            "%04X".format(device.vendorId)
+        ) + "  ·  Device: 0x" + "%04X".format(device.deviceId),
+        style = MaterialTheme.typography.bodySmall
+    )
+    Spacer(Modifier.height(6.dp))
+    if (device.driverInfo.isNotEmpty()) {
+        InfoRow(appString(R.string.vulkan_driver_info), device.driverInfo)
+    }
+    if (device.pipelineCacheUUID.isNotEmpty()) {
+        InfoRow(appString(R.string.vulkan_driver_fingerprint), device.pipelineCacheUUID)
+    }
+    InfoRow(appString(R.string.vulkan_formats), device.formats.size.toString())
+    if (device.sparseProperties.isNotEmpty()) {
+        val sparseOn = device.sparseProperties.count { it.value }
+        InfoRow(
+            appString(R.string.vulkan_sparse_support),
+            "$sparseOn/${device.sparseProperties.size}"
+        )
+    }
+    InfoRow(appString(R.string.vulkan_extensions), device.extensions.size.toString())
+    InfoRow(appString(R.string.vulkan_memory_types), device.memoryTypes.size.toString())
+    InfoRow(appString(R.string.vulkan_memory_heaps), device.memoryHeaps.size.toString())
+    InfoRow(appString(R.string.vulkan_queue_families), device.queueFamilies.size.toString())
 }
