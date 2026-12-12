@@ -4,10 +4,9 @@
 
 为什么要在 APK 里再放一份：
 - 图标托管在 jsDelivr，国内网络首屏经常加载不出来，列表会退化成整片字母牌；
-- assets 里 115 张 WebP 一共 415KB（平均 3.6KB），比一张截图还小，
-  换来的是「离线也有真图标、且秒开」。
+- 单张 WebP 只有几 KB，整包比一张截图还小，换来「离线也有真图标、且秒开」。
 
-App 侧逻辑见 `EmulatorRegistryRepository.applyLocalIcons`：命中清单就用
+App 侧逻辑见 `EmulatorRegistry.kt` 里的 `LocalIcons`：命中清单就用
 `file:///android_asset/icons/<id>.webp`，没命中才回落到远程 `logo_url`。
 """
 import glob

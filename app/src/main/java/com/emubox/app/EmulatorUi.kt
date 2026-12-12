@@ -32,7 +32,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.emubox.app.ui.theme.Fusion
-import com.emubox.app.ui.theme.MedalColors
 import kotlinx.coroutines.launch
 import java.util.*
 
@@ -818,28 +817,6 @@ private fun emulatorHostLabel(hosts: List<String>): String {
         android -> "安卓"
         desktop -> "桌面"
         else -> ""   // 主机自制程序（wii/ps4）或未知：不臆造标签
-    }
-}
-
-/** 排行榜名次徽章：前三金银铜，其余中性色。rank=0 表示不在社区榜内，不显示 */
-@Composable
-internal fun EmulatorRankBadge(rank: Int, modifier: Modifier = Modifier) {
-    if (rank !in 1..99) return
-    val rankColor = MedalColors.of(rank) ?: MaterialTheme.colorScheme.onSurfaceVariant
-    Surface(
-        modifier = modifier,
-        shape = RoundedCornerShape(6.dp),
-        color = rankColor.copy(alpha = 0.16f)
-    ) {
-        Text(
-            "#$rank",
-            modifier = Modifier.padding(horizontal = 5.dp, vertical = 1.dp),
-            style = MaterialTheme.typography.labelSmall,
-            fontWeight = FontWeight.Bold,
-            color = rankColor,
-            maxLines = 1,
-            softWrap = false
-        )
     }
 }
 

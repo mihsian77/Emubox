@@ -171,6 +171,28 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    /** 启动初始化：存储授权 + 下载目录补扫 + 版本号（从 onCreate 整块抽出） */
+    private fun initStartupTasks(): String {
+        storageGranted.value = StorageAccess.hasAccess(this)
+        if (!storageGranted.value) {
+            requestStorageAccess()
+        } else {
+            maybeRequestNotificationPermission()
+        }
+
+        // 扫描下载目录中磁盘已有、但记录缺失的文件（卸载重装 / 外部放入），
+        // 并入下载库后旧文件可见可删，避免重复下载生成 (1)(2) 后缀
+        lifecycleScope.launch(Dispatchers.IO) {
+            DownloadsManager.scanExistingFiles(applicationContext)
+        }
+
+        return try {
+            packageManager.getPackageInfo(packageName, 0).versionName ?: "unknown"
+        } catch (_: PackageManager.NameNotFoundException) {
+            "unknown"
+        }
+    }
+
     override fun onRequestPermissionsResult(
         requestCode: Int,
         permissions: Array<String>,
@@ -201,24 +223,7 @@ class MainActivity : ComponentActivity() {
         // 自动跳系统授权页；授权一次后 App 永久直读 Download/EmuBox 目录，
         // 下载、扫描、删除全部走 File 直读，根治 MediaStore 索引扫不出/删除无效。
         // 已通过 SAF 指定目录（folderUri 非空）时跳过：SAF 授权已覆盖直读。
-        storageGranted.value = StorageAccess.hasAccess(this)
-        if (!storageGranted.value) {
-            requestStorageAccess()
-        } else {
-            maybeRequestNotificationPermission()
-        }
-
-        // 扫描下载目录中磁盘已有、但记录缺失的文件（卸载重装 / 外部放入），
-        // 并入下载库后旧文件可见可删，避免重复下载生成 (1)(2) 后缀
-        lifecycleScope.launch(Dispatchers.IO) {
-            DownloadsManager.scanExistingFiles(applicationContext)
-        }
-
-        val appVersion = try {
-            packageManager.getPackageInfo(packageName, 0).versionName ?: "unknown"
-        } catch (_: PackageManager.NameNotFoundException) {
-            "unknown"
-        }
+        val appVersion = initStartupTasks()
 
         setContent {
             var themeMode by remember { mutableStateOf(SettingsManager.getThemeMode()) }
