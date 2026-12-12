@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generated_at": "2026-12-11T09:37:09Z",
+ "generated_at": "2026-12-12T10:03:57Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
-  "devices": 808,
-  "brands": 56,
-  "socs": 210,
+  "devices": 864,
+  "brands": 55,
+  "socs": 222,
   "systems": 21,
-  "emulators": 52
+  "emulators": 53
  },
  "brands": [
   "ABXYLUTE",
@@ -49,7 +49,6 @@
   "Oppo",
   "Pimax",
   "PowKiddy",
-  "ROG",
   "Razer",
   "Realme",
   "RedMagic",
@@ -211,7 +210,7 @@
   },
   {
    "id": "17af1679-b07b-4f9a-86af-46a1994691a0",
-   "modelName": "Galaxy S25 Ultra  (SD)",
+   "modelName": "Galaxy S25 Ultra (SD)",
    "brandName": "Samsung",
    "socName": "Snapdragon 8 Elite",
    "listingsCount": 1519,
@@ -269,7 +268,7 @@
    "modelName": "Pocket 6",
    "brandName": "Retroid",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 414,
+   "listingsCount": 422,
    "keys": [
     "pocket6",
     "retroidpocket6"
@@ -346,7 +345,7 @@
    "modelName": "Thor Base",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 161,
+   "listingsCount": 162,
    "keys": [
     "thorbase",
     "aynthorbase"
@@ -368,7 +367,7 @@
    "modelName": "Poco X6 Pro",
    "brandName": "Xiaomi",
    "socName": "Dimensity 8300 Ultra",
-   "listingsCount": 157,
+   "listingsCount": 158,
    "keys": [
     "pocox6pro",
     "xiaomipocox6pro"
@@ -442,13 +441,24 @@
   },
   {
    "id": "3e740f31-8720-4845-b893-0795b41b1841",
-   "modelName": "Galaxy S24 Ultra  (SD)",
+   "modelName": "Galaxy S24 Ultra (SD)",
    "brandName": "Samsung",
    "socName": "Snapdragon 8 Gen 3",
    "listingsCount": 110,
    "keys": [
     "galaxys24ultra",
     "samsunggalaxys24ultra"
+   ]
+  },
+  {
+   "id": "49886e75-a787-4800-8a52-f9164dfa53a2",
+   "modelName": "Galaxy S23 (SD)",
+   "brandName": "Samsung",
+   "socName": "Snapdragon 8 Gen 2",
+   "listingsCount": 109,
+   "keys": [
+    "galaxys23",
+    "samsunggalaxys23"
    ]
   },
   {
@@ -471,17 +481,6 @@
    "keys": [
     "odin3pro",
     "aynodin3pro"
-   ]
-  },
-  {
-   "id": "49886e75-a787-4800-8a52-f9164dfa53a2",
-   "modelName": "Galaxy S23 (SD)",
-   "brandName": "Samsung",
-   "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 99,
-   "keys": [
-    "galaxys23",
-    "samsunggalaxys23"
    ]
   },
   {
@@ -650,8 +649,19 @@
    ]
   },
   {
+   "id": "5a8588db-4ba4-43c6-9c3f-12ec57dd3a7f",
+   "modelName": "Galaxy S23 Ultra (SD)",
+   "brandName": "Samsung",
+   "socName": "Snapdragon 8 Gen 2",
+   "listingsCount": 62,
+   "keys": [
+    "galaxys23ultra",
+    "samsunggalaxys23ultra"
+   ]
+  },
+  {
    "id": "6e2e4e62-ac3d-4159-b3d5-6822c59c17f8",
-   "modelName": "Galaxy S25  (SD)",
+   "modelName": "Galaxy S25 (SD)",
    "brandName": "Samsung",
    "socName": "Snapdragon 8 Elite",
    "listingsCount": 60,
@@ -691,17 +701,6 @@
    "keys": [
     "galaxya155g",
     "samsunggalaxya155g"
-   ]
-  },
-  {
-   "id": "5a8588db-4ba4-43c6-9c3f-12ec57dd3a7f",
-   "modelName": "Galaxy S23 Ultra (SD)",
-   "brandName": "Samsung",
-   "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 54,
-   "keys": [
-    "galaxys23ultra",
-    "samsunggalaxys23ultra"
    ]
   },
   {
@@ -768,6 +767,17 @@
    "keys": [
     "rg406h",
     "anbernicrg406h"
+   ]
+  },
+  {
+   "id": "c9e31b03-de28-4316-bf39-8315bf988cce",
+   "modelName": "Galaxy S26 Ultra",
+   "brandName": "Samsung",
+   "socName": "Snapdragon 8 Elite Gen 5",
+   "listingsCount": 44,
+   "keys": [
+    "galaxys26ultra",
+    "samsunggalaxys26ultra"
    ]
   },
   {
@@ -849,7 +859,7 @@
   },
   {
    "id": "e1f532eb-53c5-4ada-a43b-0352dbb2cb86",
-   "modelName": "Galaxy S24+  (SD)",
+   "modelName": "Galaxy S24+ (SD)",
    "brandName": "Samsung",
    "socName": "Snapdragon 8 Gen 3",
    "listingsCount": 40,
@@ -911,17 +921,6 @@
    "keys": [
     "galaxyzfold6",
     "samsunggalaxyzfold6"
-   ]
-  },
-  {
-   "id": "c9e31b03-de28-4316-bf39-8315bf988cce",
-   "modelName": "Galaxy S26 Ultra",
-   "brandName": "Samsung",
-   "socName": "Snapdragon 8 Elite Gen 5",
-   "listingsCount": 35,
-   "keys": [
-    "galaxys26ultra",
-    "samsunggalaxys26ultra"
    ]
   },
   {
@@ -999,6 +998,17 @@
    "keys": [
     "13r",
     "oneplus13r"
+   ]
+  },
+  {
+   "id": "f2cf449e-b7dc-4fd5-bcf0-6dce76d7ba28",
+   "modelName": "ROG Ally X",
+   "brandName": "ASUS",
+   "socName": "Ryzen Z1 Extreme",
+   "listingsCount": 29,
+   "keys": [
+    "rogallyx",
+    "asusrogallyx"
    ]
   },
   {
@@ -1101,25 +1111,14 @@
    ]
   },
   {
-   "id": "f1641de8-3ed2-444f-bae9-b8d4533ceab0",
-   "modelName": "Ally X",
-   "brandName": "ROG",
-   "socName": "Ryzen Z1 Extreme",
-   "listingsCount": 26,
-   "keys": [
-    "allyx",
-    "rogallyx"
-   ]
-  },
-  {
    "id": "784c872b-61a5-4985-878d-8d4ea7ebe072",
-   "modelName": "S24 FE",
+   "modelName": "Galaxy S24 FE",
    "brandName": "Samsung",
    "socName": "Exynos 2400",
    "listingsCount": 26,
    "keys": [
-    "s24fe",
-    "samsungs24fe"
+    "galaxys24fe",
+    "samsunggalaxys24fe"
    ]
   },
   {
@@ -1233,6 +1232,17 @@
    ]
   },
   {
+   "id": "763dad22-e66d-4f7c-9d88-39fa90769c87",
+   "modelName": "Galaxy S23+ (SD)",
+   "brandName": "Samsung",
+   "socName": "Snapdragon 8 Gen 2",
+   "listingsCount": 21,
+   "keys": [
+    "galaxys23",
+    "samsunggalaxys23"
+   ]
+  },
+  {
    "id": "b30c5ddb-2ffe-41f1-aa26-1b8d126b1a5a",
    "modelName": "Redmi Turbo 4 Pro",
    "brandName": "Xiaomi",
@@ -1274,17 +1284,6 @@
    "keys": [
     "galaxya355g",
     "samsunggalaxya355g"
-   ]
-  },
-  {
-   "id": "763dad22-e66d-4f7c-9d88-39fa90769c87",
-   "modelName": "Galaxy S23+ (SD)",
-   "brandName": "Samsung",
-   "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 20,
-   "keys": [
-    "galaxys23",
-    "samsunggalaxys23"
    ]
   },
   {
@@ -1454,7 +1453,7 @@
   },
   {
    "id": "cb21688e-3713-482d-a2bf-0a8626d085fa",
-   "modelName": "Galaxy S22 Ultra  (SD)",
+   "modelName": "Galaxy S22 Ultra (SD)",
    "brandName": "Samsung",
    "socName": "Snapdragon 8 Gen 1",
    "listingsCount": 17,
@@ -1707,7 +1706,7 @@
   },
   {
    "id": "85150c75-c1a0-471b-b55e-36f0afcb5ecd",
-   "modelName": "Galaxy S20 Ultra  (SD)",
+   "modelName": "Galaxy S20 Ultra (SD)",
    "brandName": "Samsung",
    "socName": "Snapdragon 865",
    "listingsCount": 14,
@@ -2028,7 +2027,7 @@
    "id": "a9cc55c6-8d5b-4ab7-bbff-b830ed03698a",
    "modelName": "Thor Lite",
    "brandName": "AYN",
-   "socName": "Snapdragon 8 Gen 2",
+   "socName": "Snapdragon 865",
    "listingsCount": 10,
    "keys": [
     "thorlite",
@@ -2154,17 +2153,6 @@
    "keys": [
     "galaxys10e",
     "samsunggalaxys10e"
-   ]
-  },
-  {
-   "id": "c1f818e1-c93d-4678-9b94-6728f2f26303",
-   "modelName": "Galaxy S23",
-   "brandName": "Samsung",
-   "socName": "Exynos 2200",
-   "listingsCount": 10,
-   "keys": [
-    "galaxys23",
-    "samsunggalaxys23"
    ]
   },
   {
@@ -2344,17 +2332,6 @@
    ]
   },
   {
-   "id": "be64c46a-de09-4cf4-b737-e800c8dd6c87",
-   "modelName": "S26 Ultra",
-   "brandName": "Samsung",
-   "socName": "Snapdragon 8 Elite Gen 5",
-   "listingsCount": 9,
-   "keys": [
-    "s26ultra",
-    "samsungs26ultra"
-   ]
-  },
-  {
    "id": "1c6ef59c-a3d9-4252-beec-1fc7f0346f3b",
    "modelName": "13T",
    "brandName": "Xiaomi",
@@ -2455,7 +2432,7 @@
   },
   {
    "id": "453e0d02-9266-43f9-9aba-8c87a25808c8",
-   "modelName": "Galaxy S20+  (SD)",
+   "modelName": "Galaxy S20+ (SD)",
    "brandName": "Samsung",
    "socName": "Snapdragon 865",
    "listingsCount": 8,
@@ -2476,17 +2453,6 @@
    ]
   },
   {
-   "id": "acca9152-bc4e-4896-b45c-357906a4e193",
-   "modelName": "Galaxy S23 Ultra",
-   "brandName": "Samsung",
-   "socName": "Exynos 2200",
-   "listingsCount": 8,
-   "keys": [
-    "galaxys23ultra",
-    "samsunggalaxys23ultra"
-   ]
-  },
-  {
    "id": "55b4e092-3e87-414e-a0d5-022dcdb97791",
    "modelName": "Galaxy Tab S10 Ultra",
    "brandName": "Samsung",
@@ -2499,7 +2465,7 @@
   },
   {
    "id": "a472aae2-ab8b-4514-bed8-8f746f3ccb41",
-   "modelName": "iQOO 13",
+   "modelName": "iQOO 13",
    "brandName": "Vivo",
    "socName": "Snapdragon 8 Elite",
    "listingsCount": 8,
@@ -2961,7 +2927,7 @@
   },
   {
    "id": "d1e2ab69-6c0f-43e6-b922-76485eb83d43",
-   "modelName": "Galaxy S22+  (SD)",
+   "modelName": "Galaxy S22+ (SD)",
    "brandName": "Samsung",
    "socName": "Snapdragon 8 Gen 1",
    "listingsCount": 6,
@@ -3276,6 +3242,17 @@
    "keys": [
     "galaxys20fe",
     "samsunggalaxys20fe"
+   ]
+  },
+  {
+   "id": "9d964d48-8415-419a-97b0-b7a09ccb15c7",
+   "modelName": "Galaxy S25 Edge (SD)",
+   "brandName": "Samsung",
+   "socName": "Snapdragon 8 Elite",
+   "listingsCount": 5,
+   "keys": [
+    "galaxys25edge",
+    "samsunggalaxys25edge"
    ]
   },
   {
@@ -3763,17 +3740,6 @@
    ]
   },
   {
-   "id": "f2cf449e-b7dc-4fd5-bcf0-6dce76d7ba28",
-   "modelName": "ROG Ally X",
-   "brandName": "ASUS",
-   "socName": "Ryzen Z1 Extreme",
-   "listingsCount": 3,
-   "keys": [
-    "rogallyx",
-    "asusrogallyx"
-   ]
-  },
-  {
    "id": "7aa25d93-1056-413c-b0f6-35b34db7034b",
    "modelName": "Slide",
    "brandName": "AYANEO",
@@ -4112,17 +4078,6 @@
    "keys": [
     "galaxyzfold3",
     "samsunggalaxyzfold3"
-   ]
-  },
-  {
-   "id": "53cc6394-a1a5-407b-b52c-50486ba8cff5",
-   "modelName": "S25 Edge",
-   "brandName": "Samsung",
-   "socName": "Snapdragon 8 Elite",
-   "listingsCount": 3,
-   "keys": [
-    "s25edge",
-    "samsungs25edge"
    ]
   },
   {
@@ -4764,17 +4719,6 @@
    ]
   },
   {
-   "id": "9d964d48-8415-419a-97b0-b7a09ccb15c7",
-   "modelName": "Galaxy S25 Edge (SD)",
-   "brandName": "Samsung",
-   "socName": "Snapdragon 8 Elite",
-   "listingsCount": 2,
-   "keys": [
-    "galaxys25edge",
-    "samsunggalaxys25edge"
-   ]
-  },
-  {
    "id": "cdc78c25-060a-479c-9978-de7dc91338ef",
    "modelName": "Galaxy S9",
    "brandName": "Samsung",
@@ -4888,7 +4832,7 @@
    "id": "f979a19b-a3ff-45fe-8ec2-1ce933b7acac",
    "modelName": "Camon 40 Pro 5G (CM7)",
    "brandName": "Tecno",
-   "socName": "Dimensity",
+   "socName": "Dimensity 7300 Ultimate",
    "listingsCount": 2,
    "keys": [
     "camon40pro5g",
@@ -5108,7 +5052,7 @@
    "id": "7eaa4a25-e9fd-438f-82f2-433760018546",
    "modelName": "RG VITA Pro",
    "brandName": "Anbernic",
-   "socName": "Tiger T618",
+   "socName": "RK3576",
    "listingsCount": 1,
    "keys": [
     "rgvitapro",
@@ -5611,8 +5555,8 @@
    ]
   },
   {
-   "id": "8c25b91c-72b1-40a0-9ea5-7c55f24216be",
-   "modelName": "GT Neo6",
+   "id": "36a6f331-73a0-4830-b390-80ef7ec01b48",
+   "modelName": "GT Neo 6",
    "brandName": "Realme",
    "socName": "Snapdragon 8s Gen 3",
    "listingsCount": 1,
@@ -5685,17 +5629,6 @@
    "keys": [
     "galaxys22ultra",
     "samsunggalaxys22ultra"
-   ]
-  },
-  {
-   "id": "89bad03c-78de-4693-8423-64e235726048",
-   "modelName": "Galaxy S23+",
-   "brandName": "Samsung",
-   "socName": "Exynos 2200",
-   "listingsCount": 1,
-   "keys": [
-    "galaxys23",
-    "samsunggalaxys23"
    ]
   },
   {
@@ -6095,6 +6028,28 @@
    ]
   },
   {
+   "id": "d4846f0c-d176-4d09-b746-f031be614425",
+   "modelName": "ROG Xbox Ally X20",
+   "brandName": "ASUS",
+   "socName": "Ryzen AI Z2 Extreme",
+   "listingsCount": 0,
+   "keys": [
+    "rogxboxallyx20",
+    "asusrogxboxallyx20"
+   ]
+  },
+  {
+   "id": "5dd87ebd-2cb3-4c9b-986a-4c4319144147",
+   "modelName": "3",
+   "brandName": "AYANEO",
+   "socName": "Ryzen AI 9 HX 370",
+   "listingsCount": 0,
+   "keys": [
+    "3",
+    "ayaneo3"
+   ]
+  },
+  {
    "id": "570dbbe5-4653-429a-b0e0-eb261d0ac4cb",
    "modelName": "Air Plus",
    "brandName": "AYANEO",
@@ -6158,6 +6113,17 @@
    "keys": [
     "geek1s",
     "ayaneogeek1s"
+   ]
+  },
+  {
+   "id": "893e299f-f8b8-4763-8806-546e9bb3b611",
+   "modelName": "KONKR Fit (AI9 HX370)",
+   "brandName": "AYANEO",
+   "socName": "Ryzen AI 9 HX 370",
+   "listingsCount": 0,
+   "keys": [
+    "konkrfit",
+    "ayaneokonkrfit"
    ]
   },
   {
@@ -6249,6 +6215,39 @@
    ]
   },
   {
+   "id": "d9b280d2-5e67-49d6-94ef-c4a5f1fa90a7",
+   "modelName": "Odin Base",
+   "brandName": "AYN",
+   "socName": "Snapdragon 845",
+   "listingsCount": 0,
+   "keys": [
+    "odinbase",
+    "aynodinbase"
+   ]
+  },
+  {
+   "id": "ba786ff9-cec0-4e05-8e16-cc325c733de6",
+   "modelName": "Odin Lite",
+   "brandName": "AYN",
+   "socName": "Dimensity 900",
+   "listingsCount": 0,
+   "keys": [
+    "odinlite",
+    "aynodinlite"
+   ]
+  },
+  {
+   "id": "6cb3e53d-c7fc-4629-970d-3b95377155b2",
+   "modelName": "Odin Pro",
+   "brandName": "AYN",
+   "socName": "Snapdragon 845",
+   "listingsCount": 0,
+   "keys": [
+    "odinpro",
+    "aynodinpro"
+   ]
+  },
+  {
    "id": "0126f707-eb4c-472a-b95e-637b06098d37",
    "modelName": "RG 477V",
    "brandName": "Anbernic",
@@ -6293,6 +6292,127 @@
    ]
   },
   {
+   "id": "99dc449d-c870-4a19-aab2-2a31435fa935",
+   "modelName": "RG SP",
+   "brandName": "Anbernic",
+   "socName": "H700",
+   "listingsCount": 0,
+   "keys": [
+    "rgsp",
+    "anbernicrgsp"
+   ]
+  },
+  {
+   "id": "62a7698a-ba8e-47d3-b927-d9d0527859ef",
+   "modelName": "RG28XX",
+   "brandName": "Anbernic",
+   "socName": "H700",
+   "listingsCount": 0,
+   "keys": [
+    "rg28xx",
+    "anbernicrg28xx"
+   ]
+  },
+  {
+   "id": "1bfdc310-5cf7-49d4-a302-7425db20e9f6",
+   "modelName": "RG34XX",
+   "brandName": "Anbernic",
+   "socName": "H700",
+   "listingsCount": 0,
+   "keys": [
+    "rg34xx",
+    "anbernicrg34xx"
+   ]
+  },
+  {
+   "id": "ceffa593-0bf0-423c-aa64-b54e8356aff2",
+   "modelName": "RG351P",
+   "brandName": "Anbernic",
+   "socName": "RK3326",
+   "listingsCount": 0,
+   "keys": [
+    "rg351p",
+    "anbernicrg351p"
+   ]
+  },
+  {
+   "id": "633c13be-0d93-4241-b65e-b1a8c75c797f",
+   "modelName": "RG353V",
+   "brandName": "Anbernic",
+   "socName": "RK3566",
+   "listingsCount": 0,
+   "keys": [
+    "rg353v",
+    "anbernicrg353v"
+   ]
+  },
+  {
+   "id": "0aff6e16-2573-4666-a536-17367070973c",
+   "modelName": "RG35XX Plus",
+   "brandName": "Anbernic",
+   "socName": "H700",
+   "listingsCount": 0,
+   "keys": [
+    "rg35xxplus",
+    "anbernicrg35xxplus"
+   ]
+  },
+  {
+   "id": "ef70ae05-e994-40fd-b720-0bf46a3ec5dd",
+   "modelName": "RG35XX Pro",
+   "brandName": "Anbernic",
+   "socName": "H700",
+   "listingsCount": 0,
+   "keys": [
+    "rg35xxpro",
+    "anbernicrg35xxpro"
+   ]
+  },
+  {
+   "id": "9b59d06a-f425-4970-ba3b-8e3e7b5444a7",
+   "modelName": "RG35XX SP",
+   "brandName": "Anbernic",
+   "socName": "H700",
+   "listingsCount": 0,
+   "keys": [
+    "rg35xxsp",
+    "anbernicrg35xxsp"
+   ]
+  },
+  {
+   "id": "201616f5-619f-4317-97a9-26563b13161b",
+   "modelName": "RG405V",
+   "brandName": "Anbernic",
+   "socName": "Tiger T618",
+   "listingsCount": 0,
+   "keys": [
+    "rg405v",
+    "anbernicrg405v"
+   ]
+  },
+  {
+   "id": "6e4b53d4-0b9a-4d23-8210-ad07fa1a86ff",
+   "modelName": "RG503",
+   "brandName": "Anbernic",
+   "socName": "RK3566",
+   "listingsCount": 0,
+   "keys": [
+    "rg503",
+    "anbernicrg503"
+   ]
+  },
+  {
+   "id": "06dd2b6f-2031-4fa2-95cd-2141dfe7bcc2",
+   "modelName": "RG552",
+   "brandName": "Anbernic",
+   "socName": "RK3399",
+   "listingsCount": 0,
+   "keys": [
+    "rg552",
+    "anbernicrg552"
+   ]
+  },
+  {
    "id": "a96b2543-a00f-4856-acd4-7a5481ca8ec5",
    "modelName": "WIN600 (3050e)",
    "brandName": "Anbernic",
@@ -6301,6 +6421,83 @@
    "keys": [
     "win600",
     "anbernicwin600"
+   ]
+  },
+  {
+   "id": "88fc418d-c8d4-40fc-b635-6790c0e61d7b",
+   "modelName": "iPad 10th Gen",
+   "brandName": "Apple",
+   "socName": "A14 Bionic",
+   "listingsCount": 0,
+   "keys": [
+    "ipad10thgen",
+    "appleipad10thgen"
+   ]
+  },
+  {
+   "id": "b618e2b3-3a0c-4c57-889e-bdfb3eba4c08",
+   "modelName": "iPad 6th Gen",
+   "brandName": "Apple",
+   "socName": "A10 Fusion",
+   "listingsCount": 0,
+   "keys": [
+    "ipad6thgen",
+    "appleipad6thgen"
+   ]
+  },
+  {
+   "id": "79c11851-0373-44b7-9465-8be599491976",
+   "modelName": "iPad 7th Gen",
+   "brandName": "Apple",
+   "socName": "A10 Fusion",
+   "listingsCount": 0,
+   "keys": [
+    "ipad7thgen",
+    "appleipad7thgen"
+   ]
+  },
+  {
+   "id": "33adefb8-693e-40ad-803f-7a77f171e0a3",
+   "modelName": "iPad 8th Gen",
+   "brandName": "Apple",
+   "socName": "A12 Bionic",
+   "listingsCount": 0,
+   "keys": [
+    "ipad8thgen",
+    "appleipad8thgen"
+   ]
+  },
+  {
+   "id": "0c872bd3-1925-40c1-a4c2-090d52cfcd50",
+   "modelName": "iPad 9th Gen",
+   "brandName": "Apple",
+   "socName": "A13 Bionic",
+   "listingsCount": 0,
+   "keys": [
+    "ipad9thgen",
+    "appleipad9thgen"
+   ]
+  },
+  {
+   "id": "2798523e-8ec1-4a36-b835-35d8b6507962",
+   "modelName": "iPad Air 3rd generation",
+   "brandName": "Apple",
+   "socName": "A12 Bionic",
+   "listingsCount": 0,
+   "keys": [
+    "ipadair3rdgeneration",
+    "appleipadair3rdgeneration"
+   ]
+  },
+  {
+   "id": "11a02e58-79dd-4a27-9ec1-0a7dc7d1718d",
+   "modelName": "iPad Air 4th generation",
+   "brandName": "Apple",
+   "socName": "A14 Bionic",
+   "listingsCount": 0,
+   "keys": [
+    "ipadair4thgeneration",
+    "appleipadair4thgeneration"
    ]
   },
   {
@@ -6315,6 +6512,105 @@
    ]
   },
   {
+   "id": "a6dbaadc-5ecc-4168-935e-6fc3bd8663a1",
+   "modelName": "iPad Air 6th generation",
+   "brandName": "Apple",
+   "socName": "Apple M2",
+   "listingsCount": 0,
+   "keys": [
+    "ipadair6thgeneration",
+    "appleipadair6thgeneration"
+   ]
+  },
+  {
+   "id": "7b881211-7c0e-4ca3-89a5-082ec84c6662",
+   "modelName": "iPad Air 7th generation",
+   "brandName": "Apple",
+   "socName": "Apple M3",
+   "listingsCount": 0,
+   "keys": [
+    "ipadair7thgeneration",
+    "appleipadair7thgeneration"
+   ]
+  },
+  {
+   "id": "3f637d39-fd21-4927-a9b5-9951232e0991",
+   "modelName": "iPad Air 8th generation",
+   "brandName": "Apple",
+   "socName": "Apple M4",
+   "listingsCount": 0,
+   "keys": [
+    "ipadair8thgeneration",
+    "appleipadair8thgeneration"
+   ]
+  },
+  {
+   "id": "29f3aaf8-d713-4288-9d82-b23cfe6eaf2d",
+   "modelName": "iPad Pro 3rd Gen",
+   "brandName": "Apple",
+   "socName": "A12X Bionic",
+   "listingsCount": 0,
+   "keys": [
+    "ipadpro3rdgen",
+    "appleipadpro3rdgen"
+   ]
+  },
+  {
+   "id": "0253c7a0-b90a-4fc5-be50-58f7cb610123",
+   "modelName": "iPad Pro 4th Gen",
+   "brandName": "Apple",
+   "socName": "A12Z Bionic",
+   "listingsCount": 0,
+   "keys": [
+    "ipadpro4thgen",
+    "appleipadpro4thgen"
+   ]
+  },
+  {
+   "id": "74bdbe84-c5d8-4654-be6f-1501e9ee81f7",
+   "modelName": "iPad Pro 5th Gen 16GB",
+   "brandName": "Apple",
+   "socName": "Apple M1",
+   "listingsCount": 0,
+   "keys": [
+    "ipadpro5thgen16gb",
+    "appleipadpro5thgen16gb"
+   ]
+  },
+  {
+   "id": "ac6fde71-c5cc-4411-9460-b66eb4050403",
+   "modelName": "iPad Pro 5th Gen 8GB",
+   "brandName": "Apple",
+   "socName": "Apple M1",
+   "listingsCount": 0,
+   "keys": [
+    "ipadpro5thgen8gb",
+    "appleipadpro5thgen8gb"
+   ]
+  },
+  {
+   "id": "7896f464-ce22-4410-94e7-a13710981557",
+   "modelName": "iPad Pro 6th Gen 16GB",
+   "brandName": "Apple",
+   "socName": "Apple M2",
+   "listingsCount": 0,
+   "keys": [
+    "ipadpro6thgen16gb",
+    "appleipadpro6thgen16gb"
+   ]
+  },
+  {
+   "id": "ba768481-fed5-4421-b068-3a9011977f9c",
+   "modelName": "iPad Pro 6th Gen 8GB",
+   "brandName": "Apple",
+   "socName": "Apple M2",
+   "listingsCount": 0,
+   "keys": [
+    "ipadpro6thgen8gb",
+    "appleipadpro6thgen8gb"
+   ]
+  },
+  {
    "id": "354265f6-bd2f-4388-979c-001361a1b6ae",
    "modelName": "iPad Pro 7th Gen 8GB",
    "brandName": "Apple",
@@ -6323,6 +6619,72 @@
    "keys": [
     "ipadpro7thgen8gb",
     "appleipadpro7thgen8gb"
+   ]
+  },
+  {
+   "id": "69064301-f0d4-416d-ba05-35a64f069594",
+   "modelName": "iPad Pro 8th Gen 12GB",
+   "brandName": "Apple",
+   "socName": "Apple M5",
+   "listingsCount": 0,
+   "keys": [
+    "ipadpro8thgen12gb",
+    "appleipadpro8thgen12gb"
+   ]
+  },
+  {
+   "id": "7b06dbcc-181b-40d2-9842-a52849463e9c",
+   "modelName": "iPad Pro 8th Gen 16GB",
+   "brandName": "Apple",
+   "socName": "Apple M5",
+   "listingsCount": 0,
+   "keys": [
+    "ipadpro8thgen16gb",
+    "appleipadpro8thgen16gb"
+   ]
+  },
+  {
+   "id": "54c6861b-4080-4fff-8ae4-2387cbef2c77",
+   "modelName": "iPad mini 5th generation",
+   "brandName": "Apple",
+   "socName": "A12 Bionic",
+   "listingsCount": 0,
+   "keys": [
+    "ipadmini5thgeneration",
+    "appleipadmini5thgeneration"
+   ]
+  },
+  {
+   "id": "db8c9cab-a8d1-402f-826d-22b36c2a40ae",
+   "modelName": "iPad mini 6th generation",
+   "brandName": "Apple",
+   "socName": "A15 Bionic",
+   "listingsCount": 0,
+   "keys": [
+    "ipadmini6thgeneration",
+    "appleipadmini6thgeneration"
+   ]
+  },
+  {
+   "id": "924a534a-1b9e-48be-b85c-3f002bf8c590",
+   "modelName": "iPad mini A17 Pro",
+   "brandName": "Apple",
+   "socName": "Apple A17 Pro",
+   "listingsCount": 0,
+   "keys": [
+    "ipadminia17pro",
+    "appleipadminia17pro"
+   ]
+  },
+  {
+   "id": "fd7edda0-1866-44cd-afac-357cdaae051e",
+   "modelName": "iPad mini A20 Pro",
+   "brandName": "Apple",
+   "socName": "A20 Pro",
+   "listingsCount": 0,
+   "keys": [
+    "ipadminia20pro",
+    "appleipadminia20pro"
    ]
   },
   {
@@ -6425,6 +6787,50 @@
    ]
   },
   {
+   "id": "e1db8937-6814-481e-8451-189448c406fa",
+   "modelName": "iPhone 16",
+   "brandName": "Apple",
+   "socName": "A18",
+   "listingsCount": 0,
+   "keys": [
+    "iphone16",
+    "appleiphone16"
+   ]
+  },
+  {
+   "id": "d26afb6a-c748-4c4b-bcb2-de9ec1615182",
+   "modelName": "iPhone 16 Plus",
+   "brandName": "Apple",
+   "socName": "A18",
+   "listingsCount": 0,
+   "keys": [
+    "iphone16plus",
+    "appleiphone16plus"
+   ]
+  },
+  {
+   "id": "f31b1eae-7bcb-43b4-abbd-776d5da563d3",
+   "modelName": "iPhone 16 Pro",
+   "brandName": "Apple",
+   "socName": "A18 Pro",
+   "listingsCount": 0,
+   "keys": [
+    "iphone16pro",
+    "appleiphone16pro"
+   ]
+  },
+  {
+   "id": "638b544d-737b-41cb-bc81-366d2afd2112",
+   "modelName": "iPhone 16e",
+   "brandName": "Apple",
+   "socName": "A18",
+   "listingsCount": 0,
+   "keys": [
+    "iphone16e",
+    "appleiphone16e"
+   ]
+  },
+  {
    "id": "27323d08-63df-45f9-bcd9-4f8a2b66543d",
    "modelName": "iPhone 17",
    "brandName": "Apple",
@@ -6444,6 +6850,39 @@
    "keys": [
     "iphone17promax",
     "appleiphone17promax"
+   ]
+  },
+  {
+   "id": "1b710049-1863-4b4f-a972-22a2347fc2c2",
+   "modelName": "iPhone 17e",
+   "brandName": "Apple",
+   "socName": "A19",
+   "listingsCount": 0,
+   "keys": [
+    "iphone17e",
+    "appleiphone17e"
+   ]
+  },
+  {
+   "id": "ed8e0468-eb8f-49eb-add8-c0617868262b",
+   "modelName": "iPhone 18 Pro",
+   "brandName": "Apple",
+   "socName": "A20 Pro",
+   "listingsCount": 0,
+   "keys": [
+    "iphone18pro",
+    "appleiphone18pro"
+   ]
+  },
+  {
+   "id": "6ec8987e-7759-4995-a12f-430d69a8c719",
+   "modelName": "iPhone 18 Pro Max",
+   "brandName": "Apple",
+   "socName": "A20 Pro",
+   "listingsCount": 0,
+   "keys": [
+    "iphone18promax",
+    "appleiphone18promax"
    ]
   },
   {
@@ -6499,6 +6938,28 @@
    "keys": [
     "iphoneair",
     "appleiphoneair"
+   ]
+  },
+  {
+   "id": "82635f77-4ae4-4018-ab67-287155ee156a",
+   "modelName": "iPhone Duo",
+   "brandName": "Apple",
+   "socName": "A20 Pro",
+   "listingsCount": 0,
+   "keys": [
+    "iphoneduo",
+    "appleiphoneduo"
+   ]
+  },
+  {
+   "id": "3f92eee9-6fb6-43e4-8706-e5cebb046f88",
+   "modelName": "iPhone SE (2nd Gen)",
+   "brandName": "Apple",
+   "socName": "A13 Bionic",
+   "listingsCount": 0,
+   "keys": [
+    "iphonese",
+    "appleiphonese"
    ]
   },
   {
@@ -6565,6 +7026,28 @@
    "keys": [
     "pocket4",
     "gpdpocket4"
+   ]
+  },
+  {
+   "id": "66f6402f-340a-4e8d-b80c-17d6f7204688",
+   "modelName": "Win 5",
+   "brandName": "GPD",
+   "socName": "Ryzen AI Max+ 395",
+   "listingsCount": 0,
+   "keys": [
+    "win5",
+    "gpdwin5"
+   ]
+  },
+  {
+   "id": "2d254953-1baf-49d1-8403-e379fb9183d4",
+   "modelName": "Win Mini 2025",
+   "brandName": "GPD",
+   "socName": "Ryzen AI 9 HX 370",
+   "listingsCount": 0,
+   "keys": [
+    "winmini2025",
+    "gpdwinmini2025"
    ]
   },
   {
@@ -6642,6 +7125,50 @@
    "keys": [
     "pixel10profold",
     "googlepixel10profold"
+   ]
+  },
+  {
+   "id": "91c0403d-b0a0-4e13-914c-1182aca11a82",
+   "modelName": "Pixel 10a",
+   "brandName": "Google",
+   "socName": "Tensor G4",
+   "listingsCount": 0,
+   "keys": [
+    "pixel10a",
+    "googlepixel10a"
+   ]
+  },
+  {
+   "id": "502a48ba-c4a4-4f7d-8d0f-58a8a0ebd87c",
+   "modelName": "Pixel 11",
+   "brandName": "Google",
+   "socName": "Tensor G6",
+   "listingsCount": 0,
+   "keys": [
+    "pixel11",
+    "googlepixel11"
+   ]
+  },
+  {
+   "id": "5e9a644e-99ce-46b8-a634-adce68adf001",
+   "modelName": "Pixel 11 Pro",
+   "brandName": "Google",
+   "socName": "Tensor G6",
+   "listingsCount": 0,
+   "keys": [
+    "pixel11pro",
+    "googlepixel11pro"
+   ]
+  },
+  {
+   "id": "f263700d-abda-42ce-b6eb-747a1289f2bb",
+   "modelName": "Pixel 11 Pro XL",
+   "brandName": "Google",
+   "socName": "Tensor G6",
+   "listingsCount": 0,
+   "keys": [
+    "pixel11proxl",
+    "googlepixel11proxl"
    ]
   },
   {
@@ -7206,6 +7733,17 @@
    ]
   },
   {
+   "id": "51ac488f-28c1-4a3c-a5ef-dc130edf7902",
+   "modelName": "Legion Go 2",
+   "brandName": "Lenovo",
+   "socName": "Ryzen Z2 Extreme",
+   "listingsCount": 0,
+   "keys": [
+    "legiongo2",
+    "lenovolegiongo2"
+   ]
+  },
+  {
    "id": "ada1fc5e-3dcc-4d76-b50a-780286429c6f",
    "modelName": "Legion Go S 8ARP1 Z2 Go / 16GB",
    "brandName": "Lenovo",
@@ -7363,7 +7901,7 @@
    "id": "01c4818d-ed3d-4a6d-a2f8-4204e4b88407",
    "modelName": "Surface Duo",
    "brandName": "Microsoft",
-   "socName": "Snapdragon 6 Gen 1",
+   "socName": "Snapdragon 855",
    "listingsCount": 0,
    "keys": [
     "surfaceduo",
@@ -8031,6 +8569,17 @@
    ]
   },
   {
+   "id": "8cef7262-ba84-46cf-8d60-c4cb3f5d20d8",
+   "modelName": "GT 8 Pro",
+   "brandName": "Realme",
+   "socName": "Snapdragon 8 Elite Gen 5",
+   "listingsCount": 0,
+   "keys": [
+    "gt8pro",
+    "realmegt8pro"
+   ]
+  },
+  {
    "id": "d1fb8235-4a85-4661-a569-9213c5027ef4",
    "modelName": "GT Neo 3",
    "brandName": "Realme",
@@ -8053,17 +8602,6 @@
    ]
   },
   {
-   "id": "36a6f331-73a0-4830-b390-80ef7ec01b48",
-   "modelName": "GT Neo 6",
-   "brandName": "Realme",
-   "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 0,
-   "keys": [
-    "gtneo6",
-    "realmegtneo6"
-   ]
-  },
-  {
    "id": "d1906908-756d-4bea-ad20-00d872baa122",
    "modelName": "GT Neo 6 SE",
    "brandName": "Realme",
@@ -8072,17 +8610,6 @@
    "keys": [
     "gtneo6se",
     "realmegtneo6se"
-   ]
-  },
-  {
-   "id": "a0e9c114-a3c3-4b79-bca8-92e26f4b6663",
-   "modelName": "GT Neo5",
-   "brandName": "Realme",
-   "socName": "Snapdragon 8+ Gen 1",
-   "listingsCount": 0,
-   "keys": [
-    "gtneo5",
-    "realmegtneo5"
    ]
   },
   {
@@ -8149,6 +8676,17 @@
    "keys": [
     "pocketduoliteplus",
     "retroidpocketduoliteplus"
+   ]
+  },
+  {
+   "id": "fa865f87-8a41-4910-a9d3-d3f39da3174a",
+   "modelName": "Pocket Flip 2 - DM",
+   "brandName": "Retroid",
+   "socName": "Dimensity 1100",
+   "listingsCount": 0,
+   "keys": [
+    "pocketflip2dm",
+    "retroidpocketflip2dm"
    ]
   },
   {
@@ -8226,6 +8764,17 @@
    "keys": [
     "galaxys22",
     "samsunggalaxys22"
+   ]
+  },
+  {
+   "id": "a71093d8-6224-41b4-95ef-acada42c624a",
+   "modelName": "Galaxy S23 FE",
+   "brandName": "Samsung",
+   "socName": "Exynos 2200",
+   "listingsCount": 0,
+   "keys": [
+    "galaxys23fe",
+    "samsunggalaxys23fe"
    ]
   },
   {
@@ -8372,6 +8921,17 @@
    ]
   },
   {
+   "id": "e3b36465-f176-4fdb-a377-afe077525346",
+   "modelName": "Galaxy Tab S11 Ultra",
+   "brandName": "Samsung",
+   "socName": "Dimensity 9400+",
+   "listingsCount": 0,
+   "keys": [
+    "galaxytabs11ultra",
+    "samsunggalaxytabs11ultra"
+   ]
+  },
+  {
    "id": "fbcad1dd-9a26-471c-acda-fa480937b6f6",
    "modelName": "Galaxy Tab S3",
    "brandName": "Samsung",
@@ -8394,6 +8954,17 @@
    ]
   },
   {
+   "id": "f89f48b1-df4c-4dba-8f0a-924992080fec",
+   "modelName": "Galaxy Z Flip8",
+   "brandName": "Samsung",
+   "socName": "Exynos 2600",
+   "listingsCount": 0,
+   "keys": [
+    "galaxyzflip8",
+    "samsunggalaxyzflip8"
+   ]
+  },
+  {
    "id": "f3fa5126-462e-428f-b3c2-8b8e40cdb652",
    "modelName": "Galaxy Z Fold2",
    "brandName": "Samsung",
@@ -8402,17 +8973,6 @@
    "keys": [
     "galaxyzfold2",
     "samsunggalaxyzfold2"
-   ]
-  },
-  {
-   "id": "00300a6d-0c71-43b2-8b5c-0932b09d8d04",
-   "modelName": "Galaxy Z Fold3",
-   "brandName": "Samsung",
-   "socName": "Snapdragon 888",
-   "listingsCount": 0,
-   "keys": [
-    "galaxyzfold3",
-    "samsunggalaxyzfold3"
    ]
   },
   {
@@ -8435,17 +8995,6 @@
    "keys": [
     "galaxyzfold8ultra",
     "samsunggalaxyzfold8ultra"
-   ]
-  },
-  {
-   "id": "a71093d8-6224-41b4-95ef-acada42c624a",
-   "modelName": "S23 FE",
-   "brandName": "Samsung",
-   "socName": "Exynos 2200",
-   "listingsCount": 0,
-   "keys": [
-    "s23fe",
-    "samsungs23fe"
    ]
   },
   {
@@ -8556,6 +9105,39 @@
    "keys": [
     "brick",
     "trimuibrick"
+   ]
+  },
+  {
+   "id": "a3a8f758-1fb2-405a-8d71-25f462e1d753",
+   "modelName": "Brick Hammer Pro U",
+   "brandName": "Trimui",
+   "socName": "Snapdragon G2 Gen 1",
+   "listingsCount": 0,
+   "keys": [
+    "brickhammerprou",
+    "trimuibrickhammerprou"
+   ]
+  },
+  {
+   "id": "d0664f51-8d3a-464b-8381-3943b28d70e0",
+   "modelName": "Brick Pro",
+   "brandName": "Trimui",
+   "socName": "A133P",
+   "listingsCount": 0,
+   "keys": [
+    "brickpro",
+    "trimuibrickpro"
+   ]
+  },
+  {
+   "id": "c4ab64c3-399a-4724-93b5-03d61ee3f28f",
+   "modelName": "Smart Pro S",
+   "brandName": "Trimui",
+   "socName": "A523",
+   "listingsCount": 0,
+   "keys": [
+    "smartpros",
+    "trimuismartpros"
    ]
   },
   {
@@ -8735,6 +9317,17 @@
    ]
   },
   {
+   "id": "84312d33-1cba-44c7-b9ff-963ae92d80d2",
+   "modelName": "iQOO 15",
+   "brandName": "Vivo",
+   "socName": "Snapdragon 8 Elite Gen 5",
+   "listingsCount": 0,
+   "keys": [
+    "iqoo15",
+    "vivoiqoo15"
+   ]
+  },
+  {
    "id": "2dabc55e-741f-41cb-aee0-274e7bdf106b",
    "modelName": "iQOO 16",
    "brandName": "Vivo",
@@ -8823,6 +9416,17 @@
    ]
   },
   {
+   "id": "15e6b4a8-041a-4c96-85bd-7e88fe526ba5",
+   "modelName": "17",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 8 Elite Gen 5",
+   "listingsCount": 0,
+   "keys": [
+    "17",
+    "xiaomi17"
+   ]
+  },
+  {
    "id": "6a46cf4f-ebdc-4c48-ac46-87a6187a1a4d",
    "modelName": "17 Pro Max",
    "brandName": "Xiaomi",
@@ -8831,6 +9435,17 @@
    "keys": [
     "17promax",
     "xiaomi17promax"
+   ]
+  },
+  {
+   "id": "528bf41f-cb47-48a0-88a3-aa7964f93a41",
+   "modelName": "17 Ultra",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 8 Elite Gen 5",
+   "listingsCount": 0,
+   "keys": [
+    "17ultra",
+    "xiaomi17ultra"
    ]
   },
   {
@@ -9077,7 +9692,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6351,
+   "listings": 6352,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9103,7 +9718,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2047,
+   "listings": 2048,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -9339,7 +9954,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 67,
+   "listings": 68,
    "description": ""
   },
   {
@@ -9506,6 +10121,19 @@
    "description": ""
   },
   {
+   "id": "98c2d19c-dd7b-4d00-8f60-5e8da68008f6",
+   "name": "hakuX",
+   "logo": "hakux.webp",
+   "repositoryUrl": "https://github.com/rfandango/hakuX",
+   "officialUrl": "",
+   "androidRepoUrl": "https://github.com/rfandango/hakuX",
+   "systems": [
+    "microsoft_xbox"
+   ],
+   "listings": 7,
+   "description": "Original Xbox emulator for Android (ARM64), tuned for Adreno GPUs."
+  },
+  {
    "id": "65e56103-7407-46d6-8a34-9327ca5c04b6",
    "name": "DraStic",
    "logo": "drastic.png",
@@ -9597,19 +10225,6 @@
    "description": ""
   },
   {
-   "id": "9547d684-763e-40d5-b3c5-6ae230269918",
-   "name": "Horizon",
-   "logo": "horizon.png",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_windows"
-   ],
-   "listings": 3,
-   "description": ""
-  },
-  {
    "id": "176c18ac-cf59-4a6b-9795-a8cc173c7e2c",
    "name": "ShadPS4",
    "logo": "shadps4.png",
@@ -9618,6 +10233,19 @@
    "androidRepoUrl": "",
    "systems": [
     "sony_playstation_4"
+   ],
+   "listings": 3,
+   "description": ""
+  },
+  {
+   "id": "9547d684-763e-40d5-b3c5-6ae230269918",
+   "name": "Horizon",
+   "logo": "horizon.png",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_windows"
    ],
    "listings": 3,
    "description": ""
@@ -9701,32 +10329,6 @@
    "description": ""
   },
   {
-   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
-   "name": "touchHLE",
-   "logo": "touchhle.webp",
-   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
-   "officialUrl": "https://github.com/touchHLE/touchHLE",
-   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
-   "systems": [
-    "apple_ios"
-   ],
-   "listings": 0,
-   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
-  },
-  {
-   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
-   "name": "Xendroid+",
-   "logo": "xendroid-plus.webp",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_xbox_360"
-   ],
-   "listings": 0,
-   "description": ""
-  },
-  {
    "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
    "name": "NX",
    "logo": "nx.webp",
@@ -9752,6 +10354,32 @@
    ],
    "listings": 0,
    "description": ""
+  },
+  {
+   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
+   "name": "Xendroid+",
+   "logo": "xendroid-plus.webp",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox_360"
+   ],
+   "listings": 0,
+   "description": ""
+  },
+  {
+   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
+   "name": "touchHLE",
+   "logo": "touchhle.webp",
+   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
+   "officialUrl": "https://github.com/touchHLE/touchHLE",
+   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
+   "systems": [
+    "apple_ios"
+   ],
+   "listings": 0,
+   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
   }
  ]
 }

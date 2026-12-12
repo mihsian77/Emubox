@@ -1,7 +1,7 @@
 {
  "version": "1.1.0",
  "note": "芯片主表。主键是部件号（SM/MT/S5E/SDM/MSM/GS/KIRIN），不是营销名——同一颗芯片在极客湾/安兔兔/鲁大师写法互不相同（Elite 被安兔兔译作「至尊版」，安兔兔 Gen5 紧贴而英文站 Gen 5 带空格），设备上报的也只有部件号。匹配顺序：match.exact 精确 → match.loose 剥后缀 → platforms 平台代号 → GPU+核心数兜底。loose 命中多条说明该代号对应多个市场名（MT6769=G70/G80/G85），应显示平台族而非猜一个。",
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "socs": [
   {
    "id": "s5e9945",
@@ -1686,7 +1686,7 @@
    "antutu_cpu": "378961",
    "antutu_gpu": "137870",
    "ludashi": "404661",
-   "devices": "Pocket 4 Pro",
+   "devices": "Pocket 4 Pro、Pocket Flip 2 - DM",
    "form": "phone",
    "src": "socpk"
   },
@@ -2422,6 +2422,7 @@
    "features": "MediaTek M90 基带 / Bluetooth 6.0",
    "year": "2026",
    "tier": "flagship",
+   "devices": "Pixel 11、Pixel 11 Pro、Pixel 11 Pro XL",
    "form": "phone",
    "src": "socpk"
   },
@@ -2629,7 +2630,7 @@
    "antutu_cpu": "1137886",
    "antutu_gpu": "1374073",
    "ludashi": "1308603",
-   "devices": "11 Pro、15、Galaxy S26 Ultra、S26 Ultra",
+   "devices": "11 Pro、Galaxy S26 Ultra、15、Poco F8 Ultra",
    "form": "phone",
    "src": "socpk"
   },
@@ -5571,7 +5572,7 @@
    "antutu": "359100",
    "antutu_cpu": "288714",
    "antutu_gpu": "70386",
-   "devices": "Pocket 4、Nord CE2",
+   "devices": "Pocket 4、Nord CE2、Odin Lite",
    "form": "phone",
    "src": "antutu"
   },
@@ -8503,6 +8504,7 @@
    "name": "Dimensity 7300 Ultimate",
    "name_en": "MediaTek Dimensity 7300 Ultimate",
    "brand": "联发科",
+   "devices": "Camon 40 Pro 5G",
    "form": "phone"
   },
   {
@@ -8992,7 +8994,7 @@
    "name": "Exynos 2600",
    "name_en": "Samsung Exynos 2600",
    "brand": "三星",
-   "devices": "Galaxy S26、Galaxy S26+",
+   "devices": "Galaxy S26、Galaxy S26+、Galaxy Z Flip8",
    "form": "phone"
   },
   {
