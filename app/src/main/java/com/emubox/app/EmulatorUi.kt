@@ -15,8 +15,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
-import coil.compose.AsyncImage
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -1206,22 +1204,15 @@ internal fun EmulatorCompareDialog(
                             Modifier.weight(1f),
                             horizontalAlignment = Alignment.CenterHorizontally
                         ) {
-                            if (p.logoUrl.isNotBlank()) {
-                                AsyncImage(
-                                    model = p.logoUrl,
-                                    contentDescription = null,
-                                    modifier = Modifier.size(34.dp).clip(RoundedCornerShape(9.dp)),
-                                    contentScale = ContentScale.Crop
-                                )
-                            } else {
-                                Box(
-                                    modifier = Modifier.size(34.dp).clip(RoundedCornerShape(9.dp))
-                                        .background(MaterialTheme.colorScheme.primaryContainer),
-                                    contentAlignment = Alignment.Center
-                                ) {
-                                    Text(p.name.firstOrNull()?.uppercase() ?: "?", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onPrimaryContainer)
-                                }
-                            }
+                            // 走统一链路：徽标加载失败时还能退作者头像/首字母，
+                            // 原来只要 logoUrl 非空就直接 AsyncImage，失败就是一格空白
+                            ProjectAvatar(
+                                logoUrl = p.logoUrl,
+                                owner = p.owner,
+                                fallbackName = p.name,
+                                size = 34.dp,
+                                shape = RoundedCornerShape(9.dp),
+                            )
                             Spacer(Modifier.height(4.dp))
                             Row(
                                 verticalAlignment = Alignment.CenterVertically,

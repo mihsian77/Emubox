@@ -17,8 +17,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
-import coil.compose.AsyncImage
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.runtime.*
 import androidx.compose.runtime.snapshots.SnapshotStateList
 import androidx.compose.ui.Alignment
@@ -1591,16 +1589,13 @@ internal fun DriverNewsCard(
                             .padding(vertical = 5.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        val ownerAvatar = githubOwnerAvatar(item.apiUrl)
-                        if (ownerAvatar != null) {
-                            AsyncImage(
-                                model = ownerAvatar,
-                                contentDescription = null,
-                                modifier = Modifier.size(20.dp).clip(CircleShape),
-                                contentScale = ContentScale.Crop
-                            )
-                            Spacer(Modifier.width(6.dp))
-                        }
+                        // 头像取不到（国内网络常见）就退首字母，别留 20dp 的空点
+                        RepoAvatar(
+                            avatarUrl = githubOwnerAvatar(item.apiUrl),
+                            fallbackName = item.sourceName,
+                            size = 20.dp,
+                        )
+                        Spacer(Modifier.width(6.dp))
                         Box(
                             modifier = Modifier
                                 .clip(RoundedCornerShape(6.dp))

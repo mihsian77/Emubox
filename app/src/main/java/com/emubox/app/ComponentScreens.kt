@@ -9,13 +9,10 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
-import coil.compose.AsyncImage
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
@@ -223,14 +220,12 @@ private fun ComponentBundleSection(sources: List<ComponentSource>) {
                     modifier = Modifier.fillMaxWidth(),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    AsyncImage(
-                        model = githubOwnerAvatar(source.manifestUrl),
-                        contentDescription = null,
-                        modifier = Modifier
-                            .size(34.dp)
-                            .clip(CircleShape)
-                            .background(MaterialTheme.colorScheme.surface),
-                        contentScale = ContentScale.Crop
+                    // 头像失败时留首字母牌：国内网络取不到 GitHub 头像，
+                    // 原来直接交给 AsyncImage 会留一个空圆，和旁边有头像的源不成列。
+                    RepoAvatar(
+                        avatarUrl = githubOwnerAvatar(source.manifestUrl),
+                        fallbackName = source.name,
+                        size = 34.dp,
                     )
                     Spacer(Modifier.width(10.dp))
                     Column(modifier = Modifier.weight(1f)) {

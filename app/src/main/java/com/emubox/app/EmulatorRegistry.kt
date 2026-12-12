@@ -226,9 +226,15 @@ private object LocalIcons {
 
     fun apply(context: android.content.Context, entries: List<EmulatorEntry>): List<EmulatorEntry> {
         val have = load(context)
-        if (have.isEmpty()) return entries
         return entries.map { e ->
-            if (e.id in have) e.copy(logoUrl = "file:///android_asset/icons/${e.id}.webp") else e
+            when {
+                e.id in have -> e.copy(logoUrl = "file:///android_asset/icons/${e.id}.webp")
+                // 没有项目徽标、logo_url 又指向 GitHub 头像的条目，换成本地打包头像：
+                // 只在「本来就是头像」时替换，别把真的项目图标盖掉
+                e.logoUrl.isBlank() || e.logoUrl.contains("avatars.githubusercontent.com") ->
+                    AvatarAssets.local(e.owner)?.let { e.copy(logoUrl = it) } ?: e
+                else -> e
+            }
         }
     }
 }

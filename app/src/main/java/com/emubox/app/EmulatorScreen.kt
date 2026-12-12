@@ -21,6 +21,7 @@ import androidx.compose.material3.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
 import coil.compose.AsyncImage
+import coil.compose.SubcomposeAsyncImage
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -367,6 +368,26 @@ private fun newsCategoryColor(category: String): Color = when (category) {
     else -> Color(0xFF64748B)   // tech 泛科技
 }
 
+/** 详情页图片占位的统一样式：分类底色 + 破图图标，尺寸由调用方给。 */
+@Composable
+private fun NewsImageFallback(height: androidx.compose.ui.unit.Dp, category: String) {
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(height)
+            .clip(RoundedCornerShape(10.dp))
+            .background(newsCategoryColor(category).copy(alpha = 0.10f)),
+        contentAlignment = Alignment.Center
+    ) {
+        Icon(
+            Icons.Default.BrokenImage,
+            contentDescription = null,
+            tint = newsCategoryColor(category).copy(alpha = 0.45f),
+            modifier = Modifier.size(24.dp)
+        )
+    }
+}
+
 /** 新闻条目行（瘦身版）：分类标签 + 标题 + 一行摘要 + 时间。
  *  点击打开 App 内全文弹窗（不再跳外链，不暴露来源站名）。
  *  时间用相对时间，来源名一律不展示。 */
@@ -379,14 +400,27 @@ internal fun NewsRowItem(item: NewsItem) {
         verticalAlignment = Alignment.CenterVertically
     ) {
         if (item.image.isNotBlank()) {
-            AsyncImage(
-                model = item.image,
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
+            // 图挂了不留 88×56 的白洞：底层铺分类底色 + 图标，图加载好再盖上去
+            Box(
                 modifier = Modifier
                     .size(width = 88.dp, height = 56.dp)
                     .clip(RoundedCornerShape(6.dp))
-            )
+                    .background(newsCategoryColor(item.category).copy(alpha = 0.10f)),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(
+                    Icons.Default.Image,
+                    contentDescription = null,
+                    tint = newsCategoryColor(item.category).copy(alpha = 0.45f),
+                    modifier = Modifier.size(20.dp)
+                )
+                AsyncImage(
+                    model = item.image,
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier.matchParentSize()
+                )
+            }
             Spacer(Modifier.width(8.dp))
         }
         Box(
@@ -527,9 +561,18 @@ private fun NewsDetailDialog(item: NewsItem, onDismiss: () -> Unit) {
                             if (translating) {
                                 CircularProgressIndicator(modifier = Modifier.size(16.dp), strokeWidth = 2.dp)
                             } else {
-                                Text(
-                                    if (translated != null) appString(R.string.show_original) else appString(R.string.translate),
-                                    style = MaterialTheme.typography.labelSmall
+                                // 原来是往 48dp 的 IconButton 里塞文字，英文 "Translate" 会折成
+                                // "Transla/te" 两行溢出；换回图标，选中态用主色表示
+                                Icon(
+                                    Icons.Default.Translate,
+                                    contentDescription = if (translated != null) {
+                                        appString(R.string.show_original)
+                                    } else {
+                                        appString(R.string.translate)
+                                    },
+                                    tint = if (translated != null) MaterialTheme.colorScheme.primary
+                                    else MaterialTheme.colorScheme.onSurfaceVariant,
+                                    modifier = Modifier.size(20.dp)
                                 )
                             }
                         }
@@ -552,13 +595,18 @@ private fun NewsDetailDialog(item: NewsItem, onDismiss: () -> Unit) {
                         ) {
                             // 封面图：设备/生态类报道的信息有一半在图里，只有文字等于缺内容
                             if (item.image.isNotBlank()) {
-                                AsyncImage(
+                                // 封面挂了原来会塌成 0 高，图和文字一起消失也没提示；
+                                // 失败时留一块同色占位，至少让人知道"这里本来有图"
+                                SubcomposeAsyncImage(
                                     model = item.image,
                                     contentDescription = null,
                                     contentScale = ContentScale.FillWidth,
                                     modifier = Modifier
                                         .fillMaxWidth()
-                                        .clip(RoundedCornerShape(12.dp))
+                                        .clip(RoundedCornerShape(12.dp)),
+                                    error = {
+                                        NewsImageFallback(height = 120.dp, category = item.category)
+                                    }
                                 )
                                 Spacer(Modifier.height(10.dp))
                             }
@@ -596,13 +644,16 @@ private fun NewsDetailDialog(item: NewsItem, onDismiss: () -> Unit) {
                             }.distinct().take(6)
                             inlineImgs.forEach { url ->
                                 Spacer(Modifier.height(8.dp))
-                                AsyncImage(
+                                SubcomposeAsyncImage(
                                     model = url,
                                     contentDescription = null,
                                     contentScale = ContentScale.FillWidth,
                                     modifier = Modifier
                                         .fillMaxWidth()
-                                        .clip(RoundedCornerShape(10.dp))
+                                        .clip(RoundedCornerShape(10.dp)),
+                                    error = {
+                                        NewsImageFallback(height = 96.dp, category = item.category)
+                                    }
                                 )
                             }
                         }
@@ -628,7 +679,8 @@ private fun NewsDetailDialog(item: NewsItem, onDismiss: () -> Unit) {
                         modifier = Modifier.padding(top = 6.dp)
                     )
                 }
-                // 底部操作：设计稿 6.2「删查看原文（防暴露信息源）」；翻译已挪顶栏小图标
+                // 底部操作：翻译已挪顶栏小图标；「查看原文」按转载口径保留，
+                // 正文只是纯文本摘要，用户要追原文得留一个出口
                 Row(
                     modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -641,6 +693,11 @@ private fun NewsDetailDialog(item: NewsItem, onDismiss: () -> Unit) {
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
+                    }
+                    if (item.url.isNotBlank()) {
+                        OutlinedButton(onClick = { openNewsLink(context, item.url) }) {
+                            Text(appString(R.string.view_original))
+                        }
                     }
                     Spacer(Modifier.weight(1f))
                     TextButton(onClick = onDismiss) { Text(appString(R.string.close)) }
