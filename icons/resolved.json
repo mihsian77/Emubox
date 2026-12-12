@@ -786,5 +786,15 @@
  "zolotvok-blobferry": {
   "url": "icons/zolotvok-blobferry.png",
   "via": "apk"
+ },
+ "wheatleyinspace-drae-udg-recompiled": {
+  "url": "icons/wheatleyinspace-drae-udg-recompiled.png",
+  "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+  "via": "repo"
+ },
+ "nik2703-winlator-enhanced-input-controls": {
+  "url": "icons/nik2703-winlator-enhanced-input-controls.png",
+  "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+  "via": "repo"
  }
 }
