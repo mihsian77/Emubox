@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-12T10:03:54Z",
+  "updated_at": "2026-12-12T14:34:25Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -148292,7 +148292,91 @@
       "logo_url": "https://avatars.githubusercontent.com/u/19345227?v=4",
       "pushed_at": "2026-10-23T11:07:26Z",
       "releases": []
+    },
+    {
+      "id": "yassinsolim-bo2-recomp",
+      "name": "BO2-Recomp",
+      "name_zh": "《使命召唤：黑色行动 2》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "yassinsolim-bo2-recomp",
+      "family_label": "BO2-Recomp（《使命召唤：黑色行动 2》安卓重编译）",
+      "owner": "yassinsolim",
+      "repo": "yassinsolim/bo2-recomp",
+      "repo_url": "https://github.com/yassinsolim/bo2-recomp",
+      "homepage": "",
+      "description": "《使命召唤：黑色行动 2》静态重编译到安卓 arm64，需自备游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "runtime": "android-native",
+      "stars": 2,
+      "pushed_at": "2026-12-11T18:10:07Z",
+      "latest_tag": "v0.1.0",
+      "latest_date": "2026-12-11T18:33:00Z",
+      "channel": "stable",
+      "latest_apk_name": "bo2-recomp-v0.1.0.apk",
+      "latest_apk_url": "https://github.com/yassinsolim/bo2-recomp/releases/download/v0.1.0/bo2-recomp-v0.1.0.apk",
+      "latest_apk_size": 18325685,
+      "download_kind": "github-release",
+      "android_ready_source": "unknown",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "pc",
+      "note": "需自备游戏文件。"
+    },
+    {
+      "id": "pwnedbygary-mupen64plus-ae-turnip",
+      "name": "Mupen64Plus AE (Turnip)",
+      "name_zh": "Mupen64Plus AE 安卓版（Turnip 驱动整合）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "mupen64plus",
+      "family_label": "Mupen64Plus 系",
+      "owner": "pwnedbygary",
+      "repo": "pwnedbygary/mupen64plus-ae-turnip",
+      "repo_url": "https://github.com/pwnedbygary/mupen64plus-ae-turnip",
+      "homepage": "",
+      "description": "任天堂 64 模拟器 Mupen64Plus AE 的整合构建，附带 Turnip Vulkan 驱动。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "platforms": [
+        "n64"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "runtime": "android-native",
+      "stars": 34,
+      "pushed_at": "2026-12-12T05:09:36Z",
+      "latest_tag": "v343",
+      "latest_date": "2026-12-12T05:25:42Z",
+      "channel": "stable",
+      "latest_apk_name": "Mupen64PlusAE-release.apk",
+      "latest_apk_url": "https://github.com/pwnedbygary/mupen64plus-ae-turnip/releases/download/v343/Mupen64PlusAE-release.apk",
+      "latest_apk_size": 35029209,
+      "download_kind": "github-release",
+      "android_ready_source": "unknown",
+      "platform_families": [
+        "nintendo"
+      ],
+      "subcategory": "nintendo",
+      "note": "整合 Turnip 驱动的 N64 模拟器构建。"
     }
   ],
-  "count": 862
+  "count": 864
 }
