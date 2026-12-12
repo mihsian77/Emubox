@@ -38,6 +38,33 @@ internal fun formatBytes(bytes: Long): String {    return when {
 /** 从 GitHub apiUrl/manifestUrl 提取 owner 并返回作者头像 URL（驱动/组件源卡用）。
  *  直接使用头像 CDN 直链：github.com/{owner}.png 会 302 跳转到
  *  avatars.githubusercontent.com，国内网络对跳转链加载不稳且易受限流。 */
+/** 打进 APK 的作者头像清单（assets/avatars/<owner>.webp）。
+ *  没初始化或没命中都返回 null，调用方回退远程，不会因为缺文件崩。 */
+internal object AvatarAssets {
+    @Volatile
+    private var owners: Set<String>? = null
+
+    fun init(context: android.content.Context) {
+        if (owners != null) return
+        owners = runCatching {
+            val body = context.assets.open("avatar-manifest.json").bufferedReader().use { it.readText() }
+            org.json.JSONArray(body).let { arr ->
+                (0 until arr.length())
+                    .map { arr.optString(it).trim().lowercase() }
+                    .filter { it.isNotBlank() }
+                    .toSet()
+            }
+        }.getOrNull() ?: emptySet()
+    }
+
+    fun local(owner: String): String? {
+        val key = owner.trim().lowercase()
+        if (key.isEmpty()) return null
+        val have = owners ?: return null
+        return if (key in have) "file:///android_asset/avatars/$key.webp" else null
+    }
+}
+
 internal fun githubOwnerAvatar(url: String): String? {
     // 按 URL 形态提取 owner：
     // 1) api.github.com/repos/owner/repo（注册表驱动/组件源）
@@ -49,6 +76,9 @@ internal fun githubOwnerAvatar(url: String): String? {
         ?: Regex("github\\.com/([^/]+)").find(url)
         ?: return null
     val owner = m.groupValues[1].trim('/').ifBlank { return null }
+    // 打包过的头像先走本地：国内拉不到 avatars.githubusercontent.com，
+    // 没有这一步列表就是整片字母牌
+    AvatarAssets.local(owner)?.let { return it }
     return "https://avatars.githubusercontent.com/$owner?size=64"
 }
 
