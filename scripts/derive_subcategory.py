@@ -132,6 +132,11 @@ def main():
                 sub = kind
             else:
                 ungrouped.append(f"{e['id']} (kind={kind})")
+        elif section == "ios-compat":
+            # 2026-12-13 新增分区：二级轴=被运行平台，单值恒为 ios
+            sub = "ios"
+        elif section == "macos-compat":
+            sub = "macos"
         else:
             ungrouped.append(f"{e['id']} (未知分区 {section})")
 

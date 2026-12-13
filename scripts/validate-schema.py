@@ -80,9 +80,12 @@ KINDS = {"emulator", "port", "frontend", "tool", "engine"}
 # 只对 emulator-registry.json 强校验——emulator-ranking.json 是旧社区榜，
 # category 用的是英文专区名（Winlator / PC Emulator …），不在本枚举内。
 SECTIONS = {"console-emulation", "windows-compat", "native-port",
-            "frontend-tool", "terminal-env", "vn-engine"}
+            "frontend-tool", "terminal-env", "vn-engine",
+            # 2026-12-13 新增：在安卓上原生运行 iOS / macOS 游戏与应用的兼容层
+            "ios-compat", "macos-compat"}
 CATEGORIES = {"主机模拟", "Windows 兼容层", "原生移植", "前端与工具",
-              "终端与 Linux 环境", "视觉小说引擎"}
+              "终端与 Linux 环境", "视觉小说引擎",
+              "iOS 兼容层", "macOS 兼容层"}
 
 # platforms 值域以 derive_platform_families.py 为唯一源（硬件家族键 + 形态/题材值），
 # 新增平台 slug 先在那边登记，这里自动跟上，避免枚举漂移。

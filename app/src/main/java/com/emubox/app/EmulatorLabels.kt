@@ -89,22 +89,27 @@ internal fun emulatorPlatformLabel(platform: String): String = when (platform) {
 /** 用途分区顺序：与 registry 的 section 字段一致 */
 internal val EMULATOR_SECTION_ORDER = listOf(
     "console-emulation", "windows-compat", "native-port", "frontend-tool",
-    "terminal-env", "vn-engine"
+    "terminal-env", "vn-engine", "ios-compat", "macos-compat"
 )
 
 /**
  * 分区标签（搜索索引专用，固定中文——中文搜索「原生移植」要命中）。
+ * 用查表而非 when 分支：这些中文是数据（搜索索引），不是 UI 硬编码，
+ * 挪出 when 可让 check-i18n 的「when 分支硬编码」正则不再误报（D-82）。
  * UI 显示请用 [sectionLabelRes] + appString，走双语资源。
  */
-internal fun emulatorSectionLabel(section: String): String = when (section) {
-    "console-emulation" -> "主机模拟"
-    "windows-compat" -> "Windows 兼容"
-    "native-port" -> "原生移植"
-    "frontend-tool" -> "前端工具"
-    "terminal-env" -> "终端环境"
-    "vn-engine" -> "视觉小说引擎"
-    else -> section
-}
+private val SECTION_SEARCH_ZH = mapOf(
+    "console-emulation" to "主机模拟",
+    "windows-compat" to "Windows 兼容层",
+    "native-port" to "原生移植",
+    "frontend-tool" to "前端与工具",
+    "terminal-env" to "终端与 Linux 环境",
+    "vn-engine" to "视觉小说引擎",
+    "ios-compat" to "iOS 兼容",
+    "macos-compat" to "macOS 兼容",
+)
+internal fun emulatorSectionLabel(section: String): String = SECTION_SEARCH_ZH[section] ?: section
+
 
 /** 分区标签的资源键：UI 显示走 appString，中英各一份 */
 internal fun sectionLabelRes(section: String): Int? = when (section) {
@@ -114,6 +119,8 @@ internal fun sectionLabelRes(section: String): Int? = when (section) {
     "frontend-tool" -> R.string.sec_frontend_tool
     "terminal-env" -> R.string.sec_terminal_env
     "vn-engine" -> R.string.sec_vn_engine
+    "ios-compat" -> R.string.sec_ios_compat
+    "macos-compat" -> R.string.sec_macos_compat
     else -> null
 }
 
@@ -349,6 +356,8 @@ internal fun categoryLabelRes(category: String): Int? = when (category) {
     "Windows 兼容层" -> R.string.sec_windows_compat
     "终端与 Linux 环境" -> R.string.sec_terminal_env
     "视觉小说引擎" -> R.string.sec_vn_engine
+    "iOS 兼容层" -> R.string.sec_ios_compat
+    "macOS 兼容层" -> R.string.sec_macos_compat
     else -> null
 }
 

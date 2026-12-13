@@ -44,7 +44,7 @@ FAMILIES = {
     "mobile-legacy": ("老移动系统", {
         "java-me", "symbian", "brew", "windows-mobile", "zeebo", "bada",
     }),
-    "pc": ("PC 与移动端", {"windows-pc", "ios", "web", "android"}),
+    "pc": ("PC 与移动端", {"windows-pc", "ios", "macos", "web", "android"}),
 }
 
 # 显式声明不收进家族的取值：形态/题材，不是硬件
