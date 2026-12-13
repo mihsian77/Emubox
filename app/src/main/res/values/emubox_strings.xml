@@ -1130,4 +1130,6 @@ Continuing means you understand the above.</string>
     <string name="cat_label_30">Terminal emulation</string>
     <string name="cat_label_31">Console emulation</string>
     <string name="cat_label_32">Multi-platform</string>
+    <string name="sec_ios_compat">iOS compat</string>
+    <string name="sec_macos_compat">macOS compat</string>
 </resources>

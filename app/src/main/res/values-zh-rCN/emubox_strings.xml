@@ -1129,4 +1129,6 @@
     <string name="cat_label_30">终端模拟</string>
     <string name="cat_label_31">主机模拟</string>
     <string name="cat_label_32">多平台聚合</string>
+    <string name="sec_ios_compat">iOS 兼容</string>
+    <string name="sec_macos_compat">macOS 兼容</string>
 </resources>
