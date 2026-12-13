@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-12T10:03:57Z",
+ "generated_at": "2026-12-13T07:56:23Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -246,7 +246,7 @@
    "modelName": "Thor Pro",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 628,
+   "listingsCount": 630,
    "keys": [
     "thorpro",
     "aynthorpro"
@@ -825,6 +825,17 @@
    ]
   },
   {
+   "id": "eebddaf5-705c-4e54-9c86-30545a9a6921",
+   "modelName": "15",
+   "brandName": "OnePlus",
+   "socName": "Snapdragon 8 Elite Gen 5",
+   "listingsCount": 41,
+   "keys": [
+    "15",
+    "oneplus15"
+   ]
+  },
+  {
    "id": "b430d13a-0945-4446-bcee-931c02832963",
    "modelName": "Pocket Classic",
    "brandName": "Retroid",
@@ -833,17 +844,6 @@
    "keys": [
     "pocketclassic",
     "retroidpocketclassic"
-   ]
-  },
-  {
-   "id": "eebddaf5-705c-4e54-9c86-30545a9a6921",
-   "modelName": "15",
-   "brandName": "OnePlus",
-   "socName": "Snapdragon 8 Elite Gen 5",
-   "listingsCount": 40,
-   "keys": [
-    "15",
-    "oneplus15"
    ]
   },
   {
@@ -2159,7 +2159,7 @@
    "id": "041add7f-e4a8-46e6-9588-f93db856bb28",
    "modelName": "Galaxy Tab A9+",
    "brandName": "Samsung",
-   "socName": "Helio G99",
+   "socName": "Snapdragon 695",
    "listingsCount": 10,
    "keys": [
     "galaxytaba9",
@@ -2362,6 +2362,17 @@
    "keys": [
     "pixeltablet",
     "googlepixeltablet"
+   ]
+  },
+  {
+   "id": "55b809e6-102a-439d-ab03-9bac04be4cbc",
+   "modelName": "P30 Pro",
+   "brandName": "Huawei",
+   "socName": "Kirin 980",
+   "listingsCount": 8,
+   "keys": [
+    "p30pro",
+    "huaweip30pro"
    ]
   },
   {
@@ -2593,17 +2604,6 @@
    "keys": [
     "x7",
     "honorx7"
-   ]
-  },
-  {
-   "id": "55b809e6-102a-439d-ab03-9bac04be4cbc",
-   "modelName": "P30 Pro",
-   "brandName": "Huawei",
-   "socName": "Kirin 980",
-   "listingsCount": 7,
-   "keys": [
-    "p30pro",
-    "huaweip30pro"
    ]
   },
   {
@@ -4601,7 +4601,7 @@
    "id": "2c85ff70-a220-452e-87ff-a5bd776e2f54",
    "modelName": "12 Pro+",
    "brandName": "Realme",
-   "socName": "Dimensity 7050",
+   "socName": "Snapdragon 7s Gen 2",
    "listingsCount": 2,
    "keys": [
     "12pro",
@@ -9705,7 +9705,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3437,
+   "listings": 3438,
    "description": ""
   },
   {
@@ -9757,7 +9757,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 717,
+   "listings": 718,
    "description": ""
   },
   {
@@ -9954,7 +9954,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 68,
+   "listings": 70,
    "description": ""
   },
   {
@@ -10316,19 +10316,6 @@
    "description": ""
   },
   {
-   "id": "39103252-c5db-42c3-a72b-93bb86361034",
-   "name": "UTM",
-   "logo": "utm.png",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_windows"
-   ],
-   "listings": 0,
-   "description": ""
-  },
-  {
    "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
    "name": "NX",
    "logo": "nx.webp",
@@ -10343,14 +10330,14 @@
    "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
   },
   {
-   "id": "d50f4cbd-baaf-47a0-a1e4-b1bf93e0edcf",
-   "name": "XenDroid",
-   "logo": "xendroid.webp",
+   "id": "39103252-c5db-42c3-a72b-93bb86361034",
+   "name": "UTM",
+   "logo": "utm.png",
    "repositoryUrl": "",
    "officialUrl": "",
    "androidRepoUrl": "",
    "systems": [
-    "microsoft_xbox_360"
+    "microsoft_windows"
    ],
    "listings": 0,
    "description": ""
@@ -10380,6 +10367,19 @@
    ],
    "listings": 0,
    "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
+  },
+  {
+   "id": "d50f4cbd-baaf-47a0-a1e4-b1bf93e0edcf",
+   "name": "XenDroid",
+   "logo": "xendroid.webp",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox_360"
+   ],
+   "listings": 0,
+   "description": ""
   }
  ]
 }
