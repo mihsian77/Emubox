@@ -35,12 +35,23 @@ DEFAULT_CJK_ALLOWLIST = {
     "language_chinese",
 }
 
+# 硬编码存量棘轮（2026-12-13 终审实测）：只许降不许升。
+# 存量 191 处是「内容说明类」（组件解释/检测文案），排批次清欠；
+# 界面语言类（按钮/标签/提示语）已于 D-80 清完。新增任何一处即红。
+HARDCODED_RATCHET = 191
+
 # 硬编码检测：Kotlin 中直接传入字符串字面量的用户可见 API
 HARDCODED_PATTERNS = [
     (r'Toast\.makeText\([^,]+,\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "Toast 硬编码"),
     (r'Text\(\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "Text 硬编码"),
     (r'title\s*=\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "title 硬编码"),
     (r'label\s*=\s*\{?\s*Text\(\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "label 硬编码"),
+    # 12-13 终审补盲（D-80）：when 分支返回值 / enum 构造器 / 变量赋值里的中文。
+    # 此前只抓 Text("中文") 单行直连，Text(when{…-> "中文"}) 多行整片漏检——
+    # 发布前英文模式实测泄漏（发布文件块 8 条、分区/分类标签 40 条）全从这两类漏出。
+    (r'->\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "when 分支硬编码"),
+    (r'\b[A-Z_]+\("([^"]*[\u4e00-\u9fff][^"]*)"\)', "enum 构造器硬编码"),
+    (r'(?:diagnostic|subtitle|label|text|note|message)\s*=\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "变量赋值硬编码"),
 ]
 
 
@@ -173,7 +184,10 @@ def scan_hardcoded_strings() -> int:
     if warnings == 0:
         print("  ✅ 未发现硬编码中文")
     else:
-        print(f"  ⚠️  共发现 {warnings} 处硬编码中文（建议抽到资源，非阻断）")
+        print(f"  ⚠️  共发现 {warnings} 处硬编码中文（存量 {HARDCODED_RATCHET}，只许降不许升）")
+        if warnings > HARDCODED_RATCHET:
+            print(f"  ❌ 硬编码超过棘轮基线 +{warnings - HARDCODED_RATCHET}，新增用户可见中文未抽资源")
+            return 1
     return 0
 
 
@@ -195,9 +209,10 @@ def main():
         total_errors += check_locale(default_strings, locale)
 
     print("\n🔍 硬编码字符串扫描:")
-    scan_hardcoded_strings()
+    hard_fail = scan_hardcoded_strings()
 
     print("\n" + "=" * 60)
+    total_errors += hard_fail
     if total_errors > 0:
         print(f"❌ 校验失败：{total_errors} 个错误")
         sys.exit(1)

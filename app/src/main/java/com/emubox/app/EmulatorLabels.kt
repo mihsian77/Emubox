@@ -92,7 +92,10 @@ internal val EMULATOR_SECTION_ORDER = listOf(
     "terminal-env", "vn-engine"
 )
 
-/** 分区标签：告诉用户「这一堆是什么」，比按主机名平铺更好找 */
+/**
+ * 分区标签（搜索索引专用，固定中文——中文搜索「原生移植」要命中）。
+ * UI 显示请用 [sectionLabelRes] + appString，走双语资源。
+ */
 internal fun emulatorSectionLabel(section: String): String = when (section) {
     "console-emulation" -> "主机模拟"
     "windows-compat" -> "Windows 兼容"
@@ -101,6 +104,17 @@ internal fun emulatorSectionLabel(section: String): String = when (section) {
     "terminal-env" -> "终端环境"
     "vn-engine" -> "视觉小说引擎"
     else -> section
+}
+
+/** 分区标签的资源键：UI 显示走 appString，中英各一份 */
+internal fun sectionLabelRes(section: String): Int? = when (section) {
+    "console-emulation" -> R.string.sec_console_emulation
+    "windows-compat" -> R.string.sec_windows_compat
+    "native-port" -> R.string.sec_native_port
+    "frontend-tool" -> R.string.sec_frontend_tool
+    "terminal-env" -> R.string.sec_terminal_env
+    "vn-engine" -> R.string.sec_vn_engine
+    else -> null
 }
 
 /**
@@ -291,3 +305,50 @@ internal fun emulatorCategoryLabel(category: String): String = when (category) {
     "multi" -> "多平台聚合"
     else -> category
 }
+
+/** category 标签资源键：UI 走 appString；搜索索引仍用 [emulatorCategoryLabel] 中文 */
+internal fun categoryLabelRes(category: String): Int? = when (category) {
+    "Winlator" -> R.string.cat_label_0
+    "GameHub" -> R.string.cat_label_1
+    "PC Emulator" -> R.string.cat_label_2
+    "GameNative" -> R.string.cat_label_3
+    "All In One" -> R.string.cat_label_4
+    "Nintendo 3DS" -> R.string.cat_label_5
+    "PSVITA" -> R.string.cat_label_6
+    "Emulator PS2" -> R.string.cat_label_7
+    "Emulator PS3" -> R.string.cat_label_8
+    "Emulator PS5" -> R.string.cat_label_9
+    "Wii U Emulator" -> R.string.cat_label_10
+    "Sega Dreamcast" -> R.string.cat_label_11
+    "Nintendo GameCube / Wii" -> R.string.cat_label_12
+    "Xbox" -> R.string.cat_label_13
+    "Nintendo Switch Emulator" -> R.string.cat_label_14
+    "GAME" -> R.string.cat_label_15
+    "PlayStation 1 Emulator" -> R.string.cat_label_16
+    "Nintendo DS Emulator" -> R.string.cat_label_17
+    "Game Boy Advance Emulator" -> R.string.cat_label_18
+    "Nintendo 64 Emulator" -> R.string.cat_label_19
+    "Arcade Emulator" -> R.string.cat_label_20
+    "Symbian Emulator" -> R.string.cat_label_21
+    "Java Emulator" -> R.string.cat_label_22
+    "iOS Emulator" -> R.string.cat_label_23
+    "Game Port" -> R.string.cat_label_24
+    "Super Nintendo Emulator" -> R.string.cat_label_25
+    "Sega Model 3 Emulator" -> R.string.cat_label_26
+    "Atari Emulator" -> R.string.cat_label_27
+    "Brew Emulator" -> R.string.cat_label_28
+    "Pico-8 Emulator" -> R.string.cat_label_29
+    "terminal" -> R.string.cat_label_30
+    "console" -> R.string.cat_label_31
+    "multi" -> R.string.cat_label_32
+    // registry 的 category 字段实际存的是中文值（342 条 '原生移植'…，与 section 一一对应），
+    // 英文键映射匹配不上会走 else 原样返回中文——英文模式实测泄漏（D-80 终审）。
+    "原生移植" -> R.string.sec_native_port
+    "主机模拟" -> R.string.sec_console_emulation
+    "前端与工具" -> R.string.sec_frontend_tool
+    "Windows 兼容层" -> R.string.sec_windows_compat
+    "终端与 Linux 环境" -> R.string.sec_terminal_env
+    "视觉小说引擎" -> R.string.sec_vn_engine
+    else -> null
+}
+

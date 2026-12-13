@@ -355,7 +355,8 @@ private fun DriverRecommendRow(
                 if (newestFiles.size > 1 || list.size > 1) {
                     // 不写「共 30 个版本」：展开只多给一个旧版本，写总数会让人以为点开能看到全部 30 版
                     Text(
-                        if (expanded) "收起" else "共 ${newestFiles.size} 个文件 · 展开",
+                        if (expanded) appString(R.string.collapse)
+                        else appString(R.string.files_count_expand, newestFiles.size),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.primary,
                         modifier = Modifier

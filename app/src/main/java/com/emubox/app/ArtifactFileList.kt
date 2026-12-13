@@ -32,15 +32,13 @@ import androidx.compose.ui.unit.dp
  * **用户能不能在手机上装** 来切，不追求和注册表里的 artifacts 计数一一对应
  * （那套计数由脚本按仓库 API 归类，详情页拿不到，两边口径不可能永远一致）。
  */
-internal enum class ArtifactKind(private val text: String) {
-    ANDROID("安卓"),
-    APPLE("iOS"),
-    DESKTOP("桌面端"),
-    CONSOLE("主机"),
-    SOURCE("源码"),
-    OTHER("其他");
-
-    fun text(): String = text
+internal enum class ArtifactKind(val labelRes: Int?) {
+    ANDROID(R.string.artifact_kind_android),
+    APPLE(null),  // iOS 专名中英同形
+    DESKTOP(R.string.artifact_kind_desktop),
+    CONSOLE(R.string.artifact_kind_console),
+    SOURCE(R.string.artifact_kind_source),
+    OTHER(R.string.artifact_kind_other)
 }
 
 /**
@@ -104,7 +102,7 @@ internal fun ArtifactFileList(assets: List<EmulatorAsset>, modifier: Modifier = 
                 )
                 Spacer(Modifier.weight(1f))
                 Text(
-                    if (showOthers) "收起" else "展开",
+                    appString(if (showOthers) R.string.collapse else R.string.expand),
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.primary
                 )
@@ -139,7 +137,7 @@ private fun AssetRow(asset: EmulatorAsset, kind: ArtifactKind) {
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(
-            kind.text(),
+            kind.labelRes?.let { appString(it) } ?: "iOS",
             style = MaterialTheme.typography.labelSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.width(38.dp)

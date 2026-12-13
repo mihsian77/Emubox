@@ -186,7 +186,7 @@ internal fun EmulatorDetailDialog(
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Text(
-                        emulatorCategoryLabel(entry.category),
+                        categoryLabelRes(entry.category)?.let { appString(it) } ?: emulatorCategoryLabel(entry.category),
                         style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.primary
                     )

@@ -105,7 +105,8 @@ fun GlobalSearchSheet(
                                 emuHits.take(8).forEach { e ->
                                     GlobalSearchRow(
                                         name = e.name,
-                                        subtitle = emulatorCategoryLabel(e.category),
+                                        subtitle = categoryLabelRes(e.category)?.let { appString(it) }
+                                            ?: emulatorCategoryLabel(e.category),
                                         onClick = { onNavigate("emulators"); onDismiss() }
                                     )
                                 }
