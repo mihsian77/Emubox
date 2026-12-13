@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-13T04:38:22Z",
+  "updated_at": "2026-12-13T05:11:46Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -148376,7 +148376,53 @@
       ],
       "subcategory": "nintendo",
       "note": "整合 Turnip 驱动的 N64 模拟器构建。"
+    },
+    {
+      "id": "link-248-asterwake",
+      "name": "Asterwake",
+      "name_zh": "Asterwake 原生运行层",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "asterwake",
+      "family_label": "Asterwake",
+      "owner": "Link-248",
+      "repo": "Link-248/asterwake",
+      "repo_url": "https://github.com/Link-248/asterwake",
+      "homepage": "",
+      "description": "Switch 2 与 Switch 游戏的原生运行层，基于 Banana Native，需自备游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "switch2",
+        "switch"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "emulation",
+      "stars": 112,
+      "pushed_at": "2026-12-12T19:02:14Z",
+      "latest_tag": "v1.0.13",
+      "latest_date": "2026-12-10T03:41:04Z",
+      "channel": "stable",
+      "latest_apk_name": "asterwake-1.0.13.apk",
+      "latest_apk_url": "https://github.com/Link-248/asterwake/releases/download/v1.0.13/asterwake-1.0.13.apk",
+      "latest_apk_size": 175009761,
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ],
+      "subcategory": "nintendo",
+      "note": "实验性 fork，需自备游戏 dump。",
+      "android_ready": true,
+      "latest_apk_tag": "v1.0.13",
+      "distribution": "release-apk"
     }
   ],
-  "count": 864
+  "count": 865
 }

@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-13T04:38:42+00:00",
+ "updated_at": "2026-12-13T05:11:53+00:00",
  "methodology": "family-aggregated / multi-axis / no-composite-score",
  "coverage": {
-  "entries": 864,
-  "families": 749,
+  "entries": 865,
+  "families": 750,
   "with_downloads": 565,
-  "downloads_visible_pct": 65.4
+  "downloads_visible_pct": 65.3
  },
  "delta": {
   "available": true,
@@ -49,7 +49,7 @@
   {
    "key": "console-emulation",
    "label": "主机模拟",
-   "count": 230
+   "count": 231
   },
   {
    "key": "windows-compat",
@@ -250,7 +250,7 @@
      "stars_rep": 16257,
      "stars_max": 16257,
      "latest_date": "2026-12-11T04:39:43Z",
-     "days_since_release": 1,
+     "days_since_release": 2,
      "days_since_push": 1,
      "family_days_since_push": 1,
      "official": true,
@@ -2112,7 +2112,7 @@
      "stars_rep": 16257,
      "stars_max": 16257,
      "latest_date": "2026-12-11T04:39:43Z",
-     "days_since_release": 1,
+     "days_since_release": 2,
      "days_since_push": 1,
      "family_days_since_push": 1,
      "official": true,
@@ -3413,7 +3413,7 @@
      "stars_rep": 1098,
      "stars_max": 1098,
      "latest_date": "2025-10-31T04:39:58Z",
-     "days_since_release": 407,
+     "days_since_release": 408,
      "days_since_push": 339,
      "family_days_since_push": 339,
      "official": false,
@@ -4102,7 +4102,7 @@
      "stars_rep": 16257,
      "stars_max": 16257,
      "latest_date": "2026-12-11T04:39:43Z",
-     "days_since_release": 1,
+     "days_since_release": 2,
      "days_since_push": 1,
      "family_days_since_push": 1,
      "official": true,
@@ -6532,42 +6532,6 @@
      "growth_pct": 35.8
     },
     {
-     "family": "mupen64plus",
-     "label": "Mupen64Plus 系",
-     "rep_id": "m64plusae",
-     "rep_name": "Mupen64Plus AE",
-     "repo_url": "https://github.com/mupen64plus-ae/mupen64plus-ae",
-     "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/m64plusae.png",
-     "section": "console-emulation",
-     "platforms": [
-      "n64"
-     ],
-     "method": "emulation",
-     "hosts": [
-      "android"
-     ],
-     "description": "任天堂 64 模拟器 Mupen64Plus 的 Android 前端。",
-     "members": 3,
-     "member_ids": [
-      "m64plusae",
-      "m64plusfz",
-      "pwnedbygary-mupen64plus-ae-turnip"
-     ],
-     "downloads_sum": 5160,
-     "downloads_rep": 5160,
-     "downloads_basis": "lifetime",
-     "stars_rep": 513,
-     "stars_max": 513,
-     "latest_date": "2022-12-02T16:02:16Z",
-     "days_since_release": 1471,
-     "days_since_push": 106,
-     "family_days_since_push": 0,
-     "official": true,
-     "status": "active",
-     "downloads_delta": 714,
-     "growth_pct": 16.1
-    },
-    {
      "family": "n3xox1-nxemu",
      "label": "NxEmu",
      "rep_id": "n3xox1-nxemu",
@@ -7032,6 +6996,41 @@
      "growth_pct": null
     },
     {
+     "family": "asterwake",
+     "label": "Asterwake",
+     "rep_id": "link-248-asterwake",
+     "rep_name": "Asterwake",
+     "repo_url": "https://github.com/Link-248/asterwake",
+     "logo_url": "",
+     "section": "console-emulation",
+     "platforms": [
+      "switch2",
+      "switch"
+     ],
+     "method": "emulation",
+     "hosts": [
+      "android"
+     ],
+     "description": "Switch 2 与 Switch 游戏的原生运行层，基于 Banana Native，需自备游戏文件。",
+     "members": 1,
+     "member_ids": [
+      "link-248-asterwake"
+     ],
+     "downloads_sum": 0,
+     "downloads_rep": 0,
+     "downloads_basis": "none",
+     "stars_rep": 112,
+     "stars_max": 112,
+     "latest_date": "2026-12-10T03:41:04Z",
+     "days_since_release": 3,
+     "days_since_push": 0,
+     "family_days_since_push": 0,
+     "official": false,
+     "status": "active",
+     "downloads_delta": 0,
+     "growth_pct": null
+    },
+    {
      "family": "supercatelvis-untildawn_pc",
      "label": "UntilDawn PC（《直到黎明》PC 重编译）",
      "rep_id": "supercatelvis-untildawn_pc",
@@ -7307,41 +7306,6 @@
      "growth_pct": 38.5
     },
     {
-     "family": "lapothecary-bloodborne-pc-vulkan",
-     "label": "Bloodborne PC Vulkan（《血源诅咒》PC 优化构建）",
-     "rep_id": "lapothecary-bloodborne-pc-vulkan",
-     "rep_name": "Bloodborne PC Vulkan",
-     "repo_url": "https://github.com/lapothecary/bloodborne-pc-vulkan",
-     "logo_url": "https://avatars.githubusercontent.com/u/38107216?v=4",
-     "section": "native-port",
-     "platforms": [
-      "ps4"
-     ],
-     "method": "recomp",
-     "hosts": [
-      "windows",
-      "linux"
-     ],
-     "description": "《血源诅咒》Windows/Linux 优化 Vulkan 构建。",
-     "members": 1,
-     "member_ids": [
-      "lapothecary-bloodborne-pc-vulkan"
-     ],
-     "downloads_sum": 0,
-     "downloads_rep": 0,
-     "downloads_basis": "none",
-     "stars_rep": 32,
-     "stars_max": 32,
-     "latest_date": "2026-12-12T05:05:13Z",
-     "days_since_release": 0,
-     "days_since_push": 0,
-     "family_days_since_push": 0,
-     "official": false,
-     "status": "active",
-     "downloads_delta": 0,
-     "growth_pct": null
-    },
-    {
      "family": "shupian0510-ludonimbus",
      "label": "Ludonimbus（开源 Steam Cloud 替代）",
      "rep_id": "shupian0510-ludonimbus",
@@ -7374,6 +7338,42 @@
      "official": false,
      "status": "active",
      "downloads_delta": 0,
+     "growth_pct": null
+    },
+    {
+     "family": "orangefox86-hollycast",
+     "label": "Hollycast",
+     "rep_id": "orangefox86-hollycast",
+     "rep_name": "Hollycast",
+     "repo_url": "https://github.com/OrangeFox86/Hollycast",
+     "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/orangefox86-hollycast.png",
+     "section": "console-emulation",
+     "platforms": [
+      "dreamcast"
+     ],
+     "method": "emulation",
+     "hosts": [
+      "android",
+      "windows",
+      "linux"
+     ],
+     "description": "Sega Dreamcast、Naomi、Naomi 2 与 Atomiswave 模拟器，跨平台。",
+     "members": 1,
+     "member_ids": [
+      "orangefox86-hollycast"
+     ],
+     "downloads_sum": 889,
+     "downloads_rep": 889,
+     "downloads_basis": "lifetime",
+     "stars_rep": 29,
+     "stars_max": 29,
+     "latest_date": "2026-10-25T21:11:55Z",
+     "days_since_release": 48,
+     "days_since_push": 0,
+     "family_days_since_push": 0,
+     "official": false,
+     "status": "active",
+     "downloads_delta": 120,
      "growth_pct": null
     }
    ]
@@ -7842,41 +7842,6 @@
      "growth_pct": null
     },
     {
-     "family": "lapothecary-bloodborne-pc-vulkan",
-     "label": "Bloodborne PC Vulkan（《血源诅咒》PC 优化构建）",
-     "rep_id": "lapothecary-bloodborne-pc-vulkan",
-     "rep_name": "Bloodborne PC Vulkan",
-     "repo_url": "https://github.com/lapothecary/bloodborne-pc-vulkan",
-     "logo_url": "https://avatars.githubusercontent.com/u/38107216?v=4",
-     "section": "native-port",
-     "platforms": [
-      "ps4"
-     ],
-     "method": "recomp",
-     "hosts": [
-      "windows",
-      "linux"
-     ],
-     "description": "《血源诅咒》Windows/Linux 优化 Vulkan 构建。",
-     "members": 1,
-     "member_ids": [
-      "lapothecary-bloodborne-pc-vulkan"
-     ],
-     "downloads_sum": 0,
-     "downloads_rep": 0,
-     "downloads_basis": "none",
-     "stars_rep": 32,
-     "stars_max": 32,
-     "latest_date": "2026-12-12T05:05:13Z",
-     "days_since_release": 0,
-     "days_since_push": 0,
-     "family_days_since_push": 0,
-     "official": false,
-     "status": "active",
-     "downloads_delta": 0,
-     "growth_pct": null
-    },
-    {
      "family": "j2me-loader",
      "label": "J2ME Loader 系",
      "rep_id": "abyssme",
@@ -7943,45 +7908,6 @@
      "status": "active",
      "downloads_delta": 115236,
      "growth_pct": 17.8
-    },
-    {
-     "family": "pcsx2",
-     "label": "PCSX2 系",
-     "rep_id": "pcsx2",
-     "rep_name": "PCSX2",
-     "repo_url": "https://github.com/PCSX2/pcsx2",
-     "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/pcsx2.png",
-     "section": "console-emulation",
-     "platforms": [
-      "ps2"
-     ],
-     "method": "emulation",
-     "hosts": [
-      "windows",
-      "macos",
-      "linux"
-     ],
-     "description": "PlayStation 2 模拟器，开源，兼顾精度与运行速度。",
-     "members": 4,
-     "member_ids": [
-      "armsx2-armsx2",
-      "pcsx2",
-      "trixarian-nethersx2-classic",
-      "trixarian-nethersx2-patch"
-     ],
-     "downloads_sum": 11953400,
-     "downloads_rep": 4976228,
-     "downloads_basis": "lifetime",
-     "stars_rep": 16257,
-     "stars_max": 16257,
-     "latest_date": "2026-12-11T04:39:43Z",
-     "days_since_release": 1,
-     "days_since_push": 1,
-     "family_days_since_push": 1,
-     "official": true,
-     "status": "active",
-     "downloads_delta": 1023410,
-     "growth_pct": 17.1
     },
     {
      "family": "ashnar2602-x360-mobile---official",
@@ -9139,6 +9065,74 @@
      "status": "active",
      "downloads_delta": 0,
      "growth_pct": null
+    },
+    {
+     "family": "yassinsolim-waw-recomp",
+     "label": "WaW-Recomp（《使命召唤：战争世界》安卓重编译）",
+     "rep_id": "yassinsolim-waw-recomp",
+     "rep_name": "WaW-Recomp",
+     "repo_url": "https://github.com/yassinsolim/waw-recomp",
+     "logo_url": "https://avatars.githubusercontent.com/u/108886216?v=4",
+     "section": "native-port",
+     "platforms": [
+      "windows-pc"
+     ],
+     "method": "recomp",
+     "hosts": [
+      "android"
+     ],
+     "description": "《使命召唤：战争世界》静态重编译到安卓 arm64，需自备游戏文件。",
+     "members": 1,
+     "member_ids": [
+      "yassinsolim-waw-recomp"
+     ],
+     "downloads_sum": 0,
+     "downloads_rep": 0,
+     "downloads_basis": "none",
+     "stars_rep": 43,
+     "stars_max": 43,
+     "latest_date": "2026-12-11T18:21:31Z",
+     "days_since_release": 1,
+     "days_since_push": 1,
+     "family_days_since_push": 1,
+     "official": false,
+     "status": "active",
+     "downloads_delta": 0,
+     "growth_pct": null
+    },
+    {
+     "family": "yassinsolim-bo3-recomp",
+     "label": "BO3-Recomp（《使命召唤：黑色行动3》安卓重编译）",
+     "rep_id": "yassinsolim-bo3-recomp",
+     "rep_name": "BO3-Recomp",
+     "repo_url": "https://github.com/yassinsolim/bo3-recomp",
+     "logo_url": "https://avatars.githubusercontent.com/u/108886216?v=4",
+     "section": "native-port",
+     "platforms": [
+      "windows-pc"
+     ],
+     "method": "recomp",
+     "hosts": [
+      "android"
+     ],
+     "description": "《使命召唤：黑色行动3》静态重编译到安卓 arm64，需自备游戏文件。",
+     "members": 1,
+     "member_ids": [
+      "yassinsolim-bo3-recomp"
+     ],
+     "downloads_sum": 0,
+     "downloads_rep": 0,
+     "downloads_basis": "none",
+     "stars_rep": 31,
+     "stars_max": 31,
+     "latest_date": "2026-12-11T18:21:30Z",
+     "days_since_release": 1,
+     "days_since_push": 1,
+     "family_days_since_push": 1,
+     "official": false,
+     "status": "active",
+     "downloads_delta": 0,
+     "growth_pct": null
     }
    ]
   }
@@ -10119,7 +10113,7 @@
    "stars_rep": 16257,
    "stars_max": 16257,
    "latest_date": "2026-12-11T04:39:43Z",
-   "days_since_release": 1,
+   "days_since_release": 2,
    "days_since_push": 1,
    "family_days_since_push": 1,
    "official": true,
@@ -12577,9 +12571,9 @@
    "stars_rep": 189,
    "stars_max": 189,
    "latest_date": "2026-11-29T04:41:29Z",
-   "days_since_release": 13,
-   "days_since_push": 13,
-   "family_days_since_push": 13,
+   "days_since_release": 14,
+   "days_since_push": 14,
+   "family_days_since_push": 14,
    "official": false,
    "status": "active",
    "downloads_delta": 4850,
@@ -14080,8 +14074,8 @@
    "stars_max": 5,
    "latest_date": "2026-11-01T10:54:38Z",
    "days_since_release": 41,
-   "days_since_push": 38,
-   "family_days_since_push": 38,
+   "days_since_push": 39,
+   "family_days_since_push": 39,
    "official": true,
    "status": "active",
    "downloads_delta": 35,
@@ -14849,7 +14843,7 @@
    "stars_rep": 975,
    "stars_max": 975,
    "latest_date": "2026-09-07T04:57:17Z",
-   "days_since_release": 96,
+   "days_since_release": 97,
    "days_since_push": 2,
    "family_days_since_push": 2,
    "official": true,
@@ -17121,7 +17115,7 @@
    "latest_date": "2022-12-02T16:02:16Z",
    "days_since_release": 1471,
    "days_since_push": 106,
-   "family_days_since_push": 0,
+   "family_days_since_push": 1,
    "official": true,
    "status": "active",
    "downloads_delta": 714,
@@ -25107,8 +25101,8 @@
    "stars_max": 1,
    "latest_date": "2026-11-24T00:10:06Z",
    "days_since_release": 19,
-   "days_since_push": 17,
-   "family_days_since_push": 17,
+   "days_since_push": 18,
+   "family_days_since_push": 18,
    "official": false,
    "status": "active",
    "downloads_delta": 35,
@@ -26432,7 +26426,7 @@
    "stars_rep": 0,
    "stars_max": 0,
    "latest_date": "2026-11-25T05:03:01Z",
-   "days_since_release": 17,
+   "days_since_release": 18,
    "days_since_push": 15,
    "family_days_since_push": 15,
    "official": false,
@@ -27012,7 +27006,7 @@
    "stars_rep": 1098,
    "stars_max": 1098,
    "latest_date": "2025-10-31T04:39:58Z",
-   "days_since_release": 407,
+   "days_since_release": 408,
    "days_since_push": 339,
    "family_days_since_push": 339,
    "official": false,
@@ -30078,7 +30072,7 @@
    "stars_rep": 4,
    "stars_max": 4,
    "latest_date": "2026-04-15T04:52:13Z",
-   "days_since_release": 241,
+   "days_since_release": 242,
    "days_since_push": 237,
    "family_days_since_push": 237,
    "official": false,
@@ -30866,7 +30860,7 @@
    "stars_rep": 3,
    "stars_max": 3,
    "latest_date": "2026-12-08T05:06:16Z",
-   "days_since_release": 4,
+   "days_since_release": 5,
    "days_since_push": 0,
    "family_days_since_push": 0,
    "official": false,
@@ -32237,7 +32231,7 @@
    "stars_rep": 1241,
    "stars_max": 1241,
    "latest_date": "2026-12-05T04:44:15Z",
-   "days_since_release": 7,
+   "days_since_release": 8,
    "days_since_push": 5,
    "family_days_since_push": 5,
    "official": false,
@@ -32340,7 +32334,7 @@
    "stars_rep": 29,
    "stars_max": 29,
    "latest_date": "2026-12-11T04:54:13Z",
-   "days_since_release": 1,
+   "days_since_release": 2,
    "days_since_push": 1,
    "family_days_since_push": 1,
    "official": false,
@@ -32856,9 +32850,9 @@
    "stars_rep": 32,
    "stars_max": 32,
    "latest_date": "2026-12-12T05:05:13Z",
-   "days_since_release": 0,
-   "days_since_push": 0,
-   "family_days_since_push": 0,
+   "days_since_release": 1,
+   "days_since_push": 1,
+   "family_days_since_push": 1,
    "official": false,
    "status": "active",
    "downloads_delta": 0,
@@ -35063,6 +35057,41 @@
    "days_since_release": 1,
    "days_since_push": 1,
    "family_days_since_push": 1,
+   "official": false,
+   "status": "active",
+   "downloads_delta": 0,
+   "growth_pct": null
+  },
+  {
+   "family": "asterwake",
+   "label": "Asterwake",
+   "rep_id": "link-248-asterwake",
+   "rep_name": "Asterwake",
+   "repo_url": "https://github.com/Link-248/asterwake",
+   "logo_url": "",
+   "section": "console-emulation",
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "method": "emulation",
+   "hosts": [
+    "android"
+   ],
+   "description": "Switch 2 与 Switch 游戏的原生运行层，基于 Banana Native，需自备游戏文件。",
+   "members": 1,
+   "member_ids": [
+    "link-248-asterwake"
+   ],
+   "downloads_sum": 0,
+   "downloads_rep": 0,
+   "downloads_basis": "none",
+   "stars_rep": 112,
+   "stars_max": 112,
+   "latest_date": "2026-12-10T03:41:04Z",
+   "days_since_release": 3,
+   "days_since_push": 0,
+   "family_days_since_push": 0,
    "official": false,
    "status": "active",
    "downloads_delta": 0,
