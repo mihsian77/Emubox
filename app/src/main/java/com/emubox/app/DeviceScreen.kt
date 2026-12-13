@@ -538,7 +538,18 @@ private fun EmuReadyCard(deviceInfo: DeviceInfo) {
     val deviceSystems = compatSnapshot?.systems.orEmpty()
     val socSystems = socCompatSnapshot?.systems.orEmpty()
     val useDevice = deviceSystems.isNotEmpty()
-    val rows = if (useDevice) deviceSystems.size else socSystems.size
+    // 本机报告只覆盖少数平台是常态（上游按机型收报告，Neo9 仅 Windows/Switch 两条），
+    // 同芯片聚合里本机没有的平台补在后面，dataSource=芯片级如实标，不冒充本机。
+    val socExtra = socSystems
+        .filter { s -> deviceSystems.none { it.name == s.name } }
+        .map {
+            EmuReadySysCompat(
+                name = it.name, score = it.score, confidence = it.confidence,
+                dataSource = it.dataSource, totalListings = it.listings,
+                uniqueGames = it.uniqueGames, totalVotes = 0, bestEmulator = it.bestEmulator
+            )
+        }
+    val rows = if (useDevice) deviceSystems.size + socExtra.size else socSystems.size
 
     Card(
         modifier = Modifier.fillMaxWidth(),
@@ -578,6 +589,9 @@ private fun EmuReadyCard(deviceInfo: DeviceInfo) {
             if (!(loading && rows == 0)) {
                 Spacer(Modifier.height(6.dp))
                 val (badge, tint) = when {
+                    // 本机有报告但补了同芯片行：混合口径如实标，不能整卡冒充本机实测
+                    useDevice && socExtra.isNotEmpty() ->
+                        appString(R.string.emuready_badge_mixed) to MaterialTheme.colorScheme.primary
                     useDevice -> appString(R.string.emuready_badge_device) to MaterialTheme.colorScheme.primary
                     socCompatSnapshot != null -> appString(R.string.emuready_badge_soc) to MaterialTheme.colorScheme.secondary
                     // 原来用 outline（卡片描边色 #373252）当文字色，深色底上几乎看不见
@@ -594,7 +608,7 @@ private fun EmuReadyCard(deviceInfo: DeviceInfo) {
             }
 
             if (useDevice) {
-                val all = deviceSystems
+                val all = deviceSystems + socExtra
                 val shown = if (showAll) all else all.take(8)
                 Spacer(Modifier.height(8.dp))
                 shown.forEachIndexed { idx, s ->

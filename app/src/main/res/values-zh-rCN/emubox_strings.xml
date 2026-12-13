@@ -822,7 +822,7 @@
     <string name="driver_check_use_system">系统驱动</string>
     <string name="driver_check_target_note">将直接加载 %1$s（绕开系统 loader，失败会带 dlerror 原文）</string>
     <string name="driver_check_extract_failed">驱动包解压失败，取不到 .so</string>
-    <string name="driver_check_gate_adrenotools">adrenotools/Mesa 打包（Turnip/PanVK），依赖模拟器注入的运行环境，本卡不能直载实测</string>
+    <string name="driver_check_gate_adrenotools">adrenotools/Mesa 打包（Turnip/PanVK），不能直载，将走注入兼容实测</string>
     <string name="driver_check_gate_vendor">厂商系统提取驱动，需 root/系统级环境，App 内无法实测</string>
     <string name="driver_check_gate_blocked">%1$s 不能走直载实测：%2$s</string>
     <string name="driver_check_failed_steps">失败步骤：%1$s</string>
@@ -1131,4 +1131,12 @@
     <string name="cat_label_32">多平台聚合</string>
     <string name="sec_ios_compat">iOS 兼容</string>
     <string name="sec_macos_compat">macOS 兼容</string>
+    <string name="emuready_badge_mixed">本机实测 + 同芯片参考</string>
+    <string name="driver_check_compat_note">adrenotools 打包：走注入兼容实测（独立进程，填充+拷贝渲染链）。图案画面断言需要图形管线，该类驱动管线编译崩溃已绕开，此处验证 FPS + 回读 + 带宽。</string>
+    <string name="driver_check_compat_running">注入兼容实测进行中…</string>
+    <string name="driver_check_compat_failed">注入兼容实测失败：%1$s</string>
+    <string name="driver_check_compat_fps">渲染链 %1$s FPS · 回读 %2$s</string>
+    <string name="compat_copy_bandwidth">拷贝带宽</string>
+    <string name="compat_render_chain">渲染链（填充+拷贝）</string>
+    <string name="common_readback">回读</string>
 </resources>

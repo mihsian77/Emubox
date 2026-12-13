@@ -824,7 +824,7 @@ How to verify in emulator:
     <string name="driver_check_use_system">System driver</string>
     <string name="driver_check_target_note">Will dlopen %1$s directly (bypassing the system loader; failures report the raw dlerror)</string>
     <string name="driver_check_extract_failed">Failed to extract the driver package (.so not found)</string>
-    <string name="driver_check_gate_adrenotools">Packaged via adrenotools/Mesa (Turnip/PanVK): it relies on the runtime injected by the emulator and cannot be opened directly in this card.</string>
+    <string name="driver_check_gate_adrenotools">adrenotools/Mesa package (Turnip/PanVK); no direct load, will run the injection compat test</string>
     <string name="driver_check_gate_vendor">Vendor ROM-extracted driver needs root or a system-level environment and cannot be tested inside the app.</string>
     <string name="driver_check_gate_blocked">%1$s is not eligible for a direct-load check: %2$s</string>
     <string name="driver_check_failed_steps">Failed steps: %1$s</string>
@@ -1132,4 +1132,12 @@ Continuing means you understand the above.</string>
     <string name="cat_label_32">Multi-platform</string>
     <string name="sec_ios_compat">iOS compat</string>
     <string name="sec_macos_compat">macOS compat</string>
+    <string name="emuready_badge_mixed">This device + same-chip reference</string>
+    <string name="driver_check_compat_note">AdrenoTools package: tested via injection in an isolated process (fill+copy render chain). Pattern-image assertion needs the graphics pipeline, which crashes when compiling on this driver class, so only FPS + readback + bandwidth are verified here.</string>
+    <string name="driver_check_compat_running">Injection compat test running…</string>
+    <string name="driver_check_compat_failed">Injection compat test failed: %1$s</string>
+    <string name="driver_check_compat_fps">Render chain %1$s FPS · readback %2$s</string>
+    <string name="compat_copy_bandwidth">Copy bandwidth</string>
+    <string name="compat_render_chain">Render chain (fill+copy)</string>
+    <string name="common_readback">Readback</string>
 </resources>
