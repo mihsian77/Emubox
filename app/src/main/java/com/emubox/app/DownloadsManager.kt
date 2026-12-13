@@ -556,13 +556,17 @@ object DownloadsManager {
      * 扫描下载目录中磁盘已有、但未记录在 completed 列表里的文件（卸载重装 / 外部放入）。
      * 并入列表后旧文件可在下载库中直接查看和删除，避免重复下载生成 (1)(2) 后缀。
      */
+    /** 非组合上下文取词：诊断串在 IO 扫描里拼，走 appStringFor 同款语言 */
+    private fun s(context: Context, res: Int, vararg args: Any): String =
+        appStringFor(context, SettingsManager.getAppLanguage(), res, *args)
+
     fun scanExistingFiles(context: Context) {
         val existing = mutableListOf<CompletedDownload>()
         // 去重键：fileName + subPath。不能用 filePath——MediaStore 下载完成记录
         // 的 filePath 是 content:// URI，而扫描构造的是绝对路径，两者格式永不
         // 一致，导致每次扫描都把已下载文件重复加入（下载库显示两个同名）。
         val knownKeys = _completedDownloads.map { it.fileName.lowercase() to it.subPath }.toHashSet()
-        var diagnostic = "扫描完成：查询到 ${existing.size} 个文件，并入 0 个"
+        var diagnostic = s(context, R.string.dl_scan_done, existing.size, 0)
         var queryRows = 0
 
         runCatching {
@@ -571,9 +575,9 @@ object DownloadsManager {
                 val root = androidx.documentfile.provider.DocumentFile.fromTreeUri(context, Uri.parse(folderUri))
                 if (root != null && root.canRead()) {
                     collectDocumentFiles(root, "", knownKeys, existing)
-                    diagnostic = "自定义目录扫描：发现 ${existing.size} 个文件"
+                    diagnostic = s(context, R.string.dl_scan_custom_dir, existing.size)
                 } else {
-                    diagnostic = "自定义目录不可读（SAF 权限失效？）：$folderUri"
+                    diagnostic = s(context, R.string.dl_scan_custom_unreadable, folderUri)
                 }
             } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R &&
                 Environment.isExternalStorageManager()
@@ -584,7 +588,7 @@ object DownloadsManager {
                 val base = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
                 collectPlainFiles(File(base, "EmuBox"), "", knownKeys, existing)
                 collectPlainFiles(File(base, "EmuHub-CN"), "", knownKeys, existing)
-                diagnostic = "文件权限直读：发现 ${existing.size} 个"
+                diagnostic = s(context, R.string.dl_scan_file_read, existing.size)
             } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 val resolver = context.contentResolver
                 val projection = arrayOf(
@@ -629,19 +633,19 @@ object DownloadsManager {
                         )
                     }
                 }
-                diagnostic = "MediaStore 查询到 $queryRows 行（EmuBox/EmuHub-CN），并入 ${existing.size} 个"
+                diagnostic = s(context, R.string.dl_scan_mediastore, queryRows, existing.size)
             } else {
                 @Suppress("DEPRECATION")
                 val base = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
                 collectPlainFiles(File(base, "EmuBox"), "", knownKeys, existing)
                 collectPlainFiles(File(base, "EmuHub-CN"), "", knownKeys, existing)
-                diagnostic = "文件目录扫描：发现 ${existing.size} 个"
+                diagnostic = s(context, R.string.dl_scan_plain_dir, existing.size)
             }
         }.onFailure {
             android.util.Log.w("DownloadsManager", "scanExistingFiles failed", it)
             // 异常原文（如 "Index 0 out of bounds for length 0"）对用户没有意义，
             // 只在日志里保留完整堆栈；界面给一句能看懂的说明。
-            diagnostic = "本次扫描未完成（系统限制或目录不可读），已保留本地记录"
+            diagnostic = s(context, R.string.dl_scan_incomplete)
         }
 
         val added = existing.count { d ->
@@ -653,7 +657,7 @@ object DownloadsManager {
             existing.filter { (it.fileName.lowercase() to it.subPath) !in knownFiles }.forEach(_completedDownloads::add)
             saveCompletedDownloads()
         }
-        lastScanNote = "$diagnostic；新增 $added 个"
+        lastScanNote = s(context, R.string.dl_scan_note_suffix, diagnostic, added)
         android.util.Log.i("DownloadsManager", lastScanNote)
     }
 

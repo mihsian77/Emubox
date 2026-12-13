@@ -414,7 +414,7 @@ if (emuTab == 0) item(key = "emulator_tools", span = { GridItemSpan(maxLineSpan)
                         topEntry?.let { hero ->
                             EmulatorHeroCard(
                                 entry = hero,
-                                categoryLabel = emulatorCategoryLabel(hero.category),
+                                categoryLabel = categoryLabelRes(hero.category)?.let { appString(it) } ?: emulatorCategoryLabel(hero.category),
                                 reason = heroReason,
                                 onClickDetail = { detailEntry = hero }
                             )
@@ -585,7 +585,7 @@ private fun EmulatorFilterPanel(
             listOf("all").plus(sectionOrder).forEach { sec ->
                 FusionFilterChip(
                     label = if (sec == "all") appString(R.string.emulator_cat_all)
-                    else emulatorSectionLabel(sec),
+                    else sectionLabelRes(sec)?.let { appString(it) } ?: emulatorSectionLabel(sec),
                     selected = filterSection == sec,
                     onClick = { onSectionClick(sec) }
                 )

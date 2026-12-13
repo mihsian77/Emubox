@@ -808,14 +808,15 @@ private val DESKTOP_HOSTS = setOf("windows", "macos", "linux", "win", "mac")
  * 不用 A/PC 这类字母简写：两个汉字在 labelSmall 下只有 20dp 出头，不比字母宽多少，
  * 但不需要额外图例，第一次看也懂。
  */
+@Composable
 private fun emulatorHostLabel(hosts: List<String>): String {
     val h = hosts.map { it.lowercase() }.toSet()
     val android = "android" in h
     val desktop = h.any { it in DESKTOP_HOSTS }
     return when {
-        android && desktop -> "全平台"
-        android -> "安卓"
-        desktop -> "桌面"
+        android && desktop -> appString(R.string.host_all_platforms)
+        android -> appString(R.string.host_android_only)
+        desktop -> appString(R.string.host_desktop_only_short)
         else -> ""   // 主机自制程序（wii/ps4）或未知：不臆造标签
     }
 }
@@ -1726,7 +1727,7 @@ internal fun ArtifactSummaryBlock(entry: EmulatorEntry) {
                 Text(appString(R.string.emu_release_files), style = MaterialTheme.typography.titleSmall)
                 Spacer(Modifier.weight(1f))
                 Text(
-                    if (totalCount == 0) "无" else "共 $totalCount 个",
+                    if (totalCount == 0) appString(R.string.emu_files_none) else appString(R.string.emu_files_count, totalCount),
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
@@ -1742,8 +1743,7 @@ internal fun ArtifactSummaryBlock(entry: EmulatorEntry) {
             when {
                 totalCount == 0 -> {
                     Text(
-                        if (hasDirect) "发布页没有附件，安装包由项目自己的构建产物直链提供，点下方「下载」即可。"
-                        else "作者没把安装包传到发布页，改在官网、网盘或 Discord 分发。用下方「官网获取」过去找。",
+                        if (hasDirect) appString(R.string.emu_files_direct_note) else appString(R.string.emu_files_web_note),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -1757,12 +1757,12 @@ internal fun ArtifactSummaryBlock(entry: EmulatorEntry) {
                     } else a.installableOnPhone
                     Text(
                         when {
-                            phone > 0 -> "手机可直接安装 · $phone 个"
+                            phone > 0 -> appString(R.string.emu_files_phone_ready, phone)
                             // 按钮能给包时，先说清它是哪一版，别让用户以为装的是最新版
-                            olderApk -> softBreakLong("最新版没有安卓包 · 下载按钮给的是 $apkTag")
-                            hasDirect -> "最新版没有安卓包 · 下载按钮给的是单独提供的安装包"
-                            a.recognized > 0 -> "手机装不了 · 只有桌面端或源码"
-                            else -> "发布页 ${a.total} 个文件都不是手机安装包"
+                            olderApk -> softBreakLong(appString(R.string.emu_files_older_apk, apkTag))
+                            hasDirect -> appString(R.string.emu_files_older_apk_single)
+                            a.recognized > 0 -> appString(R.string.emu_files_desktop_or_source)
+                            else -> appString(R.string.emu_files_none_installable, a.total)
                         },
                         style = MaterialTheme.typography.labelLarge,
                         color = when {
