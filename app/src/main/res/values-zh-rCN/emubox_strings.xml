@@ -202,6 +202,7 @@
     <string name="copy">复制</string>
     <string name="copied">已复制</string>
     <string name="emulator_all_versions">全部版本与文件（%d）</string>
+    <string name="emulator_no_releases_direct">版本列表未收录此发布渠道，安装包可直接下载</string>
     <string name="emulator_no_releases">暂无发布版本，可在仓库查看</string>
     <string name="emulator_no_assets">该版本未附带可下载文件</string>
     <string name="emulator_summary">共 %1$d 个模拟器（官方 %2$d · 社区 %3$d），%4$d 个可直接下载</string>

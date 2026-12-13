@@ -221,8 +221,14 @@ internal fun EmulatorDetailDialog(
                             // 上面刚说「共 48 个文件」，这里又说「暂无发布版本」会自相矛盾。
                             // 真实原因是版本明细在详情分片里、离线或分片没拉到，说清楚即可。
                             Text(
-                                if (entry.artifacts.total > 0) "版本明细需联网加载，可先到仓库页查看具体文件"
-                                else appString(R.string.emulator_no_releases),
+                                when {
+                                    entry.artifacts.total > 0 -> "版本明细需联网加载，可先到仓库页查看具体文件"
+                                    // 有直链包但版本列表没收录（gitea/官网/in-repo 直链这类非 GitHub 发布页）：
+                                    // 再说「暂无发布版本」就是在说谎——上面的清单区刚让用户点下载。
+                                    entry.latestApkUrl.isNotBlank() && !(entry.dead && entry.source != "community-archive") ->
+                                        appString(R.string.emulator_no_releases_direct)
+                                    else -> appString(R.string.emulator_no_releases)
+                                },
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
