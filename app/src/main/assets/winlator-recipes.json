@@ -1,11 +1,11 @@
 {
  "version": "1.2.0",
- "updated_at": "2026-12-12T00:00:00Z",
+ "updated_at": "2026-12-13T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + Winlator-Mali-Community-Configs；官方层：入门配置指引）",
  "generated": true,
  "gpu_combos": {
   "Adreno-830": {
-   "configs": 360,
+   "configs": 362,
    "top": [
     {
      "combo": [
@@ -27,7 +27,7 @@
       ]
      ],
      "count": 33,
-     "share": 9.2
+     "share": 9.1
     },
     {
      "combo": [
@@ -49,7 +49,7 @@
       ]
      ],
      "count": 24,
-     "share": 6.7
+     "share": 6.6
     },
     {
      "combo": [
@@ -71,7 +71,7 @@
       ]
      ],
      "count": 19,
-     "share": 5.3
+     "share": 5.2
     }
    ]
   },
@@ -565,7 +565,7 @@
    ]
   },
   "Mali-G52": {
-   "configs": 112,
+   "configs": 113,
    "top": [
     {
      "combo": [
@@ -587,7 +587,7 @@
       ]
      ],
      "count": 16,
-     "share": 14.3
+     "share": 14.2
     },
     {
      "combo": [
@@ -631,7 +631,7 @@
       ]
      ],
      "count": 5,
-     "share": 4.5
+     "share": 4.4
     }
    ]
   },
@@ -774,7 +774,7 @@
    ]
   },
   "Adreno-730": {
-   "configs": 86,
+   "configs": 87,
    "top": [
     {
      "combo": [
@@ -796,7 +796,7 @@
       ]
      ],
      "count": 8,
-     "share": 9.3
+     "share": 9.2
     },
     {
      "combo": [
@@ -818,7 +818,7 @@
       ]
      ],
      "count": 5,
-     "share": 5.8
+     "share": 5.7
     },
     {
      "combo": [
@@ -840,7 +840,7 @@
       ]
      ],
      "count": 4,
-     "share": 4.7
+     "share": 4.6
     }
    ]
   },
@@ -2018,6 +2018,77 @@
     }
    ]
   },
+  "Adreno-256": {
+   "configs": 13,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 3,
+     "share": 23.1
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 2,
+     "share": 15.4
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.10.3"
+      ],
+      [
+       "FEXCore",
+       "2605"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.12"
+      ]
+     ],
+     "count": 1,
+     "share": 7.7
+    }
+   ]
+  },
   "Adreno-722": {
    "configs": 12,
    "top": [
@@ -2220,77 +2291,6 @@
      ],
      "count": 1,
      "share": 8.3
-    }
-   ]
-  },
-  "Adreno-256": {
-   "configs": 11,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 3,
-     "share": 27.3
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 2,
-     "share": 18.2
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "1.10.3"
-      ],
-      [
-       "FEXCore",
-       "2605"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.12"
-      ]
-     ],
-     "count": 1,
-     "share": 9.1
     }
    ]
   },
@@ -3439,7 +3439,7 @@
  },
  "mali_combos": {
   "Mali-G720": {
-   "configs": 205,
+   "configs": 206,
    "top": [
     {
      "combo": [
@@ -3465,7 +3465,7 @@
       ]
      ],
      "count": 28,
-     "share": 13.7
+     "share": 13.6
     },
     {
      "combo": [
@@ -3491,7 +3491,7 @@
       ]
      ],
      "count": 20,
-     "share": 9.8
+     "share": 9.7
     },
     {
      "combo": [
