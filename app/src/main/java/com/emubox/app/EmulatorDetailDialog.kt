@@ -213,40 +213,7 @@ internal fun EmulatorDetailDialog(
                     color = MaterialTheme.colorScheme.primary
                 )
                 if (entry.releases.isEmpty()) {
-                    Card(
-                        modifier = Modifier.fillMaxWidth(),
-                        shape = RoundedCornerShape(16.dp)
-                    ) {
-                        Column(Modifier.padding(14.dp)) {
-                            // 上面刚说「共 48 个文件」，这里又说「暂无发布版本」会自相矛盾。
-                            // 真实原因是版本明细在详情分片里、离线或分片没拉到，说清楚即可。
-                            Text(
-                                when {
-                                    entry.artifacts.total > 0 -> "版本明细需联网加载，可先到仓库页查看具体文件"
-                                    // 有直链包但版本列表没收录（gitea/官网/in-repo 直链这类非 GitHub 发布页）：
-                                    // 再说「暂无发布版本」就是在说谎——上面的清单区刚让用户点下载。
-                                    entry.latestApkUrl.isNotBlank() && !(entry.dead && entry.source != "community-archive") ->
-                                        appString(R.string.emulator_no_releases_direct)
-                                    else -> appString(R.string.emulator_no_releases)
-                                },
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                            if (entry.repoLink.isNotBlank() && !(entry.dead && !isArchive)) {
-                                Spacer(Modifier.height(8.dp))
-                                OutlinedButton(
-                                    onClick = {
-                                        runCatching {
-                                            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(entry.repoLink)))
-                                        }
-                                    },
-                                    shape = RoundedCornerShape(12.dp)
-                                ) {
-                                    Text(appString(R.string.emulator_repo), maxLines = 1)
-                                }
-                            }
-                        }
-                    }
+                    EmptyReleasesCard(entry = entry, isArchive = isArchive)
                 }
                 if (entry.releases.size >= 2) {
                     TextButton(
@@ -501,6 +468,48 @@ internal fun EmulatorDetailDialog(
                     }
                 }
                 DetailFeedbackActions(entry = entry)
+            }
+        }
+    }
+}
+
+/**
+ * 空版本区卡片（从详情弹窗整块抽出，渲染语义未改）：
+ * 上面刚说「共 N 个文件」，这里又说「暂无发布版本」会自相矛盾——
+ * 真实原因是版本明细在详情分片里、离线或分片没拉到，按三种情形说清楚。
+ */
+@Composable
+private fun EmptyReleasesCard(entry: EmulatorEntry, isArchive: Boolean) {
+    val context = LocalContext.current
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(16.dp)
+    ) {
+        Column(Modifier.padding(14.dp)) {
+            Text(
+                when {
+                    entry.artifacts.total > 0 -> "版本明细需联网加载，可先到仓库页查看具体文件"
+                    // 有直链包但版本列表没收录（gitea/官网/in-repo 直链这类非 GitHub 发布页）：
+                    // 再说「暂无发布版本」就是在说谎——上面的清单区刚让用户点下载。
+                    entry.latestApkUrl.isNotBlank() && !(entry.dead && entry.source != "community-archive") ->
+                        appString(R.string.emulator_no_releases_direct)
+                    else -> appString(R.string.emulator_no_releases)
+                },
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            if (entry.repoLink.isNotBlank() && !(entry.dead && !isArchive)) {
+                Spacer(Modifier.height(8.dp))
+                OutlinedButton(
+                    onClick = {
+                        runCatching {
+                            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(entry.repoLink)))
+                        }
+                    },
+                    shape = RoundedCornerShape(12.dp)
+                ) {
+                    Text(appString(R.string.emulator_repo), maxLines = 1)
+                }
             }
         }
     }
