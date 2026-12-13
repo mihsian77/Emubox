@@ -89,7 +89,7 @@ internal fun emulatorPlatformLabel(platform: String): String = when (platform) {
 /** 用途分区顺序：与 registry 的 section 字段一致 */
 internal val EMULATOR_SECTION_ORDER = listOf(
     "console-emulation", "windows-compat", "native-port", "frontend-tool",
-    "terminal-env", "vn-engine"
+    "terminal-env", "vn-engine", "ios-compat", "macos-compat"
 )
 
 /** 分区标签：告诉用户「这一堆是什么」，比按主机名平铺更好找 */
@@ -100,6 +100,8 @@ internal fun emulatorSectionLabel(section: String): String = when (section) {
     "frontend-tool" -> "前端工具"
     "terminal-env" -> "终端环境"
     "vn-engine" -> "视觉小说引擎"
+    "ios-compat" -> "iOS 兼容"
+    "macos-compat" -> "macOS 兼容"
     else -> section
 }
 

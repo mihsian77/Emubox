@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13T05:11:53+00:00",
+  "updated_at": "2026-12-13T06:08:51+00:00",
   "methodology": "family-aggregated / multi-axis / no-composite-score",
   "coverage": {
-    "entries": 865,
-    "families": 750,
+    "entries": 868,
+    "families": 753,
     "with_downloads": 565,
-    "downloads_visible_pct": 65.3
+    "downloads_visible_pct": 65.1
   },
   "delta": {
     "available": true,
@@ -30,6 +30,11 @@
       "stars": 14655
     },
     {
+      "id": "tiann-idroid",
+      "name": "iDroid",
+      "stars": 10448
+    },
+    {
       "id": "xenia-project-xenia",
       "name": "Xenia",
       "stars": 9893
@@ -38,11 +43,6 @@
       "id": "valentderah-totk-pc-recomp",
       "name": "TotK PC Recomp",
       "stars": 9068
-    },
-    {
-      "id": "fex-emu-fex",
-      "name": "FEX-Emu",
-      "stars": 8513
     }
   ],
   "sections": [
@@ -70,6 +70,16 @@
       "key": "virtualization",
       "label": "虚拟机",
       "count": 0
+    },
+    {
+      "key": "ios-compat",
+      "label": "iOS 兼容层",
+      "count": 2
+    },
+    {
+      "key": "macos-compat",
+      "label": "macOS 兼容层",
+      "count": 1
     },
     {
       "key": "frontend-tool",
@@ -835,9 +845,9 @@
           "stars_rep": 481,
           "stars_max": 481,
           "latest_date": "2026-11-20T05:56:50Z",
-          "days_since_release": 22,
-          "days_since_push": 22,
-          "family_days_since_push": 22,
+          "days_since_release": 23,
+          "days_since_push": 23,
+          "family_days_since_push": 23,
           "official": false,
           "status": "active",
           "downloads_delta": 106285,
@@ -3414,8 +3424,8 @@
           "stars_max": 1098,
           "latest_date": "2025-10-31T04:39:58Z",
           "days_since_release": 408,
-          "days_since_push": 339,
-          "family_days_since_push": 339,
+          "days_since_push": 340,
+          "family_days_since_push": 340,
           "official": false,
           "status": "quiet",
           "downloads_delta": 0,
@@ -3559,8 +3569,8 @@
           "stars_max": 775,
           "latest_date": "2024-10-05T20:40:48Z",
           "days_since_release": 798,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
           "official": true,
           "status": "active",
           "downloads_delta": 0,
@@ -4400,6 +4410,40 @@
           "growth_pct": 14.0
         },
         {
+          "family": "idroid",
+          "label": "iDroid",
+          "rep_id": "tiann-idroid",
+          "rep_name": "iDroid",
+          "repo_url": "https://github.com/tiann/iDroid",
+          "logo_url": "",
+          "section": "ios-compat",
+          "platforms": [
+            "ios"
+          ],
+          "method": "virtualization",
+          "hosts": [
+            "android"
+          ],
+          "description": "在安卓上原生运行未修改的 iOS 系统与应用，无需 root 或刷机，也不做 CPU 模拟。",
+          "members": 1,
+          "member_ids": [
+            "tiann-idroid"
+          ],
+          "downloads_sum": 0,
+          "downloads_rep": 0,
+          "downloads_basis": "none",
+          "stars_rep": 10448,
+          "stars_max": 10448,
+          "latest_date": "2026-12-12T13:17:09Z",
+          "days_since_release": 0,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 0,
+          "growth_pct": null
+        },
+        {
           "family": "cemu",
           "label": "Cemu 系",
           "rep_id": "cemu",
@@ -4649,7 +4693,7 @@
           "latest_date": "2025-08-27T00:58:35Z",
           "days_since_release": 473,
           "days_since_push": 78,
-          "family_days_since_push": 18,
+          "family_days_since_push": 19,
           "official": true,
           "status": "active",
           "downloads_delta": 17686,
@@ -5549,41 +5593,6 @@
           "status": "active",
           "downloads_delta": 3499,
           "growth_pct": 1.5
-        },
-        {
-          "family": "citra",
-          "label": "Citra 系",
-          "rep_id": "weihuoya-citra",
-          "rep_name": "Citra（微火）",
-          "repo_url": "https://github.com/weihuoya/citra",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/weihuoya-citra.png",
-          "section": "console-emulation",
-          "platforms": [
-            "3ds"
-          ],
-          "method": "emulation",
-          "hosts": [
-            "android"
-          ],
-          "description": "任天堂 3DS 模拟器 Citra 的第三方构建分支。",
-          "members": 2,
-          "member_ids": [
-            "citra-mirror",
-            "weihuoya-citra"
-          ],
-          "downloads_sum": 9971692,
-          "downloads_rep": 9971692,
-          "downloads_basis": "lifetime",
-          "stars_rep": 2779,
-          "stars_max": 2779,
-          "latest_date": "2025-11-12T02:51:02Z",
-          "days_since_release": 396,
-          "days_since_push": 393,
-          "family_days_since_push": 393,
-          "official": false,
-          "status": "quiet",
-          "downloads_delta": 1910721,
-          "growth_pct": 23.7
         }
       ]
     },
@@ -5886,6 +5895,40 @@
           "status": "active",
           "downloads_delta": 315080,
           "growth_pct": 14.0
+        },
+        {
+          "family": "idroid",
+          "label": "iDroid",
+          "rep_id": "tiann-idroid",
+          "rep_name": "iDroid",
+          "repo_url": "https://github.com/tiann/iDroid",
+          "logo_url": "",
+          "section": "ios-compat",
+          "platforms": [
+            "ios"
+          ],
+          "method": "virtualization",
+          "hosts": [
+            "android"
+          ],
+          "description": "在安卓上原生运行未修改的 iOS 系统与应用，无需 root 或刷机，也不做 CPU 模拟。",
+          "members": 1,
+          "member_ids": [
+            "tiann-idroid"
+          ],
+          "downloads_sum": 0,
+          "downloads_rep": 0,
+          "downloads_basis": "none",
+          "stars_rep": 10448,
+          "stars_max": 10448,
+          "latest_date": "2026-12-12T13:17:09Z",
+          "days_since_release": 0,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 0,
+          "growth_pct": null
         },
         {
           "family": "xenia-project-xenia",
@@ -6317,40 +6360,38 @@
           "growth_pct": null
         },
         {
-          "family": "stella",
-          "label": "Stella",
-          "rep_id": "stella",
-          "rep_name": "Stella",
-          "repo_url": "https://github.com/stella-emu/stella",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/stella.png",
-          "section": "console-emulation",
+          "family": "asoft-ios",
+          "label": "ASoftware",
+          "rep_id": "alpersamur3-asoft-ios-android",
+          "rep_name": "ASoftware iOS",
+          "repo_url": "https://github.com/alpersamur3/asoft-ios-android",
+          "logo_url": "",
+          "section": "ios-compat",
           "platforms": [
-            "atari-2600"
+            "ios"
           ],
-          "method": "emulation",
+          "method": "virtualization",
           "hosts": [
-            "windows",
-            "macos",
-            "linux"
+            "android"
           ],
-          "description": "Atari 2600 模拟器，跨平台。",
+          "description": "在安卓应用内运行真实 iOS 系统，iOS 16 可在多数 64 位手机上运行。",
           "members": 1,
           "member_ids": [
-            "stella"
+            "alpersamur3-asoft-ios-android"
           ],
-          "downloads_sum": 628333,
-          "downloads_rep": 628333,
-          "downloads_basis": "lifetime",
-          "stars_rep": 775,
-          "stars_max": 775,
-          "latest_date": "2024-10-05T20:40:48Z",
-          "days_since_release": 798,
+          "downloads_sum": 0,
+          "downloads_rep": 0,
+          "downloads_basis": "none",
+          "stars_rep": 883,
+          "stars_max": 883,
+          "latest_date": "2026-12-12T09:18:08Z",
+          "days_since_release": 0,
           "days_since_push": 0,
           "family_days_since_push": 0,
-          "official": true,
+          "official": false,
           "status": "active",
           "downloads_delta": 0,
-          "growth_pct": 0.0
+          "growth_pct": null
         },
         {
           "family": "zfitness-nx2androidx",
@@ -6498,40 +6539,6 @@
           "growth_pct": 0.0
         },
         {
-          "family": "ideck",
-          "label": "iDeck",
-          "rep_id": "ideck",
-          "rep_name": "iDeck",
-          "repo_url": "https://github.com/kuscholar/ideck",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/ideck.png",
-          "section": "windows-compat",
-          "platforms": [
-            "windows-pc"
-          ],
-          "method": "translation",
-          "hosts": [
-            "ios"
-          ],
-          "description": "在 iOS 上运行 Steam 大屏幕模式与 Windows 游戏。",
-          "members": 1,
-          "member_ids": [
-            "ideck"
-          ],
-          "downloads_sum": 11731,
-          "downloads_rep": 11731,
-          "downloads_basis": "lifetime",
-          "stars_rep": 558,
-          "stars_max": 558,
-          "latest_date": "2026-11-06T05:45:57Z",
-          "days_since_release": 36,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 3092,
-          "growth_pct": 35.8
-        },
-        {
           "family": "n3xox1-nxemu",
           "label": "NxEmu",
           "rep_id": "n3xox1-nxemu",
@@ -6625,7 +6632,7 @@
           "stars_rep": 333,
           "stars_max": 333,
           "latest_date": "2026-12-09T05:29:52Z",
-          "days_since_release": 3,
+          "days_since_release": 4,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": false,
@@ -6662,7 +6669,7 @@
           "stars_rep": 261,
           "stars_max": 261,
           "latest_date": "2026-12-12T05:51:39Z",
-          "days_since_release": 0,
+          "days_since_release": 1,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": true,
@@ -6707,76 +6714,6 @@
           "status": "active",
           "downloads_delta": 1020,
           "growth_pct": 43.1
-        },
-        {
-          "family": "ff7-recomp-android",
-          "label": "FF7 Recomp Android",
-          "rep_id": "bhuiyah-ff7-recomp-android",
-          "rep_name": "FF7 Recomp Android",
-          "repo_url": "https://github.com/bhuiyah/ff7-recomp-android",
-          "logo_url": "https://avatars.githubusercontent.com/u/66151125?v=4",
-          "section": "native-port",
-          "platforms": [
-            "windows-pc"
-          ],
-          "method": "recomp",
-          "hosts": [
-            "android"
-          ],
-          "description": "《最终幻想 7》PC 版重编译到 Android，带 FFNx 渲染器与 7th Heaven 式模组加载，需自备游戏文件。",
-          "members": 1,
-          "member_ids": [
-            "bhuiyah-ff7-recomp-android"
-          ],
-          "downloads_sum": 24764,
-          "downloads_rep": 24764,
-          "downloads_basis": "lifetime",
-          "stars_rep": 161,
-          "stars_max": 161,
-          "latest_date": "2026-12-12T05:19:12Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 13925,
-          "growth_pct": 128.5
-        },
-        {
-          "family": "angle-brackets-uprisingrecompiled",
-          "label": "Uprising Recompiled（《新光神话》重编译）",
-          "rep_id": "angle-brackets-uprisingrecompiled",
-          "rep_name": "Uprising Recompiled",
-          "repo_url": "https://github.com/Angle-Brackets/UprisingRecompiled",
-          "logo_url": "https://avatars.githubusercontent.com/u/48231264?v=4",
-          "section": "native-port",
-          "platforms": [
-            "3ds"
-          ],
-          "method": "recomp",
-          "hosts": [
-            "windows",
-            "linux",
-            "macos"
-          ],
-          "description": "《新光神话 Kid Icarus: Uprising》AOT 重编译移植，含 Switch 构建。",
-          "members": 1,
-          "member_ids": [
-            "angle-brackets-uprisingrecompiled"
-          ],
-          "downloads_sum": 0,
-          "downloads_rep": 0,
-          "downloads_basis": "none",
-          "stars_rep": 161,
-          "stars_max": 161,
-          "latest_date": "2026-12-10T17:47:26Z",
-          "days_since_release": 2,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 0,
-          "growth_pct": null
         },
         {
           "family": "eden",
@@ -7272,6 +7209,40 @@
           "growth_pct": 31.1
         },
         {
+          "family": "machlator",
+          "label": "Machlator",
+          "rep_id": "k1raqu-machlator",
+          "rep_name": "Machlator",
+          "repo_url": "https://github.com/K1rAQu/Machlator",
+          "logo_url": "",
+          "section": "macos-compat",
+          "platforms": [
+            "macos"
+          ],
+          "method": "emulation",
+          "hosts": [
+            "android"
+          ],
+          "description": "在安卓手机上运行 Apple 芯片 macOS 游戏，直接加载游戏自带的 Mach-O 二进制，不做 CPU 模拟。",
+          "members": 1,
+          "member_ids": [
+            "k1raqu-machlator"
+          ],
+          "downloads_sum": 0,
+          "downloads_rep": 0,
+          "downloads_basis": "none",
+          "stars_rep": 41,
+          "stars_max": 41,
+          "latest_date": "2026-12-12T23:44:21Z",
+          "days_since_release": 0,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 0,
+          "growth_pct": null
+        },
+        {
           "family": "neost",
           "label": "NeoST",
           "rep_id": "neost",
@@ -7341,39 +7312,75 @@
           "growth_pct": null
         },
         {
-          "family": "orangefox86-hollycast",
-          "label": "Hollycast",
-          "rep_id": "orangefox86-hollycast",
-          "rep_name": "Hollycast",
-          "repo_url": "https://github.com/OrangeFox86/Hollycast",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/orangefox86-hollycast.png",
+          "family": "dingooemu-android",
+          "label": "DingooEmu",
+          "rep_id": "dingooemu-android",
+          "rep_name": "DingooEmu",
+          "repo_url": "https://github.com/AloysHF/DingooEmu",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/dingooemu-android.png",
           "section": "console-emulation",
           "platforms": [
-            "dreamcast"
+            "multi"
           ],
           "method": "emulation",
           "hosts": [
             "android",
             "windows",
-            "linux"
+            "macos",
+            "linux",
+            "ios"
           ],
-          "description": "Sega Dreamcast、Naomi、Naomi 2 与 Atomiswave 模拟器，跨平台。",
+          "description": "Dingoo A320 与 Gemei A330 掌机模拟器，以 libretro 核心分发。",
           "members": 1,
           "member_ids": [
-            "orangefox86-hollycast"
+            "dingooemu-android"
           ],
-          "downloads_sum": 889,
-          "downloads_rep": 889,
+          "downloads_sum": 488,
+          "downloads_rep": 488,
           "downloads_basis": "lifetime",
-          "stars_rep": 29,
-          "stars_max": 29,
-          "latest_date": "2026-10-25T21:11:55Z",
-          "days_since_release": 48,
+          "stars_rep": 26,
+          "stars_max": 26,
+          "latest_date": "2026-12-12T07:44:46Z",
+          "days_since_release": 0,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 38,
+          "growth_pct": null
+        },
+        {
+          "family": "eendor-battle-realms-recomp",
+          "label": "BattleRealmsRecomp（《战火 传奇版》安卓重编译）",
+          "rep_id": "eendor-battle-realms-recomp",
+          "rep_name": "BattleRealmsRecomp",
+          "repo_url": "https://github.com/eendor/battle-realms-recomp",
+          "logo_url": "https://avatars.githubusercontent.com/u/184338949?v=4",
+          "section": "native-port",
+          "platforms": [
+            "windows-pc"
+          ],
+          "method": "recomp",
+          "hosts": [
+            "android"
+          ],
+          "description": "《战火：传奇版》静态重编译到安卓 arm64，含启动 HUD 版本。",
+          "members": 1,
+          "member_ids": [
+            "eendor-battle-realms-recomp"
+          ],
+          "downloads_sum": 0,
+          "downloads_rep": 0,
+          "downloads_basis": "none",
+          "stars_rep": 23,
+          "stars_max": 23,
+          "latest_date": "2026-12-12T06:41:16Z",
+          "days_since_release": 0,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": false,
           "status": "active",
-          "downloads_delta": 120,
+          "downloads_delta": 0,
           "growth_pct": null
         }
       ]
@@ -7384,77 +7391,6 @@
       "note": "距最后一次正式发版的天数。发版频繁≠质量高，只说明节奏。",
       "status": "ok",
       "rows": [
-        {
-          "family": "aetherkiri-aether",
-          "label": "Aether",
-          "rep_id": "aetherkiri-aether",
-          "rep_name": "Aether",
-          "repo_url": "https://github.com/AetherKiri/Aether",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/aetherkiri-aether.png",
-          "section": "vn-engine",
-          "platforms": [
-            "visual-novel"
-          ],
-          "method": "engine",
-          "hosts": [
-            "android",
-            "macos",
-            "linux",
-            "ios"
-          ],
-          "description": "基于 Godot 4 的跨平台多运行时视觉小说引擎。",
-          "members": 1,
-          "member_ids": [
-            "aetherkiri-aether"
-          ],
-          "downloads_sum": 9269,
-          "downloads_rep": 9269,
-          "downloads_basis": "lifetime",
-          "stars_rep": 261,
-          "stars_max": 261,
-          "latest_date": "2026-12-12T05:51:39Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": true,
-          "status": "active",
-          "downloads_delta": 9158,
-          "growth_pct": null
-        },
-        {
-          "family": "ff7-recomp-android",
-          "label": "FF7 Recomp Android",
-          "rep_id": "bhuiyah-ff7-recomp-android",
-          "rep_name": "FF7 Recomp Android",
-          "repo_url": "https://github.com/bhuiyah/ff7-recomp-android",
-          "logo_url": "https://avatars.githubusercontent.com/u/66151125?v=4",
-          "section": "native-port",
-          "platforms": [
-            "windows-pc"
-          ],
-          "method": "recomp",
-          "hosts": [
-            "android"
-          ],
-          "description": "《最终幻想 7》PC 版重编译到 Android，带 FFNx 渲染器与 7th Heaven 式模组加载，需自备游戏文件。",
-          "members": 1,
-          "member_ids": [
-            "bhuiyah-ff7-recomp-android"
-          ],
-          "downloads_sum": 24764,
-          "downloads_rep": 24764,
-          "downloads_basis": "lifetime",
-          "stars_rep": 161,
-          "stars_max": 161,
-          "latest_date": "2026-12-12T05:19:12Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 13925,
-          "growth_pct": 128.5
-        },
         {
           "family": "dingooemu-android",
           "label": "DingooEmu",
@@ -7671,40 +7607,6 @@
           "growth_pct": 1.1
         },
         {
-          "family": "paldea-native",
-          "label": "Paldea Native",
-          "rep_id": "simipob-paldea-native-android",
-          "rep_name": "Paldea Native",
-          "repo_url": "https://github.com/simipoB/Paldea-Native-Android",
-          "logo_url": "https://avatars.githubusercontent.com/u/93494597?v=4",
-          "section": "native-port",
-          "platforms": [
-            "switch"
-          ],
-          "method": "recomp",
-          "hosts": [
-            "android"
-          ],
-          "description": "《宝可梦 朱／紫》（Switch）在 Android 上原生 ARM64 运行，不经模拟器，需自备自行转储的游戏数据。",
-          "members": 1,
-          "member_ids": [
-            "simipob-paldea-native-android"
-          ],
-          "downloads_sum": 1752,
-          "downloads_rep": 1752,
-          "downloads_basis": "lifetime",
-          "stars_rep": 15,
-          "stars_max": 15,
-          "latest_date": "2026-12-12T05:59:13Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 889,
-          "growth_pct": null
-        },
-        {
           "family": "teclilla18-sonic-riders-recomp",
           "label": "RidersRebuilt（《索尼克滑板》安卓移植）",
           "rep_id": "teclilla18-sonic-riders-recomp",
@@ -7773,40 +7675,6 @@
           "growth_pct": null
         },
         {
-          "family": "huevoman77-switch-one",
-          "label": "Switch One（Switch One 原生执行）",
-          "rep_id": "huevoman77-switch-one",
-          "rep_name": "Switch One",
-          "repo_url": "https://github.com/HUEVOMAN77/Switch-One",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/huevoman77-switch-one.png",
-          "section": "console-emulation",
-          "platforms": [
-            "switch"
-          ],
-          "method": "recomp",
-          "hosts": [
-            "android"
-          ],
-          "description": "Switch 游戏原生执行工具的西语本地化分支。",
-          "members": 1,
-          "member_ids": [
-            "huevoman77-switch-one"
-          ],
-          "downloads_sum": 0,
-          "downloads_rep": 0,
-          "downloads_basis": "none",
-          "stars_rep": 1,
-          "stars_max": 1,
-          "latest_date": "2026-12-12T05:53:43Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 0,
-          "growth_pct": null
-        },
-        {
           "family": "kg2g-vcop3-recomp",
           "label": "VCop3-Recomp（《VR特警3》重编译）",
           "rep_id": "kg2g-vcop3-recomp",
@@ -7833,6 +7701,108 @@
           "stars_rep": 69,
           "stars_max": 69,
           "latest_date": "2026-12-12T08:15:15Z",
+          "days_since_release": 0,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 0,
+          "growth_pct": null
+        },
+        {
+          "family": "idroid",
+          "label": "iDroid",
+          "rep_id": "tiann-idroid",
+          "rep_name": "iDroid",
+          "repo_url": "https://github.com/tiann/iDroid",
+          "logo_url": "",
+          "section": "ios-compat",
+          "platforms": [
+            "ios"
+          ],
+          "method": "virtualization",
+          "hosts": [
+            "android"
+          ],
+          "description": "在安卓上原生运行未修改的 iOS 系统与应用，无需 root 或刷机，也不做 CPU 模拟。",
+          "members": 1,
+          "member_ids": [
+            "tiann-idroid"
+          ],
+          "downloads_sum": 0,
+          "downloads_rep": 0,
+          "downloads_basis": "none",
+          "stars_rep": 10448,
+          "stars_max": 10448,
+          "latest_date": "2026-12-12T13:17:09Z",
+          "days_since_release": 0,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 0,
+          "growth_pct": null
+        },
+        {
+          "family": "asoft-ios",
+          "label": "ASoftware",
+          "rep_id": "alpersamur3-asoft-ios-android",
+          "rep_name": "ASoftware iOS",
+          "repo_url": "https://github.com/alpersamur3/asoft-ios-android",
+          "logo_url": "",
+          "section": "ios-compat",
+          "platforms": [
+            "ios"
+          ],
+          "method": "virtualization",
+          "hosts": [
+            "android"
+          ],
+          "description": "在安卓应用内运行真实 iOS 系统，iOS 16 可在多数 64 位手机上运行。",
+          "members": 1,
+          "member_ids": [
+            "alpersamur3-asoft-ios-android"
+          ],
+          "downloads_sum": 0,
+          "downloads_rep": 0,
+          "downloads_basis": "none",
+          "stars_rep": 883,
+          "stars_max": 883,
+          "latest_date": "2026-12-12T09:18:08Z",
+          "days_since_release": 0,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 0,
+          "growth_pct": null
+        },
+        {
+          "family": "machlator",
+          "label": "Machlator",
+          "rep_id": "k1raqu-machlator",
+          "rep_name": "Machlator",
+          "repo_url": "https://github.com/K1rAQu/Machlator",
+          "logo_url": "",
+          "section": "macos-compat",
+          "platforms": [
+            "macos"
+          ],
+          "method": "emulation",
+          "hosts": [
+            "android"
+          ],
+          "description": "在安卓手机上运行 Apple 芯片 macOS 游戏，直接加载游戏自带的 Mach-O 二进制，不做 CPU 模拟。",
+          "members": 1,
+          "member_ids": [
+            "k1raqu-machlator"
+          ],
+          "downloads_sum": 0,
+          "downloads_rep": 0,
+          "downloads_basis": "none",
+          "stars_rep": 41,
+          "stars_max": 41,
+          "latest_date": "2026-12-12T23:44:21Z",
           "days_since_release": 0,
           "days_since_push": 0,
           "family_days_since_push": 0,
@@ -7874,6 +7844,43 @@
           "status": "active",
           "downloads_delta": 683,
           "growth_pct": 31.1
+        },
+        {
+          "family": "aetherkiri-aether",
+          "label": "Aether",
+          "rep_id": "aetherkiri-aether",
+          "rep_name": "Aether",
+          "repo_url": "https://github.com/AetherKiri/Aether",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/aetherkiri-aether.png",
+          "section": "vn-engine",
+          "platforms": [
+            "visual-novel"
+          ],
+          "method": "engine",
+          "hosts": [
+            "android",
+            "macos",
+            "linux",
+            "ios"
+          ],
+          "description": "基于 Godot 4 的跨平台多运行时视觉小说引擎。",
+          "members": 1,
+          "member_ids": [
+            "aetherkiri-aether"
+          ],
+          "downloads_sum": 9269,
+          "downloads_rep": 9269,
+          "downloads_basis": "lifetime",
+          "stars_rep": 261,
+          "stars_max": 261,
+          "latest_date": "2026-12-12T05:51:39Z",
+          "days_since_release": 1,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 9158,
+          "growth_pct": null
         },
         {
           "family": "armsx1-ps1",
@@ -7942,6 +7949,40 @@
           "status": "active",
           "downloads_delta": 199978,
           "growth_pct": 38.0
+        },
+        {
+          "family": "ff7-recomp-android",
+          "label": "FF7 Recomp Android",
+          "rep_id": "bhuiyah-ff7-recomp-android",
+          "rep_name": "FF7 Recomp Android",
+          "repo_url": "https://github.com/bhuiyah/ff7-recomp-android",
+          "logo_url": "https://avatars.githubusercontent.com/u/66151125?v=4",
+          "section": "native-port",
+          "platforms": [
+            "windows-pc"
+          ],
+          "method": "recomp",
+          "hosts": [
+            "android"
+          ],
+          "description": "《最终幻想 7》PC 版重编译到 Android，带 FFNx 渲染器与 7th Heaven 式模组加载，需自备游戏文件。",
+          "members": 1,
+          "member_ids": [
+            "bhuiyah-ff7-recomp-android"
+          ],
+          "downloads_sum": 24764,
+          "downloads_rep": 24764,
+          "downloads_basis": "lifetime",
+          "stars_rep": 161,
+          "stars_max": 161,
+          "latest_date": "2026-12-12T05:19:12Z",
+          "days_since_release": 1,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 13925,
+          "growth_pct": 128.5
         },
         {
           "family": "supermodel3",
@@ -8829,6 +8870,40 @@
           "growth_pct": null
         },
         {
+          "family": "paldea-native",
+          "label": "Paldea Native",
+          "rep_id": "simipob-paldea-native-android",
+          "rep_name": "Paldea Native",
+          "repo_url": "https://github.com/simipoB/Paldea-Native-Android",
+          "logo_url": "https://avatars.githubusercontent.com/u/93494597?v=4",
+          "section": "native-port",
+          "platforms": [
+            "switch"
+          ],
+          "method": "recomp",
+          "hosts": [
+            "android"
+          ],
+          "description": "《宝可梦 朱／紫》（Switch）在 Android 上原生 ARM64 运行，不经模拟器，需自备自行转储的游戏数据。",
+          "members": 1,
+          "member_ids": [
+            "simipob-paldea-native-android"
+          ],
+          "downloads_sum": 1752,
+          "downloads_rep": 1752,
+          "downloads_basis": "lifetime",
+          "stars_rep": 15,
+          "stars_max": 15,
+          "latest_date": "2026-12-12T05:59:13Z",
+          "days_since_release": 1,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 889,
+          "growth_pct": null
+        },
+        {
           "family": "yassinsolim-mw3-recomp",
           "label": "COD MW3（《使命召唤：现代战争 3》重编译）",
           "rep_id": "yassinsolim-mw3-recomp",
@@ -9058,74 +9133,6 @@
           "stars_rep": 1,
           "stars_max": 1,
           "latest_date": "2026-12-11T22:22:08Z",
-          "days_since_release": 1,
-          "days_since_push": 1,
-          "family_days_since_push": 1,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 0,
-          "growth_pct": null
-        },
-        {
-          "family": "yassinsolim-waw-recomp",
-          "label": "WaW-Recomp（《使命召唤：战争世界》安卓重编译）",
-          "rep_id": "yassinsolim-waw-recomp",
-          "rep_name": "WaW-Recomp",
-          "repo_url": "https://github.com/yassinsolim/waw-recomp",
-          "logo_url": "https://avatars.githubusercontent.com/u/108886216?v=4",
-          "section": "native-port",
-          "platforms": [
-            "windows-pc"
-          ],
-          "method": "recomp",
-          "hosts": [
-            "android"
-          ],
-          "description": "《使命召唤：战争世界》静态重编译到安卓 arm64，需自备游戏文件。",
-          "members": 1,
-          "member_ids": [
-            "yassinsolim-waw-recomp"
-          ],
-          "downloads_sum": 0,
-          "downloads_rep": 0,
-          "downloads_basis": "none",
-          "stars_rep": 43,
-          "stars_max": 43,
-          "latest_date": "2026-12-11T18:21:31Z",
-          "days_since_release": 1,
-          "days_since_push": 1,
-          "family_days_since_push": 1,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 0,
-          "growth_pct": null
-        },
-        {
-          "family": "yassinsolim-bo3-recomp",
-          "label": "BO3-Recomp（《使命召唤：黑色行动3》安卓重编译）",
-          "rep_id": "yassinsolim-bo3-recomp",
-          "rep_name": "BO3-Recomp",
-          "repo_url": "https://github.com/yassinsolim/bo3-recomp",
-          "logo_url": "https://avatars.githubusercontent.com/u/108886216?v=4",
-          "section": "native-port",
-          "platforms": [
-            "windows-pc"
-          ],
-          "method": "recomp",
-          "hosts": [
-            "android"
-          ],
-          "description": "《使命召唤：黑色行动3》静态重编译到安卓 arm64，需自备游戏文件。",
-          "members": 1,
-          "member_ids": [
-            "yassinsolim-bo3-recomp"
-          ],
-          "downloads_sum": 0,
-          "downloads_rep": 0,
-          "downloads_basis": "none",
-          "stars_rep": 31,
-          "stars_max": 31,
-          "latest_date": "2026-12-11T18:21:30Z",
           "days_since_release": 1,
           "days_since_push": 1,
           "family_days_since_push": 1,
