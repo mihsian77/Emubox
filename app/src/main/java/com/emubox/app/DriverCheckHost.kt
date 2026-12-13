@@ -113,6 +113,116 @@ private fun DriverFailureDetails(report: RenderReport) {
     }
 }
 
+/** 注入兼容实测结果（adrenotools 包）：无图案图，只有渲染链数字 */
+internal data class CompatRenderResult(
+    val ok: Boolean,
+    val fps: Double = 0.0,
+    val readbackOk: Boolean = false,
+    val copyBandwidthGBs: Double = 0.0,
+    val error: String = "",
+)
+
+/**
+ * adrenotools 包（Turnip/PanVK）的注入兼容实测：独立进程走 fill+copy 渲染链。
+ *
+ * 为什么不走 13 项图案：图案断言需要图形管线，而 turnip 管线编译崩溃是实锤多次
+ * （见 vulkan_collector.cpp 渲染测试·兼容模式注释），这里只验证「渲染/提交链可用」
+ * （FPS + 读回 + 带宽），与驱动检测页同一链路、同一口径。
+ */
+private suspend fun runCompatRenderTest(
+    context: android.content.Context,
+    target: DriverTarget,
+): CompatRenderResult = withContext(Dispatchers.IO) {
+    try {
+        val so = runCatching {
+            val cached = DriverExtractor.getSoFile(context, target.id)?.takeIf { it.exists() }
+            cached ?: runCatching {
+                val uri = if (target.packagePath.startsWith("content://")) Uri.parse(target.packagePath)
+                else Uri.fromFile(File(target.packagePath))
+                DriverExtractor.extract(context, uri, target.id)
+            }.getOrNull()
+        }.getOrNull()
+        if (so == null) return@withContext CompatRenderResult(false, error = "驱动包解压失败，未找到 .so")
+        val dir = (so.parent ?: so.absolutePath).ensureTrailingSlash()
+        val name = so.name
+        val tmp = File(context.filesDir, "adrenotools_tmp").apply { mkdirs() }.absolutePath.ensureTrailingSlash()
+        val hook = context.applicationInfo.nativeLibraryDir
+        val resultId = "rendercheck_${target.id}"
+        DriverTestService.resultFile(context, resultId).delete()
+        File(context.filesDir, "driver_test_${resultId}.started").delete()
+        val intent = android.content.Intent(context, DriverTestService::class.java).apply {
+            putExtra("driverDir", dir)
+            putExtra("driverName", name)
+            putExtra("tmpDir", tmp)
+            putExtra("hookLibDir", hook)
+            putExtra("resultId", resultId)
+            putExtra("stage", "render")
+        }
+        context.startService(intent)
+        val json = run {
+            val deadline = System.currentTimeMillis() + 25_000L
+            while (System.currentTimeMillis() < deadline) {
+                val rf = DriverTestService.resultFile(context, resultId)
+                if (rf.exists()) {
+                    val raw = rf.readText()
+                    if (raw.isNotBlank()) {
+                        rf.delete()
+                        return@run org.json.JSONObject(raw)
+                    }
+                }
+                kotlinx.coroutines.delay(300)
+            }
+            null
+        }
+        if (json == null) {
+            val cause = classifyNoResult(context, "渲染", resultId)
+            val steps = File(context.filesDir, "driver_test_${resultId}.step")
+                .takeIf { it.exists() }?.readLines()?.takeLast(8)?.joinToString(" > ").orEmpty()
+            if (cause.timedOut) stopDriverTestService(context)
+            return@withContext CompatRenderResult(
+                false,
+                error = cause.message + (if (steps.isNotEmpty()) "；最后步骤：$steps" else "")
+            )
+        }
+        val r = json.optJSONObject("render")
+        if (r == null || !r.optBoolean("success", false)) {
+            val msg = r?.optString("errorMessage")?.ifBlank { r.optString("errorCode") }
+                ?: json.optString("errorMessage", "未知错误")
+            val steps = File(context.filesDir, "driver_test_${resultId}.step")
+                .takeIf { it.exists() }?.readLines()?.takeLast(8)?.joinToString(" > ").orEmpty()
+            return@withContext CompatRenderResult(
+                false,
+                error = msg + (if (steps.isNotEmpty()) "；最后步骤：$steps" else "")
+            )
+        }
+        CompatRenderResult(
+            ok = true,
+            fps = r.optDouble("fps", 0.0),
+            readbackOk = r.optBoolean("readbackOk", false),
+            copyBandwidthGBs = r.optDouble("copyBandwidthGBs", 0.0),
+        )
+    } catch (e: Exception) {
+        CompatRenderResult(false, error = e.message ?: e.javaClass.simpleName)
+    }
+}
+
+/** 注入兼容结果的展示行：渲染链数字 + 为什么没有图，一次说清 */
+@Composable
+private fun CompatResultBlock(result: CompatRenderResult) {
+    if (!result.ok) return
+    Spacer(Modifier.height(2.dp))
+    BenchRow(appString(R.string.compat_render_chain), "%.1f FPS".format(result.fps))
+    BenchRow(appString(R.string.common_readback), if (result.readbackOk) appString(R.string.common_pass) else appString(R.string.common_fail))
+    if (result.copyBandwidthGBs > 0) {
+        BenchRow(appString(R.string.compat_copy_bandwidth), "%.1f GB/s".format(result.copyBandwidthGBs))
+    }
+    Text(
+        appString(R.string.driver_check_compat_note),
+        style = MaterialTheme.typography.labelSmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+}
+
 @Composable
 fun DriverRenderCheckCard(
     modifier: Modifier = Modifier,
@@ -128,6 +238,8 @@ fun DriverRenderCheckCard(
     var selected by remember(drivers) { mutableStateOf<DriverTarget?>(null) }
     // 带宽/算力跑分：与出图共用同一个驱动库，结果跟着这张卡走
     var bench by remember { mutableStateOf<BenchmarkResult?>(null) }
+    // 注入兼容实测结果（adrenotools 包）：无图，只有渲染链 FPS + 回读 + 带宽
+    var compatResult by remember { mutableStateOf<CompatRenderResult?>(null) }
     // 最近一次报告：Failed 分支要拿 steps / depsMissing / depsLoaded 透出细节
     var lastReport by remember { mutableStateOf<RenderReport?>(null) }
     val scope = rememberCoroutineScope()
@@ -152,21 +264,24 @@ fun DriverRenderCheckCard(
 
     fun start() {
         val target = selected
-        // 类型门禁：adrenotools/Mesa 包与厂商系统驱动不进裸载直载链路
-        val gateReason = target?.let { t ->
-            when (verdictOf(t)) {
-                DriverDirectLoadGate.Verdict.BLOCKED_ADRENOTOOLS -> gateAdrenotools
-                DriverDirectLoadGate.Verdict.BLOCKED_VENDOR_SYSTEM -> gateVendor
-                DriverDirectLoadGate.Verdict.LOADABLE -> null
-            }
-        }
-        if (gateReason != null) {
-            state = DriverCheckState.Failed(String.format(gateBlocked, target!!.label, gateReason))
+        // 类型门禁（12-13 真机反馈后改分流）：仅厂商系统驱动挡（App 内无 root 环境测不了）；
+        // adrenotools/Mesa 包（Turnip/PanVK）不再挡死——走注入兼容实测（独立进程，
+        // fill+copy 渲染链），此前整类驱动在本卡「无法使用」是真机实测暴露的最大缺口。
+        if (target != null && verdictOf(target) == DriverDirectLoadGate.Verdict.BLOCKED_VENDOR_SYSTEM) {
+            state = DriverCheckState.Failed(String.format(gateBlocked, target.label, gateVendor))
             return
         }
+        val useCompat = target != null && verdictOf(target) == DriverDirectLoadGate.Verdict.BLOCKED_ADRENOTOOLS
         state = DriverCheckState.Running
         bench = null
+        compatResult = null
         scope.launch {
+            if (useCompat) {
+                val r = runCompatRenderTest(context, target!!)
+                compatResult = r
+                state = if (r.ok) DriverCheckState.Idle else DriverCheckState.Failed(r.error)
+                return@launch
+            }
             var soPath: String? = null
             val res = withContext(Dispatchers.IO) {
                 runCatching {
@@ -282,7 +397,7 @@ fun DriverRenderCheckCard(
                         enabled = state !is DriverCheckState.Running,
                     )
                     drivers.forEach { d ->
-                        val blocked = verdictOf(d) != DriverDirectLoadGate.Verdict.LOADABLE
+                        val blocked = verdictOf(d) == DriverDirectLoadGate.Verdict.BLOCKED_VENDOR_SYSTEM
                         FusionFilterChip(
                             label = d.label,
                             selected = selected?.id == d.id,
@@ -296,15 +411,9 @@ fun DriverRenderCheckCard(
                     }
                 }
                 // 被门禁拦下的驱动包：写明原因，避免用户以为是卡片坏了
-                drivers.filter { verdictOf(it) != DriverDirectLoadGate.Verdict.LOADABLE }.forEach { d ->
+                drivers.filter { verdictOf(it) == DriverDirectLoadGate.Verdict.BLOCKED_VENDOR_SYSTEM }.forEach { d ->
                     Text(
-                        "${d.label}：" + when (verdictOf(d)) {
-                            DriverDirectLoadGate.Verdict.BLOCKED_ADRENOTOOLS ->
-                                appString(R.string.driver_check_gate_adrenotools)
-                            DriverDirectLoadGate.Verdict.BLOCKED_VENDOR_SYSTEM ->
-                                appString(R.string.driver_check_gate_vendor)
-                            else -> ""
-                        },
+                        "${d.label}：" + appString(R.string.driver_check_gate_vendor),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
@@ -323,8 +432,17 @@ fun DriverRenderCheckCard(
                     s.message.ifBlank { appString(R.string.driver_check_no_image) },
                 )
                 is DriverCheckState.Running -> appString(R.string.driver_check_running_label)
-                else -> if (target == null) appString(R.string.driver_check_system_note)
-                else appString(R.string.driver_check_target_note, target.label)
+                else -> when {
+                    compatResult?.ok == true -> appString(
+                        R.string.driver_check_compat_fps,
+                        "%.1f".format(compatResult!!.fps),
+                        appString(if (compatResult!!.readbackOk) R.string.common_pass else R.string.common_fail),
+                    )
+                    target == null -> appString(R.string.driver_check_system_note)
+                    verdictOf(target) == DriverDirectLoadGate.Verdict.BLOCKED_ADRENOTOOLS ->
+                        appString(R.string.driver_check_compat_note)
+                    else -> appString(R.string.driver_check_target_note, target.label)
+                }
             }
             Row(verticalAlignment = Alignment.CenterVertically) {
                 if (state is DriverCheckState.Running) {
@@ -378,6 +496,7 @@ fun DriverRenderCheckCard(
                     )
                 }
             }
+            compatResult?.let { CompatResultBlock(it) }
         }
     }
 
