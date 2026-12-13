@@ -48,6 +48,8 @@ EXTRA_OTHER = {
     "daryan044-tessera-linux", "beauty114514-trierarch-app", "droidtop-droidtop",
     # 11-16 分类错位修复迁入（容器跑 Windows，正则无关键词）
     "afeimod-linbox-winemu", "horizonemuteam-horizon-emu",
+    # 12-13 收录：Galgame/足球经理启动器，正则无关键词
+    "anderwer-torii", "zaoo-star-csm25-mobile",
 }
 
 # 名字里不带 winlator 字样、但确实是 Winlator 分支的条目。
