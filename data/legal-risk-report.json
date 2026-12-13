@@ -1,11 +1,11 @@
 {
-  "scanned": 860,
+  "scanned": 864,
   "tier_a": [
     {
       "id": "cherepavel-nfsu1-android",
       "class": "reverse-engineered",
       "repo": "cherepavel/nfsu1-android",
-      "needs_review": false,
+      "needs_review": true,
       "byo_disclaimer": false,
       "hint": "《极品飞车：地下狂飙》Xbox 版到 Android 的移植，产物为 debug 签名的 APK。"
     },
@@ -21,7 +21,7 @@
       "id": "harbourmasters-ghostship",
       "class": "reverse-engineered",
       "repo": "HarbourMasters/Ghostship",
-      "needs_review": false,
+      "needs_review": true,
       "byo_disclaimer": false,
       "hint": "《超级马力欧 64》的反编译 PC 移植。"
     },
@@ -37,7 +37,7 @@
       "id": "phys-winner-pc-decomp-ts2",
       "class": "reverse-engineered",
       "repo": "phys-winner/pc_decomp_ts2",
-      "needs_review": false,
+      "needs_review": true,
       "byo_disclaimer": false,
       "hint": "《模拟人生 2》遗产合集版的静态反编译移植，面向 arm64 安卓设备。"
     },
@@ -45,8 +45,8 @@
       "id": "xhyn-ph-exagear-302",
       "class": "proprietary-base",
       "repo": "XHYN-PH/exagear-302",
-      "needs_review": false,
-      "byo_disclaimer": false,
+      "needs_review": true,
+      "byo_disclaimer": true,
       "hint": "ExaGear 的修改版，在 Android 上运行 Windows 程序。"
     },
     {
