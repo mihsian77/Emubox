@@ -1,11 +1,11 @@
 {
  "version": "1.2.0",
- "updated_at": "2026-12-13T00:00:00Z",
+ "updated_at": "2026-12-14T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + Winlator-Mali-Community-Configs；官方层：入门配置指引）",
  "generated": true,
  "gpu_combos": {
   "Adreno-830": {
-   "configs": 362,
+   "configs": 365,
    "top": [
     {
      "combo": [
@@ -27,7 +27,7 @@
       ]
      ],
      "count": 33,
-     "share": 9.1
+     "share": 9.0
     },
     {
      "combo": [
@@ -76,7 +76,7 @@
    ]
   },
   "Adreno-840": {
-   "configs": 238,
+   "configs": 240,
    "top": [
     {
      "combo": [
@@ -98,7 +98,7 @@
       ]
      ],
      "count": 23,
-     "share": 9.7
+     "share": 9.6
     },
     {
      "combo": [
@@ -120,7 +120,7 @@
       ]
      ],
      "count": 8,
-     "share": 3.4
+     "share": 3.3
     },
     {
      "combo": [
@@ -147,7 +147,7 @@
    ]
   },
   "Mali-G57": {
-   "configs": 235,
+   "configs": 236,
    "top": [
     {
      "combo": [
@@ -191,7 +191,7 @@
       ]
      ],
      "count": 22,
-     "share": 9.4
+     "share": 9.3
     },
     {
      "combo": [
@@ -214,7 +214,7 @@
    ]
   },
   "Adreno-825": {
-   "configs": 212,
+   "configs": 213,
    "top": [
     {
      "combo": [
@@ -236,7 +236,7 @@
       ]
      ],
      "count": 28,
-     "share": 13.2
+     "share": 13.1
     },
     {
      "combo": [
@@ -285,7 +285,7 @@
    ]
   },
   "Adreno-750": {
-   "configs": 203,
+   "configs": 204,
    "top": [
     {
      "combo": [
@@ -356,7 +356,7 @@
    ]
   },
   "Adreno-740": {
-   "configs": 179,
+   "configs": 180,
    "top": [
     {
      "combo": [
@@ -378,7 +378,7 @@
       ]
      ],
      "count": 15,
-     "share": 8.4
+     "share": 8.3
     },
     {
      "combo": [
@@ -564,6 +564,77 @@
     }
    ]
   },
+  "Adreno-650": {
+   "configs": 115,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 15,
+     "share": 13.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 3,
+     "share": 2.6
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.6.2-1-gplasync-arm64ec-0"
+      ],
+      [
+       "FEXCore",
+       "FEXCore-2608-stable-unix-0"
+      ],
+      [
+       "GPU",
+       "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "None"
+      ]
+     ],
+     "count": 3,
+     "share": 2.6
+    }
+   ]
+  },
   "Mali-G52": {
    "configs": 113,
    "top": [
@@ -632,77 +703,6 @@
      ],
      "count": 5,
      "share": 4.4
-    }
-   ]
-  },
-  "Adreno-650": {
-   "configs": 112,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "turnip-sdk36"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 15,
-     "share": 13.4
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
-      ],
-      [
-       "GPU",
-       "turnip-sdk36"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 3,
-     "share": 2.7
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.6.2-1-gplasync-arm64ec-0"
-      ],
-      [
-       "FEXCore",
-       "FEXCore-2608-stable-unix-0"
-      ],
-      [
-       "GPU",
-       "turnip-sdk36"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 3,
-     "share": 2.7
     }
    ]
   },
@@ -916,7 +916,7 @@
    ]
   },
   "Adreno-710": {
-   "configs": 62,
+   "configs": 63,
    "top": [
     {
      "combo": [
@@ -938,7 +938,7 @@
       ]
      ],
      "count": 5,
-     "share": 8.1
+     "share": 7.9
     },
     {
      "combo": [
@@ -960,7 +960,7 @@
       ]
      ],
      "count": 4,
-     "share": 6.5
+     "share": 6.3
     },
     {
      "combo": [
@@ -1384,7 +1384,7 @@
    ]
   },
   "Adreno-618": {
-   "configs": 37,
+   "configs": 38,
    "top": [
     {
      "combo": [
@@ -1406,7 +1406,7 @@
       ]
      ],
      "count": 4,
-     "share": 10.8
+     "share": 10.5
     },
     {
      "combo": [
@@ -1428,7 +1428,7 @@
       ]
      ],
      "count": 3,
-     "share": 8.1
+     "share": 7.9
     },
     {
      "combo": [
@@ -1450,7 +1450,7 @@
       ]
      ],
      "count": 3,
-     "share": 8.1
+     "share": 7.9
     }
    ]
   },
@@ -3522,7 +3522,7 @@
    ]
   },
   "Mali-G57": {
-   "configs": 191,
+   "configs": 192,
    "top": [
     {
      "combo": [
@@ -3548,7 +3548,7 @@
       ]
      ],
      "count": 59,
-     "share": 30.9
+     "share": 30.7
     },
     {
      "combo": [
@@ -3600,7 +3600,7 @@
       ]
      ],
      "count": 15,
-     "share": 7.9
+     "share": 7.8
     }
    ]
   },

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-13T07:56:23Z",
+ "generated_at": "2026-12-14T08:27:14Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -191,7 +191,7 @@
    "modelName": "Thor Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 1646,
+   "listingsCount": 1648,
    "keys": [
     "thormax",
     "aynthormax"
@@ -268,7 +268,7 @@
    "modelName": "Pocket 6",
    "brandName": "Retroid",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 422,
+   "listingsCount": 436,
    "keys": [
     "pocket6",
     "retroidpocket6"
@@ -400,7 +400,7 @@
    "modelName": "Poco X7 Pro",
    "brandName": "Xiaomi",
    "socName": "Dimensity 8400 Ultra",
-   "listingsCount": 145,
+   "listingsCount": 146,
    "keys": [
     "pocox7pro",
     "xiaomipocox7pro"
@@ -928,7 +928,7 @@
    "modelName": "Redmi Note 13",
    "brandName": "Xiaomi",
    "socName": "Snapdragon 685",
-   "listingsCount": 35,
+   "listingsCount": 36,
    "keys": [
     "redminote13",
     "xiaomiredminote13"
@@ -1727,6 +1727,17 @@
    ]
   },
   {
+   "id": "82cb77a4-f28e-4d7a-a116-05fd60df88cb",
+   "modelName": "Pixel 8",
+   "brandName": "Google",
+   "socName": "Tensor G3",
+   "listingsCount": 13,
+   "keys": [
+    "pixel8",
+    "googlepixel8"
+   ]
+  },
+  {
    "id": "19f85760-64c7-4064-84f7-3f4b1b81d1a4",
    "modelName": "Phone 3a",
    "brandName": "Nothing",
@@ -1834,17 +1845,6 @@
    "keys": [
     "redminote11",
     "xiaomiredminote11"
-   ]
-  },
-  {
-   "id": "82cb77a4-f28e-4d7a-a116-05fd60df88cb",
-   "modelName": "Pixel 8",
-   "brandName": "Google",
-   "socName": "Tensor G3",
-   "listingsCount": 12,
-   "keys": [
-    "pixel8",
-    "googlepixel8"
    ]
   },
   {
@@ -2387,6 +2387,17 @@
    ]
   },
   {
+   "id": "99b72cdc-18a4-496e-8352-ef28c937fc1d",
+   "modelName": "Tab P12 Pro",
+   "brandName": "Lenovo",
+   "socName": "Snapdragon 870",
+   "listingsCount": 8,
+   "keys": [
+    "tabp12pro",
+    "lenovotabp12pro"
+   ]
+  },
+  {
    "id": "3455a5cf-1f53-40cf-9598-3aad84fbcf11",
    "modelName": "Moto G Stylus 5G (2023)",
    "brandName": "Motorola",
@@ -2615,17 +2626,6 @@
    "keys": [
     "gt10pro",
     "infinixgt10pro"
-   ]
-  },
-  {
-   "id": "99b72cdc-18a4-496e-8352-ef28c937fc1d",
-   "modelName": "Tab P12 Pro",
-   "brandName": "Lenovo",
-   "socName": "Snapdragon 870",
-   "listingsCount": 7,
-   "keys": [
-    "tabp12pro",
-    "lenovotabp12pro"
    ]
   },
   {
@@ -3377,6 +3377,17 @@
    ]
   },
   {
+   "id": "5cf4c471-9344-4d81-9652-2cceee93c80e",
+   "modelName": "Poco X8 Pro",
+   "brandName": "Xiaomi",
+   "socName": "Dimensity 8500 Ultra",
+   "listingsCount": 5,
+   "keys": [
+    "pocox8pro",
+    "xiaomipocox8pro"
+   ]
+  },
+  {
    "id": "cc2b6f5e-e45e-43c2-9424-b6926e1a92d3",
    "modelName": "Redmi Note 8 Pro",
    "brandName": "Xiaomi",
@@ -3718,17 +3729,6 @@
    ]
   },
   {
-   "id": "5cf4c471-9344-4d81-9652-2cceee93c80e",
-   "modelName": "Poco X8 Pro",
-   "brandName": "Xiaomi",
-   "socName": "Dimensity 8500 Ultra",
-   "listingsCount": 4,
-   "keys": [
-    "pocox8pro",
-    "xiaomipocox8pro"
-   ]
-  },
-  {
    "id": "003f0887-2bca-4c42-85b4-a0dd29e0583a",
    "modelName": "Redmi Note 12 Turbo",
    "brandName": "Xiaomi",
@@ -3858,6 +3858,17 @@
    "keys": [
     "g67power5g",
     "motorolag67power5g"
+   ]
+  },
+  {
+   "id": "9d47f9e8-441e-47b9-999a-e358462f642b",
+   "modelName": "Switch Lite (Modchipped, HWFLY RP2040)",
+   "brandName": "Nintendo",
+   "socName": "Tegra X1",
+   "listingsCount": 3,
+   "keys": [
+    "switchlite",
+    "nintendoswitchlite"
    ]
   },
   {
@@ -4499,17 +4510,6 @@
    ]
   },
   {
-   "id": "9d47f9e8-441e-47b9-999a-e358462f642b",
-   "modelName": "Switch Lite (Modchipped, HWFLY RP2040)",
-   "brandName": "Nintendo",
-   "socName": "Tegra X1",
-   "listingsCount": 2,
-   "keys": [
-    "switchlite",
-    "nintendoswitchlite"
-   ]
-  },
-  {
    "id": "e5280824-4ff9-494b-822b-1bac0c93a8e8",
    "modelName": "Z50 Ultra",
    "brandName": "Nubia",
@@ -4683,6 +4683,17 @@
    "keys": [
     "galaxya524g",
     "samsunggalaxya524g"
+   ]
+  },
+  {
+   "id": "d26246fe-1510-4d74-a8f5-90d13251919b",
+   "modelName": "Galaxy M33 5G",
+   "brandName": "Samsung",
+   "socName": "Exynos 1280",
+   "listingsCount": 2,
+   "keys": [
+    "galaxym335g",
+    "samsunggalaxym335g"
    ]
   },
   {
@@ -5585,17 +5596,6 @@
    "keys": [
     "7pro",
     "redmagic7pro"
-   ]
-  },
-  {
-   "id": "d26246fe-1510-4d74-a8f5-90d13251919b",
-   "modelName": "Galaxy M33 5G",
-   "brandName": "Samsung",
-   "socName": "Exynos 1280",
-   "listingsCount": 1,
-   "keys": [
-    "galaxym335g",
-    "samsunggalaxym335g"
    ]
   },
   {
@@ -9692,7 +9692,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6352,
+   "listings": 6372,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9718,7 +9718,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2048,
+   "listings": 2049,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -9757,7 +9757,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 718,
+   "listings": 719,
    "description": ""
   },
   {
@@ -9993,7 +9993,7 @@
    "systems": [
     "nintendo_ds"
    ],
-   "listings": 42,
+   "listings": 43,
    "description": ""
   },
   {
@@ -10290,17 +10290,18 @@
    "description": ""
   },
   {
-   "id": "28ec9d2a-3a33-4741-a6a6-124faac202ed",
-   "name": "XBSX2",
-   "logo": "xbsx2.png",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
+   "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
+   "name": "NX",
+   "logo": "nx.webp",
+   "repositoryUrl": "https://github.com/seedds/nxnative",
+   "officialUrl": "https://github.com/seedds/nxnative",
+   "androidRepoUrl": "https://github.com/seedds/nxnative",
    "systems": [
-    "sony_playstation_2"
+    "nintendo_switch_2",
+    "nintendo_switch"
    ],
    "listings": 0,
-   "description": ""
+   "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
   },
   {
    "id": "1f6215c2-6147-4732-8726-7274f1fd7358",
@@ -10316,18 +10317,17 @@
    "description": ""
   },
   {
-   "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
-   "name": "NX",
-   "logo": "nx.webp",
-   "repositoryUrl": "https://github.com/seedds/nxnative",
-   "officialUrl": "https://github.com/seedds/nxnative",
-   "androidRepoUrl": "https://github.com/seedds/nxnative",
+   "id": "28ec9d2a-3a33-4741-a6a6-124faac202ed",
+   "name": "XBSX2",
+   "logo": "xbsx2.png",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
    "systems": [
-    "nintendo_switch_2",
-    "nintendo_switch"
+    "sony_playstation_2"
    ],
    "listings": 0,
-   "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
+   "description": ""
   },
   {
    "id": "39103252-c5db-42c3-a72b-93bb86361034",
@@ -10338,6 +10338,19 @@
    "androidRepoUrl": "",
    "systems": [
     "microsoft_windows"
+   ],
+   "listings": 0,
+   "description": ""
+  },
+  {
+   "id": "d50f4cbd-baaf-47a0-a1e4-b1bf93e0edcf",
+   "name": "XenDroid",
+   "logo": "xendroid.webp",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox_360"
    ],
    "listings": 0,
    "description": ""
@@ -10367,19 +10380,6 @@
    ],
    "listings": 0,
    "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
-  },
-  {
-   "id": "d50f4cbd-baaf-47a0-a1e4-b1bf93e0edcf",
-   "name": "XenDroid",
-   "logo": "xendroid.webp",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_xbox_360"
-   ],
-   "listings": 0,
-   "description": ""
   }
  ]
 }
