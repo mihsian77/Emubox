@@ -24,6 +24,8 @@ class EmuBoxApp : Application(), ImageLoaderFactory {
         super.onCreate()
         // 头像清单在进程启动时读一次，之后 githubOwnerAvatar 直接查内存集合
         AvatarAssets.init(this)
+        // 崩溃兜底：未捕获异常落盘 crash-*.log（D-80 三小件）
+        CrashHandler.install(this)
     }
 
     override fun newImageLoader(): ImageLoader {

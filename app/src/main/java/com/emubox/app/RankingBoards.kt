@@ -184,7 +184,7 @@ internal fun parseRankingBoards(raw: String): RankingBoards {
 }
 
 object RankingBoardsRepository {
-    private const val TAG = "RankingBoards"
+    private const val TAG = "EmuBoxRanking"
     private const val CACHE_KEY = "ranking_boards"
 
     fun builtIn(context: Context): RankingBoards = runCatching {

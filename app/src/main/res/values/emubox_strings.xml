@@ -982,6 +982,7 @@ Continuing means you understand the above.</string>
     <string name="feedback_detail_label">Details</string>
     <string name="feedback_detail_hint">Steps to reproduce, expected vs actual…</string>
     <string name="feedback_device_attach">Attach device info automatically</string>
+    <string name="feedback_logs_attach">Attach recent logs (e.g. crash record)</string>
     <string name="feedback_submit">Submit</string>
     <string name="feedback_copy">Copy feedback text</string>
     <string name="feedback_copied">Copied — paste it into GitHub, Bilibili or a group chat</string>

@@ -642,7 +642,7 @@ object DownloadsManager {
                 diagnostic = s(context, R.string.dl_scan_plain_dir, existing.size)
             }
         }.onFailure {
-            android.util.Log.w("DownloadsManager", "scanExistingFiles failed", it)
+            android.util.Log.w("EmuBoxDownloads", "scanExistingFiles failed", it)
             // 异常原文（如 "Index 0 out of bounds for length 0"）对用户没有意义，
             // 只在日志里保留完整堆栈；界面给一句能看懂的说明。
             diagnostic = s(context, R.string.dl_scan_incomplete)
@@ -658,7 +658,7 @@ object DownloadsManager {
             saveCompletedDownloads()
         }
         lastScanNote = s(context, R.string.dl_scan_note_suffix, diagnostic, added)
-        android.util.Log.i("DownloadsManager", lastScanNote)
+        android.util.Log.i("EmuBoxDownloads", lastScanNote)
     }
 
     private fun collectDocumentFiles(

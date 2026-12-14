@@ -981,6 +981,7 @@
     <string name="feedback_detail_label">详情</string>
     <string name="feedback_detail_hint">复现步骤、期望与实际…</string>
     <string name="feedback_device_attach">自动附带设备信息</string>
+    <string name="feedback_logs_attach">附带最近日志（如崩溃记录）</string>
     <string name="feedback_submit">提交</string>
     <string name="feedback_copy">复制反馈内容</string>
     <string name="feedback_copied">已复制，可粘贴到 GitHub / B站 / 群里发给我们</string>

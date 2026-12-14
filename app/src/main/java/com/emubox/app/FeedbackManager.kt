@@ -26,13 +26,14 @@ object FeedbackManager {
         FEATURE("Feature request", "功能建议");
     }
 
-    /** 组装反馈正文：类型/标题/详情 + 自动附带的设备信息 + 条目上下文 */
+    /** 组装反馈正文：类型/标题/详情 + 自动附带的设备信息/最近日志 + 条目上下文 */
     fun buildBody(
         type: Type,
         detail: String,
         relatedEntry: String?,
         relatedSection: String?,
         attachDevice: Boolean,
+        attachLogs: Boolean,
         context: Context
     ): String = buildString {
         appendLine("### 类型")
@@ -53,6 +54,15 @@ object FeedbackManager {
             appendLine("- Android：${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})")
             appendLine("- App：${UpdateManager.currentVersionName(context)}")
             appendLine("- SoC/平台：${Build.HARDWARE} (${Build.BOARD})")
+        }
+        if (attachLogs) {
+            LogCollector.recent(context)?.let { log ->
+                appendLine()
+                appendLine("### 最近日志（自动附带）")
+                appendLine("```")
+                appendLine(log)
+                appendLine("```")
+            }
         }
     }
 
