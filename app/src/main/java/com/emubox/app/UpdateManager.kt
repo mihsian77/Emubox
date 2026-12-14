@@ -20,7 +20,7 @@ import org.json.JSONObject
  */
 object UpdateManager {
 
-    private const val TAG = "UpdateManager"
+    private const val TAG = "EmuBoxUpdate"
 
     /** 发布仓根目录的 version.json，走 raw 直链（jsdelivr 亦可加速） */
     const val VERSION_JSON_URL =

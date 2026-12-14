@@ -1,8 +1,11 @@
 package com.emubox.app
 
 import android.content.Context
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onRoot
@@ -302,5 +305,48 @@ class FinalAuditRenderTest {
             }
         }
         save("empty-downloads.png")
+    }
+
+    // ── 反馈表单：日志三小件新增「附带最近日志」开关（D-83）────────
+
+    /**
+     * 英文模式反馈表单——两个开关都在，新词条 feedback_logs_attach 不得泄漏中文。
+     * 渲染内容层 FeedbackFormFields 而非整个 AlertDialog：弹窗窗口里放
+     * OutlinedTextField 在 Robolectric 下无限重组（DialogBisect 二分实测），
+     * 内容层在 Activity 窗口渲染正常；按钮标签一并放进画面补全词条覆盖。
+     */
+    @Test
+    fun feedbackFormEn() {
+        compose.setContent {
+            ProvideAppLanguage(AppLanguage.ENGLISH) {
+                EmuBoxTheme(themeMode = ThemeMode.LIGHT, colorTheme = ColorTheme.EMUHUB) {
+                    Surface(Modifier.fillMaxSize()) {
+                        Column {
+                            FeedbackFormFields(
+                                mode = FeedbackManager.Type.BUG,
+                                relatedEntry = "Winlator",
+                                relatedSection = "windows-compat",
+                                title = "Crash on launch",
+                                onTitleChange = {},
+                                detail = "",
+                                onDetailChange = {},
+                                type = FeedbackManager.Type.BUG,
+                                onTypeChange = {},
+                                attachDevice = true,
+                                onAttachDeviceChange = {},
+                                attachLogs = true,
+                                onAttachLogsChange = {}
+                            )
+                            Row {
+                                Text(appString(R.string.feedback_submit))
+                                Text(appString(R.string.feedback_copy))
+                                Text(appString(R.string.close))
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        save("feedback-form-en.png")
     }
 }

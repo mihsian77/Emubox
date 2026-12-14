@@ -9,7 +9,7 @@ import java.io.File
  * 后台刷新有更新才覆盖。key 区分模拟器/排行/驱动等不同数据文件。
  */
 object DiskRegistryCache {
-    private const val TAG = "DiskRegistryCache"
+    private const val TAG = "EmuBoxDiskCache"
 
     private fun file(context: Context, key: String): File =
         File(context.filesDir, "registry_cache_${key.replace(Regex("[^A-Za-z0-9_.-]"), "_")}.json")

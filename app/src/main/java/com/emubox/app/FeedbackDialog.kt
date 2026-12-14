@@ -45,6 +45,7 @@ fun FeedbackDialog(
     var title by remember { mutableStateOf("") }
     var detail by remember { mutableStateOf("") }
     var attachDevice by remember { mutableStateOf(true) }
+    var attachLogs by remember { mutableStateOf(false) }
 
     // 新项目推荐/数据纠错/报告问题：类型由入口锁定；反馈入口允许切换
     var type by remember { mutableStateOf(mode) }
@@ -61,74 +62,21 @@ fun FeedbackDialog(
             )
         },
         text = {
-            Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
-                if (mode == FeedbackManager.Type.FEATURE && relatedEntry == null) {
-                    // 通用反馈：类型可选；锁定类型的入口不显示选择器
-                    Text(
-                        appString(R.string.feedback_type_label),
-                        style = MaterialTheme.typography.labelMedium
-                    )
-                    Row {
-                        FeedbackManager.Type.entries.forEach { t ->
-                            TextButton(onClick = { type = t }) {
-                                Text(
-                                    appString(t.labelRes()),
-                                    color = if (type == t) MaterialTheme.colorScheme.primary
-                                    else MaterialTheme.colorScheme.onSurfaceVariant
-                                )
-                            }
-                        }
-                    }
-                } else {
-                    Text(
-                        "${appString(R.string.feedback_type_label)}：${appString(type.labelRes())}",
-                        style = MaterialTheme.typography.labelMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-                }
-
-                if (!relatedEntry.isNullOrBlank() || !relatedSection.isNullOrBlank()) {
-                    Spacer(Modifier.height(4.dp))
-                    val ctxText = listOfNotNull(
-                        relatedEntry?.let { appString(R.string.feedback_related_entry, it) },
-                        relatedSection?.let { appString(R.string.feedback_related_section, it) }
-                    ).joinToString(" · ")
-                    Text(
-                        ctxText,
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-                }
-
-                Spacer(Modifier.height(8.dp))
-                OutlinedTextField(
-                    value = title,
-                    onValueChange = { title = it },
-                    modifier = Modifier.fillMaxWidth(),
-                    label = { Text(appString(R.string.feedback_title_label)) },
-                    singleLine = true
-                )
-                Spacer(Modifier.height(6.dp))
-                OutlinedTextField(
-                    value = detail,
-                    onValueChange = { detail = it },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(120.dp),
-                    label = { Text(appString(R.string.feedback_detail_label)) },
-                    placeholder = { Text(appString(R.string.feedback_detail_hint)) }
-                )
-                Spacer(Modifier.height(6.dp))
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Switch(checked = attachDevice, onCheckedChange = { attachDevice = it })
-                    Spacer(Modifier.width(6.dp))
-                    Text(
-                        appString(R.string.feedback_device_attach),
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-                }
-            }
+            FeedbackFormFields(
+                mode = mode,
+                relatedEntry = relatedEntry,
+                relatedSection = relatedSection,
+                title = title,
+                onTitleChange = { title = it },
+                detail = detail,
+                onDetailChange = { detail = it },
+                type = type,
+                onTypeChange = { type = it },
+                attachDevice = attachDevice,
+                onAttachDeviceChange = { attachDevice = it },
+                attachLogs = attachLogs,
+                onAttachLogsChange = { attachLogs = it }
+            )
         },
         confirmButton = {
             Row {
@@ -140,6 +88,7 @@ fun FeedbackDialog(
                             relatedEntry = relatedEntry,
                             relatedSection = relatedSection,
                             attachDevice = attachDevice,
+                            attachLogs = attachLogs,
                             context = context
                         )
                         val ok = FeedbackManager.openInBrowser(context, title, body)
@@ -163,6 +112,7 @@ fun FeedbackDialog(
                             relatedEntry = relatedEntry,
                             relatedSection = relatedSection,
                             attachDevice = attachDevice,
+                            attachLogs = attachLogs,
                             context = context
                         )
                         FeedbackManager.copyToClipboard(context, title, body)
@@ -191,4 +141,105 @@ private fun FeedbackManager.Type.labelRes(): Int = when (this) {
     FeedbackManager.Type.SUBMIT -> R.string.feedback_type_submit
     FeedbackManager.Type.DATA -> R.string.feedback_type_data
     FeedbackManager.Type.FEATURE -> R.string.feedback_type_feature
+}
+
+/**
+ * 表单字段区（类型/上下文/标题/详情/两个开关）。
+ * 从 FeedbackDialog 抽出：渲染测试直接画这一层——
+ * AlertDialog 弹窗里放 OutlinedTextField 在 Robolectric 下无限重组（二分实测定位），
+ * 内容层在 Activity 窗口渲染则正常，且词条/版式正是要验的部分。
+ */
+@Composable
+internal fun FeedbackFormFields(
+    mode: FeedbackManager.Type,
+    relatedEntry: String?,
+    relatedSection: String?,
+    title: String,
+    onTitleChange: (String) -> Unit,
+    detail: String,
+    onDetailChange: (String) -> Unit,
+    type: FeedbackManager.Type,
+    onTypeChange: (FeedbackManager.Type) -> Unit,
+    attachDevice: Boolean,
+    onAttachDeviceChange: (Boolean) -> Unit,
+    attachLogs: Boolean,
+    onAttachLogsChange: (Boolean) -> Unit
+) {
+    Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
+        if (mode == FeedbackManager.Type.FEATURE && relatedEntry == null) {
+            // 通用反馈：类型可选；锁定类型的入口不显示选择器
+            Text(
+                appString(R.string.feedback_type_label),
+                style = MaterialTheme.typography.labelMedium
+            )
+            Row {
+                FeedbackManager.Type.entries.forEach { t ->
+                    TextButton(onClick = { onTypeChange(t) }) {
+                        Text(
+                            appString(t.labelRes()),
+                            color = if (type == t) MaterialTheme.colorScheme.primary
+                            else MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+        } else {
+            Text(
+                "${appString(R.string.feedback_type_label)}：${appString(type.labelRes())}",
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
+
+        if (!relatedEntry.isNullOrBlank() || !relatedSection.isNullOrBlank()) {
+            Spacer(Modifier.height(4.dp))
+            val ctxText = listOfNotNull(
+                relatedEntry?.let { appString(R.string.feedback_related_entry, it) },
+                relatedSection?.let { appString(R.string.feedback_related_section, it) }
+            ).joinToString(" · ")
+            Text(
+                ctxText,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
+
+        Spacer(Modifier.height(8.dp))
+        OutlinedTextField(
+            value = title,
+            onValueChange = onTitleChange,
+            modifier = Modifier.fillMaxWidth(),
+            label = { Text(appString(R.string.feedback_title_label)) },
+            singleLine = true
+        )
+        Spacer(Modifier.height(6.dp))
+        OutlinedTextField(
+            value = detail,
+            onValueChange = onDetailChange,
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(120.dp),
+            label = { Text(appString(R.string.feedback_detail_label)) },
+            placeholder = { Text(appString(R.string.feedback_detail_hint)) }
+        )
+        Spacer(Modifier.height(6.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Switch(checked = attachDevice, onCheckedChange = onAttachDeviceChange)
+            Spacer(Modifier.width(6.dp))
+            Text(
+                appString(R.string.feedback_device_attach),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Switch(checked = attachLogs, onCheckedChange = onAttachLogsChange)
+            Spacer(Modifier.width(6.dp))
+            Text(
+                appString(R.string.feedback_logs_attach),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
+    }
 }

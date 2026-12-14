@@ -563,7 +563,7 @@ fun DownloadsScreen(onBack: () -> Unit, showBack: Boolean = true) {
                                                             null
                                                         }
                                                     }.onFailure { e ->
-                                                        android.util.Log.w("EmuBox", "parse file info failed", e)
+                                                        android.util.Log.w("EmuBoxDownloads", "parse file info failed", e)
                                                         Toast.makeText(
                                                             context,
                                                             appStringFor(context, SettingsManager.getAppLanguage(), R.string.file_info_error),
