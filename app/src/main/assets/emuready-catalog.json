@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-14T08:27:14Z",
+ "generated_at": "2026-12-15T14:41:03Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -191,7 +191,7 @@
    "modelName": "Thor Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 1648,
+   "listingsCount": 1649,
    "keys": [
     "thormax",
     "aynthormax"
@@ -268,7 +268,7 @@
    "modelName": "Pocket 6",
    "brandName": "Retroid",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 436,
+   "listingsCount": 441,
    "keys": [
     "pocket6",
     "retroidpocket6"
@@ -400,7 +400,7 @@
    "modelName": "Poco X7 Pro",
    "brandName": "Xiaomi",
    "socName": "Dimensity 8400 Ultra",
-   "listingsCount": 146,
+   "listingsCount": 147,
    "keys": [
     "pocox7pro",
     "xiaomipocox7pro"
@@ -1727,6 +1727,17 @@
    ]
   },
   {
+   "id": "6870d306-8f0f-4b84-81f6-168a86056213",
+   "modelName": "Poco X5 Pro",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 778G",
+   "listingsCount": 14,
+   "keys": [
+    "pocox5pro",
+    "xiaomipocox5pro"
+   ]
+  },
+  {
    "id": "82cb77a4-f28e-4d7a-a116-05fd60df88cb",
    "modelName": "Pixel 8",
    "brandName": "Google",
@@ -1823,17 +1834,6 @@
    "keys": [
     "14tpro",
     "xiaomi14tpro"
-   ]
-  },
-  {
-   "id": "6870d306-8f0f-4b84-81f6-168a86056213",
-   "modelName": "Poco X5 Pro",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 778G",
-   "listingsCount": 13,
-   "keys": [
-    "pocox5pro",
-    "xiaomipocox5pro"
    ]
   },
   {
@@ -2475,6 +2475,17 @@
    ]
   },
   {
+   "id": "43587bc0-cf7d-4c90-b54a-571253039e08",
+   "modelName": "Galaxy S25 FE",
+   "brandName": "Samsung",
+   "socName": "Exynos 2400",
+   "listingsCount": 8,
+   "keys": [
+    "galaxys25fe",
+    "samsunggalaxys25fe"
+   ]
+  },
+  {
    "id": "55b4e092-3e87-414e-a0d5-022dcdb97791",
    "modelName": "Galaxy Tab S10 Ultra",
    "brandName": "Samsung",
@@ -2934,17 +2945,6 @@
    "keys": [
     "galaxys22",
     "samsunggalaxys22"
-   ]
-  },
-  {
-   "id": "43587bc0-cf7d-4c90-b54a-571253039e08",
-   "modelName": "Galaxy S25 FE",
-   "brandName": "Samsung",
-   "socName": "Exynos 2400",
-   "listingsCount": 6,
-   "keys": [
-    "galaxys25fe",
-    "samsunggalaxys25fe"
    ]
   },
   {
@@ -5071,6 +5071,17 @@
    ]
   },
   {
+   "id": "33adefb8-693e-40ad-803f-7a77f171e0a3",
+   "modelName": "iPad 8th Gen",
+   "brandName": "Apple",
+   "socName": "A12 Bionic",
+   "listingsCount": 1,
+   "keys": [
+    "ipad8thgen",
+    "appleipad8thgen"
+   ]
+  },
+  {
    "id": "40b9a5e2-501d-4169-84d7-b4e706c9dc90",
    "modelName": "iPhone 11 Pro Max",
    "brandName": "Apple",
@@ -6454,17 +6465,6 @@
    "keys": [
     "ipad7thgen",
     "appleipad7thgen"
-   ]
-  },
-  {
-   "id": "33adefb8-693e-40ad-803f-7a77f171e0a3",
-   "modelName": "iPad 8th Gen",
-   "brandName": "Apple",
-   "socName": "A12 Bionic",
-   "listingsCount": 0,
-   "keys": [
-    "ipad8thgen",
-    "appleipad8thgen"
    ]
   },
   {
@@ -9692,7 +9692,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6372,
+   "listings": 6373,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9705,7 +9705,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3438,
+   "listings": 3440,
    "description": ""
   },
   {
@@ -9718,7 +9718,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2049,
+   "listings": 2050,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -9954,7 +9954,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 70,
+   "listings": 74,
    "description": ""
   },
   {
@@ -10062,7 +10062,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 21,
+   "listings": 22,
    "description": ""
   },
   {
@@ -10130,7 +10130,7 @@
    "systems": [
     "microsoft_xbox"
    ],
-   "listings": 7,
+   "listings": 8,
    "description": "Original Xbox emulator for Android (ARM64), tuned for Adreno GPUs."
   },
   {
@@ -10300,21 +10300,8 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 0,
+   "listings": 1,
    "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
-  },
-  {
-   "id": "1f6215c2-6147-4732-8726-7274f1fd7358",
-   "name": "Cxbx-Reloaded",
-   "logo": "cxbx.png",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_xbox"
-   ],
-   "listings": 0,
-   "description": ""
   },
   {
    "id": "28ec9d2a-3a33-4741-a6a6-124faac202ed",
@@ -10325,6 +10312,19 @@
    "androidRepoUrl": "",
    "systems": [
     "sony_playstation_2"
+   ],
+   "listings": 0,
+   "description": ""
+  },
+  {
+   "id": "1f6215c2-6147-4732-8726-7274f1fd7358",
+   "name": "Cxbx-Reloaded",
+   "logo": "cxbx.png",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox"
    ],
    "listings": 0,
    "description": ""
@@ -10356,19 +10356,6 @@
    "description": ""
   },
   {
-   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
-   "name": "Xendroid+",
-   "logo": "xendroid-plus.webp",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_xbox_360"
-   ],
-   "listings": 0,
-   "description": ""
-  },
-  {
    "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
    "name": "touchHLE",
    "logo": "touchhle.webp",
@@ -10380,6 +10367,19 @@
    ],
    "listings": 0,
    "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
+  },
+  {
+   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
+   "name": "Xendroid+",
+   "logo": "xendroid-plus.webp",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox_360"
+   ],
+   "listings": 0,
+   "description": ""
   }
  ]
 }
