@@ -55,7 +55,7 @@ EXTRA_OTHER = {
 # 名字里不带 winlator 字样、但确实是 Winlator 分支的条目。
 # WinXclipse 面向三星 Xclipse GPU，id/name 都只有 xclipse，靠正则归不进容器组；
 # 放 EXTRA_OTHER 会归错成「其它容器」，所以单独列一张表。
-EXTRA_WINLATOR = {"avavo-winxclipse"}
+EXTRA_WINLATOR = {"avavo-winxclipse", "oneplus5elite-winscaler"}
 
 # frontend-tool：直接用 kind，不另造词
 FRONTEND_KINDS = {"frontend", "tool", "emulator"}
