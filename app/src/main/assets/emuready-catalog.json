@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-15T14:41:03Z",
+ "generated_at": "2026-12-16T09:01:21Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -191,7 +191,7 @@
    "modelName": "Thor Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 1649,
+   "listingsCount": 1650,
    "keys": [
     "thormax",
     "aynthormax"
@@ -2794,6 +2794,17 @@
    ]
   },
   {
+   "id": "e46b8312-cf9a-40d9-916d-78b15e79c579",
+   "modelName": "iPhone 15 Pro Max",
+   "brandName": "Apple",
+   "socName": "Apple A17 Pro",
+   "listingsCount": 6,
+   "keys": [
+    "iphone15promax",
+    "appleiphone15promax"
+   ]
+  },
+  {
    "id": "6cd313ad-cb57-4b7c-b28d-8f5e12afb895",
    "modelName": "Pixel 7",
    "brandName": "Google",
@@ -3044,17 +3055,6 @@
    "keys": [
     "rg505",
     "anbernicrg505"
-   ]
-  },
-  {
-   "id": "e46b8312-cf9a-40d9-916d-78b15e79c579",
-   "modelName": "iPhone 15 Pro Max",
-   "brandName": "Apple",
-   "socName": "Apple A17 Pro",
-   "listingsCount": 5,
-   "keys": [
-    "iphone15promax",
-    "appleiphone15promax"
    ]
   },
   {
@@ -5049,6 +5049,17 @@
    ]
   },
   {
+   "id": "eb3ea17a-fb59-4d47-a21a-7f71cf8ca8cb",
+   "modelName": "Odin 3 Portal Max",
+   "brandName": "AYN",
+   "socName": "Dragonwing Q8",
+   "listingsCount": 1,
+   "keys": [
+    "odin3portalmax",
+    "aynodin3portalmax"
+   ]
+  },
+  {
    "id": "e7f98240-e58c-455d-83d1-27eab90a1dba",
    "modelName": "RG VITA",
    "brandName": "Anbernic",
@@ -6201,17 +6212,6 @@
    "keys": [
     "odin3portal",
     "aynodin3portal"
-   ]
-  },
-  {
-   "id": "eb3ea17a-fb59-4d47-a21a-7f71cf8ca8cb",
-   "modelName": "Odin 3 Portal Max",
-   "brandName": "AYN",
-   "socName": "Dragonwing Q8",
-   "listingsCount": 0,
-   "keys": [
-    "odin3portalmax",
-    "aynodin3portalmax"
    ]
   },
   {
@@ -9692,7 +9692,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6373,
+   "listings": 6374,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9954,7 +9954,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 74,
+   "listings": 75,
    "description": ""
   },
   {
@@ -10062,7 +10062,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 22,
+   "listings": 23,
    "description": ""
   },
   {
