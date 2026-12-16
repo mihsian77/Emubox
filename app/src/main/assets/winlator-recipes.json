@@ -1,6 +1,6 @@
 {
  "version": "1.2.0",
- "updated_at": "2026-12-15T00:00:00Z",
+ "updated_at": "2026-12-16T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + Winlator-Mali-Community-Configs；官方层：入门配置指引）",
  "generated": true,
  "gpu_combos": {
@@ -76,7 +76,7 @@
    ]
   },
   "Adreno-840": {
-   "configs": 240,
+   "configs": 241,
    "top": [
     {
      "combo": [
@@ -98,7 +98,7 @@
       ]
      ],
      "count": 23,
-     "share": 9.6
+     "share": 9.5
     },
     {
      "combo": [
