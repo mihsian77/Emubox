@@ -26,7 +26,7 @@
         ]
       },
       "updatedAt": 1797192722000,
-      "stars": 1505
+      "stars": 1514
     },
     {
       "id": "whitebelyash",
@@ -67,7 +67,7 @@
         ]
       },
       "updatedAt": 1768398883000,
-      "stars": 5222
+      "stars": 5224
     },
     {
       "id": "mrpurple",
@@ -88,7 +88,7 @@
         ]
       },
       "updatedAt": 1797016340000,
-      "stars": 1047
+      "stars": 1045
     },
     {
       "id": "banner",
@@ -123,8 +123,8 @@
           "710-720-Test"
         ]
       },
-      "updatedAt": 1797392994000,
-      "stars": 318
+      "updatedAt": 1797461038000,
+      "stars": 317
     },
     {
       "id": "s1mptom",
@@ -247,7 +247,7 @@
       "filters": [
         "Qualcomm"
       ],
-      "stars": 1505,
+      "stars": 1514,
       "updatedAt": 1797192722000
     },
     {
@@ -260,7 +260,7 @@
         "Qualcomm Driver",
         "Qualcomm"
       ],
-      "stars": 5222,
+      "stars": 5224,
       "updatedAt": 1768398883000
     },
     {
@@ -270,7 +270,7 @@
       "description": "面向 Adreno 8xx 设备的旧版高通系统驱动集合。",
       "experimental": false,
       "filters": [],
-      "stars": 22,
+      "stars": 23,
       "archived": true,
       "updatedAt": 1767609365000
     }
@@ -291,7 +291,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/nicholasx417/WinNative-Components/refs/heads/main/contents.json",
       "description": "WinNative 与 Winlator 的自动构建组件，含 Sarek 与 GPLAsync 分支。",
       "experimental": true,
-      "updatedAt": 1797376677000
+      "updatedAt": 1797430882000
     },
     {
       "id": "banner-components",

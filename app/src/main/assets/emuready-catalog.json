@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T09:01:21Z",
+ "generated_at": "2026-12-17T00:48:40Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -4067,6 +4067,17 @@
    "keys": [
     "galaxytaba7",
     "samsunggalaxytaba7"
+   ]
+  },
+  {
+   "id": "218d8eac-a729-4855-bbb6-4665c379d9b1",
+   "modelName": "Galaxy Tab S10 FE",
+   "brandName": "Samsung",
+   "socName": "",
+   "listingsCount": 3,
+   "keys": [
+    "galaxytabs10fe",
+    "samsunggalaxytabs10fe"
    ]
   },
   {
@@ -8899,17 +8910,6 @@
    ]
   },
   {
-   "id": "218d8eac-a729-4855-bbb6-4665c379d9b1",
-   "modelName": "Galaxy Tab S10 FE",
-   "brandName": "Samsung",
-   "socName": "",
-   "listingsCount": 0,
-   "keys": [
-    "galaxytabs10fe",
-    "samsunggalaxytabs10fe"
-   ]
-  },
-  {
    "id": "517e6f8b-477a-4ede-9be8-0833b1d5a5d1",
    "modelName": "Galaxy Tab S10 FE+",
    "brandName": "Samsung",
@@ -9692,7 +9692,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6374,
+   "listings": 6377,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -10343,6 +10343,19 @@
    "description": ""
   },
   {
+   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
+   "name": "Xendroid+",
+   "logo": "xendroid-plus.webp",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox_360"
+   ],
+   "listings": 0,
+   "description": ""
+  },
+  {
    "id": "d50f4cbd-baaf-47a0-a1e4-b1bf93e0edcf",
    "name": "XenDroid",
    "logo": "xendroid.webp",
@@ -10367,19 +10380,6 @@
    ],
    "listings": 0,
    "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
-  },
-  {
-   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
-   "name": "Xendroid+",
-   "logo": "xendroid-plus.webp",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_xbox_360"
-   ],
-   "listings": 0,
-   "description": ""
   }
  ]
 }
