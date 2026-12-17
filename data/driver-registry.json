@@ -43,7 +43,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "stable",
-      "stars": 5222,
+      "stars": 5224,
       "description": "Skyline / Strato / Vita3K / Yuzu 通用的 Adreno 驱动集，A6xx–A7xx 型号覆盖最广",
       "notes": "长期维护，兼容性最好",
       "companion": [],
@@ -105,7 +105,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "stable",
-      "stars": 1505,
+      "stars": 1514,
       "description": "从 Mesa 源码自动构建 Turnip，同时提供高通官方驱动",
       "notes": "通用 turnip 源；最新 v891.7 为 Honor 固件提取的闭源 Qualcomm 驱动（A8xx），混有闭源包，安装前留意",
       "companion": [],
@@ -149,7 +149,7 @@
       "target_emulator": "generic",
       "package_format": "zip",
       "maturity": "stable",
-      "stars": 22,
+      "stars": 23,
       "description": "AdrenoTools 驱动合集，以 zip 包分发。",
       "updated_at": "2026-01-05T10:36:05Z",
       "companion": [],
@@ -206,7 +206,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "stable",
-      "stars": 1047,
+      "stars": 1045,
       "description": "第三方 Turnip 编译，一套包覆盖 A6xx / A7xx / A8xx，每日跟进上游",
       "notes": "活跃：2026-08-17 T30-toasted 发布；turnip + adrenotools 通用",
       "companion": [],
@@ -333,7 +333,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "ci",
-      "stars": 318,
+      "stars": 317,
       "description": "自动构建最新 Mesa Turnip，bleeding-edge",
       "notes": "CI 自动构建，最新但可能不稳定",
       "companion": [],
@@ -359,10 +359,10 @@
           "710-720-Test"
         ]
       },
-      "updated_at": "2026-12-16T03:49:54Z",
-      "latest_tag": "v27.0.0-20261216",
-      "latest_date": "2026-12-16T03:49:54Z",
-      "latest_body": "Turnip, Mesa's open-source Vulkan driver for Adreno GPUs, built automatically from Mesa main (`31e8959`, 2026-12-16). 5 drivers, each for AdrenoTools / X11, Bannerlator Wayland and Linux: Standard for Adreno 6xx / 7xx, A8xx for the Snapdragon 8 Elite series, A710 / A720 / A722, 8 Gen 2 One UI and Banners-AIO for every Adreno.\n\n> ⚠️ **Automated build** from Mesa `main`: checked by CI, **not tested on a device.**\n\n| Mesa | |\n| :--- | :--- |"
+      "updated_at": "2026-12-16T22:43:58Z",
+      "latest_tag": "v27.0.0-20261216-r3",
+      "latest_date": "2026-12-16T22:43:58Z",
+      "latest_body": "Turnip, Mesa's open-source Vulkan driver for Adreno GPUs, built automatically from Mesa main (`d3833b6`, 2026-12-16). 5 drivers, each for AdrenoTools / X11, Bannerlator Wayland and Linux: Standard for Adreno 6xx / 7xx, A8xx for the Snapdragon 8 Elite series, A710 / A720 / A722, 8 Gen 2 One UI and Banners-AIO for every Adreno.\n\n> ⚠️ **Automated build** from Mesa `main`: checked by CI, **not tested on a device.**\n\n| Mesa | |\n| :--- | :--- |"
     },
     {
       "id": "ilhan-athn7-ci",
@@ -811,7 +811,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "experimental",
-      "stars": 74,
+      "stars": 75,
       "description": "Adreno 8xx Turnip，修复显示损坏问题",
       "notes": "遇到花屏/显示异常时尝试",
       "companion": [],
@@ -843,7 +843,7 @@
       "target_emulator": "winlator",
       "package_format": "zip",
       "maturity": "beta",
-      "stars": 267,
+      "stars": 269,
       "description": "Mali-G57 PanVK 驱动，D3D11+DXVK 2.x 已可用，专为 Winlator 调优",
       "notes": "G57 用户首选，需配合 FristOneRR-Wrapper",
       "companion": [
@@ -1090,7 +1090,7 @@
       "target_emulator": "generic",
       "package_format": "so",
       "maturity": "experimental",
-      "stars": 47,
+      "stars": 48,
       "description": "GameForce Ace 掌机 Mali-G610 PanVK",
       "notes": "掌机设备专用",
       "companion": [],
@@ -1251,7 +1251,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "experimental",
-      "stars": 123,
+      "stars": 124,
       "description": "JimVulkan 的 radv-xclipse：把 Mesa RADV 移植到三星 Xclipse GPU",
       "notes": "v1.6.0 2026-10-13；替代原 Matheus-TestUser1 停更仓库",
       "companion": [],
@@ -1433,10 +1433,10 @@
           "PanVK"
         ]
       },
-      "updated_at": "2026-11-04T12:29:42Z",
-      "latest_tag": "v1.6.0",
-      "latest_date": "2026-11-04T12:29:42Z",
-      "latest_body": "# mali-panvk r10\n\nPanVK for Arm Mali GPUs on stock Android. Mesa's PanVK Vulkan driver runs on the kernel driver the\nphone already has (Arm's kbase, `/dev/mali0`): no root, no custom kernel. Based on Mesa\n27.0.0-devel.\n\n`mali-panvk-27.0.0-devel-r10.zip`, sha256\n`7e97db4d79d81ec9461d1e0676b62a865561cb56e21c151693aa25ffbe749f1c`. Built from `58f2c55`.\n\n## Supported GPUs\n\n| Architecture | GPUs | Vulkan |\n|---|---|---|"
+      "updated_at": "2026-12-16T16:49:48Z",
+      "latest_tag": "v1.7.0",
+      "latest_date": "2026-12-16T16:49:48Z",
+      "latest_body": "# mali-panvk r11\n\nPanVK for Arm Mali GPUs on stock Android. Mesa's PanVK Vulkan driver runs on the kernel driver the\nphone already has (Arm's kbase, `/dev/mali0`): no root, no custom kernel. Based on Mesa\n27.0.0-devel, Vulkan headers 1.4.370.\n\nAll three packages were built from `f434375`.\n\n| File | For | sha256 |\n|---|---|---|\n| `mali-panvk-27.0.0-devel-r11.zip` | Android emulators and launchers that load a driver zip | `fb2ddaa2456988e458fc39ece5ede507729c22f138477f481e185d38596b8dc3` |"
     },
     {
       "id": "apexspan-panvk-g57",
@@ -1456,7 +1456,7 @@
       "target_emulator": "generic",
       "package_format": "zip",
       "maturity": "experimental",
-      "stars": 4,
+      "stars": 5,
       "description": "面向 Mali-G57 MC2（天玑 6300）的实验性 PanVK，支持 Termux:X11 硬件加速",
       "notes": "跑在 kbase JM 接口上，无需 panfrost.ko，适合 Termux 用户",
       "companion": [],
@@ -1588,7 +1588,7 @@
       "target_emulator": "generic",
       "package_format": "zip",
       "maturity": "experimental",
-      "stars": 290,
+      "stars": 292,
       "description": "面向 Adreno 865 的 Turnip 修改版（TurnipZ），主打模拟器帧率与画面稳定",
       "notes": "对比 StevenMXZ R5 提升明显（Switch 模拟 5 款实测无崩溃）；仅 sysmem 无 GMEM；实测 zip 含 meta.json 合规，活跃（2026-10-11）",
       "companion": [],
@@ -1823,7 +1823,7 @@
       "filters": {
         "default": []
       },
-      "updated_at": "2026-12-07T16:34:03Z",
+      "updated_at": "2026-12-16T21:28:26Z",
       "latest_tag": "",
       "latest_date": "",
       "latest_body": ""
@@ -2090,7 +2090,7 @@
       "target_emulator": "droiddeck",
       "package_format": "zip",
       "maturity": "ci",
-      "stars": 71,
+      "stars": 72,
       "description": "DroidDeck 官方每周构建的 Turnip 驱动包，同时出 Android 与 ARM Linux 两套，Mesa 27.0.0-devel 基线",
       "notes": "2026-11-12 收录。与 DroidDeck 客户端同源，装 DroidDeck 后可在其驱动选择器直接导入。Mesa 27.0.0-devel @34c83ff",
       "companion": [],
@@ -2100,10 +2100,10 @@
           "DroidDeck"
         ]
       },
-      "updated_at": "2026-12-13T16:56:39Z",
-      "latest_tag": "DD-Turnip-v1.6.0",
-      "latest_date": "2026-12-13T16:56:39Z",
-      "latest_body": "**Mesa:** 27.0.0-devel @ [`dbfb907dbf0dcc32f49434c7d4d1ba81876ad280`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/dbfb907dbf0dcc32f49434c7d4d1ba81876ad280)\n**Recipe:** [`1b1de9b50f`](https://github.com/Droid-Deck/Drivers/commit/1b1de9b50fecd1fe7ea5badfc73bf5bcac44dac8)\n**Previous release:** [DD-Turnip-v1.5.0](https://github.com/Droid-Deck/Drivers/releases/tag/DD-Turnip-v1.5.0)",
+      "updated_at": "2026-12-16T21:06:42Z",
+      "latest_tag": "DD-Turnip-v1.7.0",
+      "latest_date": "2026-12-16T21:06:42Z",
+      "latest_body": "**Mesa:** 27.0.0-devel @ [`d3833b65ac4afaaa97aa26cd38b9c3a40a1c910a`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d3833b65ac4afaaa97aa26cd38b9c3a40a1c910a)\n**Recipe:** [`b588d3db61`](https://github.com/Droid-Deck/Drivers/commit/b588d3db61e073198cd7c12a34e3e2ffd83ae93e)\n**Previous release:** [DD-Turnip-v1.6.0](https://github.com/Droid-Deck/Drivers/releases/tag/DD-Turnip-v1.6.0)",
       "pushed_at": "2026-11-12T00:00:00Z"
     },
     {
@@ -2124,7 +2124,7 @@
       "target_emulator": "generic",
       "package_format": "zip",
       "maturity": "beta",
-      "stars": 313,
+      "stars": 317,
       "description": "Mali v7/v9/v11 的 Vulkan 驱动，基于原厂 kbase 内核驱动，供 ARMSX2、Dolphin、hakuX、Vita3K-Plus 等自定义驱动模拟器使用",
       "notes": "2026-11-12 收录。Mali 侧目前型号覆盖最全的第三方驱动包；同 owner 的 armsx2-turnip 为 Adreno 分支，挂 companion",
       "companion": [
@@ -3074,7 +3074,7 @@
       "target_emulator": "generic",
       "package_format": "zip",
       "maturity": "experimental",
-      "stars": 4,
+      "stars": 6,
       "description": "面向 Winlator Bionic 的 Mesa Freedreno 构建。",
       "notes": "",
       "companion": [],
@@ -3111,10 +3111,10 @@
       "filters": {
         "default": []
       },
-      "updated_at": "2026-12-13T16:57:04Z",
-      "latest_tag": "DD-Turnip-v1.6.0",
-      "latest_date": "2026-12-13T16:57:04Z",
-      "latest_body": "**Mesa:** 27.0.0-devel @ [`dbfb907dbf0dcc32f49434c7d4d1ba81876ad280`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/dbfb907dbf0dcc32f49434c7d4d1ba81876ad280)\n**Recipe:** [`1b1de9b50f`](https://github.com/Droid-Deck/Drivers/commit/1b1de9b50fecd1fe7ea5badfc73bf5bcac44dac8)\n**Previous release:** [DD-Turnip-v1.5.0](https://github.com/Droid-Deck/Drivers/releases/tag/DD-Turnip-v1.5.0)"
+      "updated_at": "2026-12-16T21:06:47Z",
+      "latest_tag": "DD-Turnip-v1.7.0",
+      "latest_date": "2026-12-16T21:06:47Z",
+      "latest_body": "**Mesa:** 27.0.0-devel @ [`d3833b65ac4afaaa97aa26cd38b9c3a40a1c910a`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d3833b65ac4afaaa97aa26cd38b9c3a40a1c910a)\n**Recipe:** [`b588d3db61`](https://github.com/Droid-Deck/Drivers/commit/b588d3db61e073198cd7c12a34e3e2ffd83ae93e)\n**Previous release:** [DD-Turnip-v1.6.0](https://github.com/Droid-Deck/Drivers/releases/tag/DD-Turnip-v1.6.0)"
     },
     {
       "id": "adreno-640-custom",
@@ -3378,7 +3378,7 @@
       "updated_at": "2026-12-13T01:24:29Z",
       "latest_tag": "build-bionic-layers-20261212-v20",
       "latest_date": "2026-12-13T01:24:29Z",
-      "latest_body": "Consolidated build of Proton / GE-Proton / DroidDeck-Proton layers at **versionCode 20**. Two changes since v19: every\nlayer gets a Wine fix so games can load save files they decrypt without an IV (*A Plague Tale: Requiem* crashed on every\nsave load), and the four Wine 11 layers store their arm64ec Windows DLLs in 16 KB blocks instead of 64 KB, so they take\nabout 300 MB less space once installed at the same speed. Each layer installs into a new coexisting `<version>-arm64ec-20`"
+      "latest_body": "Update 2026-12-16: Bannerlator now offers DroidDeck-Proton 11.0-19.1 in place of 11.0-14.1 for arm64ec containers. A container on 11.0-14.1 is offered it as an in-place update with a revert snapshot. It is our DroidDeck-Proton layer moved onto the Valve Wine base of GE-Proton11-19, keeping every 14.1 fix (all v20 changes, the fixed network adapter address, the EA/GOG/Epic and desktop fixes).\n\n## DroidDeck-Proton 11.0-19.1 arm64ec (added 2026-12-16)"
     },
     {
       "id": "winlar101",
@@ -3429,10 +3429,10 @@
       "filters": {
         "default": []
       },
-      "updated_at": "2026-12-15T23:09:09Z",
-      "latest_tag": "bionic-box64-nightly-0.4.5-1b8cf5d5c",
-      "latest_date": "2026-12-15T23:09:09Z",
-      "latest_body": "Automated build of Box64 (Bionic Optimized).\nCommit: https://github.com/ptitSeb/box64/commit/1b8cf5d5c\n"
+      "updated_at": "2026-12-16T14:27:02Z",
+      "latest_tag": "bionic-box64-nightly-0.4.5-f9d704df5",
+      "latest_date": "2026-12-16T14:27:02Z",
+      "latest_body": "Automated build of Box64 (Bionic Optimized).\nCommit: https://github.com/ptitSeb/box64/commit/f9d704df5\n"
     },
     {
       "id": "nick-wcp-collections",
@@ -4085,10 +4085,10 @@
       "filters": {
         "default": []
       },
-      "updated_at": "2026-12-16T01:55:36Z",
-      "latest_tag": "box64-0.4.5-2-1b8cf5d5",
-      "latest_date": "2026-12-16T01:55:36Z",
-      "latest_body": "## Box64 0.4.5-2\n\n**Commit:** [ptitSeb/box64@1b8cf5d5](https://github.com/ptitSeb/box64/commit/1b8cf5d5c3756d30dee1c18d231e9a2ef31a3231)\n**Branch:** main\n**Built:** 2026-12-16 01:55 UTC\n\n---\n**Full Changelog:** https://github.com/ptitSeb/box64/commits/1b8cf5d5c3756d30dee1c18d231e9a2ef31a3231"
+      "updated_at": "2026-12-16T23:46:15Z",
+      "latest_tag": "box64-0.4.5-2-e9f186d7",
+      "latest_date": "2026-12-16T23:46:15Z",
+      "latest_body": "## Box64 0.4.5-2\n\n**Commit:** [ptitSeb/box64@e9f186d7](https://github.com/ptitSeb/box64/commit/e9f186d7d55bf3afdc257ddadd513a04674b92bb)\n**Branch:** main\n**Built:** 2026-12-16 23:46 UTC\n\n---\n**Full Changelog:** https://github.com/ptitSeb/box64/commits/e9f186d7d55bf3afdc257ddadd513a04674b92bb"
     },
     {
       "id": "isygold-vegas",
@@ -4399,7 +4399,7 @@
       "target_emulator": "generic",
       "package_format": "tar.gz",
       "maturity": "mesa",
-      "stars": 34,
+      "stars": 35,
       "description": "面向 ARMSX2 的 Turnip（Adreno Vulkan）驱动补丁构建。",
       "notes": "随 release 提供 aarch64 与 android 包",
       "companion": [],
@@ -4429,7 +4429,7 @@
       "target_emulator": "winlator",
       "package_format": "zip",
       "maturity": "mesa-nvk",
-      "stars": 9,
+      "stars": 10,
       "description": "面向 Nintendo Switch 的性能调优 NVK 静态 Vulkan 驱动。",
       "notes": "libvulkan.a 静态库，需宿主环境自行链接",
       "companion": [],
@@ -4466,10 +4466,10 @@
       "filters": [
         "nvidia-nouveau"
       ],
-      "updated_at": "2026-12-15T16:34:32Z",
-      "latest_tag": "v3.1.1-rc4",
-      "latest_date": "2026-12-15T16:34:32Z",
-      "latest_body": "Release v3.1.1-rc4: Multi-kernel DKMS package (Linux 6.18 – 7.3)"
+      "updated_at": "2026-12-16T18:47:50Z",
+      "latest_tag": "v3.1.1-rc7",
+      "latest_date": "2026-12-16T18:47:50Z",
+      "latest_body": "Release v3.1.1-rc7: Multi-kernel DKMS package (Linux 6.18 – 7.3)"
     },
     {
       "id": "mesa-for-android-container",
@@ -4489,7 +4489,7 @@
       "target_emulator": "generic",
       "package_format": "tar.gz",
       "maturity": "mesa",
-      "stars": 407,
+      "stars": 409,
       "description": "面向安卓容器（PRoot/Chroot/LXC）的 Mesa PanVK 构建集合。",
       "notes": "按发行版分包的容器内安装包",
       "companion": [],
