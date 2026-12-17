@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T00:48:40Z",
+ "generated_at": "2026-12-17T22:41:48Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -851,7 +851,7 @@
    "modelName": "Galaxy S24",
    "brandName": "Samsung",
    "socName": "Exynos 2400",
-   "listingsCount": 40,
+   "listingsCount": 41,
    "keys": [
     "galaxys24",
     "samsunggalaxys24"
@@ -9692,7 +9692,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6377,
+   "listings": 6378,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
