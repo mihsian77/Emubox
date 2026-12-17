@@ -1,5 +1,5 @@
 {
-  "scanned": 937,
+  "scanned": 953,
   "tier_a": [
     {
       "id": "cherepavel-nfsu1-android",
@@ -422,6 +422,13 @@
       "source": "github",
       "status": "active",
       "family": "baruabee-azahar-rf-plus-compat2"
+    },
+    {
+      "id": "baruabee-azahar-rf-gp",
+      "repo": "BaruaBee/Azahar-RF-GP",
+      "source": "github",
+      "status": "active",
+      "family": "baruabee-azahar-rf-gp"
     }
   ],
   "tier_c": [
