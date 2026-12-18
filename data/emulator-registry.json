@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-17T22:41:45Z",
+  "updated_at": "2026-12-18T07:55:42Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -172292,7 +172292,957 @@
         }
       ],
       "latest_body": "## Zomb1 1.0.7\n\n- Corrige o erro \"Fatal error in GC — Collecting from unknown thread\" ao abrir o jogo com os cheats ligados. A DLL de cheats agora espera o Unity terminar de iniciar antes de agir.\n\nInstale por cima da versão anterior: o jogo importado e o progresso são mantidos.\n"
+    },
+    {
+      "id": "gunacharanteja-orion",
+      "name": "Orion",
+      "name_zh": "Orion（安卓 Windows 兼容层）",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "gunacharanteja-orion",
+      "family_label": "Orion",
+      "owner": "GunaCharanTeja",
+      "repo": "GunaCharanTeja/Orion",
+      "repo_url": "https://github.com/GunaCharanTeja/Orion",
+      "homepage": "",
+      "description": "在安卓上运行 Windows 游戏与应用的兼容层，支持 Steam、Epic、GOG 登录与下载。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "winlator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "translation",
+      "stars": 54,
+      "pushed_at": "2026-12-17T22:32:58Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v1.0.0-beta.4",
+          "name": "Orion v1.0.0-beta.4",
+          "date": "2026-12-17T22:41:27Z",
+          "body": "## What's New in 1.0.0-beta.4\n\n- **Languages:** Orion now speaks Russian, German, Chinese, Japanese, Arabic, Persian, Brazilian Portuguese, Spanish and Indonesian as well as English; choose one in Orion's settings (it follows your phone by default). Arabic and Persian read right to left. These are first translations, so tell us where a phrase sounds wrong\n- **Languages:** long translated texts shrink or take another line instead of being cut off, and last played, times and counts read as whole sentences in every language\n- **Orion FG:** a generated frame costs far less on Mali phones; in our tests on a Mali-G615 it takes about 2 to 3 ms at 720p, where it took 6 to 15 ms (half precision maths, a cheaper Fast level, and a pipeline cache so the engine starts in milliseconds)\n- **Orion FG:** a new GPU cost of a generated frame choice in the in-game menu (Auto, Full, Balanced, Fast)\n- **Orion FG:** a new Force the setting switch keeps the multiplier you chose, whatever the cost guard or the screen rate say (up to 4x)",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Orion-v1.0.0-beta.4.apk",
+              "size": 63495793,
+              "url": "https://github.com/GunaCharanTeja/Orion/releases/download/v1.0.0-beta.4/Orion-v1.0.0-beta.4.apk"
+            },
+            {
+              "name": "Orion-v1.0.0-beta.4.apk.sha256",
+              "size": 90,
+              "url": "https://github.com/GunaCharanTeja/Orion/releases/download/v1.0.0-beta.4/Orion-v1.0.0-beta.4.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0-beta.3-hotfix4",
+          "name": "Orion v1.0.0-beta.3-hotfix4",
+          "date": "2026-12-17T14:21:27Z",
+          "body": "## What's New in 1.0.0-beta.3-hotfix4\n\n- **Steam downloads:** the number of pieces fetched at once now follows your line and your phone. It climbs while more pieces bring more speed, and backs off when pieces fail or memory runs short, so a fast line is used far better than before without risking a crash on a small phone\n- **Steam downloads:** servers that only speak plain HTTP, which Orion cannot use, and the servers made for China are no longer asked for pieces. They made pieces fail and slowed the download\n- **Steam:** a Verify files row on a game's page checks every file and fetches what is wrong. It shows how far it is, and keeps the result (\"Verified 3 days ago: all 3273 files are correct\") until the game is updated\n- **Covers:** Look for missing covers now searches the games that really lack one, including games not installed yet. It shows how far it is and tells you what it found, and says so when you are offline or online pictures are off\n- **Colours:** every game and container that was set to the colour order RGBA, a workaround for the swapped colours, goes back to Automatic once with this update. Choosing RGBA by hand afterwards is kept",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Orion-v1.0.0-beta.3-hotfix4.apk",
+              "size": 62865704,
+              "url": "https://github.com/GunaCharanTeja/Orion/releases/download/v1.0.0-beta.3-hotfix4/Orion-v1.0.0-beta.3-hotfix4.apk"
+            },
+            {
+              "name": "Orion-v1.0.0-beta.3-hotfix4.apk.sha256",
+              "size": 98,
+              "url": "https://github.com/GunaCharanTeja/Orion/releases/download/v1.0.0-beta.3-hotfix4/Orion-v1.0.0-beta.3-hotfix4.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0-beta.3-hotfix3",
+          "name": "Orion v1.0.0-beta.3-hotfix3",
+          "date": "2026-12-17T12:00:46Z",
+          "body": "## What's New in 1.0.0-beta.3-hotfix3\n\n- **Colours:** red and blue are no longer swapped with GameNative's and other wrappers. Orion fixes it by itself, whatever the wrapper (the Colour order setting now reads Automatic or RGBA)\n- **Logs:** a Logs page for every game with switches for Wine, DXVK, VKD3D, DXML, the Vulkan wrapper, FEXCore and Box64 (and Box64's crash and dynarec logs), and one switch that turns all logging off for that game\n- **Logs:** the logs can be written to files in Orion's logs folder, one file per component and run\n- **Crash reports:** they now say which wrapper, DXVK, VKD3D or DXML version and which Vulkan driver the game ran with, which log options were on, and (with logs on and reports allowed) the end of each log file\n- **Controls:** the on-screen pad and a connected controller no longer take player 1 from each other. The one in use is player 1, and the game keeps its controller when they swap\n- **Controls:** pushing a stick or trigger hides the touch buttons, like a button press does; a touch of the screen brings them back\n- **Controls:** a notice shows in the game when a controller is plugged or unplugged",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Orion-v1.0.0-beta.3-hotfix3.apk",
+              "size": 62844660,
+              "url": "https://github.com/GunaCharanTeja/Orion/releases/download/v1.0.0-beta.3-hotfix3/Orion-v1.0.0-beta.3-hotfix3.apk"
+            },
+            {
+              "name": "Orion-v1.0.0-beta.3-hotfix3.apk.sha256",
+              "size": 98,
+              "url": "https://github.com/GunaCharanTeja/Orion/releases/download/v1.0.0-beta.3-hotfix3/Orion-v1.0.0-beta.3-hotfix3.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0-beta.3-hotfix2",
+          "name": "Orion v1.0.0-beta.3-hotfix2",
+          "date": "2026-12-15T21:49:07Z",
+          "body": "## What's New in 1.0.0-beta.3-hotfix2\n\n- **Controls:** on-screen controls now cost the game almost nothing; only the small areas that change are redrawn and uploaded\n- **Controls:** edit your layout live inside the game, with the game visible behind it, from the in-game menu\n- **Editor:** undo and redo, copy a control, nudge by a step, turn the layout left and right around, go back to how it was, and a strength slider for the buttons; the controls stay on screen while you edit, and its windows are clear glass like the in-game menu\n- **Library:** collections, folders of your own. Make as many as you like, put a game in several, open them from the chips under the title or from Sort and filter, and combine one with a tag\n- **Library:** a game's menu has a Collections row to put it in or out of collections, or to start a new one\n- **Folders:** hidden folders (names starting with a dot) now show when you add a game or choose a drive folder ([#11](https://github.com/GunaCharanTeja/Orion/issues/11))\n\nEverything in 1.0.0-beta.3-hotfix is included.\n\n**Full Changelog**: https://github.com/GunaCharanTeja/Orion/compare/v1.0.0-beta.3-hotfix...v1.0.0-beta.3-hotfix2\n",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Orion-v1.0.0-beta.3-hotfix2.apk",
+              "size": 62819484,
+              "url": "https://github.com/GunaCharanTeja/Orion/releases/download/v1.0.0-beta.3-hotfix2/Orion-v1.0.0-beta.3-hotfix2.apk"
+            },
+            {
+              "name": "Orion-v1.0.0-beta.3-hotfix2.apk.sha256",
+              "size": 98,
+              "url": "https://github.com/GunaCharanTeja/Orion/releases/download/v1.0.0-beta.3-hotfix2/Orion-v1.0.0-beta.3-hotfix2.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0-beta.3-hotfix",
+          "name": "Orion v1.0.0-beta.3-hotfix",
+          "date": "2026-12-15T19:55:15Z",
+          "body": "## What's New in 1.0.0-beta.3-hotfix\n\n- Update notes: update offers, the page shown after updating and the Updates page now show what changed as a clear list, with a bullet and bold lead-in for each change, instead of one block of grey text\n\nEverything in 1.0.0-beta.3 is included; if you are coming from beta.2-hotfix, see the beta.3 notes: https://github.com/GunaCharanTeja/Orion/releases/tag/v1.0.0-beta.3\n\n**Full Changelog**: https://github.com/GunaCharanTeja/Orion/compare/v1.0.0-beta.3...v1.0.0-beta.3-hotfix\n",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Orion-v1.0.0-beta.3-hotfix.apk",
+              "size": 62692304,
+              "url": "https://github.com/GunaCharanTeja/Orion/releases/download/v1.0.0-beta.3-hotfix/Orion-v1.0.0-beta.3-hotfix.apk"
+            },
+            {
+              "name": "Orion-v1.0.0-beta.3-hotfix.apk.sha256",
+              "size": 97,
+              "url": "https://github.com/GunaCharanTeja/Orion/releases/download/v1.0.0-beta.3-hotfix/Orion-v1.0.0-beta.3-hotfix.apk.sha256"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.0.0-beta.4",
+      "latest_date": "2026-12-17T22:41:27Z",
+      "latest_body": "## What's New in 1.0.0-beta.4\n\n- **Languages:** Orion now speaks Russian, German, Chinese, Japanese, Arabic, Persian, Brazilian Portuguese, Spanish and Indonesian as well as English; choose one in Orion's settings (it follows your phone by default). Arabic and Persian read right to left. These are first translations, so tell us where a phrase sounds wrong\n- **Languages:** long translated texts shrink or take another line instead of being cut off, and last played, times and counts read as whole sentences in every language\n- **Orion FG:** a generated frame costs far less on Mali phones; in our tests on a Mali-G615 it takes about 2 to 3 ms at 720p, where it took 6 to 15 ms (half precision maths, a cheaper Fast level, and a pipeline cache so the engine starts in milliseconds)\n- **Orion FG:** a new GPU cost of a generated frame choice in the in-game menu (Auto, Full, Balanced, Fast)\n- **Orion FG:** a new Force the setting switch keeps the multiplier you chose, whatever the cost guard or the screen rate say (up to 4x)",
+      "channel": "prerelease",
+      "latest_apk_name": "Orion-v1.0.0-beta.4.apk",
+      "latest_apk_url": "https://github.com/GunaCharanTeja/Orion/releases/download/v1.0.0-beta.4/Orion-v1.0.0-beta.4.apk",
+      "latest_apk_size": 63495793,
+      "latest_apk_tag": "v1.0.0-beta.4",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator"
+    },
+    {
+      "id": "pravar37-yakuza-0-android-wrapper",
+      "name": "Yakuza 0 Wrapper",
+      "name_zh": "Yakuza 0 Wrapper（Winlator 启动器）",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "pravar37-yakuza-0-android-wrapper",
+      "family_label": "Yakuza 0 Wrapper",
+      "owner": "pravar37",
+      "repo": "pravar37/Yakuza-0-Android-Wrapper",
+      "repo_url": "https://github.com/pravar37/Yakuza-0-Android-Wrapper",
+      "homepage": "",
+      "description": "基于 Winlator 的《如龙 0》安卓启动器，内置画面预设、触屏控制与帧率切换，需自备游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "winlator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "translation",
+      "stars": 2,
+      "pushed_at": "2026-12-18T03:38:36Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.1",
+          "name": "Yakuza 0 Wrapper v0.1",
+          "date": "2026-12-18T03:38:36Z",
+          "body": "## Yakuza 0 Wrapper v0.1\n\nThis release adds a Mali-only graphics stack.\n\n- New Mali-only Vulkan wrapper: bionic-vulkan-wrapper v0.0.5r5 with BCn texture emulation.\n- New Mali-only DXVK-Sarek 1.11.1 Mali fix package.\n- Mali turns on `FORCE_BCN_EMULATION=1` and keeps `VK_EXT_extended_dynamic_state` blocked.\n- Mali keeps windowed mode and writes `graphics.ini` to both Yakuza0 and Yakuza0_GOG folders before launch.\n- Adreno and Snapdragon files and settings are unchanged.\n- The Mali path is new and still needs testing on Mali phones.\n- versionCode 18, versionName 0.1.\n\nAPK: `Yakuza0Wrapper-v0.1.apk`",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Yakuza0Wrapper-v0.1.apk",
+              "size": 648545127,
+              "url": "https://github.com/pravar37/Yakuza-0-Android-Wrapper/releases/download/v0.1/Yakuza0Wrapper-v0.1.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0-beta",
+          "name": "Yakuza 0 Wrapper v0 Beta",
+          "date": "2026-12-15T23:28:26Z",
+          "body": "## Yakuza 0 Wrapper v0 Beta\n\nFirst beta release of Yakuza 0 Wrapper for Android. This is beta software, so expect bugs. Report problems on the [Issues page](https://github.com/pravar37/Yakuza-0-Android-Wrapper/issues).\n\n### What is in this build\n- Simple home screen with one-tap launch.\n- Auto device detection and six graphics quality presets.\n- 30 FPS and 60 FPS switch on the home screen.\n- Touch controls for Yakuza 0 plus gamepad support.\n- Locked in-game Winlator menu.\n- Android back arrow opens a custom pause screen with **RESUME** and **EXIT TO HOME**.\n- Hidden cursor in game.\n- VSync, DXVK shader cache, and cutscene fixes for smoother play.\n\n### Fixes in this update\n- Fixed the false **Yakuza0.exe not found** error. The app now asks for all files access before you pick the game folder.\n- The app now finds `Yakuza0.exe` in subfolders, up to three levels deep.\n- A game folder inside a subfolder now works. The drive points to the folder that holds `Yakuza0.exe`.\n- Fixed a launch bug that opened the Winlator file manager instead of the game. The app now starts `Yakuza0.exe` directly.",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Yakuza0Wrapper-v0-beta.apk",
+              "size": 642551984,
+              "url": "https://github.com/pravar37/Yakuza-0-Android-Wrapper/releases/download/v0-beta/Yakuza0Wrapper-v0-beta.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.1",
+      "latest_date": "2026-12-18T03:38:36Z",
+      "latest_body": "## Yakuza 0 Wrapper v0.1\n\nThis release adds a Mali-only graphics stack.\n\n- New Mali-only Vulkan wrapper: bionic-vulkan-wrapper v0.0.5r5 with BCn texture emulation.\n- New Mali-only DXVK-Sarek 1.11.1 Mali fix package.\n- Mali turns on `FORCE_BCN_EMULATION=1` and keeps `VK_EXT_extended_dynamic_state` blocked.\n- Mali keeps windowed mode and writes `graphics.ini` to both Yakuza0 and Yakuza0_GOG folders before launch.\n- Adreno and Snapdragon files and settings are unchanged.\n- The Mali path is new and still needs testing on Mali phones.\n- versionCode 18, versionName 0.1.\n\nAPK: `Yakuza0Wrapper-v0.1.apk`",
+      "channel": "stable",
+      "latest_apk_name": "Yakuza0Wrapper-v0.1.apk",
+      "latest_apk_url": "https://github.com/pravar37/Yakuza-0-Android-Wrapper/releases/download/v0.1/Yakuza0Wrapper-v0.1.apk",
+      "latest_apk_size": 648545127,
+      "latest_apk_tag": "v0.1",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator"
+    },
+    {
+      "id": "sweard-banananative",
+      "name": "Banana Native NPU",
+      "name_zh": "Banana Native NPU（Switch 运行分支）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "sweard-banananative",
+      "family_label": "Banana Native NPU",
+      "owner": "sweard",
+      "repo": "sweard/BananaNative",
+      "repo_url": "https://github.com/sweard/BananaNative",
+      "homepage": "",
+      "description": "Banana Native 分支，加入 FSR 4 超分与 NPU 帧生成，面向骁龙 8 Elite Gen 5。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "switch"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "translation",
+      "stars": 1,
+      "pushed_at": "2026-12-17T12:10:20Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "npu-8e5-e0cafdcd",
+          "name": "Banana Native NPU for Snapdragon 8 Elite Gen 5 (8e5, e0cafdcd) — MLFI FG2 latency modes",
+          "date": "2026-12-17T12:10:04Z",
+          "body": "This Android 13+ preview for Snapdragon 8 Elite Gen 5 (SM8850, HTP v81) was built from commit [`e0cafdcd`](https://github.com/sweard/BananaNative/commit/e0cafdcdd2f19efe5770d90d3d3334c1474681cb).\n\n### MLFI FG2 frame generation\n\nSelect **MLFI FG2** under **Frame generation** to see **Frame generation latency**. Choose a global default in Settings or override it for one game from Game settings or the in-game panel. **Use global setting** clears the override.\n\n- **Default (balanced)** keeps the previous midpoint timing.\n- **Fast** lets a delayed original use the next available refresh after the generated frame.\n- **Instant** displays the original first and predicts the next intermediate frame. Fast motion can reveal prediction errors.\n- **Max Smooth** gives frame pacing more time, which can add input delay.\n\nThe latency setting is independent of NPU scheduling and does not affect Native FG or LSFG. This build also includes optional adaptive NPU scheduling with serial fallback and Vulkan command replay improvements. The MLFI FG2 model and all six FSR 4 models are unchanged.\n\n### Updating",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "banana-native-npu-e0cafdcd-8e5.apk",
+              "size": 134119830,
+              "url": "https://github.com/sweard/BananaNative/releases/download/npu-8e5-e0cafdcd/banana-native-npu-e0cafdcd-8e5.apk"
+            }
+          ]
+        },
+        {
+          "tag": "npu-8e5-70ae151e",
+          "name": "Banana Native NPU for Snapdragon 8 Elite Gen 5 (8e5, 70ae151e) — Native FG + MLFI FG2",
+          "date": "2026-12-17T02:17:42Z",
+          "body": "This Android 13+ preview for Snapdragon 8 Elite Gen 5 (SM8850, HTP v81) was built from a clean checkout of [70ae151e](https://github.com/sweard/BananaNative/commit/70ae151ed0fe569a4282aa23df0cd99304f5a278). The launcher and in-game overlay now show `android@70ae151` without the `+dirty` suffix.\n\n### Updating from the previous preview\n\nInstall the APK over [3fc1eeb1](https://github.com/sweard/BananaNative/releases/tag/npu-8e5-3fc1eeb1). Both builds use the same package ID (`dev.nxnative.android`) and signing certificate. The native libraries, NPU models and Vulkan shader translation version are unchanged. This update alone does not require another shader conversion.\n\nNative FG uses game motion vectors and depth on supported titles. MLFI FG2 remains the NPU frame generation option. The six FSR 4 upscaling models, NPU scheduling options and LSFG settings are unchanged.\n\n### Device check",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "banana-native-npu-70ae151e-8e5.apk",
+              "size": 144123478,
+              "url": "https://github.com/sweard/BananaNative/releases/download/npu-8e5-70ae151e/banana-native-npu-70ae151e-8e5.apk"
+            }
+          ]
+        },
+        {
+          "tag": "npu-8e5-3fc1eeb1",
+          "name": "Banana Native NPU for Snapdragon 8 Elite Gen 5 (8e5, 3fc1eeb1) — Native FG",
+          "date": "2026-12-16T12:51:44Z",
+          "body": "Android 13+ preview for Snapdragon 8 Elite Gen 5 (8e5, SM8850, HTP v81). You can install this APK over the [461e277b preview](https://github.com/sweard/BananaNative/releases/tag/npu-8e5-461e277b). Both use `dev.nxnative.android` and the same signing certificate.\n\n### Native FG with FSR 4\n\nIn *Fire Emblem Fortune's Weave* 1.1.1, select **FSR 4 (NPU)** for the upscaler and **Native FG** for frame generation. The NPU upscales the image. The GPU uses the game's motion vectors and depth to interpolate frames and composites the UI separately.\n\n- The Android build now includes the motion-vector, UI and scene-cut shaders. The previous preview fell back to LSFG when Native FG was selected and LSFG was available.\n- Native FG needs a supported game profile. **MLFI FG2** remains the 2× NPU interpolation option. The six FSR 4 graphs, NPU scheduling options and LSFG settings are unchanged.\n\n### Device verification",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "banana-native-npu-3fc1eeb1-8e5.apk",
+              "size": 147096625,
+              "url": "https://github.com/sweard/BananaNative/releases/download/npu-8e5-3fc1eeb1/banana-native-npu-3fc1eeb1-8e5.apk"
+            }
+          ]
+        },
+        {
+          "tag": "npu-8e5-461e277b",
+          "name": "Banana Native NPU for Snapdragon 8 Elite Gen 5 (8e5, 461e277b)",
+          "date": "2026-12-16T11:04:37Z",
+          "body": "Android 13+ test build for Snapdragon 8 Elite Gen 5 (8e5, SM8850, HTP v81). The package ID and signing certificate match the previous `46ee6b3a` preview. The APK includes all 13 previous game profiles and eight additional profiles.\n\n### What changed\n\n- **Vela v0.28.0** uses **MLFI FG2** for 2× NPU frame generation. Previous MLFI Fused and RIFE selections resolve to FG2. Off, Native FG and LSFG keep their settings. FG2 and all six FSR 4 upscaling graphs match the previous preview byte for byte.\n- **Auto** selects plan B. The host can submit upscaling and frame generation concurrently with 4 and 2 HVX threads respectively. Manual plans and serial fallback remain available.\n- FG2 pauses inference on still frames, checks for horizontal pans before declaring a scene cut and uses Edge Snap to refine motion boundaries.\n- At 120 Hz, frame pacing changes reduced long gaps in earlier Fire Emblem tests. Median original-frame submission-to-display latency rose by about 3 ms. Changes in 1% lows varied across runs.\n\n### Verification",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "banana-native-npu-461e277b-8e5.apk",
+              "size": 140831414,
+              "url": "https://github.com/sweard/BananaNative/releases/download/npu-8e5-461e277b/banana-native-npu-461e277b-8e5.apk"
+            }
+          ]
+        },
+        {
+          "tag": "npu-8e5-46ee6b3a",
+          "name": "Banana Native NPU for Snapdragon 8 Elite Gen 5 (8e5, 46ee6b3a)",
+          "date": "2026-12-13T04:28:12Z",
+          "body": "Android test build for Snapdragon 8 Elite Gen 5 (8e5, SM8850). This update keeps existing game code when changes to the Monolith frame rate detector cannot affect it.\n\n- *Fire Emblem Fortune's Weave* 1.1.1 can reuse its main program and 4:3 and 21:9 variants from the previous two NPU releases. The launcher checks the original module's SHA-256 before applying this rule.\n- Secondary modules in all games can reuse their code across these detector updates. *Xenoblade Chronicles 2 – Nintendo Switch 2 Edition* 3.0.1 still checks its main program for the frame pacing fix.\n- Existing shader libraries remain usable. The NPU models and native libraries are unchanged from `cda4916a`.\n\nOn an OPPO X9U, the signed APK passed 16 KB alignment checks and installed over `cda4916a`. The launcher checked both games again and accepted both existing packs. The nine module and variant keys and the Fire Emblem preparation record were unchanged. This check covered the launcher and cache reuse. Gameplay was not retested.\n\n**APK SHA-256** `43d14868dca49545de6d1f8a3156faf78c6efd24fa05946aba37ae9b7bfeb4c3`",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "banana-native-npu-46ee6b3a-8e5.apk",
+              "size": 112392366,
+              "url": "https://github.com/sweard/BananaNative/releases/download/npu-8e5-46ee6b3a/banana-native-npu-46ee6b3a-8e5.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "npu-8e5-e0cafdcd",
+      "latest_date": "2026-12-17T12:10:04Z",
+      "latest_body": "This Android 13+ preview for Snapdragon 8 Elite Gen 5 (SM8850, HTP v81) was built from commit [`e0cafdcd`](https://github.com/sweard/BananaNative/commit/e0cafdcdd2f19efe5770d90d3d3334c1474681cb).\n\n### MLFI FG2 frame generation\n\nSelect **MLFI FG2** under **Frame generation** to see **Frame generation latency**. Choose a global default in Settings or override it for one game from Game settings or the in-game panel. **Use global setting** clears the override.\n\n- **Default (balanced)** keeps the previous midpoint timing.\n- **Fast** lets a delayed original use the next available refresh after the generated frame.\n- **Instant** displays the original first and predicts the next intermediate frame. Fast motion can reveal prediction errors.\n- **Max Smooth** gives frame pacing more time, which can add input delay.\n\nThe latency setting is independent of NPU scheduling and does not affect Native FG or LSFG. This build also includes optional adaptive NPU scheduling with serial fallback and Vulkan command replay improvements. The MLFI FG2 model and all six FSR 4 models are unchanged.\n\n### Updating",
+      "channel": "prerelease",
+      "latest_apk_name": "banana-native-npu-e0cafdcd-8e5.apk",
+      "latest_apk_url": "https://github.com/sweard/BananaNative/releases/download/npu-8e5-e0cafdcd/banana-native-npu-e0cafdcd-8e5.apk",
+      "latest_apk_size": 134119830,
+      "latest_apk_tag": "npu-8e5-e0cafdcd",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ],
+      "subcategory": "nintendo"
+    },
+    {
+      "id": "zapiltar-kungfupandarecomp",
+      "name": "KungFuPandaRecomp",
+      "name_zh": "《功夫熊猫》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "zapiltar-kungfupandarecomp",
+      "family_label": "KungFuPandaRecomp",
+      "owner": "zapiltar",
+      "repo": "zapiltar/KungFuPandaRecomp",
+      "repo_url": "https://github.com/zapiltar/KungFuPandaRecomp",
+      "homepage": "",
+      "description": "《功夫熊猫》（Xbox 360）静态重编译到安卓 ARM64，需自备游戏转储。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "xbox360"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 1,
+      "pushed_at": "2026-12-16T21:58:26Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.0.1",
+          "name": "v0.0.1 (early preview)",
+          "date": "2026-12-16T03:04:33Z",
+          "body": "Early snapshot of the Android version for the AYN Thor.\n\n**What's in it**\n- App with Build, Controls and Graphics tabs: choose your own Kung Fu Panda disc image and build the game on the device (about 4 minutes on the Thor). The compiler is included in the APK, so no download is needed.\n- In-game menu with Start+Select: graphics settings, button bindings, FPS counter, quit to the app.\n- Audio fix: in-game sound no longer crackles.\n\n**Known limits**\n- Heavy scenes run around 13 fps on the Thor; the graphics emulation is being optimised.\n- Signed with a test key, so later versions may need a reinstall.\n\nThe APK contains no game code or data; you need your own copy of the game.",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "KungFuPandaRecomp-v0.0.1.apk",
+              "size": 70527203,
+              "url": "https://github.com/zapiltar/KungFuPandaRecomp/releases/download/v0.0.1/KungFuPandaRecomp-v0.0.1.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.0.1",
+      "latest_date": "2026-12-16T03:04:33Z",
+      "latest_body": "Early snapshot of the Android version for the AYN Thor.\n\n**What's in it**\n- App with Build, Controls and Graphics tabs: choose your own Kung Fu Panda disc image and build the game on the device (about 4 minutes on the Thor). The compiler is included in the APK, so no download is needed.\n- In-game menu with Start+Select: graphics settings, button bindings, FPS counter, quit to the app.\n- Audio fix: in-game sound no longer crackles.\n\n**Known limits**\n- Heavy scenes run around 13 fps on the Thor; the graphics emulation is being optimised.\n- Signed with a test key, so later versions may need a reinstall.\n\nThe APK contains no game code or data; you need your own copy of the game.",
+      "channel": "prerelease",
+      "latest_apk_name": "KungFuPandaRecomp-v0.0.1.apk",
+      "latest_apk_url": "https://github.com/zapiltar/KungFuPandaRecomp/releases/download/v0.0.1/KungFuPandaRecomp-v0.0.1.apk",
+      "latest_apk_size": 70527203,
+      "latest_apk_tag": "v0.0.1",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "microsoft"
+      ],
+      "subcategory": "microsoft"
+    },
+    {
+      "id": "chakeyy-p5r-android",
+      "name": "p5r-android",
+      "name_zh": "《女神异闻录 5 皇家版》安卓移植（优化分支）",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "chakeyy-p5r-android",
+      "family_label": "p5r-android",
+      "owner": "Chakeyy",
+      "repo": "Chakeyy/p5r-android",
+      "repo_url": "https://github.com/Chakeyy/p5r-android",
+      "homepage": "",
+      "description": "《女神异闻录 5 皇家版》安卓移植的优化分支，适配 Mali、Adreno、Xclipse 与 PowerVR，需自备转储。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "switch"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 48,
+      "pushed_at": "2026-12-17T16:24:17Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.6.0",
+          "name": "Persona 5 Royal for Android v0.6.0",
+          "date": "2026-12-17T13:17:14Z",
+          "body": "## Persona 5 Royal for Android - v0.6.0\n\nFirst public release of the optimized fork (`Chakeyy/p5r-android`), built on top of upstream `v0.5.13`.\n\n> **No game files, assets, shaders, firmware, or console keys are included in these APKs.** You must supply your own legally dumped **Persona 5 Royal `1.0.0`** base game (`.nsp` or `.xci`) and `prod.keys`.\n\n### Which APK Should I Download?\n\n> [!TIP]\n> **Start with `p5r-v0.6.0.apk`.** Only try `legacy` if the normal build crashes or has visual glitches on your device.\n\n| APK | Who it's for | Notes |\n|---|---|---|\n| **[`p5r-v0.6.0.apk`](https://github.com/Chakeyy/p5r-android/releases/download/v0.6.0/p5r-v0.6.0.apk)** (**Recommended**) | **Almost everyone** | Full `v0.6.0` build with all performance, graphics, memory, and audio upgrades |\n| **[`p5r-v0.6.0.legacy.apk`](https://github.com/Chakeyy/p5r-android/releases/download/v0.6.0/p5r-v0.6.0.legacy.apk)** *(Fallback)* | **Only if normal glitches or crashes** | Older `c8.1` engine with the new `v0.6.0` launcher and touch controls (`P5R Legacy`) |\n\nBoth APKs install side by side and share your saves, mods, and `shaders.pak` (with separate shader pipeline caches).",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "p5r-v0.6.0.apk",
+              "size": 4122632,
+              "url": "https://github.com/Chakeyy/p5r-android/releases/download/v0.6.0/p5r-v0.6.0.apk"
+            },
+            {
+              "name": "p5r-v0.6.0.legacy.apk",
+              "size": 3954696,
+              "url": "https://github.com/Chakeyy/p5r-android/releases/download/v0.6.0/p5r-v0.6.0.legacy.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.6.0",
+      "latest_date": "2026-12-17T13:17:14Z",
+      "latest_body": "## Persona 5 Royal for Android - v0.6.0\n\nFirst public release of the optimized fork (`Chakeyy/p5r-android`), built on top of upstream `v0.5.13`.\n\n> **No game files, assets, shaders, firmware, or console keys are included in these APKs.** You must supply your own legally dumped **Persona 5 Royal `1.0.0`** base game (`.nsp` or `.xci`) and `prod.keys`.\n\n### Which APK Should I Download?\n\n> [!TIP]\n> **Start with `p5r-v0.6.0.apk`.** Only try `legacy` if the normal build crashes or has visual glitches on your device.\n\n| APK | Who it's for | Notes |\n|---|---|---|\n| **[`p5r-v0.6.0.apk`](https://github.com/Chakeyy/p5r-android/releases/download/v0.6.0/p5r-v0.6.0.apk)** (**Recommended**) | **Almost everyone** | Full `v0.6.0` build with all performance, graphics, memory, and audio upgrades |\n| **[`p5r-v0.6.0.legacy.apk`](https://github.com/Chakeyy/p5r-android/releases/download/v0.6.0/p5r-v0.6.0.legacy.apk)** *(Fallback)* | **Only if normal glitches or crashes** | Older `c8.1` engine with the new `v0.6.0` launcher and touch controls (`P5R Legacy`) |\n\nBoth APKs install side by side and share your saves, mods, and `shaders.pak` (with separate shader pipeline caches).",
+      "channel": "stable",
+      "latest_apk_name": "p5r-v0.6.0.apk",
+      "latest_apk_url": "https://github.com/Chakeyy/p5r-android/releases/download/v0.6.0/p5r-v0.6.0.apk",
+      "latest_apk_size": 4122632,
+      "latest_apk_tag": "v0.6.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ],
+      "subcategory": "nintendo"
+    },
+    {
+      "id": "plazascristofher-panlith-launcher",
+      "name": "Panlith Launcher",
+      "name_zh": "Panlith Launcher（Minecraft Java 启动器）",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "plazascristofher-panlith-launcher",
+      "family_label": "Panlith Launcher",
+      "owner": "PlazasCristofher",
+      "repo": "PlazasCristofher/Panlith-Launcher",
+      "repo_url": "https://github.com/PlazasCristofher/Panlith-Launcher",
+      "homepage": "",
+      "description": "Zalith Launcher 2 的 PanVK 分支，在安卓上运行 Minecraft Java 版。",
+      "official": false,
+      "source": "github",
+      "kind": "frontend",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": null,
+      "stars": 3,
+      "pushed_at": "2026-10-22T03:16:13Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "PanVK-Build",
+          "name": "Panlith Launcher - Final and Only Release ",
+          "date": "2026-10-21T02:12:54Z",
+          "body": "Panlith Launcher — experimental PanVK build final and Only Release\nWorks:\n- Offline accounts\n- PanVK via Basalt plugin (Mali), no root\n- MC 26.x Vulkan + Zink paths on tested device (see README)\n\nDoes NOT work in this build:\n- Microsoft / premium Minecraft login\n- CurseForge in-launcher downloads\n\nInstall Basalt Driver separately. Unofficial fork of Zalith Launcher 2 (GPL-3.0).\n\nMaintenance note\n\nThis fork is a proof of concept. I do not plan to keep Panlith fully updated\nwith every upstream Zalith release.\n\nThe goal was to show that PanVK can be loaded as a plugin on a modified\nlauncher—without root and without replacing the system Vulkan driver.\n\nThank you for your understanding.\n\nIf the Zalith Launcher 2 team finds this approach useful, I would be glad\nto see the method (or an improved version of it) considered for upstream.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "PanlithLauncher-v1-Final-arm64-v8a.apk",
+              "size": 180693361,
+              "url": "https://github.com/PlazasCristofher/Panlith-Launcher/releases/download/PanVK-Build/PanlithLauncher-v1-Final-arm64-v8a.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "PanVK-Build",
+      "latest_date": "2026-10-21T02:12:54Z",
+      "latest_body": "Panlith Launcher — experimental PanVK build final and Only Release\nWorks:\n- Offline accounts\n- PanVK via Basalt plugin (Mali), no root\n- MC 26.x Vulkan + Zink paths on tested device (see README)\n\nDoes NOT work in this build:\n- Microsoft / premium Minecraft login\n- CurseForge in-launcher downloads\n\nInstall Basalt Driver separately. Unofficial fork of Zalith Launcher 2 (GPL-3.0).\n\nMaintenance note\n\nThis fork is a proof of concept. I do not plan to keep Panlith fully updated\nwith every upstream Zalith release.\n\nThe goal was to show that PanVK can be loaded as a plugin on a modified\nlauncher—without root and without replacing the system Vulkan driver.\n\nThank you for your understanding.\n\nIf the Zalith Launcher 2 team finds this approach useful, I would be glad\nto see the method (or an improved version of it) considered for upstream.",
+      "channel": "stable",
+      "latest_apk_name": "PanlithLauncher-v1-Final-arm64-v8a.apk",
+      "latest_apk_url": "https://github.com/PlazasCristofher/Panlith-Launcher/releases/download/PanVK-Build/PanlithLauncher-v1-Final-arm64-v8a.apk",
+      "latest_apk_size": 180693361,
+      "latest_apk_tag": "PanVK-Build",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "frontend"
+    },
+    {
+      "id": "moonskulleu-marvel-ultimate-alliance-android",
+      "name": "marvel-ultimate-alliance-android",
+      "name_zh": "《漫威终极联盟》安卓版",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "moonskulleu-marvel-ultimate-alliance-android",
+      "family_label": "marvel-ultimate-alliance-android",
+      "owner": "MoonSkulleu",
+      "repo": "MoonSkulleu/marvel-ultimate-alliance-android",
+      "repo_url": "https://github.com/MoonSkulleu/marvel-ultimate-alliance-android",
+      "homepage": "",
+      "description": "内嵌 PSX2（PCSX2 安卓移植）的单游戏包，运行《漫威终极联盟》PS2 版，需自备 BIOS 与 ROM。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "ps2"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "stars": 2,
+      "pushed_at": "2026-12-18T02:33:38Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v2.0.1",
+          "name": "v2.0.1 — fixes the .zip ROM import",
+          "date": "2026-12-18T02:33:38Z",
+          "body": "Fixes importing the ROM from a `.zip` when the file picker hides the file\nname — the bug reported while testing v2.0.0 (\"Not a valid ROM\" on a\nperfectly original USA dump).\n\n## What was wrong\n\nSome Android file providers (Downloads, Google Drive, WhatsApp…) hand out\ncontent URIs with **no file name in them**, e.g.\n`content://…document/msf%3A12345`. v2.0.0 recognised a `.zip` only from\nthat URI string, so with a hidden name it **hashed the whole archive**\ninstead of extracting the ISO inside — and the SHA-1 gate correctly\nrefused it, with no reason shown.\n\nYour ISO was never the problem: it is the original Redump USA dump\n(`627f726a19c651f12217aec3fa8c6ebca7427a7f`, verified on this side too).\n\n## Fixed in 2.0.1\n\n- A `.zip` is now detected from the provider's real file name and, when\n  even that is missing, from the file's first bytes (`PK` magic) — the\n  archive imports no matter which app or folder it is picked from\n- Archives whose image has an odd name or no stored size are handled: the\n  biggest file inside is extracted and the SHA-1 gate decides\n- A rejected file now always states the reason (it could previously show",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "marvel-ultimate-alliance-2.0.1.apk",
+              "size": 20049199,
+              "url": "https://github.com/MoonSkulleu/marvel-ultimate-alliance-android/releases/download/v2.0.1/marvel-ultimate-alliance-2.0.1.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v2.0.0",
+          "name": "v2.0.0 — PSX2 core (PCSX2), BIOS required",
+          "date": "2026-12-18T01:52:40Z",
+          "body": "The emulator core changed: the app now embeds **PSX2**, an Android port of\n**[PCSX2](https://github.com/PCSX2/pcsx2)**, with a real ARM64 recompiler —\n**much faster on the same phone** than the Play! core used by v1.0.x.\n\n## ⚠️ New requirement: a PS2 BIOS\n\nUnlike Play!, **PCSX2 cannot run without a BIOS**, and no open-source\nreplacement exists (the BIOS is proprietary Sony software). So:\n\n- you import **your own** BIOS dump, once — `.bin` files **or a `.zip`\n  containing them** all work\n- the BIOS is **never included** in the APK and never leaves your device\n- official dump guide: https://pcsx2.net/docs/setup/bios/\n\nWithout it the emulator cannot start any game.\n\n## What's new\n\n### Much faster core\n\n- PSX2/PCSX2 with an ARM64 recompiler replaces Play!\n- Android 8.0+ and a 64-bit (ARM64) device are now required\n  (v1.0.x ran on Android 5.0+ with any CPU)\n\n### Custom first-run screen\n\n- A single screen with **Import BIOS** and **Import ROM** buttons and a live\n  status for each (`.bin` / `.zip` for the BIOS, `.iso` / `.zip` for the ROM)\n- The **Play** button unlocks once both files are in — the game then boots\n  straight into *Marvel: Ultimate Alliance*, no menu",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "marvel-ultimate-alliance-2.0.0.apk",
+              "size": 20047919,
+              "url": "https://github.com/MoonSkulleu/marvel-ultimate-alliance-android/releases/download/v2.0.0/marvel-ultimate-alliance-2.0.0.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.2",
+          "name": "v1.0.2 — European disc supported",
+          "date": "2026-12-17T15:51:09Z",
+          "body": "Adds support for the European disc.\n\n## What's new\n\n### Europe ROM accepted\n\nThe verifier now accepts **both original Redump dumps** of the game:\n\n| Region | Serial | Size | SHA-1 |\n|---|---|---|---|\n| USA | SLUS-21374 | 2948825088 | `627f726a19c651f12217aec3fa8c6ebca7427a7f` |\n| Europe (En,It) | SLES-54123 | 2939748352 | `718480e19328d7597a1adbfea349c5eb827594b5` |\n\nThe European hash was taken from the file itself and cross-checked against\nthe Redump database (MD5 `e7df46fb47b5dc8626306702957d1f3f` and size match\nthe official entry), so a genuine European dump now passes verification.\n\nThe rejection dialog lists **both** accepted SHA-1 values, so it is clear\nwhich dumps are valid.\n\n## Unchanged\n\n- SHA-1 verification against the original disc before every boot\n- `.zip` import, `.iso` used in place without copying\n- boots straight into the game — no menu\n- fixed audio from v1.0.1 (one buffer per queue slot, 16-slot queue)\n\n## Notes\n\n- **The ROM and the BIOS are NOT included.** Import your own dumps; they\n  must match the hashes above.\n- This is the last Play!-based release: **v2.0.0 switches the emulator to\n  PSX2 (PCSX2)**, which is much faster but requires a PS2 BIOS file.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "marvel-ultimate-alliance-1.0.2.apk",
+              "size": 13740204,
+              "url": "https://github.com/MoonSkulleu/marvel-ultimate-alliance-android/releases/download/v1.0.2/marvel-ultimate-alliance-1.0.2.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.1",
+          "name": "v1.0.1 — Fixes the corrupted audio",
+          "date": "2026-12-17T14:54:23Z",
+          "body": "Fixes the broken audio, and makes the app lighter on weak devices.\n\n## What's fixed\n\n### Sound is no longer corrupted\nThe Android sound path of Play! handed **the same memory buffer** to all\nfive slots of the audio queue. Within the first second — while the audio\ndevice is still opening — the queue holds more than one chunk, and from\nthat point on the emulation thread was overwriting audio that was still\nbeing played. The result was the distorted/garbled sound you heard for the\nwhole session.\n\n- every queue slot now owns **its own copy** of the audio chunk\n- the slot counter is now **atomic**: it was written from two threads at\n  once (the emulation thread and the OpenSL callback), so updates were\n  being silently lost, which starved the queue\n- the queue holds **16 chunks instead of 5**, so the output can ride out\n  stalls (shader compilation, GC, scheduler) without dropping sound\n\n### Less audio lag\nThe stock build hands about **200 ms** of audio to the speaker per write.\nThat is now halved, so the sound sits much closer to the picture. The value\nis applied the first time the app runs and can still be overridden in",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "marvel-ultimate-alliance-1.0.1.apk",
+              "size": 13740457,
+              "url": "https://github.com/MoonSkulleu/marvel-ultimate-alliance-android/releases/download/v1.0.1/marvel-ultimate-alliance-1.0.1.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0",
+          "name": "v1.0.0 — Complete emulator APK (plays with only the ROM)",
+          "date": "2026-12-17T14:01:37Z",
+          "body": "A **complete APK** that runs *Marvel: Ultimate Alliance* (PS2) on Android.\nThe emulator is built **into the app** — install it, import your ROM and\nplay. **Nothing else to download.**\n\n## What's new\n\n### The emulator is now inside the app\n- Built on **[Play!](https://github.com/jpd002/Play-)** (PlayStation 2\n  emulator by Jean-Philip Desjardins, BSD 2-Clause), compiled into this\n  single APK — no second app to install\n- Ships `arm64-v8a`, `armeabi-v7a`, `x86` and `x86_64`\n- 14 MB, signed, Android 5.0+ with OpenGL ES 3.0 / Vulkan\n\n### Plays automatically — no menu\n- **First run:** the file picker opens by itself → choose your ROM → the\n  game boots straight away\n- **Every run after that:** opening the app **starts the game directly**\n- Exiting the game exits the app\n\n### Original-ROM verification (before every boot)\n- SHA-1 checked against the unmodified dump of the original disc\n  (Redump — SLUS-21374, 2948825088 bytes, MD5 `0fb65e2c3118026d76ab290cc05bc6a4`)\n- Expected SHA-1: `627f726a19c651f12217aec3fa8c6ebca7427a7f`\n- Corrupt, trimmed, patched or wrong-revision images are **rejected**,\n  showing the expected and the actual hash",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "marvel-ultimate-alliance-1.0.0.apk",
+              "size": 13738144,
+              "url": "https://github.com/MoonSkulleu/marvel-ultimate-alliance-android/releases/download/v1.0.0/marvel-ultimate-alliance-1.0.0.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v2.0.1",
+      "latest_date": "2026-12-18T02:33:38Z",
+      "latest_body": "Fixes importing the ROM from a `.zip` when the file picker hides the file\nname — the bug reported while testing v2.0.0 (\"Not a valid ROM\" on a\nperfectly original USA dump).\n\n## What was wrong\n\nSome Android file providers (Downloads, Google Drive, WhatsApp…) hand out\ncontent URIs with **no file name in them**, e.g.\n`content://…document/msf%3A12345`. v2.0.0 recognised a `.zip` only from\nthat URI string, so with a hidden name it **hashed the whole archive**\ninstead of extracting the ISO inside — and the SHA-1 gate correctly\nrefused it, with no reason shown.\n\nYour ISO was never the problem: it is the original Redump USA dump\n(`627f726a19c651f12217aec3fa8c6ebca7427a7f`, verified on this side too).\n\n## Fixed in 2.0.1\n\n- A `.zip` is now detected from the provider's real file name and, when\n  even that is missing, from the file's first bytes (`PK` magic) — the\n  archive imports no matter which app or folder it is picked from\n- Archives whose image has an odd name or no stored size are handled: the\n  biggest file inside is extracted and the SHA-1 gate decides\n- A rejected file now always states the reason (it could previously show",
+      "channel": "stable",
+      "latest_apk_name": "marvel-ultimate-alliance-2.0.1.apk",
+      "latest_apk_url": "https://github.com/MoonSkulleu/marvel-ultimate-alliance-android/releases/download/v2.0.1/marvel-ultimate-alliance-2.0.1.apk",
+      "latest_apk_size": 20049199,
+      "latest_apk_tag": "v2.0.1",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "sony"
+      ],
+      "subcategory": "sony"
+    },
+    {
+      "id": "lockinflow-sudo-bitcaster",
+      "name": "BitCaster",
+      "name_zh": "BitCaster（NES/GB/GBC 模拟器）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "lockinflow-sudo-bitcaster",
+      "family_label": "BitCaster",
+      "owner": "lockinflow-sudo",
+      "repo": "lockinflow-sudo/bitcaster",
+      "repo_url": "https://github.com/lockinflow-sudo/bitcaster",
+      "homepage": "",
+      "description": "安卓上的 NES、Game Boy 与 GBC 模拟器，支持投屏到电视并用手柄游玩。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "nes",
+        "gb",
+        "gbc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "stars": 0,
+      "pushed_at": "2026-12-17T18:04:53Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.2.9",
+          "name": "BitCaster 0.2.9",
+          "date": "2026-12-17T18:04:51Z",
+          "body": "The first public release of BitCaster. Play your own NES, Game Boy and Game Boy Color games on your Android device, or cast to a TV and use the device as the controller.\n\n## Install\n\n1. On your Android device, download **BitCaster-0.2.9.apk** below.\n2. Open it and allow installs from your browser if Android asks.\n3. Tap **+ Add** and pick a game. BitCaster doesn't include any. To try it right away, download our test game, [Robot Hop](https://github.com/lockinflow-sudo/bitcaster/blob/main/demo/README.md).\n\nYou need Android 10 or newer, a 64-bit ARM processor and a touchscreen.\n\n**Uninstalling BitCaster deletes its games and saves.** To update later, install the new version over the old one.\n\n## Good to know\n\n- Tested on a Samsung Galaxy S24 Ultra, including casting to a Roku TV. [Tell us how it runs on yours](https://github.com/lockinflow-sudo/bitcaster/issues/new/choose).\n- It doesn't ask for internet access.\n- There are no automatic updates. Check back here for new versions.\n\n## Check your download\n\nSHA-256: `c56aff50f307eb69c07cf11184fade73af224c8a9d22a2cf38d23ea6e7747f95`\n\n## Source and licenses",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "BitCaster-0.2.9.apk",
+              "size": 8233875,
+              "url": "https://github.com/lockinflow-sudo/bitcaster/releases/download/v0.2.9/BitCaster-0.2.9.apk"
+            }
+          ]
+        },
+        {
+          "tag": "cores-1",
+          "name": "Emulator cores 1",
+          "date": "2026-12-17T16:35:52Z",
+          "body": "The emulator cores BitCaster is built with. This isn't the app: `scripts/fetch-cores.sh` downloads these files for you.\n\n- **FCEUmm** (NES), GPL-2.0 or later, from [libretro-fceumm `fb919fb`](https://github.com/libretro/libretro-fceumm/tree/fb919fb6fa881aaa6279b765d480220579e5c606)\n- **Gambatte** (Game Boy, Game Boy Color), GPL-2.0, from [gambatte-libretro `b14881d`](https://github.com/libretro/gambatte-libretro/tree/b14881d382d251c75dcf465ccc9e0f1e1bb39ca9)\n\nThese are unmodified libretro builds. Their source code and licenses are in the two `.tar.gz` files.\n",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "arm64-v8a-libfceumm_libretro_android.so",
+              "size": 2894928,
+              "url": "https://github.com/lockinflow-sudo/bitcaster/releases/download/cores-1/arm64-v8a-libfceumm_libretro_android.so"
+            },
+            {
+              "name": "arm64-v8a-libgambatte_libretro_android.so",
+              "size": 3342216,
+              "url": "https://github.com/lockinflow-sudo/bitcaster/releases/download/cores-1/arm64-v8a-libgambatte_libretro_android.so"
+            },
+            {
+              "name": "fceumm-source-fb919fb.tar.gz",
+              "size": 1140048,
+              "url": "https://github.com/lockinflow-sudo/bitcaster/releases/download/cores-1/fceumm-source-fb919fb.tar.gz"
+            },
+            {
+              "name": "gambatte-source-b14881d.tar.gz",
+              "size": 1068155,
+              "url": "https://github.com/lockinflow-sudo/bitcaster/releases/download/cores-1/gambatte-source-b14881d.tar.gz"
+            },
+            {
+              "name": "x86_64-libfceumm_libretro_android.so",
+              "size": 2888768,
+              "url": "https://github.com/lockinflow-sudo/bitcaster/releases/download/cores-1/x86_64-libfceumm_libretro_android.so"
+            },
+            {
+              "name": "x86_64-libgambatte_libretro_android.so",
+              "size": 3361952,
+              "url": "https://github.com/lockinflow-sudo/bitcaster/releases/download/cores-1/x86_64-libgambatte_libretro_android.so"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.2.9",
+      "latest_date": "2026-12-17T18:04:51Z",
+      "latest_body": "The first public release of BitCaster. Play your own NES, Game Boy and Game Boy Color games on your Android device, or cast to a TV and use the device as the controller.\n\n## Install\n\n1. On your Android device, download **BitCaster-0.2.9.apk** below.\n2. Open it and allow installs from your browser if Android asks.\n3. Tap **+ Add** and pick a game. BitCaster doesn't include any. To try it right away, download our test game, [Robot Hop](https://github.com/lockinflow-sudo/bitcaster/blob/main/demo/README.md).\n\nYou need Android 10 or newer, a 64-bit ARM processor and a touchscreen.\n\n**Uninstalling BitCaster deletes its games and saves.** To update later, install the new version over the old one.\n\n## Good to know\n\n- Tested on a Samsung Galaxy S24 Ultra, including casting to a Roku TV. [Tell us how it runs on yours](https://github.com/lockinflow-sudo/bitcaster/issues/new/choose).\n- It doesn't ask for internet access.\n- There are no automatic updates. Check back here for new versions.\n\n## Check your download\n\nSHA-256: `c56aff50f307eb69c07cf11184fade73af224c8a9d22a2cf38d23ea6e7747f95`\n\n## Source and licenses",
+      "channel": "stable",
+      "latest_apk_name": "BitCaster-0.2.9.apk",
+      "latest_apk_url": "https://github.com/lockinflow-sudo/bitcaster/releases/download/v0.2.9/BitCaster-0.2.9.apk",
+      "latest_apk_size": 8233875,
+      "latest_apk_tag": "v0.2.9",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ],
+      "subcategory": "nintendo"
+    },
+    {
+      "id": "rarevogel-graffiti",
+      "name": "Graffiti",
+      "name_zh": "Graffiti（Palm OS 模拟器）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "rarevogel-graffiti",
+      "family_label": "Graffiti",
+      "owner": "rarevogel",
+      "repo": "rarevogel/graffiti",
+      "repo_url": "https://github.com/rarevogel/graffiti",
+      "homepage": "",
+      "description": "基于 CloudpilotEmu 的 Palm OS 模拟器，浏览器与安卓双端，需自备 ROM。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "palm"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "stars": 0,
+      "pushed_at": "2026-12-17T21:26:48Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "1.0",
+          "name": "Graffiti 1.0",
+          "date": "2026-12-17T21:26:48Z",
+          "body": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Graffiti.apk",
+              "size": 1229657,
+              "url": "https://github.com/rarevogel/graffiti/releases/download/1.0/Graffiti.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "1.0",
+      "latest_date": "2026-12-17T21:26:48Z",
+      "latest_body": "",
+      "channel": "stable",
+      "latest_apk_name": "Graffiti.apk",
+      "latest_apk_url": "https://github.com/rarevogel/graffiti/releases/download/1.0/Graffiti.apk",
+      "latest_apk_size": 1229657,
+      "latest_apk_tag": "1.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "mobile-legacy"
+      ],
+      "subcategory": "mobile-legacy"
+    },
+    {
+      "id": "hufurfufur-64xgp2",
+      "name": "64xGP2",
+      "name_zh": "《Grand Prix 2》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "hufurfufur-64xgp2",
+      "family_label": "64xGP2",
+      "owner": "hufurfufur",
+      "repo": "hufurfufur/64xGP2",
+      "repo_url": "https://github.com/hufurfufur/64xGP2",
+      "homepage": "",
+      "description": "《Grand Prix 2》（1996）ARM64 安卓移植/重编译，需自备游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 0,
+      "pushed_at": "2026-12-17T17:41:10Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.5",
+          "name": "v0.5, 64xGP2",
+          "date": "2026-12-17T17:41:10Z",
+          "body": "**64xGP2 v0.5** is an unofficial ARM64 Android port of *Grand Prix 2* (no copyrighted game files included) featuring a locked 25.6 FPS in High Res (640x480) on tested hardware (Realme C55 / Helio G88), working camera toggle, `PAUSE`, `PIT / MENU`, touch controls, an English/Turkish launcher, and built-in crash logging (`gp2_crash.txt`).\n\n*Known issue:* The experimental rotating cockpit wheel (off by default) may briefly flicker and slightly overlap part of the cockpit LCD display.\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "64xGP2-v0.5-arm64.apk",
+              "size": 8643767,
+              "url": "https://github.com/hufurfufur/64xGP2/releases/download/v0.5/64xGP2-v0.5-arm64.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.5",
+      "latest_date": "2026-12-17T17:41:10Z",
+      "latest_body": "**64xGP2 v0.5** is an unofficial ARM64 Android port of *Grand Prix 2* (no copyrighted game files included) featuring a locked 25.6 FPS in High Res (640x480) on tested hardware (Realme C55 / Helio G88), working camera toggle, `PAUSE`, `PIT / MENU`, touch controls, an English/Turkish launcher, and built-in crash logging (`gp2_crash.txt`).\n\n*Known issue:* The experimental rotating cockpit wheel (off by default) may briefly flicker and slightly overlap part of the cockpit LCD display.\n",
+      "channel": "stable",
+      "latest_apk_name": "64xGP2-v0.5-arm64.apk",
+      "latest_apk_url": "https://github.com/hufurfufur/64xGP2/releases/download/v0.5/64xGP2-v0.5-arm64.apk",
+      "latest_apk_size": 8643767,
+      "latest_apk_tag": "v0.5",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "pc"
+    },
+    {
+      "id": "wndwsqrrl-tigerwoods05-recomp",
+      "name": "TigerWoods05-recomp",
+      "name_zh": "《泰格伍兹 PGA TOUR 2005》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "wndwsqrrl-tigerwoods05-recomp",
+      "family_label": "TigerWoods05-recomp",
+      "owner": "Wndwsqrrl",
+      "repo": "Wndwsqrrl/TigerWoods05-recomp",
+      "repo_url": "https://github.com/Wndwsqrrl/TigerWoods05-recomp",
+      "homepage": "",
+      "description": "《泰格伍兹 PGA TOUR 2005》（Xbox）静态重编译到安卓 ARM64，需自备游戏。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "xbox"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 1,
+      "pushed_at": "2026-12-17T21:01:51Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "name": "v1.0.0 – Initial release",
+          "date": "2026-12-17T17:27:04Z",
+          "body": "The first release of a native port of **Tiger Woods PGA TOUR 2005** (Original Xbox, 2004) for Windows, Linux and Android, made by static recompilation. No emulator.\n\n> **You need your own copy of the game:** the **Original Xbox** disc, North American (NTSC-U) version. These downloads contain no game data. The PlayStation 2 disc does not work.\n\n## Downloads\n\n| File | For |\n|---|---|\n| `TigerWoods05-Win64.zip` | Windows 10 / 11, 64-bit |\n| `TigerWoods05-Linux-x86_64.tar.gz` | Linux x86_64 (glibc 2.38 or newer, such as Ubuntu 24.04) |\n| `TigerWoods05-Android-arm64.apk` | Android 10 or newer, 64-bit ARM. Early: tested on one tablet |\n| `SHA256SUMS.txt` | Checksums |\n\n## Getting started\n\n1. Download the file for your system and unpack it into a folder of its own (on Android, install the APK).\n2. Run `tw2005.exe` (Linux: `./tw2005`).\n3. Choose your disc image (`.iso` or `.xiso`) when it asks. It is unpacked once, then the game starts.\n\nYou need about 3 GB free and a graphics card with OpenGL 3.3. No launcher or extraction tool is needed. If you use [RecompLauncher](https://recomplauncher.com), add the folder there instead and pick your image.\n\n## What works",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 285,
+              "url": "https://github.com/Wndwsqrrl/TigerWoods05-recomp/releases/download/v1.0.0/SHA256SUMS.txt"
+            },
+            {
+              "name": "TigerWoods05-Android-arm64.apk",
+              "size": 9378142,
+              "url": "https://github.com/Wndwsqrrl/TigerWoods05-recomp/releases/download/v1.0.0/TigerWoods05-Android-arm64.apk"
+            },
+            {
+              "name": "TigerWoods05-Linux-x86_64.tar.gz",
+              "size": 11374461,
+              "url": "https://github.com/Wndwsqrrl/TigerWoods05-recomp/releases/download/v1.0.0/TigerWoods05-Linux-x86_64.tar.gz"
+            },
+            {
+              "name": "TigerWoods05-Win64.zip",
+              "size": 11835427,
+              "url": "https://github.com/Wndwsqrrl/TigerWoods05-recomp/releases/download/v1.0.0/TigerWoods05-Win64.zip"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.0.0",
+      "latest_date": "2026-12-17T17:27:04Z",
+      "latest_body": "The first release of a native port of **Tiger Woods PGA TOUR 2005** (Original Xbox, 2004) for Windows, Linux and Android, made by static recompilation. No emulator.\n\n> **You need your own copy of the game:** the **Original Xbox** disc, North American (NTSC-U) version. These downloads contain no game data. The PlayStation 2 disc does not work.\n\n## Downloads\n\n| File | For |\n|---|---|\n| `TigerWoods05-Win64.zip` | Windows 10 / 11, 64-bit |\n| `TigerWoods05-Linux-x86_64.tar.gz` | Linux x86_64 (glibc 2.38 or newer, such as Ubuntu 24.04) |\n| `TigerWoods05-Android-arm64.apk` | Android 10 or newer, 64-bit ARM. Early: tested on one tablet |\n| `SHA256SUMS.txt` | Checksums |\n\n## Getting started\n\n1. Download the file for your system and unpack it into a folder of its own (on Android, install the APK).\n2. Run `tw2005.exe` (Linux: `./tw2005`).\n3. Choose your disc image (`.iso` or `.xiso`) when it asks. It is unpacked once, then the game starts.\n\nYou need about 3 GB free and a graphics card with OpenGL 3.3. No launcher or extraction tool is needed. If you use [RecompLauncher](https://recomplauncher.com), add the folder there instead and pick your image.\n\n## What works",
+      "channel": "stable",
+      "latest_apk_name": "TigerWoods05-Android-arm64.apk",
+      "latest_apk_url": "https://github.com/Wndwsqrrl/TigerWoods05-recomp/releases/download/v1.0.0/TigerWoods05-Android-arm64.apk",
+      "latest_apk_size": 9378142,
+      "latest_apk_tag": "v1.0.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "microsoft"
+      ],
+      "subcategory": "microsoft"
     }
   ],
-  "count": 953
+  "count": 964
 }

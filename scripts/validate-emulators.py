@@ -46,7 +46,10 @@ DEAD_SOURCES = {"yuzu-official", "citron-emulator",
                 "monty786-dev-winlator-wine-look-changer-win4wine-android-",
                 # 2026-12-17：每日刷新标了 CrownParkComputing/akka-arrh-recomp（dead_auto）。
                 # 按 repo 全名实测 GitHub API 404，确认删库或转私有，同步清单。
-                "crownparkcomputing-akka-arrh-recomp"}
+                "crownparkcomputing-akka-arrh-recomp",
+                # 2026-12-18：每日刷新标了 Quor-a/Seltran-Emulator、rupeex/rupeex（dead_auto）。
+                # 按 repo 全名实测 GitHub API 均 404，确认删库或转私有，同步清单。
+                "quor-a-seltran-emulator", "rupeex-rupeex"}
 # 注：2026-12-12 曾把法律 A 档 5 条（game-data-pack）登进本清单做下架，
 # 12-12 晚经用户裁决反悔恢复（不上架平台，策展卫生前提不成立，库完整性优先）。
 # 清单只登记「仓库确实打不开」的条目——法律处置如需做，应走 status/dead_reason
