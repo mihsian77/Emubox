@@ -20,7 +20,7 @@ PLAT_ZH = {
     "ps4": "PS4", "nes": "NES", "visual-novel": "视觉小说", "dos": "DOS",
     "java-me": "J2ME", "arcade": "街机", "terminal": "终端", "wii": "Wii",
     "wiiu": "Wii U", "psp": "PSP", "xbox": "Xbox", "symbian": "Symbian",
-    "multi": "多平台", "windows-mobile": "WP", "ios": "iOS", "gb": "GB",
+    "multi": "多平台", "windows-mobile": "WP", "palm": "Palm", "ios": "iOS", "gb": "GB",
 }
 
 
