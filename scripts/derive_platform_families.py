@@ -43,6 +43,8 @@ FAMILIES = {
     }),
     "mobile-legacy": ("老移动系统", {
         "java-me", "symbian", "brew", "windows-mobile", "zeebo", "bada",
+        # 2026-12-18：收录 Graffiti（Palm OS 模拟器），补 palm
+        "palm",
     }),
     "pc": ("PC 与移动端", {"windows-pc", "ios", "macos", "web", "android"}),
 }
