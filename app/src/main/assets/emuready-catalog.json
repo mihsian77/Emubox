@@ -1,12 +1,12 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T22:41:48Z",
+ "generated_at": "2026-12-18T22:39:12Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
-  "devices": 864,
+  "devices": 866,
   "brands": 55,
-  "socs": 222,
+  "socs": 223,
   "systems": 21,
   "emulators": 53
  },
@@ -191,7 +191,7 @@
    "modelName": "Thor Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 1650,
+   "listingsCount": 1655,
    "keys": [
     "thormax",
     "aynthormax"
@@ -1408,6 +1408,17 @@
    ]
   },
   {
+   "id": "8ab65276-3acf-4852-ac20-15b40e9279ec",
+   "modelName": "Hot 30",
+   "brandName": "Infinix",
+   "socName": "Helio G88",
+   "listingsCount": 18,
+   "keys": [
+    "hot30",
+    "infinixhot30"
+   ]
+  },
+  {
    "id": "3b467c8c-da7d-4b23-95af-4a5459c2d0bd",
    "modelName": "Redmi 12",
    "brandName": "Xiaomi",
@@ -1416,17 +1427,6 @@
    "keys": [
     "redmi12",
     "xiaomiredmi12"
-   ]
-  },
-  {
-   "id": "8ab65276-3acf-4852-ac20-15b40e9279ec",
-   "modelName": "Hot 30",
-   "brandName": "Infinix",
-   "socName": "Helio G88",
-   "listingsCount": 17,
-   "keys": [
-    "hot30",
-    "infinixhot30"
    ]
   },
   {
@@ -5434,6 +5434,17 @@
    ]
   },
   {
+   "id": "23dbca9b-d055-443d-ad1f-777cccff74ed",
+   "modelName": "15T",
+   "brandName": "OnePlus",
+   "socName": "Snapdragon 8 Elite Gen 5",
+   "listingsCount": 1,
+   "keys": [
+    "15t",
+    "oneplus15t"
+   ]
+  },
+  {
    "id": "1ea1e0f2-ebb8-4225-92ca-2a18f95c1d54",
    "modelName": "7T",
    "brandName": "OnePlus",
@@ -5948,6 +5959,17 @@
    "keys": [
     "pocof4gt",
     "xiaomipocof4gt"
+   ]
+  },
+  {
+   "id": "5f7d9bb4-5d0f-48b7-8320-d59081f30158",
+   "modelName": "Redmi 15 5G",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 6s Gen 3",
+   "listingsCount": 1,
+   "keys": [
+    "redmi155g",
+    "xiaomiredmi155g"
    ]
   },
   {
@@ -8712,6 +8734,17 @@
    ]
   },
   {
+   "id": "cd0a2fa1-c884-48b9-8607-adf58682271e",
+   "modelName": "A57",
+   "brandName": "Samsung",
+   "socName": "Exynos 1680",
+   "listingsCount": 0,
+   "keys": [
+    "a57",
+    "samsunga57"
+   ]
+  },
+  {
    "id": "008d1e11-c23c-46f6-a2a7-e4ff01c334c9",
    "modelName": "Galaxy J3 (2016)",
    "brandName": "Samsung",
@@ -9614,17 +9647,6 @@
    ]
   },
   {
-   "id": "5f7d9bb4-5d0f-48b7-8320-d59081f30158",
-   "modelName": "Redmi 15 5G",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 6s Gen 3",
-   "listingsCount": 0,
-   "keys": [
-    "redmi155g",
-    "xiaomiredmi155g"
-   ]
-  },
-  {
    "id": "350e19b4-c668-49b1-a746-1ecab20d6547",
    "modelName": "Redmi Note 12 Pro 5G (6GB)",
    "brandName": "Xiaomi",
@@ -9692,7 +9714,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6378,
+   "listings": 6380,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9705,7 +9727,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3440,
+   "listings": 3441,
    "description": ""
   },
   {
@@ -9718,7 +9740,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2050,
+   "listings": 2054,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -10304,16 +10326,16 @@
    "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
   },
   {
-   "id": "28ec9d2a-3a33-4741-a6a6-124faac202ed",
-   "name": "XBSX2",
-   "logo": "xbsx2.png",
+   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
+   "name": "Xendroid+",
+   "logo": "xendroid-plus.webp",
    "repositoryUrl": "",
    "officialUrl": "",
    "androidRepoUrl": "",
    "systems": [
-    "sony_playstation_2"
+    "microsoft_xbox_360"
    ],
-   "listings": 0,
+   "listings": 1,
    "description": ""
   },
   {
@@ -10325,6 +10347,19 @@
    "androidRepoUrl": "",
    "systems": [
     "microsoft_xbox"
+   ],
+   "listings": 0,
+   "description": ""
+  },
+  {
+   "id": "28ec9d2a-3a33-4741-a6a6-124faac202ed",
+   "name": "XBSX2",
+   "logo": "xbsx2.png",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "sony_playstation_2"
    ],
    "listings": 0,
    "description": ""
@@ -10343,17 +10378,17 @@
    "description": ""
   },
   {
-   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
-   "name": "Xendroid+",
-   "logo": "xendroid-plus.webp",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
+   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
+   "name": "touchHLE",
+   "logo": "touchhle.webp",
+   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
+   "officialUrl": "https://github.com/touchHLE/touchHLE",
+   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
    "systems": [
-    "microsoft_xbox_360"
+    "apple_ios"
    ],
    "listings": 0,
-   "description": ""
+   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
   },
   {
    "id": "d50f4cbd-baaf-47a0-a1e4-b1bf93e0edcf",
@@ -10367,19 +10402,6 @@
    ],
    "listings": 0,
    "description": ""
-  },
-  {
-   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
-   "name": "touchHLE",
-   "logo": "touchhle.webp",
-   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
-   "officialUrl": "https://github.com/touchHLE/touchHLE",
-   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
-   "systems": [
-    "apple_ios"
-   ],
-   "listings": 0,
-   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
   }
  ]
 }
