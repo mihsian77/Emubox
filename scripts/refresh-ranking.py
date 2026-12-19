@@ -329,6 +329,9 @@ def main():
         "Renderer": "渲染器", "Wrapper": "Wrapper", "Começar com DXVK; testar VKD3D apenas para DirectX 12":
         "先用 DXVK；仅 DirectX 12 游戏再试 VKD3D", "Resolução": "分辨率", "1280×720 ou nativa reduzida": "1280×720 或降低原生分辨率",
         "Box64": "Box64", "Preset padrão do projeto antes de ajustar manualmente": "先保持项目默认预设，再手动微调",
+        # 12-19 审计抓到 Mali 入门配置两处短句漏译（旧表只配了长句版）
+        "Preset padrão do projeto": "项目默认预设",
+        "1280×720 para o primeiro teste": "1280×720（先试这个分辨率）",
         "Áudio": "音频", "ALSA como primeira tentativa": "首选 ALSA",
         "Vortek / driver do sistema": "Vortek / 系统驱动", "Vortek / driver de sistema": "Vortek / 系统驱动",
         "Vulkan com fallback OpenGL": "Vulkan，必要时回退 OpenGL",

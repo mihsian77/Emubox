@@ -1,6 +1,6 @@
 {
   "version": "1.1.2",
-  "updated_at": "2026-12-09T04:34:41Z",
+  "updated_at": "2026-12-19T14:14:45Z",
   "description": "EmuHub 驱动仓库注册表，按 GPU 厂商/架构/型号自动分类匹配",
   "repositories": [
     {
@@ -1399,8 +1399,8 @@
       "gpu_vendor": "mali",
       "gpu_arch": [
         "bifrost",
-        "valhall",
-        "csf"
+        "valhall-v9",
+        "valhall-v10"
       ],
       "gpu_models": [
         "G31",
@@ -1644,8 +1644,7 @@
       "api_url": "https://api.github.com/repos/faux123/panvk-faux123-driver-pixel7/releases",
       "gpu_vendor": "mali",
       "gpu_arch": [
-        "G710",
-        "G715"
+        "valhall-v10"
       ],
       "gpu_models": [
         "g710",
@@ -1680,7 +1679,7 @@
       "api_url": "https://api.github.com/repos/faux123/panvk-faux123-driver-rp4pro/releases",
       "gpu_vendor": "mali",
       "gpu_arch": [
-        "G77"
+        "valhall-v9"
       ],
       "gpu_models": [
         "g77"
@@ -1714,12 +1713,9 @@
       "api_url": "https://api.github.com/repos/LukeValen/panvk-kbase-android/releases",
       "gpu_vendor": "mali",
       "gpu_arch": [
-        "G52",
-        "G57",
-        "G610",
-        "G615",
-        "G710",
-        "G720"
+        "bifrost",
+        "valhall-v9",
+        "valhall-v10"
       ],
       "gpu_models": [
         "g52",
@@ -1756,12 +1752,9 @@
       "api_url": "https://api.github.com/repos/GunaCharanTeja/panvk-kbase-android/releases",
       "gpu_vendor": "mali",
       "gpu_arch": [
-        "G52",
-        "G57",
-        "G610",
-        "G615",
-        "G710",
-        "G720"
+        "bifrost",
+        "valhall-v9",
+        "valhall-v10"
       ],
       "gpu_models": [
         "g52",
@@ -2018,7 +2011,7 @@
       "api_url": "https://api.github.com/repos/adesyaefull/panvk-kbase-android-g925-mesa27/releases",
       "gpu_vendor": "mali",
       "gpu_arch": [
-        "valhall-v13"
+        "valhall-v10"
       ],
       "gpu_models": [
         "G925"
@@ -2114,9 +2107,9 @@
       "api_url": "https://api.github.com/repos/bmdhacks/malisx2/releases",
       "gpu_vendor": "mali",
       "gpu_arch": [
-        "valhall-v7",
+        "bifrost",
         "valhall-v9",
-        "valhall-v11"
+        "valhall-v10"
       ],
       "gpu_models": [],
       "driver_type": "panvk",
@@ -2250,7 +2243,7 @@
       "api_url": "https://api.github.com/repos/soulexit/panvk-kirin990/releases",
       "gpu_vendor": "mali",
       "gpu_arch": [
-        "bifrost-g76"
+        "bifrost"
       ],
       "gpu_models": [
         "g76"
@@ -2481,10 +2474,11 @@
       "name": "PanVK JM (Kirin)",
       "owner": "MineGraph-bilibili",
       "repo": "panvk-JM-kirin",
-      "api_url": "https://api.github.com/repos/MineGraph-bilibili/panvk-JM-kirin",
-      "gpu_vendor": "ARM",
+      "api_url": "https://api.github.com/repos/MineGraph-bilibili/panvk-JM-kirin/releases",
+      "gpu_vendor": "mali",
       "gpu_arch": [
-        "valhall"
+        "bifrost",
+        "valhall-v9"
       ],
       "gpu_models": [
         "Kirin-Mali-v6",
@@ -2547,7 +2541,7 @@
       "api_url": "https://api.github.com/repos/HaziqDanish211/ZyqDriversMali/releases",
       "gpu_vendor": "mali",
       "gpu_arch": [
-        "valhall"
+        "valhall-v9"
       ],
       "gpu_models": [
         "G57"
@@ -2612,7 +2606,7 @@
       "api_url": "https://api.github.com/repos/adesyaefull/panvk-kbase-android-g925-release/releases",
       "gpu_vendor": "mali",
       "gpu_arch": [
-        "valhall"
+        "valhall-v10"
       ],
       "gpu_models": [
         "G925"
@@ -2672,7 +2666,7 @@
       "api_url": "https://api.github.com/repos/VagnerSilva/panvk-g615/releases",
       "gpu_vendor": "mali",
       "gpu_arch": [
-        "valhall"
+        "valhall-v10"
       ],
       "gpu_models": [
         "G615"
@@ -3030,7 +3024,7 @@
       "id": "pipetto-adrenotools",
       "name": "Pipetto AdrenoTools 驱动",
       "owner": "Pipetto-crypto",
-      "repo": "Pipetto-crypto/Adrenotools-Drivers",
+      "repo": "Adrenotools-Drivers",
       "api_url": "https://api.github.com/repos/Pipetto-crypto/Adrenotools-Drivers/releases",
       "gpu_vendor": "adreno",
       "gpu_arch": [
@@ -3185,7 +3179,8 @@
       "gpu_vendor": "mali",
       "gpu_arch": [
         "bifrost",
-        "valhall"
+        "valhall-v9",
+        "valhall-v10"
       ],
       "gpu_models": [],
       "driver_type": "panvk",
@@ -3300,7 +3295,8 @@
       "api_url": "https://api.github.com/repos/HicirTech/mesa-for-Dimensity/releases",
       "gpu_vendor": "mali",
       "gpu_arch": [
-        "valhall"
+        "valhall-v9",
+        "valhall-v10"
       ],
       "gpu_models": [],
       "driver_type": "panvk",
@@ -3324,7 +3320,7 @@
       "id": "mesa-turnip-builder",
       "name": "Mesa Turnip Builder",
       "owner": "rtiangha",
-      "repo": "rtiangha/Mesa-Turnip-Builder",
+      "repo": "Mesa-Turnip-Builder",
       "api_url": "https://api.github.com/repos/rtiangha/Mesa-Turnip-Builder/releases",
       "gpu_vendor": "adreno",
       "gpu_arch": [
@@ -3465,7 +3461,7 @@
       "id": "ziad-winlator-contents",
       "name": "Ziad Winlator Contents",
       "owner": "ziad9267",
-      "repo": "ziad9267/Winlator-Contents",
+      "repo": "Winlator-Contents",
       "api_url": "https://api.github.com/repos/ziad9267/Winlator-Contents/releases",
       "gpu_vendor": "any",
       "gpu_arch": [],
@@ -3573,7 +3569,7 @@
       "id": "jade-wcp",
       "name": "Jade WCP",
       "owner": "JadeJade101LoL",
-      "repo": "JadeJade101LoL/Wcp-for-winlator",
+      "repo": "Wcp-for-winlator",
       "api_url": "https://api.github.com/repos/JadeJade101LoL/Wcp-for-winlator/releases",
       "gpu_vendor": "any",
       "gpu_arch": [],
@@ -3600,7 +3596,7 @@
       "id": "winlarxr-contents",
       "name": "WinlatorXR Contents",
       "owner": "WinlatorXR",
-      "repo": "WinlatorXR/Winlator-Contents",
+      "repo": "Winlator-Contents",
       "api_url": "https://api.github.com/repos/WinlatorXR/Winlator-Contents/releases",
       "gpu_vendor": "any",
       "gpu_arch": [],
@@ -3660,7 +3656,7 @@
       "id": "actagz-adrenotools",
       "name": "Actagz AdrenoTools",
       "owner": "actagz2134-blip",
-      "repo": "actagz2134-blip/AdrenoToolsDrivers",
+      "repo": "AdrenoToolsDrivers",
       "api_url": "https://api.github.com/repos/actagz2134-blip/AdrenoToolsDrivers/releases",
       "gpu_vendor": "adreno",
       "gpu_arch": [
@@ -3716,7 +3712,7 @@
       "id": "proton-builder-vsc",
       "name": "Proton Builder (vscunha)",
       "owner": "vscunha",
-      "repo": "vscunha/proton-to-winlator-builder",
+      "repo": "proton-to-winlator-builder",
       "api_url": "https://api.github.com/repos/vscunha/proton-to-winlator-builder/releases",
       "gpu_vendor": "any",
       "gpu_arch": [],
@@ -3959,7 +3955,7 @@
       "id": "droiddeck-proton-banner",
       "name": "DroidDeck Proton (Banner)",
       "owner": "The412Banner",
-      "repo": "The412Banner/DroidDeck-Proton",
+      "repo": "DroidDeck-Proton",
       "api_url": "https://api.github.com/repos/The412Banner/DroidDeck-Proton/releases",
       "gpu_vendor": "any",
       "gpu_arch": [],
@@ -4388,8 +4384,8 @@
       "api_url": "https://api.github.com/repos/bmdhacks/armsx2-turnip/releases",
       "gpu_vendor": "adreno",
       "gpu_arch": [
-        "a6xx",
-        "a7xx"
+        "6xx",
+        "7xx"
       ],
       "gpu_models": [
         "generic"
@@ -4398,7 +4394,7 @@
       "frontend": null,
       "target_emulator": "generic",
       "package_format": "tar.gz",
-      "maturity": "mesa",
+      "maturity": "experimental",
       "stars": 35,
       "description": "面向 ARMSX2 的 Turnip（Adreno Vulkan）驱动补丁构建。",
       "notes": "随 release 提供 aarch64 与 android 包",
@@ -4428,7 +4424,7 @@
       "frontend": null,
       "target_emulator": "winlator",
       "package_format": "zip",
-      "maturity": "mesa-nvk",
+      "maturity": "experimental",
       "stars": 10,
       "description": "面向 Nintendo Switch 的性能调优 NVK 静态 Vulkan 驱动。",
       "notes": "libvulkan.a 静态库，需宿主环境自行链接",
@@ -4458,7 +4454,7 @@
       "frontend": null,
       "target_emulator": "winlator",
       "package_format": "deb",
-      "maturity": "linux-kernel",
+      "maturity": "experimental",
       "stars": 50,
       "description": "树外 Nouveau DKMS 驱动与动态功耗/频率调节模块。",
       "notes": "Linux 桌面内核模块，非安卓发行物",
@@ -4488,7 +4484,7 @@
       "frontend": null,
       "target_emulator": "generic",
       "package_format": "tar.gz",
-      "maturity": "mesa",
+      "maturity": "experimental",
       "stars": 410,
       "description": "面向安卓容器（PRoot/Chroot/LXC）的 Mesa PanVK 构建集合。",
       "notes": "按发行版分包的容器内安装包",

@@ -13,6 +13,7 @@ import os
 import re
 import sys
 import time
+from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DRIVER_BODY_LIMIT, clip_body  # noqa: E402
@@ -171,6 +172,9 @@ def main():
     if not changed:
         print("无变化，跳过提交")
         return
+
+    # 顶层 updated_at 此前从不随刷新更新（曾停更在 12-09，而条目里已刷到 12-18）——随内容变化一并刷新
+    registry["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     # 三份都走 jsonio。assets 副本与 data 主库必须字节一致（App 读的是副本），
     # 所以两份共用同一个 style：各自嗅探的话，副本一旦被旧格式污染就永远对不齐。

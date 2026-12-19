@@ -287,12 +287,20 @@ def main():
                 f"{path}: count={d['count']} 与 emulators 数组 {len(ems)} 不一致"
                 f"（跑 scripts/refresh_registry_meta.py）")
         seen = set()
+        seen_repo = {}
         for i, e in enumerate(ems):
             problems += check_entry(path, i, e)
             eid = e.get("id")
             if eid in seen:
                 problems.append(f"{path}: 重复 id {eid}")
             seen.add(eid)
+            # 同一仓库两条（12-19 抓到 zFitness/vk-driver-lab 重复收录）
+            repo = (e.get("repo") or "").lower()
+            if repo:
+                if repo in seen_repo:
+                    problems.append(f"{path}: 重复 repo {e.get('repo')}（{seen_repo[repo]} 与 {eid}）")
+                else:
+                    seen_repo[repo] = eid
 
     if problems:
         print(f"schema 校验失败：{len(problems)} 个问题 / {total} 条")
