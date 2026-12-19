@@ -29,16 +29,31 @@ OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 
 
 def norm_gpu(s):
+    """GPU 字符串 → 分组键（Adreno-xxx / Mali-Gxxx / Xclipse-xxx / PowerVR-xxx / Maleoon-xxx）。
+
+    旧正则 `(Adreno\\s*TM\\s*)?\\s*(\\d{3,4})|Mali[- ]?(G\\d{2,3})` 不要求 Adreno 前缀，
+    任何 3~4 位数字都会被归成 Adreno：Xclipse 940→Adreno-940、PowerVR GE8320→Adreno-8320、
+    Maleoon 910→Adreno-910、MT6833GP/SM8250 这类 SoC 名也被算进 Adreno 组（12-19 审计抓到）。
+    现在每个厂商都要求自己的字样，SoC 名（无 GPU 关键字）返回 None 不入组。
+    """
     if not s:
         return None
     s = str(s)
-    m = re.search(r'(Adreno\s*TM\s*)?\s*(\d{3,4})|Mali[- ]?(G\d{2,3})', s)
+    m = re.search(r'adreno[^\d]*(\d{2,4})', s, re.I)
     if m:
-        g = m.group(3) or m.group(2)
-        return ('Adreno' if m.group(2) else 'Mali') + '-' + g
-    m2 = re.search(r'Adreno[^A-Za-z]*(\d+)', s, re.I)
-    if m2:
-        return 'Adreno-' + m2.group(1)
+        return 'Adreno-' + m.group(1)
+    m = re.search(r'(?:mali|immortalis)[\s-]*(g\d{1,3})', s, re.I)
+    if m:
+        return 'Mali-' + m.group(1).upper()
+    m = re.search(r'xclipse\s*(\d{2,4})', s, re.I)
+    if m:
+        return 'Xclipse-' + m.group(1)
+    m = re.search(r'maleoon\s*(\d{2,4})', s, re.I)
+    if m:
+        return 'Maleoon-' + m.group(1)
+    m = re.search(r'powervr.*?(ge\d{4}|bxm[-\w]*)', s, re.I)
+    if m:
+        return 'PowerVR-' + m.group(1).upper()
     if 'adreno' in s.lower():
         return 'Adreno'
     if 'mali' in s.lower():

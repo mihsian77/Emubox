@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T10:52:05+00:00",
+  "updated_at": "2026-12-19T14:15:30+00:00",
   "methodology": "family-aggregated / multi-axis / no-composite-score",
   "coverage": {
-    "entries": 970,
-    "families": 852,
-    "with_downloads": 814,
+    "entries": 969,
+    "families": 851,
+    "with_downloads": 813,
     "downloads_visible_pct": 83.9
   },
   "delta": {
@@ -84,7 +84,7 @@
     {
       "key": "frontend-tool",
       "label": "前端与工具",
-      "count": 118
+      "count": 117
     },
     {
       "key": "terminal-env",
@@ -182,8 +182,8 @@
           "stars_max": 2782,
           "latest_date": "2025-11-12T02:51:02Z",
           "days_since_release": 402,
-          "days_since_push": 399,
-          "family_days_since_push": 399,
+          "days_since_push": 400,
+          "family_days_since_push": 400,
           "official": false,
           "status": "quiet",
           "downloads_delta": 1926144,
@@ -221,7 +221,7 @@
           "stars_rep": 9003,
           "stars_max": 9003,
           "latest_date": "2026-12-15T12:22:42Z",
-          "days_since_release": 3,
+          "days_since_release": 4,
           "days_since_push": 1,
           "family_days_since_push": 1,
           "official": false,
@@ -260,7 +260,7 @@
           "stars_rep": 16295,
           "stars_max": 16295,
           "latest_date": "2026-12-18T12:18:05Z",
-          "days_since_release": 0,
+          "days_since_release": 1,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": true,
@@ -448,7 +448,7 @@
           "stars_max": 67346,
           "latest_date": "2025-05-22T22:48:54Z",
           "days_since_release": 575,
-          "days_since_push": 1,
+          "days_since_push": 2,
           "family_days_since_push": 0,
           "official": false,
           "status": "active",
@@ -519,9 +519,9 @@
           "stars_rep": 12432,
           "stars_max": 12432,
           "latest_date": "2026-12-07T12:46:59Z",
-          "days_since_release": 11,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
+          "days_since_release": 12,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
           "official": false,
           "status": "active",
           "downloads_delta": 296756,
@@ -766,9 +766,9 @@
           "stars_rep": 10329,
           "stars_max": 10329,
           "latest_date": "2025-02-06T13:18:18Z",
-          "days_since_release": 680,
-          "days_since_push": 1,
-          "family_days_since_push": 1,
+          "days_since_release": 681,
+          "days_since_push": 2,
+          "family_days_since_push": 2,
           "official": true,
           "status": "active",
           "downloads_delta": 186315,
@@ -838,9 +838,9 @@
           "stars_rep": 6001,
           "stars_max": 6001,
           "latest_date": "2026-12-08T11:04:06Z",
-          "days_since_release": 10,
-          "days_since_push": 10,
-          "family_days_since_push": 10,
+          "days_since_release": 11,
+          "days_since_push": 11,
+          "family_days_since_push": 11,
           "official": true,
           "status": "active",
           "downloads_delta": 159823,
@@ -914,7 +914,7 @@
           "stars_max": 572,
           "latest_date": "2026-08-14T16:33:54Z",
           "days_since_release": 126,
-          "days_since_push": 120,
+          "days_since_push": 121,
           "family_days_since_push": 3,
           "official": false,
           "status": "active",
@@ -1095,7 +1095,7 @@
           "stars_rep": 2729,
           "stars_max": 2729,
           "latest_date": "2026-08-19T11:47:09Z",
-          "days_since_release": 121,
+          "days_since_release": 122,
           "days_since_push": 1,
           "family_days_since_push": 1,
           "official": true,
@@ -1203,7 +1203,7 @@
           "stars_rep": 63967,
           "stars_max": 63967,
           "latest_date": "2026-12-12T11:24:37Z",
-          "days_since_release": 6,
+          "days_since_release": 7,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": false,
@@ -1343,9 +1343,9 @@
           "stars_rep": 789,
           "stars_max": 789,
           "latest_date": "2026-10-12T11:19:55Z",
-          "days_since_release": 67,
-          "days_since_push": 46,
-          "family_days_since_push": 46,
+          "days_since_release": 68,
+          "days_since_push": 47,
+          "family_days_since_push": 47,
           "official": false,
           "status": "active",
           "downloads_delta": 73099,
@@ -1517,9 +1517,9 @@
           "stars_rep": 23,
           "stars_max": 23,
           "latest_date": "2026-11-03T12:30:37Z",
-          "days_since_release": 45,
-          "days_since_push": 45,
-          "family_days_since_push": 45,
+          "days_since_release": 46,
+          "days_since_push": 46,
+          "family_days_since_push": 46,
           "official": false,
           "status": "active",
           "downloads_delta": 64658,
@@ -1592,8 +1592,8 @@
           "stars_rep": 1856,
           "stars_max": 3852,
           "latest_date": "2026-11-14T13:39:26Z",
-          "days_since_release": 34,
-          "days_since_push": 0,
+          "days_since_release": 35,
+          "days_since_push": 1,
           "family_days_since_push": 0,
           "official": true,
           "status": "active",
@@ -1801,7 +1801,7 @@
           "stars_rep": 1077,
           "stars_max": 1077,
           "latest_date": "2026-10-31T12:43:13Z",
-          "days_since_release": 48,
+          "days_since_release": 49,
           "days_since_push": 48,
           "family_days_since_push": 48,
           "official": false,
@@ -1989,7 +1989,7 @@
           "stars_rep": 18756,
           "stars_max": 18756,
           "latest_date": "2026-12-08T13:38:35Z",
-          "days_since_release": 10,
+          "days_since_release": 11,
           "days_since_push": 4,
           "family_days_since_push": 4,
           "official": false,
@@ -2152,9 +2152,9 @@
           "stars_rep": 10329,
           "stars_max": 10329,
           "latest_date": "2025-02-06T13:18:18Z",
-          "days_since_release": 680,
-          "days_since_push": 1,
-          "family_days_since_push": 1,
+          "days_since_release": 681,
+          "days_since_push": 2,
+          "family_days_since_push": 2,
           "official": true,
           "status": "active",
           "downloads_delta": 186315,
@@ -2191,7 +2191,7 @@
           "stars_rep": 16295,
           "stars_max": 16295,
           "latest_date": "2026-12-18T12:18:05Z",
-          "days_since_release": 0,
+          "days_since_release": 1,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": true,
@@ -2235,7 +2235,7 @@
           "stars_max": 67346,
           "latest_date": "2025-05-22T22:48:54Z",
           "days_since_release": 575,
-          "days_since_push": 1,
+          "days_since_push": 2,
           "family_days_since_push": 0,
           "official": false,
           "status": "active",
@@ -2274,7 +2274,7 @@
           "stars_rep": 9003,
           "stars_max": 9003,
           "latest_date": "2026-12-15T12:22:42Z",
-          "days_since_release": 3,
+          "days_since_release": 4,
           "days_since_push": 1,
           "family_days_since_push": 1,
           "official": false,
@@ -2310,8 +2310,8 @@
           "stars_max": 2782,
           "latest_date": "2025-11-12T02:51:02Z",
           "days_since_release": 402,
-          "days_since_push": 399,
-          "family_days_since_push": 399,
+          "days_since_push": 400,
+          "family_days_since_push": 400,
           "official": false,
           "status": "quiet",
           "downloads_delta": 1926144,
@@ -2528,7 +2528,7 @@
           "stars_rep": 11164,
           "stars_max": 11164,
           "latest_date": "2026-12-18T12:41:51Z",
-          "days_since_release": 0,
+          "days_since_release": 1,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": true,
@@ -2818,8 +2818,8 @@
           "stars_rep": 1856,
           "stars_max": 3852,
           "latest_date": "2026-11-14T13:39:26Z",
-          "days_since_release": 34,
-          "days_since_push": 0,
+          "days_since_release": 35,
+          "days_since_push": 1,
           "family_days_since_push": 0,
           "official": true,
           "status": "active",
@@ -2929,9 +2929,9 @@
           "stars_rep": 12432,
           "stars_max": 12432,
           "latest_date": "2026-12-07T12:46:59Z",
-          "days_since_release": 11,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
+          "days_since_release": 12,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
           "official": false,
           "status": "active",
           "downloads_delta": 296756,
@@ -2964,7 +2964,7 @@
           "stars_rep": 2850,
           "stars_max": 2850,
           "latest_date": "2026-05-01T13:49:04Z",
-          "days_since_release": 231,
+          "days_since_release": 232,
           "days_since_push": 1,
           "family_days_since_push": 1,
           "official": true,
@@ -3068,9 +3068,9 @@
           "stars_rep": 6001,
           "stars_max": 6001,
           "latest_date": "2026-12-08T11:04:06Z",
-          "days_since_release": 10,
-          "days_since_push": 10,
-          "family_days_since_push": 10,
+          "days_since_release": 11,
+          "days_since_push": 11,
+          "family_days_since_push": 11,
           "official": true,
           "status": "active",
           "downloads_delta": 159823,
@@ -3106,7 +3106,7 @@
           "stars_rep": 2729,
           "stars_max": 2729,
           "latest_date": "2026-08-19T11:47:09Z",
-          "days_since_release": 121,
+          "days_since_release": 122,
           "days_since_push": 1,
           "family_days_since_push": 1,
           "official": true,
@@ -3284,9 +3284,9 @@
           "stars_rep": 151,
           "stars_max": 151,
           "latest_date": "2026-08-29T13:33:24Z",
-          "days_since_release": 111,
-          "days_since_push": 111,
-          "family_days_since_push": 111,
+          "days_since_release": 112,
+          "days_since_push": 112,
+          "family_days_since_push": 112,
           "official": false,
           "status": "active",
           "downloads_delta": 0,
@@ -3458,9 +3458,9 @@
           "stars_rep": 774,
           "stars_max": 774,
           "latest_date": "2025-12-08T12:27:50Z",
-          "days_since_release": 375,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
+          "days_since_release": 376,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
           "official": false,
           "status": "active",
           "downloads_delta": 38027,
@@ -3828,7 +3828,7 @@
           "stars_max": 67346,
           "latest_date": "2025-05-22T22:48:54Z",
           "days_since_release": 575,
-          "days_since_push": 1,
+          "days_since_push": 2,
           "family_days_since_push": 0,
           "official": false,
           "status": "active",
@@ -3862,7 +3862,7 @@
           "stars_rep": 63967,
           "stars_max": 63967,
           "latest_date": "2026-12-12T11:24:37Z",
-          "days_since_release": 6,
+          "days_since_release": 7,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": false,
@@ -4059,7 +4059,7 @@
           "stars_rep": 18756,
           "stars_max": 18756,
           "latest_date": "2026-12-08T13:38:35Z",
-          "days_since_release": 10,
+          "days_since_release": 11,
           "days_since_push": 4,
           "family_days_since_push": 4,
           "official": false,
@@ -4098,7 +4098,7 @@
           "stars_rep": 16295,
           "stars_max": 16295,
           "latest_date": "2026-12-18T12:18:05Z",
-          "days_since_release": 0,
+          "days_since_release": 1,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": true,
@@ -4349,9 +4349,9 @@
           "stars_rep": 12432,
           "stars_max": 12432,
           "latest_date": "2026-12-07T12:46:59Z",
-          "days_since_release": 11,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
+          "days_since_release": 12,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
           "official": false,
           "status": "active",
           "downloads_delta": 296756,
@@ -4384,7 +4384,7 @@
           "stars_rep": 11164,
           "stars_max": 11164,
           "latest_date": "2026-12-18T12:41:51Z",
-          "days_since_release": 0,
+          "days_since_release": 1,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": true,
@@ -4494,9 +4494,9 @@
           "stars_rep": 10329,
           "stars_max": 10329,
           "latest_date": "2025-02-06T13:18:18Z",
-          "days_since_release": 680,
-          "days_since_push": 1,
-          "family_days_since_push": 1,
+          "days_since_release": 681,
+          "days_since_push": 2,
+          "family_days_since_push": 2,
           "official": true,
           "status": "active",
           "downloads_delta": 186315,
@@ -4605,7 +4605,7 @@
           "stars_rep": 9003,
           "stars_max": 9003,
           "latest_date": "2026-12-15T12:22:42Z",
-          "days_since_release": 3,
+          "days_since_release": 4,
           "days_since_push": 1,
           "family_days_since_push": 1,
           "official": false,
@@ -4821,8 +4821,8 @@
           "stars_max": 6760,
           "latest_date": "2026-12-04T21:24:17Z",
           "days_since_release": 14,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
           "official": true,
           "status": "active",
           "downloads_delta": 16577,
@@ -4968,9 +4968,9 @@
           "stars_rep": 6001,
           "stars_max": 6001,
           "latest_date": "2026-12-08T11:04:06Z",
-          "days_since_release": 10,
-          "days_since_push": 10,
-          "family_days_since_push": 10,
+          "days_since_release": 11,
+          "days_since_push": 11,
+          "family_days_since_push": 11,
           "official": true,
           "status": "active",
           "downloads_delta": 159823,
@@ -5287,7 +5287,7 @@
           "stars_rep": 4138,
           "stars_max": 4138,
           "latest_date": "2026-10-01T13:43:22Z",
-          "days_since_release": 78,
+          "days_since_release": 79,
           "days_since_push": 1,
           "family_days_since_push": 1,
           "official": true,
@@ -5363,8 +5363,8 @@
           "stars_rep": 1856,
           "stars_max": 3852,
           "latest_date": "2026-11-14T13:39:26Z",
-          "days_since_release": 34,
-          "days_since_push": 0,
+          "days_since_release": 35,
+          "days_since_push": 1,
           "family_days_since_push": 0,
           "official": true,
           "status": "active",
@@ -5466,8 +5466,8 @@
           "stars_max": 3094,
           "latest_date": "2026-11-02T00:00:00Z",
           "days_since_release": 47,
-          "days_since_push": 5,
-          "family_days_since_push": 5,
+          "days_since_push": 6,
+          "family_days_since_push": 6,
           "official": true,
           "status": "active",
           "downloads_delta": 0,
@@ -5538,7 +5538,7 @@
           "stars_rep": 2850,
           "stars_max": 2850,
           "latest_date": "2026-05-01T13:49:04Z",
-          "days_since_release": 231,
+          "days_since_release": 232,
           "days_since_push": 1,
           "family_days_since_push": 1,
           "official": true,
@@ -5624,7 +5624,7 @@
           "stars_max": 67346,
           "latest_date": "2025-05-22T22:48:54Z",
           "days_since_release": 575,
-          "days_since_push": 1,
+          "days_since_push": 2,
           "family_days_since_push": 0,
           "official": false,
           "status": "active",
@@ -5658,7 +5658,7 @@
           "stars_rep": 63967,
           "stars_max": 63967,
           "latest_date": "2026-12-12T11:24:37Z",
-          "days_since_release": 6,
+          "days_since_release": 7,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": false,
@@ -5786,7 +5786,7 @@
           "stars_rep": 16295,
           "stars_max": 16295,
           "latest_date": "2026-12-18T12:18:05Z",
-          "days_since_release": 0,
+          "days_since_release": 1,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": true,
@@ -5941,41 +5941,6 @@
           "growth_pct": 2.6
         },
         {
-          "family": "gamenative",
-          "label": "GameNative 系",
-          "rep_id": "utkarshdalal-gamenative",
-          "rep_name": "GameNative",
-          "repo_url": "https://github.com/utkarshdalal/GameNative",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/utkarshdalal-gamenative.png",
-          "section": "windows-compat",
-          "platforms": [
-            "windows-pc"
-          ],
-          "method": "translation",
-          "hosts": [
-            "android"
-          ],
-          "description": "在 Android 上运行 Steam、Epic、GOG 库中的 PC 游戏，支持云存档。",
-          "members": 2,
-          "member_ids": [
-            "faux123-gamenative-mali",
-            "utkarshdalal-gamenative"
-          ],
-          "downloads_sum": 1615487,
-          "downloads_rep": 1614603,
-          "downloads_basis": "lifetime",
-          "stars_rep": 12432,
-          "stars_max": 12432,
-          "latest_date": "2026-12-07T12:46:59Z",
-          "days_since_release": 11,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 296756,
-          "growth_pct": 22.5
-        },
-        {
           "family": "duckstation",
           "label": "DuckStation 系",
           "rep_id": "duckstation",
@@ -6002,7 +5967,7 @@
           "stars_rep": 11164,
           "stars_max": 11164,
           "latest_date": "2026-12-18T12:41:51Z",
-          "days_since_release": 0,
+          "days_since_release": 1,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": true,
@@ -6154,41 +6119,6 @@
           "status": "active",
           "downloads_delta": 64094,
           "growth_pct": 9.2
-        },
-        {
-          "family": "par274-sharpemu",
-          "label": "SharpEmu",
-          "rep_id": "par274-sharpemu",
-          "rep_name": "SharpEmu",
-          "repo_url": "https://github.com/sharpemu/sharpemu",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/par274-sharpemu.png",
-          "section": "console-emulation",
-          "platforms": [
-            "ps5"
-          ],
-          "method": "emulation",
-          "hosts": [
-            "windows",
-            "linux"
-          ],
-          "description": "PlayStation 5 实验模拟器，C# 编写，支持 Windows 与 Linux。",
-          "members": 1,
-          "member_ids": [
-            "par274-sharpemu"
-          ],
-          "downloads_sum": 136555,
-          "downloads_rep": 136555,
-          "downloads_basis": "lifetime",
-          "stars_rep": 6760,
-          "stars_max": 6760,
-          "latest_date": "2026-12-04T21:24:17Z",
-          "days_since_release": 14,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": true,
-          "status": "active",
-          "downloads_delta": 16577,
-          "growth_pct": 13.8
         },
         {
           "family": "vita3k",
@@ -6367,8 +6297,8 @@
           "stars_rep": 1856,
           "stars_max": 3852,
           "latest_date": "2026-11-14T13:39:26Z",
-          "days_since_release": 34,
-          "days_since_push": 0,
+          "days_since_release": 35,
+          "days_since_push": 1,
           "family_days_since_push": 0,
           "official": true,
           "status": "active",
@@ -6790,7 +6720,7 @@
           "stars_rep": 808,
           "stars_max": 808,
           "latest_date": "2026-12-08T12:25:29Z",
-          "days_since_release": 10,
+          "days_since_release": 11,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": false,
@@ -6833,79 +6763,6 @@
           "status": "active",
           "downloads_delta": 2664,
           "growth_pct": 2.9
-        },
-        {
-          "family": "xodiosx-xodos",
-          "label": "XoDos",
-          "rep_id": "xodiosx-xodos",
-          "rep_name": "XoDos",
-          "repo_url": "https://github.com/xodiosx/XoDos",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/xodiosx-xodos.png",
-          "section": "console-emulation",
-          "platforms": [
-            "windows-pc"
-          ],
-          "method": "emulation",
-          "hosts": [
-            "android"
-          ],
-          "description": "Android 上运行 DOS 游戏的方案，XoDos 第二代。",
-          "members": 1,
-          "member_ids": [
-            "xodiosx-xodos"
-          ],
-          "downloads_sum": 794418,
-          "downloads_rep": 794418,
-          "downloads_basis": "lifetime",
-          "stars_rep": 774,
-          "stars_max": 774,
-          "latest_date": "2025-12-08T12:27:50Z",
-          "days_since_release": 375,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 38027,
-          "growth_pct": 5.0
-        },
-        {
-          "family": "supermodel3",
-          "label": "Supermodel 3",
-          "rep_id": "supermodel3",
-          "rep_name": "Supermodel 3",
-          "repo_url": "https://github.com/trzy/Supermodel",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/supermodel3.png",
-          "section": "console-emulation",
-          "platforms": [
-            "model3"
-          ],
-          "method": "emulation",
-          "hosts": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "description": "Sega Model 3 街机平台模拟器。",
-          "members": 4,
-          "member_ids": [
-            "blueminder-supermodel-dojo",
-            "dirtbagxon-model3emu-code-sinden",
-            "igloo-garage-model-3-vulkan",
-            "supermodel3"
-          ],
-          "downloads_sum": 123622,
-          "downloads_rep": 93293,
-          "downloads_basis": "lifetime",
-          "stars_rep": 715,
-          "stars_max": 715,
-          "latest_date": "2026-12-18T06:31:17Z",
-          "days_since_release": 1,
-          "days_since_push": 1,
-          "family_days_since_push": 0,
-          "official": true,
-          "status": "active",
-          "downloads_delta": 14557,
-          "growth_pct": 13.3
         },
         {
           "family": "suyu-emulator",
@@ -7157,40 +7014,6 @@
           "growth_pct": 0.0
         },
         {
-          "family": "mamcjr-totkdroid",
-          "label": "TOTK Droid",
-          "rep_id": "mamcjr-totkdroid",
-          "rep_name": "TOTK Droid",
-          "repo_url": "https://github.com/mamcjr/TOTKDroid",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/mamcjr-totkdroid.png",
-          "section": "native-port",
-          "platforms": [
-            "switch"
-          ],
-          "method": "recomp",
-          "hosts": [
-            "android"
-          ],
-          "description": "《塞尔达传说：王国之泪》的 Android 原生重编译移植，需自备游戏文件。",
-          "members": 1,
-          "member_ids": [
-            "mamcjr-totkdroid"
-          ],
-          "downloads_sum": 33892,
-          "downloads_rep": 33892,
-          "downloads_basis": "lifetime",
-          "stars_rep": 453,
-          "stars_max": 453,
-          "latest_date": "2026-12-17T23:42:22Z",
-          "days_since_release": 1,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": true,
-          "status": "active",
-          "downloads_delta": 14663,
-          "growth_pct": 76.3
-        },
-        {
           "family": "dirkwhoffmann-virtualc64",
           "label": "VirtualC64",
           "rep_id": "dirkwhoffmann-virtualc64",
@@ -7216,7 +7039,7 @@
           "stars_rep": 423,
           "stars_max": 423,
           "latest_date": "2026-10-31T12:13:55Z",
-          "days_since_release": 48,
+          "days_since_release": 49,
           "days_since_push": 0,
           "family_days_since_push": 0,
           "official": true,
@@ -7399,6 +7222,186 @@
           "status": "active",
           "downloads_delta": 2182,
           "growth_pct": 0.7
+        },
+        {
+          "family": "vyanhursky-defjamffny-recomp",
+          "label": "DefJam FFNY Recomp（《嘻哈街头格斗》PC 移植）",
+          "rep_id": "vyanhursky-defjamffny-recomp",
+          "rep_name": "DefJam FFNY Recomp",
+          "repo_url": "https://github.com/vyanhursky/DefJamFFNY-recomp",
+          "logo_url": "https://avatars.githubusercontent.com/u/40438893?v=4",
+          "section": "native-port",
+          "platforms": [
+            "xbox"
+          ],
+          "method": "recomp",
+          "hosts": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "description": "Xbox《Def Jam: Fight for NY》静态重编译原生 PC 移植。",
+          "members": 1,
+          "member_ids": [
+            "vyanhursky-defjamffny-recomp"
+          ],
+          "downloads_sum": 62443,
+          "downloads_rep": 62443,
+          "downloads_basis": "lifetime",
+          "stars_rep": 314,
+          "stars_max": 314,
+          "latest_date": "2026-12-17T06:13:29Z",
+          "days_since_release": 2,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 0,
+          "growth_pct": 0.0
+        },
+        {
+          "family": "mame2003plus",
+          "label": "MAME 2003+",
+          "rep_id": "mame2003plus",
+          "rep_name": "MAME 2003+",
+          "repo_url": "https://github.com/libretro/mame2003-plus-libretro",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/mame2003plus.png",
+          "section": "console-emulation",
+          "platforms": [
+            "arcade"
+          ],
+          "method": "emulation",
+          "hosts": [
+            "android",
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "description": "MAME 0.78 的增强版，libretro 街机核心，侧重性能。",
+          "members": 1,
+          "member_ids": [
+            "mame2003plus"
+          ],
+          "downloads_sum": 0,
+          "downloads_rep": 0,
+          "downloads_basis": "none",
+          "stars_rep": 282,
+          "stars_max": 282,
+          "latest_date": "2022-01-26T02:02:09Z",
+          "days_since_release": 1788,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 0,
+          "growth_pct": null
+        },
+        {
+          "family": "aetherkiri-aether",
+          "label": "Aether",
+          "rep_id": "aetherkiri-aether",
+          "rep_name": "Aether",
+          "repo_url": "https://github.com/AetherKiri/Aether",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/aetherkiri-aether.png",
+          "section": "vn-engine",
+          "platforms": [
+            "visual-novel"
+          ],
+          "method": "engine",
+          "hosts": [
+            "android",
+            "macos",
+            "linux",
+            "ios"
+          ],
+          "description": "基于 Godot 4 的跨平台多运行时视觉小说引擎。",
+          "members": 1,
+          "member_ids": [
+            "aetherkiri-aether"
+          ],
+          "downloads_sum": 10426,
+          "downloads_rep": 10426,
+          "downloads_basis": "lifetime",
+          "stars_rep": 279,
+          "stars_max": 279,
+          "latest_date": "2026-12-18T20:39:18Z",
+          "days_since_release": 0,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 10315,
+          "growth_pct": null
+        },
+        {
+          "family": "drhelius-geargrafx",
+          "label": "Geargrafx",
+          "rep_id": "drhelius-geargrafx",
+          "rep_name": "Geargrafx",
+          "repo_url": "https://github.com/drhelius/geargrafx",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/drhelius-geargrafx.png",
+          "section": "console-emulation",
+          "platforms": [
+            "pc-engine"
+          ],
+          "method": "emulation",
+          "hosts": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "description": "PC Engine、TurboGrafx-16、SuperGrafx 与 CD-ROM² 模拟器，带调试器。",
+          "members": 1,
+          "member_ids": [
+            "drhelius-geargrafx"
+          ],
+          "downloads_sum": 69704,
+          "downloads_rep": 69704,
+          "downloads_basis": "lifetime",
+          "stars_rep": 270,
+          "stars_max": 270,
+          "latest_date": "2026-11-28T12:30:21Z",
+          "days_since_release": 21,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 7139,
+          "growth_pct": 11.4
+        },
+        {
+          "family": "emucorex-android",
+          "label": "EmuCoreX",
+          "rep_id": "emucorex-android",
+          "rep_name": "EmuCoreX",
+          "repo_url": "https://github.com/sashkinbro/EmuCoreX",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/emucorex-android.png",
+          "section": "console-emulation",
+          "platforms": [
+            "ps2"
+          ],
+          "method": "emulation",
+          "hosts": [
+            "android"
+          ],
+          "description": "PlayStation 2 的 Android 前端与模拟器，基于 PCSX2 内核。",
+          "members": 1,
+          "member_ids": [
+            "emucorex-android"
+          ],
+          "downloads_sum": 95844,
+          "downloads_rep": 95844,
+          "downloads_basis": "lifetime",
+          "stars_rep": 266,
+          "stars_max": 266,
+          "latest_date": "2026-12-18T12:36:44Z",
+          "days_since_release": 1,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 8852,
+          "growth_pct": 10.2
         }
       ]
     },
@@ -7444,45 +7447,6 @@
           "status": "active",
           "downloads_delta": 10315,
           "growth_pct": null
-        },
-        {
-          "family": "pcsx2",
-          "label": "PCSX2 系",
-          "rep_id": "pcsx2",
-          "rep_name": "PCSX2",
-          "repo_url": "https://github.com/PCSX2/pcsx2",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/pcsx2.png",
-          "section": "console-emulation",
-          "platforms": [
-            "ps2"
-          ],
-          "method": "emulation",
-          "hosts": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "description": "PlayStation 2 模拟器，开源，兼顾精度与运行速度。",
-          "members": 4,
-          "member_ids": [
-            "armsx2-armsx2",
-            "pcsx2",
-            "trixarian-nethersx2-classic",
-            "trixarian-nethersx2-patch"
-          ],
-          "downloads_sum": 12082935,
-          "downloads_rep": 4976228,
-          "downloads_basis": "lifetime",
-          "stars_rep": 16295,
-          "stars_max": 16295,
-          "latest_date": "2026-12-18T12:18:05Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": true,
-          "status": "active",
-          "downloads_delta": 1152945,
-          "growth_pct": 19.3
         },
         {
           "family": "tmnt-port",
@@ -7623,44 +7587,6 @@
           "growth_pct": 304.9
         },
         {
-          "family": "dingooemu-android",
-          "label": "DingooEmu",
-          "rep_id": "dingooemu-android",
-          "rep_name": "DingooEmu",
-          "repo_url": "https://github.com/AloysHF/DingooEmu",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/dingooemu-android.png",
-          "section": "console-emulation",
-          "platforms": [
-            "multi"
-          ],
-          "method": "emulation",
-          "hosts": [
-            "android",
-            "windows",
-            "macos",
-            "linux",
-            "ios"
-          ],
-          "description": "Dingoo A320 与 Gemei A330 掌机模拟器，以 libretro 核心分发。",
-          "members": 1,
-          "member_ids": [
-            "dingooemu-android"
-          ],
-          "downloads_sum": 493,
-          "downloads_rep": 493,
-          "downloads_basis": "lifetime",
-          "stars_rep": 26,
-          "stars_max": 26,
-          "latest_date": "2026-12-18T13:24:13Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": true,
-          "status": "active",
-          "downloads_delta": 43,
-          "growth_pct": null
-        },
-        {
           "family": "droidtop-droidtop",
           "label": "Droidtop（把安卓掌机变成共享桌面，Windows 走 Wine/Box64，Linux 走容器。）",
           "rep_id": "droidtop-droidtop",
@@ -7693,41 +7619,6 @@
           "status": "active",
           "downloads_delta": 1993,
           "growth_pct": 116.0
-        },
-        {
-          "family": "duckstation",
-          "label": "DuckStation 系",
-          "rep_id": "duckstation",
-          "rep_name": "DuckStation",
-          "repo_url": "https://github.com/stenzek/duckstation",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/duckstation.png",
-          "section": "console-emulation",
-          "platforms": [
-            "ps1"
-          ],
-          "method": "emulation",
-          "hosts": [
-            "windows",
-            "linux"
-          ],
-          "description": "PlayStation 1 模拟器，侧重可玩性与运行速度，安卓版经 Google Play 分发。",
-          "members": 1,
-          "member_ids": [
-            "duckstation"
-          ],
-          "downloads_sum": 3525647,
-          "downloads_rep": 3525647,
-          "downloads_basis": "lifetime",
-          "stars_rep": 11164,
-          "stars_max": 11164,
-          "latest_date": "2026-12-18T12:41:51Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": true,
-          "status": "active",
-          "downloads_delta": 0,
-          "growth_pct": 0.0
         },
         {
           "family": "srw64-recomp",
@@ -7866,40 +7757,6 @@
           "growth_pct": 5.7
         },
         {
-          "family": "emucorex-android",
-          "label": "EmuCoreX",
-          "rep_id": "emucorex-android",
-          "rep_name": "EmuCoreX",
-          "repo_url": "https://github.com/sashkinbro/EmuCoreX",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/emucorex-android.png",
-          "section": "console-emulation",
-          "platforms": [
-            "ps2"
-          ],
-          "method": "emulation",
-          "hosts": [
-            "android"
-          ],
-          "description": "PlayStation 2 的 Android 前端与模拟器，基于 PCSX2 内核。",
-          "members": 1,
-          "member_ids": [
-            "emucorex-android"
-          ],
-          "downloads_sum": 95844,
-          "downloads_rep": 95844,
-          "downloads_basis": "lifetime",
-          "stars_rep": 266,
-          "stars_max": 266,
-          "latest_date": "2026-12-18T12:36:44Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": true,
-          "status": "active",
-          "downloads_delta": 8852,
-          "growth_pct": 10.2
-        },
-        {
           "family": "fbneo",
           "label": "FBNeo",
           "rep_id": "fbneo",
@@ -8003,76 +7860,6 @@
           "status": "active",
           "downloads_delta": 3133,
           "growth_pct": 0.3
-        },
-        {
-          "family": "m5devs-openrom",
-          "label": "OpenROM",
-          "rep_id": "m5devs-openrom",
-          "rep_name": "OpenROM",
-          "repo_url": "https://github.com/m5devs/openrom",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/m5devs-openrom.png",
-          "section": "frontend-tool",
-          "platforms": [
-            "multi"
-          ],
-          "method": null,
-          "hosts": [
-            "windows",
-            "linux",
-            "macos"
-          ],
-          "description": "ROM 工具箱，支持格式转换、打补丁、压缩与批量校验。",
-          "members": 1,
-          "member_ids": [
-            "m5devs-openrom"
-          ],
-          "downloads_sum": 10474,
-          "downloads_rep": 10474,
-          "downloads_basis": "lifetime",
-          "stars_rep": 330,
-          "stars_max": 330,
-          "latest_date": "2026-12-18T13:56:17Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": true,
-          "status": "active",
-          "downloads_delta": 2487,
-          "growth_pct": 31.1
-        },
-        {
-          "family": "mabencs-dragon-age-origins-recomp-android-duo",
-          "label": "DAO Recomp Android Duo（《龙腾世纪：起源》安卓移植）",
-          "rep_id": "mabencs-dragon-age-origins-recomp-android-duo",
-          "rep_name": "DAO Recomp Android Duo",
-          "repo_url": "https://github.com/mabencs/Dragon-Age-Origins-Recomp-Android-Duo",
-          "logo_url": "https://avatars.githubusercontent.com/u/10498267?v=4",
-          "section": "native-port",
-          "platforms": [
-            "xbox360"
-          ],
-          "method": "recomp",
-          "hosts": [
-            "android"
-          ],
-          "description": "基于 DAORecomp 的 Xbox 360 版《龙腾世纪：起源》安卓移植，面向 AYN Thor 掌机。",
-          "members": 1,
-          "member_ids": [
-            "mabencs-dragon-age-origins-recomp-android-duo"
-          ],
-          "downloads_sum": 3469,
-          "downloads_rep": 3469,
-          "downloads_basis": "lifetime",
-          "stars_rep": 37,
-          "stars_max": 37,
-          "latest_date": "2026-12-18T11:00:55Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 1648,
-          "growth_pct": 90.5
         },
         {
           "family": "nfs3recompiled",
@@ -8315,42 +8102,6 @@
           "status": "active",
           "downloads_delta": 546,
           "growth_pct": null
-        },
-        {
-          "family": "shanytc-snes9x",
-          "label": "SuperSnes9x",
-          "rep_id": "shanytc-snes9x",
-          "rep_name": "SuperSnes9x",
-          "repo_url": "https://github.com/shanytc/snes9x",
-          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/shanytc-snes9x.png",
-          "section": "console-emulation",
-          "platforms": [
-            "snes"
-          ],
-          "method": "emulation",
-          "hosts": [
-            "windows",
-            "linux",
-            "macos"
-          ],
-          "description": "Snes9x 的可移植分支，保留旧前端与滤镜。",
-          "members": 1,
-          "member_ids": [
-            "shanytc-snes9x"
-          ],
-          "downloads_sum": 36131,
-          "downloads_rep": 36131,
-          "downloads_basis": "lifetime",
-          "stars_rep": 133,
-          "stars_max": 133,
-          "latest_date": "2026-12-18T12:59:04Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": true,
-          "status": "active",
-          "downloads_delta": 2399,
-          "growth_pct": 7.1
         },
         {
           "family": "virtualjaguar",
@@ -8845,40 +8596,6 @@
           "growth_pct": 0.0
         },
         {
-          "family": "dmillerzx-banjorecomp-android",
-          "label": "BanjoRecomp-Android",
-          "rep_id": "dmillerzx-banjorecomp-android",
-          "rep_name": "BanjoRecomp-Android",
-          "repo_url": "https://github.com/dmillerzx/BanjoRecomp-Android",
-          "logo_url": "",
-          "section": "native-port",
-          "platforms": [
-            "n64"
-          ],
-          "method": "recomp",
-          "hosts": [
-            "android"
-          ],
-          "description": "《班卓熊大冒险》重编译到安卓 ARM64。",
-          "members": 1,
-          "member_ids": [
-            "dmillerzx-banjorecomp-android"
-          ],
-          "downloads_sum": 185,
-          "downloads_rep": 185,
-          "downloads_basis": "lifetime",
-          "stars_rep": 3,
-          "stars_max": 3,
-          "latest_date": "2026-12-18T13:39:09Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 0,
-          "growth_pct": null
-        },
-        {
           "family": "sidihakim744-bot-recompdeck-mobile",
           "label": "RecompDeck-Mobile",
           "rep_id": "sidihakim744-bot-recompdeck-mobile",
@@ -8904,40 +8621,6 @@
           "stars_rep": 0,
           "stars_max": 0,
           "latest_date": "2026-12-18T18:31:28Z",
-          "days_since_release": 0,
-          "days_since_push": 0,
-          "family_days_since_push": 0,
-          "official": false,
-          "status": "active",
-          "downloads_delta": 0,
-          "growth_pct": null
-        },
-        {
-          "family": "kestrellab-kestrel-android",
-          "label": "kestrel-android",
-          "rep_id": "kestrellab-kestrel-android",
-          "rep_name": "kestrel-android",
-          "repo_url": "https://github.com/kestrellab/kestrel-android",
-          "logo_url": "",
-          "section": "console-emulation",
-          "platforms": [
-            "multi"
-          ],
-          "method": "emulation",
-          "hosts": [
-            "android"
-          ],
-          "description": "开源模拟器，不内置游戏。",
-          "members": 1,
-          "member_ids": [
-            "kestrellab-kestrel-android"
-          ],
-          "downloads_sum": 15,
-          "downloads_rep": 15,
-          "downloads_basis": "lifetime",
-          "stars_rep": 0,
-          "stars_max": 0,
-          "latest_date": "2026-12-18T11:44:42Z",
           "days_since_release": 0,
           "days_since_push": 0,
           "family_days_since_push": 0,
@@ -9149,6 +8832,330 @@
           "status": "active",
           "downloads_delta": 0,
           "growth_pct": null
+        },
+        {
+          "family": "keduzbyte-nfsu2-ptbr-dublado",
+          "label": "NFSU2 PT-BR Dublado",
+          "rep_id": "keduzbyte-nfsu2-ptbr-dublado",
+          "rep_name": "NFSU2 PT-BR Dublado",
+          "repo_url": "https://github.com/keduzbyte/nfsu2-ptbr-dublado",
+          "logo_url": "",
+          "section": "native-port",
+          "platforms": [
+            "windows-pc"
+          ],
+          "method": "recomp",
+          "hosts": [
+            "android"
+          ],
+          "description": "《极品飞车：地下狂飙 2》PC 版静态重编译安卓移植，带葡萄牙语配音与触控布局，需自备游戏数据。",
+          "members": 1,
+          "member_ids": [
+            "keduzbyte-nfsu2-ptbr-dublado"
+          ],
+          "downloads_sum": 0,
+          "downloads_rep": 0,
+          "downloads_basis": "none",
+          "stars_rep": 0,
+          "stars_max": 0,
+          "latest_date": "2026-12-18T23:19:32Z",
+          "days_since_release": 0,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 0,
+          "growth_pct": null
+        },
+        {
+          "family": "pcsx2",
+          "label": "PCSX2 系",
+          "rep_id": "pcsx2",
+          "rep_name": "PCSX2",
+          "repo_url": "https://github.com/PCSX2/pcsx2",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/pcsx2.png",
+          "section": "console-emulation",
+          "platforms": [
+            "ps2"
+          ],
+          "method": "emulation",
+          "hosts": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "description": "PlayStation 2 模拟器，开源，兼顾精度与运行速度。",
+          "members": 4,
+          "member_ids": [
+            "armsx2-armsx2",
+            "pcsx2",
+            "trixarian-nethersx2-classic",
+            "trixarian-nethersx2-patch"
+          ],
+          "downloads_sum": 12082935,
+          "downloads_rep": 4976228,
+          "downloads_basis": "lifetime",
+          "stars_rep": 16295,
+          "stars_max": 16295,
+          "latest_date": "2026-12-18T12:18:05Z",
+          "days_since_release": 1,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 1152945,
+          "growth_pct": 19.3
+        },
+        {
+          "family": "ff7-recomp-android",
+          "label": "FF7 Recomp Android",
+          "rep_id": "bhuiyah-ff7-recomp-android",
+          "rep_name": "FF7 Recomp Android",
+          "repo_url": "https://github.com/bhuiyah/ff7-recomp-android",
+          "logo_url": "https://avatars.githubusercontent.com/u/66151125?v=4",
+          "section": "native-port",
+          "platforms": [
+            "windows-pc"
+          ],
+          "method": "recomp",
+          "hosts": [
+            "android"
+          ],
+          "description": "《最终幻想 7》PC 版重编译到 Android，带 FFNx 渲染器与 7th Heaven 式模组加载，需自备游戏文件。",
+          "members": 1,
+          "member_ids": [
+            "bhuiyah-ff7-recomp-android"
+          ],
+          "downloads_sum": 32524,
+          "downloads_rep": 32524,
+          "downloads_basis": "lifetime",
+          "stars_rep": 167,
+          "stars_max": 167,
+          "latest_date": "2026-12-18T08:22:08Z",
+          "days_since_release": 1,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 21685,
+          "growth_pct": 200.1
+        },
+        {
+          "family": "supermodel3",
+          "label": "Supermodel 3",
+          "rep_id": "supermodel3",
+          "rep_name": "Supermodel 3",
+          "repo_url": "https://github.com/trzy/Supermodel",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/supermodel3.png",
+          "section": "console-emulation",
+          "platforms": [
+            "model3"
+          ],
+          "method": "emulation",
+          "hosts": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "description": "Sega Model 3 街机平台模拟器。",
+          "members": 4,
+          "member_ids": [
+            "blueminder-supermodel-dojo",
+            "dirtbagxon-model3emu-code-sinden",
+            "igloo-garage-model-3-vulkan",
+            "supermodel3"
+          ],
+          "downloads_sum": 123622,
+          "downloads_rep": 93293,
+          "downloads_basis": "lifetime",
+          "stars_rep": 715,
+          "stars_max": 715,
+          "latest_date": "2026-12-18T06:31:17Z",
+          "days_since_release": 1,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 14557,
+          "growth_pct": 13.3
+        },
+        {
+          "family": "dingooemu-android",
+          "label": "DingooEmu",
+          "rep_id": "dingooemu-android",
+          "rep_name": "DingooEmu",
+          "repo_url": "https://github.com/AloysHF/DingooEmu",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/dingooemu-android.png",
+          "section": "console-emulation",
+          "platforms": [
+            "multi"
+          ],
+          "method": "emulation",
+          "hosts": [
+            "android",
+            "windows",
+            "macos",
+            "linux",
+            "ios"
+          ],
+          "description": "Dingoo A320 与 Gemei A330 掌机模拟器，以 libretro 核心分发。",
+          "members": 1,
+          "member_ids": [
+            "dingooemu-android"
+          ],
+          "downloads_sum": 493,
+          "downloads_rep": 493,
+          "downloads_basis": "lifetime",
+          "stars_rep": 26,
+          "stars_max": 26,
+          "latest_date": "2026-12-18T13:24:13Z",
+          "days_since_release": 1,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 43,
+          "growth_pct": null
+        },
+        {
+          "family": "djihads80-eglantine",
+          "label": "Eglantine",
+          "rep_id": "djihads80-eglantine",
+          "rep_name": "Eglantine",
+          "repo_url": "https://github.com/Eglantine-Community/Eglantine",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/djihads80-eglantine.png",
+          "section": "console-emulation",
+          "platforms": [
+            "switch",
+            "switch2"
+          ],
+          "method": "emulation",
+          "hosts": [
+            "windows",
+            "linux",
+            "macos"
+          ],
+          "description": "开源 Switch 2 模拟器，源自 Eden、yuzu 与 Sudachi。",
+          "members": 1,
+          "member_ids": [
+            "djihads80-eglantine"
+          ],
+          "downloads_sum": 758433,
+          "downloads_rep": 758433,
+          "downloads_basis": "lifetime",
+          "stars_rep": 6873,
+          "stars_max": 6873,
+          "latest_date": "2026-12-18T04:21:09Z",
+          "days_since_release": 1,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 64094,
+          "growth_pct": 9.2
+        },
+        {
+          "family": "duckstation",
+          "label": "DuckStation 系",
+          "rep_id": "duckstation",
+          "rep_name": "DuckStation",
+          "repo_url": "https://github.com/stenzek/duckstation",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/duckstation.png",
+          "section": "console-emulation",
+          "platforms": [
+            "ps1"
+          ],
+          "method": "emulation",
+          "hosts": [
+            "windows",
+            "linux"
+          ],
+          "description": "PlayStation 1 模拟器，侧重可玩性与运行速度，安卓版经 Google Play 分发。",
+          "members": 1,
+          "member_ids": [
+            "duckstation"
+          ],
+          "downloads_sum": 3525647,
+          "downloads_rep": 3525647,
+          "downloads_basis": "lifetime",
+          "stars_rep": 11164,
+          "stars_max": 11164,
+          "latest_date": "2026-12-18T12:41:51Z",
+          "days_since_release": 1,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 0,
+          "growth_pct": 0.0
+        },
+        {
+          "family": "emucorex-android",
+          "label": "EmuCoreX",
+          "rep_id": "emucorex-android",
+          "rep_name": "EmuCoreX",
+          "repo_url": "https://github.com/sashkinbro/EmuCoreX",
+          "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/emucorex-android.png",
+          "section": "console-emulation",
+          "platforms": [
+            "ps2"
+          ],
+          "method": "emulation",
+          "hosts": [
+            "android"
+          ],
+          "description": "PlayStation 2 的 Android 前端与模拟器，基于 PCSX2 内核。",
+          "members": 1,
+          "member_ids": [
+            "emucorex-android"
+          ],
+          "downloads_sum": 95844,
+          "downloads_rep": 95844,
+          "downloads_basis": "lifetime",
+          "stars_rep": 266,
+          "stars_max": 266,
+          "latest_date": "2026-12-18T12:36:44Z",
+          "days_since_release": 1,
+          "days_since_push": 0,
+          "family_days_since_push": 0,
+          "official": true,
+          "status": "active",
+          "downloads_delta": 8852,
+          "growth_pct": 10.2
+        },
+        {
+          "family": "ngbrecomp",
+          "label": "《忍者龙剑传 黑之章》重编译",
+          "rep_id": "gamboozino-ngbrecomp",
+          "rep_name": "ngbrecomp",
+          "repo_url": "https://github.com/gamboozino/ngbrecomp",
+          "logo_url": "https://avatars.githubusercontent.com/u/138524376?v=4",
+          "section": "native-port",
+          "platforms": [
+            "xbox"
+          ],
+          "method": "recomp",
+          "hosts": [
+            "android"
+          ],
+          "description": "Xbox 版《忍者龙剑传 黑之章》的静态重编译移植，提供 arm64 安装包。",
+          "members": 1,
+          "member_ids": [
+            "gamboozino-ngbrecomp"
+          ],
+          "downloads_sum": 77354,
+          "downloads_rep": 77354,
+          "downloads_basis": "lifetime",
+          "stars_rep": 458,
+          "stars_max": 458,
+          "latest_date": "2026-12-17T19:16:57Z",
+          "days_since_release": 1,
+          "days_since_push": 1,
+          "family_days_since_push": 1,
+          "official": false,
+          "status": "active",
+          "downloads_delta": 32690,
+          "growth_pct": 73.2
         }
       ]
     }

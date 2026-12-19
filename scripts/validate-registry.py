@@ -19,6 +19,13 @@ REQUIRED = ["id", "name", "owner", "repo", "api_url", "gpu_vendor", "gpu_arch",
             "gpu_models", "driver_type", "companion"]
 ARRAY_FIELDS = ["gpu_arch", "gpu_models", "companion"]
 
+# 词表（与 App 侧 DriverRegistryRepository 的 MATURITY_ORDER / MALI_ARCH_MAP 对齐）：
+# 12-19 审计抓到混用——maturity 混进 mesa / linux-kernel，gpu_arch 混进 G710 / valhall / a6xx，
+# gpu_vendor 出现 ARM，repo 写成 owner/repo。统一在这里拦。
+VALID_MATURITY = {"stable", "beta", "ci", "alpha", "experimental"}
+VALID_GPU_VENDOR = {"adreno", "mali", "xclipse", "any"}
+VALID_GPU_ARCH = {"3xx", "6xx", "7xx", "8xx", "bifrost", "valhall-v9", "valhall-v10", "rdna", "generic"}
+
 # 网盘/搬运站一律不能作为分发来源。与 validate-schema.py 同一套词表：
 # 驱动区此前只校验字段完整性，漏了来源检查，这里补齐。
 NETDISK_RE = re.compile(
@@ -55,6 +62,19 @@ def validate(path):
             v = r.get(field)
             if isinstance(v, str) and NETDISK_RE.search(v):
                 errors.append(f"{rid}: {field} 指向网盘/搬运站，不能作为分发来源：{v[:70]}")
+        # 词表与字段形态（12-19 审计补）
+        if "/" in (r.get("repo") or ""):
+            errors.append(f"{rid}: repo 写成了 owner/repo（应分写 owner 与 repo）：{r.get('repo')}")
+        if r.get("maturity") not in VALID_MATURITY:
+            errors.append(f"{rid}: maturity 不在词表 {sorted(VALID_MATURITY)}：{r.get('maturity')!r}")
+        if r.get("gpu_vendor") not in VALID_GPU_VENDOR:
+            errors.append(f"{rid}: gpu_vendor 不在词表 {sorted(VALID_GPU_VENDOR)}：{r.get('gpu_vendor')!r}")
+        for a in (r.get("gpu_arch") or []):
+            if a not in VALID_GPU_ARCH:
+                errors.append(f"{rid}: gpu_arch 值不在词表 {sorted(VALID_GPU_ARCH)}：{a!r}")
+        expect = f"https://api.github.com/repos/{r.get('owner')}/{r.get('repo')}/releases"
+        if r.get("api_url") != expect:
+            errors.append(f"{rid}: api_url 与 owner/repo 不匹配：{r.get('api_url')}（应为 {expect}）")
     return repos, errors
 
 def main():
