@@ -111,7 +111,7 @@ internal fun NewsRowItem(item: NewsItem) {
                 .padding(horizontal = 6.dp, vertical = 2.dp)
         ) {
             Text(
-                item.categoryLabel,
+                newsCategoryLabel(item),
                 style = MaterialTheme.typography.labelSmall,
                 color = newsCategoryColor(item.category)
             )
@@ -193,7 +193,7 @@ private fun NewsDetailDialog(item: NewsItem, onDismiss: () -> Unit) {
                             .padding(horizontal = 6.dp, vertical = 2.dp)
                     ) {
                         Text(
-                            item.categoryLabel,
+                            newsCategoryLabel(item),
                             style = MaterialTheme.typography.labelSmall,
                             color = newsCategoryColor(item.category)
                         )

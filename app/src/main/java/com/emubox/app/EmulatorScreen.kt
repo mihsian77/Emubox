@@ -603,7 +603,7 @@ private fun EmulatorFilterPanel(
                     FusionFilterChip(
                         label = if (f == "all") {
                             if (filterSection == "console-emulation") "全部厂商" else "全部"
-                        } else emulatorFamilyLabel(filterSection, f),
+                        } else familyLabelRes(filterSection, f)?.let { appString(it) } ?: emulatorFamilyLabel(filterSection, f),
                         selected = filterFamily == f,
                         onClick = { onFamilyClick(f) }
                     )
@@ -621,7 +621,7 @@ private fun EmulatorFilterPanel(
                 listOf("all").plus(platformOrder).forEach { p ->
                     FusionFilterChip(
                         label = if (p == "all") appString(R.string.emulator_platform_all)
-                        else emulatorPlatformLabel(p),
+                        else platformLabelRes(p)?.let { appString(it) } ?: emulatorPlatformLabel(p),
                         selected = filterPlatform == p,
                         onClick = { onPlatformClick(p) }
                     )

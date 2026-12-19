@@ -1,5 +1,6 @@
 package com.emubox.app
 
+import androidx.compose.runtime.Composable
 import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -25,18 +26,38 @@ data class NewsItem(
     val author: String = "",       // 作者署名（脚本从详情页提取，可空）
     val declaration: String = ""   // 免责声明（脚本从详情页提取，可空）
 ) {
-    /** 分类展示名：资讯条目优先显示具体主题标签（tag），无 tag（官方条目）回退大类名 */
+    /** 分类展示名（搜索索引 / 兜底）：资讯条目优先显示具体主题标签（tag），无 tag（官方条目）回退大类名 */
     val categoryLabel: String
-        get() = tag.ifBlank { when (category) {
-            "emulator" -> "模拟器"
-            "driver" -> "驱动组件"
-            "component" -> "组件"
-            "runtime" -> "运行库"
-            "device" -> "数码"
-            "eco" -> "生态"
-            else -> "泛科技"
-        } }
+        get() = tag.ifBlank { NEWS_CATEGORY_ZH[category] ?: "泛科技" }
 }
+
+/** 新闻分类中文标签映射（搜索索引 / 兜底；UI 显示走 [newsCategoryLabel] 双语资源） */
+private val NEWS_CATEGORY_ZH = mapOf(
+    "emulator" to "模拟器",
+    "driver" to "驱动组件",
+    "component" to "组件",
+    "runtime" to "运行库",
+    "device" to "数码",
+    "eco" to "生态",
+    "general" to "泛科技",
+)
+
+/** 新闻分类资源键：UI 走 appString */
+internal fun newsCategoryRes(category: String): Int? = when (category) {
+    "emulator" -> R.string.news_cat_emulator
+    "driver" -> R.string.news_cat_driver
+    "component" -> R.string.news_cat_component
+    "runtime" -> R.string.news_cat_runtime
+    "device" -> R.string.news_cat_device
+    "eco" -> R.string.news_cat_eco
+    "general" -> R.string.news_cat_general
+    else -> null
+}
+
+/** 新闻分类展示名（双语）：有 tag 显示 tag，否则走分类资源 */
+@Composable
+fun newsCategoryLabel(item: NewsItem): String =
+    item.tag.ifBlank { newsCategoryRes(item.category)?.let { appString(it) } ?: item.categoryLabel }
 
 /** 新闻仓库：远程加载 data/news-data.json（GitHub raw + jsDelivr），失败兜底内置离线副本。
  *  离线副本由 scripts/refresh-news.py 与 CI 同步，App 无网也能展示最近一期。 */

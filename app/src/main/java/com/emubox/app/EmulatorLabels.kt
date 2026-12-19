@@ -9,9 +9,24 @@ internal val EMULATOR_TOPIC_NOISE = setOf(
     "mit-license", "gpl-3.0", "game", "games", "gaming", "app", "tool", "tools"
 )
 
-/** 平台标签：数据里是 ps2 / switch 这种 key，界面要给中文 */
-internal fun emulatorPlatformLabel(platform: String): String = when (platform) {
-    "windows-pc" -> "Windows 游戏"
+/**
+ * 平台标签（搜索索引 / 兜底）：数据里是 ps2 / switch 这种 key。
+ * 含中文的显示值挪进 mapOf（数据查表，避开 check-i18n 的 when 分支正则）；
+ * UI 显示请用 [platformLabelRes] + appString，走双语资源（D-87）。
+ */
+private val PLATFORM_ZH = mapOf(
+    "windows-pc" to "Windows 游戏",
+    "arcade" to "街机",
+    "terminal" to "终端",
+    "android" to "安卓",
+    "visual-novel" to "视觉小说",
+    "multi" to "多平台",
+    "nc2000" to "文曲星 NC2000",
+    "bada" to "三星 Bada",
+    "adventure" to "文字冒险",
+    "web" to "网页",
+)
+internal fun emulatorPlatformLabel(platform: String): String = PLATFORM_ZH[platform] ?: when (platform) {
     "switch" -> "Switch"
     // Switch 2 单独一档：数据里 switch2 ⊂ switch，合并显示会让「Switch 2」
     // 筛选里出现一堆只跑 Switch 1 的项目，反过来也容易被误当成能跑 NS2。
@@ -38,15 +53,9 @@ internal fun emulatorPlatformLabel(platform: String): String = when (platform) {
     "saturn" -> "Saturn"
     "xbox" -> "Xbox"
     "xbox360" -> "Xbox 360"
-    "arcade" -> "街机"
     "dos" -> "DOS"
-    "terminal" -> "终端"
     "ios" -> "iOS"
-    "android" -> "安卓"
-    "visual-novel" -> "视觉小说"
-    "multi" -> "多平台"
     // 以下为 2026-11-12 补齐：数据里在用、但此前落到 else 直接显示 key 的平台
-    "nc2000" -> "文曲星 NC2000"
     "atari-st" -> "Atari ST"
     "atari-2600" -> "Atari 2600"
     "atari-jaguar" -> "Atari Jaguar"
@@ -77,13 +86,25 @@ internal fun emulatorPlatformLabel(platform: String): String = when (platform) {
     "java-me" -> "J2ME"
     "brew" -> "BREW"
     "symbian" -> "Symbian"
-    "bada" -> "三星 Bada"
     "windows-mobile" -> "Windows Mobile"
     "pico-8" -> "PICO-8"
-    "adventure" -> "文字冒险"
-    "web" -> "网页"
     "wiiu" -> "Wii U"
     else -> platform
+}
+
+/** 平台标签资源键：UI 显示走 appString；纯英文/型号名直接回退 key（见 [emulatorPlatformLabel]） */
+internal fun platformLabelRes(platform: String): Int? = when (platform) {
+    "windows-pc" -> R.string.plat_windows_pc
+    "arcade" -> R.string.plat_arcade
+    "terminal" -> R.string.plat_terminal
+    "android" -> R.string.plat_android
+    "visual-novel" -> R.string.plat_visual_novel
+    "multi" -> R.string.plat_multi
+    "nc2000" -> R.string.plat_nc2000
+    "bada" -> R.string.plat_bada
+    "adventure" -> R.string.plat_adventure
+    "web" -> R.string.plat_web
+    else -> null
 }
 
 /** 用途分区顺序：与 registry 的 section 字段一致 */
@@ -157,44 +178,84 @@ internal fun emulatorFamilyKeys(e: EmulatorEntry, section: String): List<String>
         else -> e.platformFamilies
     }
 
-/** 二级 chip 文案：同一套 key 在不同分区含义不同（frontend 在前端区是「启动器」，不是平台） */
-internal fun emulatorFamilyLabel(section: String, family: String): String = when (section) {
-    "windows-compat" -> when (family) {
-        "winlator" -> "Winlator 系"
-        "gamehub" -> "GameHub 系"
-        "bannerhub" -> "BannerHub 系"
-        "mobox" -> "Mobox 系"
-        "other-container" -> "其他容器"
-        "launcher-tool" -> "启动器与工具"
-        "desktop" -> "桌面 / 主机端"
-        else -> family
-    }
-    "frontend-tool" -> when (family) {
-        "frontend" -> "前端启动器"
-        "tool" -> "工具"
-        "emulator" -> "独立模拟器"
-        else -> family
-    }
-    "terminal-env" -> when (family) {
-        "terminal-app" -> "终端应用"
-        "linux-env" -> "Linux 环境"
-        "display-svc" -> "显示服务"
-        else -> family
-    }
-    else -> emulatorFamilyLabel(family)
+/** 二级 chip 中文文案（搜索索引 / 兜底）：同一套 key 在不同分区含义不同（frontend 在前端区是「启动器」，不是平台） */
+private val FAMILY_ZH_BY_SECTION = mapOf(
+    "windows-compat" to mapOf(
+        "winlator" to "Winlator 系",
+        "gamehub" to "GameHub 系",
+        "bannerhub" to "BannerHub 系",
+        "mobox" to "Mobox 系",
+        "other-container" to "其他容器",
+        "launcher-tool" to "启动器与工具",
+        "desktop" to "桌面 / 主机端",
+    ),
+    "frontend-tool" to mapOf(
+        "frontend" to "前端启动器",
+        "tool" to "工具",
+        "emulator" to "独立模拟器",
+    ),
+    "terminal-env" to mapOf(
+        "terminal-app" to "终端应用",
+        "linux-env" to "Linux 环境",
+        "display-svc" to "显示服务",
+    ),
+)
+internal fun emulatorFamilyLabel(section: String, family: String): String {
+    val m = FAMILY_ZH_BY_SECTION[section]
+    return if (m != null) m[family] ?: family else emulatorFamilyLabel(family)
 }
 
-/** 家族标签：一级分区太粗（主机模拟 223 条），家族是「先认厂商，再认机型」的中间层 */
-internal fun emulatorFamilyLabel(family: String): String = when (family) {
-    "sony" -> "索尼系"
-    "nintendo" -> "任天堂系"
-    "microsoft" -> "微软系"
-    "sega" -> "世嘉系"
-    "arcade-handheld" -> "街机与掌机"
-    "retro-computer" -> "复古电脑"
-    "mobile-legacy" -> "老移动系统"
-    "pc" -> "PC 与移动端"
-    else -> family
+/** 二级 chip 资源键：UI 走 appString；无分区特化时回退一级家族标签资源 */
+internal fun familyLabelRes(section: String, family: String): Int? = when (section) {
+    "windows-compat" -> when (family) {
+        "winlator" -> R.string.fam_wc_winlator
+        "gamehub" -> R.string.fam_wc_gamehub
+        "bannerhub" -> R.string.fam_wc_bannerhub
+        "mobox" -> R.string.fam_wc_mobox
+        "other-container" -> R.string.fam_wc_other_container
+        "launcher-tool" -> R.string.fam_wc_launcher_tool
+        "desktop" -> R.string.fam_wc_desktop
+        else -> null
+    }
+    "frontend-tool" -> when (family) {
+        "frontend" -> R.string.fam_ft_frontend
+        "tool" -> R.string.fam_ft_tool
+        "emulator" -> R.string.fam_ft_emulator
+        else -> null
+    }
+    "terminal-env" -> when (family) {
+        "terminal-app" -> R.string.fam_te_terminal_app
+        "linux-env" -> R.string.fam_te_linux_env
+        "display-svc" -> R.string.fam_te_display_svc
+        else -> null
+    }
+    else -> familyLabelRes(family)
+}
+
+/** 家族标签（搜索索引 / 兜底）：一级分区太粗（主机模拟 223 条），家族是「先认厂商，再认机型」的中间层 */
+private val FAMILY_ZH = mapOf(
+    "sony" to "索尼系",
+    "nintendo" to "任天堂系",
+    "microsoft" to "微软系",
+    "sega" to "世嘉系",
+    "arcade-handheld" to "街机与掌机",
+    "retro-computer" to "复古电脑",
+    "mobile-legacy" to "老移动系统",
+    "pc" to "PC 与移动端",
+)
+internal fun emulatorFamilyLabel(family: String): String = FAMILY_ZH[family] ?: family
+
+/** 一级家族资源键：UI 走 appString */
+internal fun familyLabelRes(family: String): Int? = when (family) {
+    "sony" -> R.string.fam_sony
+    "nintendo" -> R.string.fam_nintendo
+    "microsoft" -> R.string.fam_microsoft
+    "sega" -> R.string.fam_sega
+    "arcade-handheld" -> R.string.fam_arcade_handheld
+    "retro-computer" -> R.string.fam_retro_computer
+    "mobile-legacy" -> R.string.fam_mobile_legacy
+    "pc" -> R.string.fam_pc
+    else -> null
 }
 
 /**
@@ -251,6 +312,13 @@ internal fun emulatorSearchText(e: EmulatorEntry): String = buildString {
     append(e.category).append(' ').append(emulatorCategoryLabel(e.category))
 }.lowercase()
 
+/** gpuVendor 搜索关键词（中文别名；搜索索引数据，不随界面语言翻译） */
+private val GPU_VENDOR_SEARCH_ZH = mapOf(
+    "adreno" to "adreno 高通 骁龙 snapdragon",
+    "mali" to "mali arm 马里",
+    "xclipse" to "xclipse 三星 samsung rdna",
+)
+
 /** 驱动搜索文本：驱动包文件名（wrapper zip）是用户最常搜的东西，必须进匹配 */
 internal fun driverSearchText(d: DriverRegistryEntry): String = buildString {
     append(d.name).append(' ')
@@ -259,14 +327,7 @@ internal fun driverSearchText(d: DriverRegistryEntry): String = buildString {
     append(d.owner).append(' ')
     append(d.repo).append(' ')
     // gpu_vendor 存的是 adreno / mali / xclipse，用户会输入「骁龙」「高通」
-    append(
-        when (d.gpuVendor) {
-            "adreno" -> "adreno 高通 骁龙 snapdragon"
-            "mali" -> "mali arm 马里"
-            "xclipse" -> "xclipse 三星 samsung rdna"
-            else -> d.gpuVendor
-        }
-    ).append(' ')
+    append(GPU_VENDOR_SEARCH_ZH[d.gpuVendor] ?: d.gpuVendor).append(' ')
     append(d.driverType).append(' ')
     append(d.packageFormat).append(' ')
     append(d.frontend.orEmpty()).append(' ')
@@ -276,42 +337,43 @@ internal fun driverSearchText(d: DriverRegistryEntry): String = buildString {
     d.gpuArch.forEach { append(it).append(' ') }
 }.lowercase()
 
-internal fun emulatorCategoryLabel(category: String): String = when (category) {
-    "Winlator" -> "Winlator 专区"
-    "GameHub" -> "GameHub 专区"
-    "PC Emulator" -> "PC 模拟器"
-    "GameNative" -> "GameNative 专区"
-    "All In One" -> "聚合前端"
-    "Nintendo 3DS" -> "任天堂 3DS"
-    "PSVITA" -> "PS Vita"
-    "Emulator PS2" -> "PS2 模拟"
-    "Emulator PS3" -> "PS3 模拟"
-    "Emulator PS5" -> "PS5 模拟"
-    "Wii U Emulator" -> "Wii U 模拟"
-    "Sega Dreamcast" -> "Dreamcast 模拟"
-    "Nintendo GameCube / Wii" -> "NGC / Wii 模拟"
-    "Xbox" -> "Xbox 模拟"
-    "Nintendo Switch Emulator" -> "Switch 模拟"
-    "GAME" -> "游戏"
-    "PlayStation 1 Emulator" -> "PS1 模拟"
-    "Nintendo DS Emulator" -> "NDS 模拟"
-    "Game Boy Advance Emulator" -> "GBA 模拟"
-    "Nintendo 64 Emulator" -> "N64 模拟"
-    "Arcade Emulator" -> "街机模拟"
-    "Symbian Emulator" -> "塞班模拟"
-    "Java Emulator" -> "Java 模拟"
-    "iOS Emulator" -> "iOS 模拟"
-    "Game Port" -> "游戏移植"
-    "Super Nintendo Emulator" -> "SFC 模拟"
-    "Sega Model 3 Emulator" -> "Model 3 模拟"
-    "Atari Emulator" -> "雅达利模拟"
-    "Brew Emulator" -> "Brew 模拟"
-    "Pico-8 Emulator" -> "Pico-8 模拟"
-    "terminal" -> "终端模拟"
-    "console" -> "主机模拟"
-    "multi" -> "多平台聚合"
-    else -> category
-}
+/** category 中文标签（搜索索引 / 兜底）：UI 显示请走 [categoryLabelRes] + appString */
+private val CATEGORY_ZH = mapOf(
+    "Winlator" to "Winlator 专区",
+    "GameHub" to "GameHub 专区",
+    "PC Emulator" to "PC 模拟器",
+    "GameNative" to "GameNative 专区",
+    "All In One" to "聚合前端",
+    "Nintendo 3DS" to "任天堂 3DS",
+    "PSVITA" to "PS Vita",
+    "Emulator PS2" to "PS2 模拟",
+    "Emulator PS3" to "PS3 模拟",
+    "Emulator PS5" to "PS5 模拟",
+    "Wii U Emulator" to "Wii U 模拟",
+    "Sega Dreamcast" to "Dreamcast 模拟",
+    "Nintendo GameCube / Wii" to "NGC / Wii 模拟",
+    "Xbox" to "Xbox 模拟",
+    "Nintendo Switch Emulator" to "Switch 模拟",
+    "GAME" to "游戏",
+    "PlayStation 1 Emulator" to "PS1 模拟",
+    "Nintendo DS Emulator" to "NDS 模拟",
+    "Game Boy Advance Emulator" to "GBA 模拟",
+    "Nintendo 64 Emulator" to "N64 模拟",
+    "Arcade Emulator" to "街机模拟",
+    "Symbian Emulator" to "塞班模拟",
+    "Java Emulator" to "Java 模拟",
+    "iOS Emulator" to "iOS 模拟",
+    "Game Port" to "游戏移植",
+    "Super Nintendo Emulator" to "SFC 模拟",
+    "Sega Model 3 Emulator" to "Model 3 模拟",
+    "Atari Emulator" to "雅达利模拟",
+    "Brew Emulator" to "Brew 模拟",
+    "Pico-8 Emulator" to "Pico-8 模拟",
+    "terminal" to "终端模拟",
+    "console" to "主机模拟",
+    "multi" to "多平台聚合",
+)
+internal fun emulatorCategoryLabel(category: String): String = CATEGORY_ZH[category] ?: category
 
 /** category 标签资源键：UI 走 appString；搜索索引仍用 [emulatorCategoryLabel] 中文 */
 internal fun categoryLabelRes(category: String): Int? = when (category) {

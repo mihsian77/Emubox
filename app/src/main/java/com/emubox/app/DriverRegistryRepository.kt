@@ -378,16 +378,17 @@ object DriverRegistryRepository {
      * filters 返回空：注册表源按类型归类，release 几乎都是驱动包，不过滤避免版本丢失
      * （assetIncludes/assetExcludes 保持默认空，资产也不过滤）。
      */
-    fun toTurnipSource(entry: DriverRegistryEntry): TurnipSource {
+    fun toTurnipSource(entry: DriverRegistryEntry, context: Context): TurnipSource {
         val adrenoSeriesNames = setOf("6xx", "7xx", "8xx")
         val series = entry.gpuArch.filter { it in adrenoSeriesNames }.toSet()
         val models = entry.gpuModels.map { it.removePrefix("G") }.toSet()
+        val lang = SettingsManager.getAppLanguage()
         val maturityLabel = when (entry.maturity) {
             "stable" -> ""
-            "ci" -> "CI 构建"
+            "ci" -> appStringFor(context, lang, R.string.driver_maturity_ci)
             "beta" -> "Beta"
             "alpha" -> "Alpha"
-            "experimental" -> "实验性"
+            "experimental" -> appStringFor(context, lang, R.string.driver_maturity_experimental)
             else -> ""
         }
         return TurnipSource(
@@ -395,9 +396,13 @@ object DriverRegistryRepository {
             name = entry.name,
             apiUrl = entry.apiUrl,
             description = buildString {
-                if (entry.targetEmulator == "termux") append("[Termux 专用] ")
+                if (entry.targetEmulator == "termux") {
+                    append(appStringFor(context, lang, R.string.driver_termux_only)).append(' ')
+                }
                 append(entry.description)
-                if (maturityLabel.isNotEmpty()) append("（$maturityLabel）")
+                if (maturityLabel.isNotEmpty()) {
+                    append(appStringFor(context, lang, R.string.driver_maturity_suffix, maturityLabel))
+                }
             },
             experimental = entry.maturity != "stable",
             supportedSeries = series,

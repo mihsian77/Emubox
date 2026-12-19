@@ -45,6 +45,13 @@ private fun resourcesForLanguage(context: Context, language: AppLanguage): Resou
     return context.createConfigurationContext(configuration).resources
 }
 
+/** 当前界面语言是否为中文（内容说明类文案按语言分流用，如中文用途说明映射） */
+@Composable
+fun appIsChinese(): Boolean {
+    val locales = LocalAppResources.current.configuration.locales
+    return locales.size() > 0 && locales[0].language == "zh"
+}
+
 @Composable
 fun appString(@StringRes id: Int, vararg args: Any): String =
     LocalAppResources.current.let { res ->

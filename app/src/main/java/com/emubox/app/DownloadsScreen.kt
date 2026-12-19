@@ -558,7 +558,7 @@ fun DownloadsScreen(onBack: () -> Unit, showBack: Boolean = true) {
                                                         }
                                                         // 非驱动压缩包：轻量扫描内部文件，推断组件类型
                                                         archiveScan = if (!isDriverPkg && (file.fileName.endsWith(".zip", true) || file.fileName.endsWith(".adpkg", true))) {
-                                                            scanArchiveEntries(file.filePath)
+                                                            scanArchiveEntries(context, file.filePath)
                                                         } else {
                                                             null
                                                         }
@@ -887,29 +887,33 @@ private fun FileInfoRow(label: String, value: String) {
 }
 
 /** 非驱动文件的用途推断：按文件名/扩展名匹配常见组件类型，未命中给通用说明 */
+@Composable
 internal fun filePurposeHint(fileName: String): String {
     val n = fileName.lowercase()
     val base = fileName.substringBeforeLast('.').trim()
-    // 先按运行库中文映射匹配（vc2022 / dxvk / lavfilters 等）
-    RuntimeChineseHints.lookup(base)?.let { return it }
+    // 先按运行库中文映射匹配（vc2022 / dxvk / lavfilters 等）——中文界面才用中文用途说明
+    if (appIsChinese()) RuntimeChineseHints.lookup(base)?.let { return it }
     return when {
-        n.endsWith(".wcp") -> "Winlator 组件包（DXVK/FEXCore/VKD3D 等，供模拟器加载）"
-        n.contains("dxvk") || n.contains("d7vk") -> "DXVK 组件：DirectX 9/10/11 转 Vulkan"
-        n.contains("vkd3d") -> "VKD3D 组件：DirectX 12 转 Vulkan"
-        n.contains("fex") -> "FEXCore 组件：x86 指令模拟核心"
-        n.contains("proton") -> "Proton 组件：Windows 兼容层（含 CachyOS 等发行版构建）"
-        n.contains("wine") -> "Wine 组件：Windows API 兼容层"
-        n.contains("box64") -> "Box64 组件：x86_64 指令转译"
+        n.endsWith(".wcp") -> appString(R.string.file_hint_wcp)
+        n.contains("dxvk") || n.contains("d7vk") -> appString(R.string.file_hint_dxvk)
+        n.contains("vkd3d") -> appString(R.string.file_hint_vkd3d)
+        n.contains("fex") -> appString(R.string.file_hint_fex)
+        n.contains("proton") -> appString(R.string.file_hint_proton)
+        n.contains("wine") -> appString(R.string.file_hint_wine)
+        n.contains("box64") -> appString(R.string.file_hint_box64)
         n.contains("turnip") || n.contains("freedreno") || (n.contains("mesa") && n.endsWith(".zip")) ->
-            "Turnip 驱动（Mesa 开源 Adreno 驱动，模拟器内加载）"
-        n.contains("adreno") || n.contains("qualcomm") -> "高通 Adreno 驱动包（系统提取闭源驱动）"
-        n.contains("panvk") || n.contains("panv") -> "PanVK 驱动（Mesa 开源 Mali 驱动）"
-        n.endsWith(".dll") -> "DLL 动态链接库（Windows 运行库组件，放入模拟器系统目录）"
-        n.endsWith(".exe") || n.endsWith(".msi") -> "Windows 安装程序（在模拟器内运行安装）"
+            appString(R.string.file_hint_turnip)
+        n.contains("adreno") || n.contains("qualcomm") -> appString(R.string.file_hint_adreno)
+        n.contains("panvk") || n.contains("panv") -> appString(R.string.file_hint_panvk)
+        n.endsWith(".dll") -> appString(R.string.file_hint_dll)
+        n.endsWith(".exe") || n.endsWith(".msi") -> appString(R.string.file_hint_exe)
         n.endsWith(".ttf") || n.endsWith(".otf") || n.contains("font") || n.contains("cjk") ->
-            "字体文件（CJK 中文字体，解决模拟器内乱码）"
-        n.endsWith(".zip") || n.endsWith(".adpkg") -> "驱动/组件压缩包（含驱动本体与 meta.json）"
-        else -> "已下载文件（${fileName.substringAfterLast('.', "").uppercase().ifEmpty { "未知" }} 格式）"
+            appString(R.string.file_hint_font)
+        n.endsWith(".zip") || n.endsWith(".adpkg") -> appString(R.string.file_hint_zip)
+        else -> appString(
+            R.string.file_hint_other,
+            fileName.substringAfterLast('.', "").uppercase().ifEmpty { appString(R.string.common_unknown) }
+        )
     }
 }
 
@@ -942,7 +946,7 @@ internal data class ArchiveScan(
 )
 
 /** 轻量扫描 zip/adpkg：只读条目名（不解压 .so），推断组件/驱动类型 */
-private fun scanArchiveEntries(path: String): ArchiveScan? {
+private fun scanArchiveEntries(context: android.content.Context, path: String): ArchiveScan? {
     return runCatching {
         java.util.zip.ZipFile(path).use { zip ->
             val names = zip.entries().asSequence().map { it.name }.toList()
@@ -953,19 +957,30 @@ private fun scanArchiveEntries(path: String): ArchiveScan? {
             }.map { it.substringAfterLast('/') }
                 .filter { it.startsWith("lib") || it.endsWith(".so") }
                 .distinct()
+            val lang = SettingsManager.getAppLanguage()
             val kind = when {
                 names.any { it.contains("meta.json", ignoreCase = true) } &&
-                    keyFiles.any { it.contains("vulkan", ignoreCase = true) } -> "驱动包 (Vulkan ICD)"
-                keyFiles.any { it.contains("turnip", ignoreCase = true) } -> "Turnip 驱动 (Mesa Adreno)"
-                keyFiles.any { it.contains("panvk", ignoreCase = true) } -> "PanVK 驱动 (Mesa Mali)"
-                keyFiles.any { it.contains("dxvk", ignoreCase = true) } -> "DXVK 组件 (DX9-11→Vulkan)"
-                keyFiles.any { it.contains("vkd3d", ignoreCase = true) } -> "VKD3D 组件 (DX12→Vulkan)"
-                keyFiles.any { it.contains("box64", ignoreCase = true) } -> "Box64 组件 (x86_64 转译)"
-                keyFiles.any { it.contains("fex", ignoreCase = true) } -> "FEXCore 组件 (x86 模拟)"
-                keyFiles.any { it.contains("glibc", ignoreCase = true) } -> "glibc 运行库组件"
-                keyFiles.any { it.contains("wine", ignoreCase = true) } -> "Wine 兼容层组件"
-                names.any { it.endsWith(".ttf") || it.endsWith(".otf") } -> "字体包 (CJK 等)"
-                else -> "组件/资源压缩包"
+                    keyFiles.any { it.contains("vulkan", ignoreCase = true) } ->
+                    appStringFor(context, lang, R.string.archive_kind_driver_icd)
+                keyFiles.any { it.contains("turnip", ignoreCase = true) } ->
+                    appStringFor(context, lang, R.string.archive_kind_turnip)
+                keyFiles.any { it.contains("panvk", ignoreCase = true) } ->
+                    appStringFor(context, lang, R.string.archive_kind_panvk)
+                keyFiles.any { it.contains("dxvk", ignoreCase = true) } ->
+                    appStringFor(context, lang, R.string.archive_kind_dxvk)
+                keyFiles.any { it.contains("vkd3d", ignoreCase = true) } ->
+                    appStringFor(context, lang, R.string.archive_kind_vkd3d)
+                keyFiles.any { it.contains("box64", ignoreCase = true) } ->
+                    appStringFor(context, lang, R.string.archive_kind_box64)
+                keyFiles.any { it.contains("fex", ignoreCase = true) } ->
+                    appStringFor(context, lang, R.string.archive_kind_fex)
+                keyFiles.any { it.contains("glibc", ignoreCase = true) } ->
+                    appStringFor(context, lang, R.string.archive_kind_glibc)
+                keyFiles.any { it.contains("wine", ignoreCase = true) } ->
+                    appStringFor(context, lang, R.string.archive_kind_wine)
+                names.any { it.endsWith(".ttf") || it.endsWith(".otf") } ->
+                    appStringFor(context, lang, R.string.archive_kind_font)
+                else -> appStringFor(context, lang, R.string.archive_kind_other)
             }
             ArchiveScan(totalEntries = names.size, keyFiles = keyFiles.take(10), kind = kind)
         }

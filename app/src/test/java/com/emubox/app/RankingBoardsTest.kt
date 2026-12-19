@@ -107,9 +107,9 @@ class RankingBoardsTest {
 
     @Test
     fun `无数据天数不冒充今天`() {
-        assertEquals("今天", daysAgoText(0))
-        assertEquals("3 天前", daysAgoText(3))
-        assertEquals("—", daysAgoText(null))
+        assertEquals(R.string.time_today.toLong(), daysAgoRes(0)?.toLong())
+        assertEquals(R.string.time_days_ago.toLong(), daysAgoRes(3)?.toLong())
+        assertNull(daysAgoRes(null))
         assertEquals("—", rankingMetricText("fresh", RankingRow(daysSinceRelease = null)))
     }
 

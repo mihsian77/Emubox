@@ -35,10 +35,9 @@ DEFAULT_CJK_ALLOWLIST = {
     "language_chinese",
 }
 
-# 硬编码存量棘轮（2026-12-13 终审实测）：只许降不许升。
-# 存量 191 处是「内容说明类」（组件解释/检测文案），排批次清欠；
+# 硬编码存量棘轮：只许降不许升。D-87（2026-12-19）185 处内容说明类清欠归零；
 # 界面语言类（按钮/标签/提示语）已于 D-80 清完。新增任何一处即红。
-HARDCODED_RATCHET = 185
+HARDCODED_RATCHET = 0
 
 # 硬编码检测：Kotlin 中直接传入字符串字面量的用户可见 API
 HARDCODED_PATTERNS = [

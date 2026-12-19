@@ -682,6 +682,7 @@ private fun EmuReadyCard(deviceInfo: DeviceInfo) {
 }
 
 /** EmuReady 平台名的中文对照：接口只给英文系统名，直接摆英文用户读不懂 */
+@Composable
 internal fun emuSystemZh(name: String, key: String): String {
     val k = key.ifBlank { name.lowercase() }
     val zh = when {
@@ -708,7 +709,7 @@ internal fun emuSystemZh(name: String, key: String): String {
         k.contains("xbox") -> "Xbox"
         k.contains("dreamcast") -> "Dreamcast"
         k.contains("saturn") -> "Saturn"
-        k.contains("arcade") -> "街机"
+        k.contains("arcade") -> appString(R.string.plat_arcade)
         k.contains("apple_ios") || k.contains("ios") -> "iOS"
         k.contains("android") -> "Android"
         k.contains("linux") -> "Linux"

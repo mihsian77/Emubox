@@ -253,7 +253,7 @@ private fun DriverRecommendRow(
                 when (lastApiError) {
                     "RATE_LIMITED" -> appString(R.string.source_empty_rate_limited)
                     "NOT_FOUND" -> appString(R.string.source_empty_no_release)
-                    else -> "没取到版本列表，可进驱动专区查看"
+                    else -> appString(R.string.driver_no_release_list)
                 },
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSecondaryContainer.copy(alpha = 0.9f)

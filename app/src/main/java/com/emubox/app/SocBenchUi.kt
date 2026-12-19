@@ -61,6 +61,8 @@ internal fun SocKnowledgeCard(
     }
     val socName = resolved?.displayName
         ?: SocNameMapper.getCurrentSocName(context, gpuModel, gpuIsAdreno)
+    val isZh = appIsChinese()
+    val displaySocName = if (isZh) socName else SocResolver.englishNameFor(context, socName) ?: socName
     val knowledge = remember(resolved, socName, gpuModel) {
         if (resolved != null) SocKnowledge(
             name = resolved.displayName,
@@ -125,7 +127,7 @@ internal fun SocKnowledgeCard(
                             Spacer(Modifier.width(8.dp))
                         }
                         Text(
-                            vendor.ifBlank { socName.ifBlank { "SOC: unknown" } },
+                            vendor.ifBlank { displaySocName.ifBlank { appString(R.string.soc_unknown) } },
                             style = MaterialTheme.typography.titleSmall,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
@@ -158,7 +160,7 @@ internal fun SocKnowledgeCard(
                             Spacer(Modifier.width(8.dp))
                         }
                         Text(
-                            knowledge.name,
+                            if (isZh) knowledge.name else SocResolver.englishNameFor(context, knowledge.name) ?: knowledge.name,
                             style = MaterialTheme.typography.titleMedium,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
@@ -305,7 +307,7 @@ internal fun BenchEngineCard(context: Context, gpuModel: String = "") {
             ) {
                 Column(Modifier.padding(16.dp)) {
                     Text(
-                        socName.ifBlank { "SOC: unknown" },
+                        (if (appIsChinese()) socName else SocResolver.englishNameFor(context, socName) ?: socName).ifBlank { appString(R.string.soc_unknown) },
                         style = MaterialTheme.typography.titleSmall,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
@@ -538,24 +540,24 @@ internal fun BenchEngineCard(context: Context, gpuModel: String = "") {
                     )
                     Spacer(Modifier.height(8.dp))
                     InfoRow(
-                        label = if (u.altName != null) "同厂商首选" else appString(R.string.bench_upgrade_next),
+                        label = if (u.altName != null) appString(R.string.bench_upgrade_same_brand) else appString(R.string.bench_upgrade_next),
                         value = "${u.nextName}（+${u.gainPct}%）"
                     )
                     // 常见机型来自 soc_master 的 devices 字段：告诉用户「换到这颗芯片，
                     // 对应的机器是哪些」，比只给一个芯片名有用
                     if (u.nextDevices.isNotBlank()) {
                         Spacer(Modifier.height(4.dp))
-                        InfoRow(label = "常见机型", value = compactDevices(u.nextDevices))
+                        InfoRow(label = appString(R.string.soc_devices), value = compactDevices(u.nextDevices))
                     }
                     if (u.altName != null) {
                         Spacer(Modifier.height(4.dp))
                         InfoRow(
-                            label = "次选（跨厂商）",
+                            label = appString(R.string.bench_upgrade_alt),
                             value = "${u.altName}（+${u.altGainPct}%）"
                         )
                         if (u.altDevices.isNotBlank()) {
                             Spacer(Modifier.height(4.dp))
-                            InfoRow(label = "常见机型", value = compactDevices(u.altDevices))
+                            InfoRow(label = appString(R.string.soc_devices), value = compactDevices(u.altDevices))
                         }
                     }
                 }

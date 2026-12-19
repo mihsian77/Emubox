@@ -65,7 +65,43 @@ data class ResolvedSoc(
             alternates.size <= 3 -> alternates.joinToString(" / ")
             else -> alternates.take(2).joinToString(" / ") + " 等 ${alternates.size} 款"
         }
+
+    /** 按界面语言取显示名：英文优先清洗后的 nameEn，不可用回退中文 displayName */
+    fun displayNameFor(isChinese: Boolean): String =
+        if (isChinese) displayName else socEnglishName(nameEn) ?: displayName
 }
+
+/** 英文名清洗：把 name_en 里残留的中文品牌/版本词换成英文；清洗后仍含中文返回 null */
+internal fun socEnglishName(nameEn: String): String? {
+    if (nameEn.isBlank()) return null
+    if (nameEn.none { it in '\u4e00'..'\u9fff' }) return nameEn.trim()
+    var s = nameEn
+    for ((zh, en) in SOC_EN_REPLACE) s = s.replace(zh, en)
+    s = Regex("\\s+").replace(s, " ").trim()
+    return if (s.any { it in '\u4e00'..'\u9fff' }) null else s.ifBlank { null }
+}
+
+/** name_en 残留中文词 → 英文（顺序敏感：长词在前） */
+private val SOC_EN_REPLACE = listOf(
+    "超级至尊版" to "Elite",
+    "至尊版" to "Elite",
+    "满血版" to "",
+    "竞速版" to "",
+    "领先版" to "",
+    "标准版" to "",
+    "高通" to "Qualcomm",
+    "联发科技" to "MediaTek",
+    "联发科" to "MediaTek",
+    "三星" to "Samsung",
+    "海思" to "HiSilicon",
+    "紫光展锐" to "Unisoc",
+    "骁龙" to "Snapdragon",
+    "天玑" to "Dimensity",
+    "麒麟" to "Kirin",
+    "猎户座" to "Exynos",
+    "曦力" to "Helio",
+    "瓴盛科技" to "JLQ",
+)
 
 /** 设备上报的原始标识：全部是代号，没有一个是市场名。 */
 data class SocIdentity(
@@ -377,6 +413,15 @@ object SocResolver {
     }
 
     /** 便捷入口：直接从当前设备读原始标识再解析。 */
+    /** 中文芯片名 → 清洗后的英文名（按 soc_master 的 name/name_en 映射）；找不到返回 null */
+    fun englishNameFor(context: Context, zhName: String): String? {
+        if (zhName.isBlank()) return null
+        val t = load(context)
+        val ids = t.byName[normalize(zhName)] ?: t.byName[stripVendor(zhName)] ?: return null
+        val soc = ids.firstOrNull()?.let { t.socs[it] } ?: return null
+        return socEnglishName(soc.nameEn)
+    }
+
     fun resolveCurrent(
         context: Context,
         gpuModel: String = "",

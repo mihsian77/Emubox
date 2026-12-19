@@ -1140,4 +1140,169 @@
     <string name="compat_copy_bandwidth">拷贝带宽</string>
     <string name="compat_render_chain">渲染链（填充+拷贝）</string>
     <string name="common_readback">回读</string>
+
+    <string name="plat_windows_pc">Windows 游戏</string>
+    <string name="plat_arcade">街机</string>
+    <string name="plat_terminal">终端</string>
+    <string name="plat_android">安卓</string>
+    <string name="plat_visual_novel">视觉小说</string>
+    <string name="plat_multi">多平台</string>
+    <string name="plat_nc2000">文曲星 NC2000</string>
+    <string name="plat_bada">三星 Bada</string>
+    <string name="plat_adventure">文字冒险</string>
+    <string name="plat_web">网页</string>
+    <string name="fam_sony">索尼系</string>
+    <string name="fam_nintendo">任天堂系</string>
+    <string name="fam_microsoft">微软系</string>
+    <string name="fam_sega">世嘉系</string>
+    <string name="fam_arcade_handheld">街机与掌机</string>
+    <string name="fam_retro_computer">复古电脑</string>
+    <string name="fam_mobile_legacy">老移动系统</string>
+    <string name="fam_pc">PC 与移动端</string>
+    <string name="fam_wc_winlator">Winlator 系</string>
+    <string name="fam_wc_gamehub">GameHub 系</string>
+    <string name="fam_wc_bannerhub">BannerHub 系</string>
+    <string name="fam_wc_mobox">Mobox 系</string>
+    <string name="fam_wc_other_container">其他容器</string>
+    <string name="fam_wc_launcher_tool">启动器与工具</string>
+    <string name="fam_wc_desktop">桌面 / 主机端</string>
+    <string name="fam_ft_frontend">前端启动器</string>
+    <string name="fam_ft_tool">工具</string>
+    <string name="fam_ft_emulator">独立模拟器</string>
+    <string name="fam_te_terminal_app">终端应用</string>
+    <string name="fam_te_linux_env">Linux 环境</string>
+    <string name="fam_te_display_svc">显示服务</string>
+
+    <string name="file_hint_wcp">Winlator 组件包（DXVK/FEXCore/VKD3D 等，供模拟器加载）</string>
+    <string name="file_hint_dxvk">DXVK 组件：DirectX 9/10/11 转 Vulkan</string>
+    <string name="file_hint_vkd3d">VKD3D 组件：DirectX 12 转 Vulkan</string>
+    <string name="file_hint_fex">FEXCore 组件：x86 指令模拟核心</string>
+    <string name="file_hint_proton">Proton 组件：Windows 兼容层（含 CachyOS 等发行版构建）</string>
+    <string name="file_hint_wine">Wine 组件：Windows API 兼容层</string>
+    <string name="file_hint_box64">Box64 组件：x86_64 指令转译</string>
+    <string name="file_hint_turnip">Turnip 驱动（Mesa 开源 Adreno 驱动，模拟器内加载）</string>
+    <string name="file_hint_adreno">高通 Adreno 驱动包（系统提取闭源驱动）</string>
+    <string name="file_hint_panvk">PanVK 驱动（Mesa 开源 Mali 驱动）</string>
+    <string name="file_hint_dll">DLL 动态链接库（Windows 运行库组件，放入模拟器系统目录）</string>
+    <string name="file_hint_exe">Windows 安装程序（在模拟器内运行安装）</string>
+    <string name="file_hint_font">字体文件（CJK 中文字体，解决模拟器内乱码）</string>
+    <string name="file_hint_zip">驱动/组件压缩包（含驱动本体与 meta.json）</string>
+    <string name="file_hint_other">已下载文件（%1$s 格式）</string>
+    <string name="archive_kind_driver_icd">驱动包 (Vulkan ICD)</string>
+    <string name="archive_kind_turnip">Turnip 驱动 (Mesa Adreno)</string>
+    <string name="archive_kind_panvk">PanVK 驱动 (Mesa Mali)</string>
+    <string name="archive_kind_dxvk">DXVK 组件 (DX9-11→Vulkan)</string>
+    <string name="archive_kind_vkd3d">VKD3D 组件 (DX12→Vulkan)</string>
+    <string name="archive_kind_box64">Box64 组件 (x86_64 转译)</string>
+    <string name="archive_kind_fex">FEXCore 组件 (x86 模拟)</string>
+    <string name="archive_kind_glibc">glibc 运行库组件</string>
+    <string name="archive_kind_wine">Wine 兼容层组件</string>
+    <string name="archive_kind_font">字体包 (CJK 等)</string>
+    <string name="archive_kind_other">组件/资源压缩包</string>
+
+    <string name="source_official_web">官网</string>
+    <string name="source_official_play">Play 商店</string>
+    <string name="source_community_archive">社区归档</string>
+    <string name="asset_type_archive">压缩包</string>
+    <string name="asset_type_patch">补丁</string>
+    <string name="asset_type_library">库文件</string>
+    <string name="asset_type_installer">安装程序</string>
+    <string name="asset_type_file">文件</string>
+    <string name="asset_arch_universal">通用</string>
+
+    <string name="driver_type_desc_vendor_system">厂商系统提取（需 root/系统级安装，App 内不可加载）</string>
+    <string name="driver_type_desc_adrenotools">AdrenoTools 打包（模拟器注入加载，App 内以 fork 隔离实测）</string>
+    <string name="driver_type_desc_other">未声明/其他（App 内按通用路径尝试）</string>
+    <string name="driver_compat_same_vendor">与当前设备 GPU 同厂商（预计可加载）</string>
+    <string name="driver_compat_other_vendor">驱动面向 %1$s，本机为 %2$s，加载结果以实测为准</string>
+    <string name="detection_error_adrenotools_open_failed">实测不可用：驱动加载失败（多为驱动与当前 GPU 不匹配或系统权限限制）。包信息已展示，可在对应模拟器内加载验证</string>
+    <string name="driver_type_short_vendor_system">厂商系统提取</string>
+    <string name="driver_type_short_adrenotools">AdrenoTools 打包</string>
+    <string name="driver_type_short_other">未声明/其他</string>
+    <string name="vendor_unknown_fmt">未知 (0x%1$s)</string>
+
+    <string name="runtime_tag_fonts">字体包</string>
+    <string name="runtime_tag_installer">安装包</string>
+    <string name="runtime_tag_dll_copy">DLL 复制包</string>
+    <string name="runtime_tag_system_env">系统环境</string>
+    <string name="runtime_reason_bundle">总包：由 %1$d 个子组件组成</string>
+    <string name="runtime_reason_pending_manual">需手动安装，暂无自动下载</string>
+    <string name="runtime_reason_needs_upstream">依赖上游提供，暂未打包</string>
+    <string name="runtime_reason_no_steps">清单未提供安装步骤</string>
+    <string name="runtime_reason_auto_applied">环境设置包，随模拟器切换系统版本生效，无需下载</string>
+    <string name="runtime_reason_official_installer">通过模拟器内官方安装器获取（如 .NET 官方直链）</string>
+
+    <string name="time_just_now">刚刚</string>
+    <string name="time_minutes_ago">%1$d 分钟前</string>
+    <string name="time_hours_ago">%1$d 小时前</string>
+    <string name="time_days_ago">%1$d 天前</string>
+
+    <string name="guide_vulkan_measured">本机实测：Vulkan %1$s · %2$s（%3$d 个扩展）</string>
+    <string name="guide_vulkan_not_collected">本机 Vulkan 信息暂未采集</string>
+    <string name="guide_bench_score">本机实测总分 %1$d（填充带宽 %2$s GB/s）</string>
+    <string name="guide_bench_restricted">实测受 App 进程环境限制（SELinux/容器），性能请在模拟器内验证</string>
+    <string name="guide_bench_not_run">尚未实测；在「实测」里跑一次驱动实测后自动填充</string>
+    <string name="guide_soc_spec_antutu">规格命中：%1$d 核 · 最高 %2$s；安兔兔 %3$d</string>
+    <string name="guide_soc_spec">规格命中：%1$d 核 · 最高 %2$s（含各簇频率）</string>
+    <string name="guide_soc_bench_only">跑分命中：安兔兔 %1$d（规格库暂无 CPU 明细）</string>
+    <string name="guide_soc_not_found">规格库未收录当前芯片，按平台通用信息展示</string>
+    <string name="guide_no_device">未检测到设备信息</string>
+
+    <string name="drv_route_sec_turnip_unstable">Turnip（可能不稳定）</string>
+    <string name="drv_route_sec_eden_turnip">Eden 专用 Turnip（部分仓库）</string>
+    <string name="drv_route_sec_virgl_dx9">VirGL（DX9 轻量游戏）</string>
+    <string name="drv_route_sec_panvk_exp">PanVK（部分型号实验性）</string>
+    <string name="drv_route_sec_none_mature">无成熟方案</string>
+    <string name="drv_route_sec_zink_exp">Zink（实验性）</string>
+    <string name="drv_route_sec_try_zink">尝试 Zink</string>
+    <string name="drv_route_note_adreno_weak">该 Adreno 型号 Turnip 支持有限，DX9 游戏用 VirGL 更稳，3D 游戏可尝试 Turnip</string>
+    <string name="drv_route_note_adreno_8xx">Adreno 8xx 为最新架构，推荐最新 Turnip 构建，部分驱动针对 Eden 模拟器优化</string>
+    <string name="drv_route_note_adreno_mainstream">Adreno 6xx/7xx 主流型号，Turnip + Zink 是 Winlator 最佳性能组合，支持 DXVK/VKD3D</string>
+    <string name="drv_route_note_mali">Mali GPU 不支持 Turnip，Winlator 用 Zink 或 Gladio 翻译层，兼容性和性能弱于 Adreno+Turnip</string>
+    <string name="drv_route_note_xclipse">Exynos Xclipse（AMD RDNA）在 Android 上无成熟 Vulkan 驱动，Winlator 兼容性差</string>
+    <string name="drv_route_note_powervr">PowerVR GPU 无 Turnip 支持，VirGL 是唯一较稳定的选择</string>
+    <string name="drv_route_note_unknown">无法识别 GPU 厂商，建议先用 VirGL 兜底，再根据实际情况尝试其他驱动</string>
+
+    <string name="news_cat_emulator">模拟器</string>
+    <string name="news_cat_driver">驱动组件</string>
+    <string name="news_cat_component">组件</string>
+    <string name="news_cat_runtime">运行库</string>
+    <string name="news_cat_device">数码</string>
+    <string name="news_cat_eco">生态</string>
+    <string name="news_cat_general">泛科技</string>
+
+    <string name="detect_stage_load">加载</string>
+    <string name="detect_stage_render">渲染</string>
+    <string name="detect_stage_bench">跑分</string>
+    <string name="detect_stage_not_started">%1$s阶段独立进程未启动（多为系统后台限制或组件被禁用），与驱动本身无关，请重试</string>
+    <string name="detect_stage_timeout_alive">%1$s阶段超时：25 秒内未返回结果，独立进程仍在运行（可能是驱动加载慢或系统繁忙），请重试</string>
+    <string name="detect_stage_timeout_unknown">%1$s阶段超时：25 秒内未返回结果，进程状态无法确认（可能是驱动加载慢或被系统限制），请重试</string>
+    <string name="detect_stage_killed">%1$s阶段进程被系统杀死——驱动与本机 GPU 不兼容或驱动包损坏的明确信号</string>
+
+    <string name="component_channel_nightly">夜版</string>
+    <string name="component_channel_stable">稳定</string>
+    <string name="component_asset_count">%1$d 个文件</string>
+    <string name="component_downloaded_count">已下载 %1$d 个文件</string>
+    <string name="component_download_result">成功 %1$d / 失败 %2$d，失败项：%3$s</string>
+
+    <string name="gpu_vendor_qualcomm_adreno">高通 Adreno</string>
+    <string name="gpu_vendor_arm_mali">ARM Mali</string>
+    <string name="gpu_vendor_imagination_powervr">Imagination PowerVR</string>
+    <string name="gpu_vendor_samsung_xclipse">三星 Xclipse</string>
+
+    <string name="bench_upgrade_same_brand">同厂商首选</string>
+    <string name="bench_upgrade_alt">次选（跨厂商）</string>
+
+    <string name="time_today">今天</string>
+    <string name="ranking_branches_count">%1$d 个分支</string>
+
+    <string name="driver_maturity_ci">CI 构建</string>
+    <string name="driver_maturity_experimental">实验性</string>
+    <string name="driver_maturity_suffix">（%1$s）</string>
+    <string name="driver_termux_only">[Termux 专用]</string>
+
+    <string name="soc_unknown">未知</string>
+    <string name="driver_no_release_list">没取到版本列表，可进驱动专区查看</string>
+    <string name="emulator_release_detail_online">版本明细需联网加载，可先到仓库页查看具体文件</string>
+    <string name="runtime_bundle_subcount">%1$d 个子组件</string>
 </resources>

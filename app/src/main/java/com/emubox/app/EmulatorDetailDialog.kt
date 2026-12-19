@@ -488,7 +488,7 @@ private fun EmptyReleasesCard(entry: EmulatorEntry, isArchive: Boolean) {
         Column(Modifier.padding(14.dp)) {
             Text(
                 when {
-                    entry.artifacts.total > 0 -> "版本明细需联网加载，可先到仓库页查看具体文件"
+                    entry.artifacts.total > 0 -> appString(R.string.emulator_release_detail_online)
                     // 有直链包但版本列表没收录（gitea/官网/in-repo 直链这类非 GitHub 发布页）：
                     // 再说「暂无发布版本」就是在说谎——上面的清单区刚让用户点下载。
                     entry.latestApkUrl.isNotBlank() && !(entry.dead && entry.source != "community-archive") ->
