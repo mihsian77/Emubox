@@ -76,7 +76,7 @@
    ]
   },
   "Adreno-840": {
-   "configs": 244,
+   "configs": 246,
    "top": [
     {
      "combo": [
@@ -98,7 +98,7 @@
       ]
      ],
      "count": 23,
-     "share": 9.4
+     "share": 9.3
     },
     {
      "combo": [
@@ -126,19 +126,19 @@
      "combo": [
       [
        "DXVK",
-       "3.0-1-gplasync-0"
+       "2.7.1-1-gplasync-arm64ec-0"
       ],
       [
        "FEXCore",
-       "FEX-2609+96-Nightly-48d71752e-2144"
+       "FEX-2607+323-Nightly-unix-0"
       ],
       [
        "GPU",
-       "Turnip Gen8 V36"
+       "Turnip Gen8 V33"
       ],
       [
        "VKD3D",
-       "3.0b-arm64ec-Tfix-0"
+       "2.8"
       ]
      ],
      "count": 5,
@@ -197,7 +197,11 @@
      "combo": [
       [
        "DXVK",
-       "2.7.3"
+       "1.11.1-sarek"
+      ],
+      [
+       "FEXCore",
+       "2508"
       ],
       [
        "GPU",
@@ -205,11 +209,82 @@
       ],
       [
        "VKD3D",
-       "2.8"
+       "None"
       ]
      ],
      "count": 5,
      "share": 2.1
+    }
+   ]
+  },
+  "Adreno-750": {
+   "configs": 215,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 13,
+     "share": 6.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 8,
+     "share": 3.7
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "v3.1.1-binsem-gplasync-arm64ec-0"
+      ],
+      [
+       "FEXCore",
+       "FEXCore-2612-unix-0"
+      ],
+      [
+       "GPU",
+       "Mesa Turnip v27.0.0-20261212-r3"
+      ],
+      [
+       "VKD3D",
+       "3.2-arm64ec-0"
+      ]
+     ],
+     "count": 4,
+     "share": 1.9
     }
    ]
   },
@@ -277,77 +352,6 @@
       [
        "VKD3D",
        "None"
-      ]
-     ],
-     "count": 4,
-     "share": 1.9
-    }
-   ]
-  },
-  "Adreno-750": {
-   "configs": 212,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "turnip-sdk36"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 13,
-     "share": 6.1
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
-      ],
-      [
-       "GPU",
-       "turnip-sdk36"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 8,
-     "share": 3.8
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "v3.1.1-binsem-gplasync-arm64ec-0"
-      ],
-      [
-       "FEXCore",
-       "FEXCore-2612-unix-0"
-      ],
-      [
-       "GPU",
-       "Mesa Turnip v27.0.0-20261212-r3"
-      ],
-      [
-       "VKD3D",
-       "3.2-arm64ec-0"
       ]
      ],
      "count": 4,
@@ -593,28 +597,6 @@
      "combo": [
       [
        "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
-      ],
-      [
-       "GPU",
-       "turnip-sdk36"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 3,
-     "share": 2.6
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
        "2.6.2-1-gplasync-arm64ec-0"
       ],
       [
@@ -628,6 +610,28 @@
       [
        "VKD3D",
        "None"
+      ]
+     ],
+     "count": 3,
+     "share": 2.6
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "2.8"
       ]
      ],
      "count": 3,
@@ -895,7 +899,7 @@
      "combo": [
       [
        "DXVK",
-       "2.7.3"
+       "1.11.1-sarek"
       ],
       [
        "FEXCore",
@@ -903,11 +907,11 @@
       ],
       [
        "GPU",
-       "System"
+       "Mesa Turnip driver v26.0.0 - R8"
       ],
       [
        "VKD3D",
-       "2.8"
+       "None"
       ]
      ],
      "count": 2,
@@ -1091,7 +1095,7 @@
      "combo": [
       [
        "DXVK",
-       "2.7.3"
+       "1.10.3"
       ],
       [
        "GPU",
@@ -1099,7 +1103,7 @@
       ],
       [
        "VKD3D",
-       "2.8"
+       "2.12"
       ]
      ],
      "count": 2,
@@ -1136,28 +1140,6 @@
      "combo": [
       [
        "DXVK",
-       "2.5.3-1-gplasync-arm64ec-0"
-      ],
-      [
-       "FEXCore",
-       "FEXCore-2611-PPA-unix-0"
-      ],
-      [
-       "GPU",
-       "Turnip v26.3.0-R5"
-      ],
-      [
-       "VKD3D",
-       "3.0b-0"
-      ]
-     ],
-     "count": 2,
-     "share": 4.3
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
        "2.3.1-arm64ec-gplasync"
       ],
       [
@@ -1171,6 +1153,28 @@
       [
        "VKD3D",
        "2.12-0"
+      ]
+     ],
+     "count": 2,
+     "share": 4.3
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.5.3-1-gplasync-arm64ec-0"
+      ],
+      [
+       "FEXCore",
+       "FEXCore-2611-PPA-unix-0"
+      ],
+      [
+       "GPU",
+       "Turnip v26.3.0-R5"
+      ],
+      [
+       "VKD3D",
+       "3.0b-0"
       ]
      ],
      "count": 2,
@@ -1207,11 +1211,15 @@
      "combo": [
       [
        "DXVK",
-       "2.7.3"
+       "2.3.1-arm64ec-gplasync"
+      ],
+      [
+       "FEXCore",
+       "FEXCore-2607-4"
       ],
       [
        "GPU",
-       "turnip-sdk36"
+       "Mesa Turnip Driver v24.2.0 - Revision 19"
       ],
       [
        "VKD3D",
@@ -1229,15 +1237,15 @@
       ],
       [
        "FEXCore",
-       "FEXCore-2607-4"
+       "2508"
       ],
       [
        "GPU",
-       "Mesa Turnip Driver v24.2.0 - Revision 19"
+       "turnip-sdk36"
       ],
       [
        "VKD3D",
-       "2.8"
+       "None"
       ]
      ],
      "count": 2,
@@ -1274,11 +1282,11 @@
      "combo": [
       [
        "DXVK",
-       "2.7.1.1-sdk36-arm64ec"
+       "1.12.-sarek-async-0"
       ],
       [
        "FEXCore",
-       "2508"
+       "FEXCore-2608-stable-0"
       ],
       [
        "GPU",
@@ -1286,7 +1294,7 @@
       ],
       [
        "VKD3D",
-       "2.8"
+       "None"
       ]
      ],
      "count": 2,
@@ -1296,11 +1304,7 @@
      "combo": [
       [
        "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
+       "1.10.3-arm64ec-async"
       ],
       [
        "GPU",
@@ -1308,7 +1312,7 @@
       ],
       [
        "VKD3D",
-       "2.8"
+       "None"
       ]
      ],
      "count": 2,
@@ -1345,28 +1349,6 @@
      "combo": [
       [
        "DXVK",
-       "1.10.3-arm64ec-async"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "Turnip v26.2.0-R6"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 2,
-     "share": 4.9
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
        "2.7.3"
       ],
       [
@@ -1376,6 +1358,28 @@
       [
        "GPU",
        "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 2,
+     "share": 4.9
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.3.1-arm64ec-0"
+      ],
+      [
+       "FEXCore",
+       "FEXCore-2609-unix-0"
+      ],
+      [
+       "GPU",
+       "Turnip v26.3.0-R5"
       ],
       [
        "VKD3D",
@@ -1458,148 +1462,6 @@
     }
    ]
   },
-  "Adreno-660": {
-   "configs": 36,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "turnip-sdk36"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 6,
-     "share": 16.7
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.3.1-arm64ec-gplasync"
-      ],
-      [
-       "FEXCore",
-       "2607-0"
-      ],
-      [
-       "GPU",
-       "Turnip v26.2.0-R5"
-      ],
-      [
-       "VKD3D",
-       "2.14.1"
-      ]
-     ],
-     "count": 2,
-     "share": 5.6
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.4.1-0"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "Mesa Turnip Driver Revision 8"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 1,
-     "share": 2.8
-    }
-   ]
-  },
-  "Adreno-720": {
-   "configs": 36,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "FEXCore-2610-stable-2266"
-      ],
-      [
-       "GPU",
-       "710 720 & 722 v4.0"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 2,
-     "share": 5.6
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "1.10.3"
-      ],
-      [
-       "FEXCore",
-       "2605-0"
-      ],
-      [
-       "GPU",
-       "Stable Turnip v1"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 2,
-     "share": 5.6
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.4.1-special-0"
-      ],
-      [
-       "FEXCore",
-       "2605-0"
-      ],
-      [
-       "GPU",
-       "710, 720 & 722 v2.8"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 2,
-     "share": 5.6
-    }
-   ]
-  },
   "Adreno-829": {
    "configs": 36,
    "top": [
@@ -1671,6 +1533,144 @@
     }
    ]
   },
+  "Adreno-660": {
+   "configs": 36,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 6,
+     "share": 16.7
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.3.1-arm64ec-gplasync"
+      ],
+      [
+       "FEXCore",
+       "2607-0"
+      ],
+      [
+       "GPU",
+       "Turnip v26.2.0-R5"
+      ],
+      [
+       "VKD3D",
+       "2.14.1"
+      ]
+     ],
+     "count": 2,
+     "share": 5.6
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.1.1-sdk36-arm64ec"
+      ],
+      [
+       "GPU",
+       "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 1,
+     "share": 2.8
+    }
+   ]
+  },
+  "Adreno-720": {
+   "configs": 36,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 2,
+     "share": 5.6
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.11.1-sarek"
+      ],
+      [
+       "FEXCore",
+       "2605-0"
+      ],
+      [
+       "GPU",
+       "710, 720 & 722 v2.6.3"
+      ],
+      [
+       "VKD3D",
+       "None"
+      ]
+     ],
+     "count": 2,
+     "share": 5.6
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "FEXCore-2610-stable-2266"
+      ],
+      [
+       "GPU",
+       "710 720 & 722 v4.0"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 2,
+     "share": 5.6
+    }
+   ]
+  },
   "Mali-G610": {
    "configs": 34,
    "top": [
@@ -1700,28 +1700,6 @@
      "combo": [
       [
        "DXVK",
-       "1.10.3"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 3,
-     "share": 8.8
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
        "2.7.3"
       ],
       [
@@ -1735,6 +1713,28 @@
       [
        "VKD3D",
        "2.8"
+      ]
+     ],
+     "count": 3,
+     "share": 8.8
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.10.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "None"
       ]
      ],
      "count": 3,
@@ -1820,28 +1820,6 @@
      "combo": [
       [
        "DXVK",
-       "2.7.1.1-sdk36-arm64ec"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "turnip-sdk36"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 2,
-     "share": 9.1
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
        "1.10.3-async-1"
       ],
       [
@@ -1864,7 +1842,7 @@
      "combo": [
       [
        "DXVK",
-       "1.11.1-60383b1"
+       "2.7.1.1-sdk36-arm64ec"
       ],
       [
        "FEXCore",
@@ -1872,7 +1850,29 @@
       ],
       [
        "GPU",
-       "Mesa Turnip Driver v24.3.0 R3"
+       "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 2,
+     "share": 9.1
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.10.3-arm64ec-async"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "turnip-sdk36"
       ],
       [
        "VKD3D",
@@ -1917,7 +1917,7 @@
       ],
       [
        "FEXCore",
-       "2609-unix"
+       "2508"
       ],
       [
        "GPU",
@@ -1939,7 +1939,7 @@
       ],
       [
        "FEXCore",
-       "2508"
+       "2609-unix"
       ],
       [
        "GPU",
@@ -2006,19 +2006,19 @@
      "combo": [
       [
        "DXVK",
-       "1.5.5"
+       "2.3.1-arm64ec-gplasync"
       ],
       [
        "FEXCore",
-       "Fex-20260103"
+       "2510-0"
       ],
       [
        "GPU",
-       "Samsung A56 Exynos 1580 Xclipse 540 Driver R1"
+       "RADV Xclipse (Mesa 27.0.0-devel-cc87fdf)"
       ],
       [
        "VKD3D",
-       "2.12"
+       "2.8"
       ]
      ],
      "count": 1,
@@ -2081,7 +2081,7 @@
       ],
       [
        "FEXCore",
-       "2605"
+       "2508"
       ],
       [
        "GPU",
@@ -2089,11 +2089,153 @@
       ],
       [
        "VKD3D",
-       "2.12"
+       "None"
       ]
      ],
      "count": 1,
      "share": 7.7
+    }
+   ]
+  },
+  "Xclipse-940": {
+   "configs": 12,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.10.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "None"
+      ]
+     ],
+     "count": 3,
+     "share": 25.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.10.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "MdiEx 1680 v3.6"
+      ],
+      [
+       "VKD3D",
+       "None"
+      ]
+     ],
+     "count": 1,
+     "share": 8.3
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "RADV Xclipse Wayland (Mesa 27.0.0-devel-fe9b894)"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 1,
+     "share": 8.3
+    }
+   ]
+  },
+  "Mali-G78": {
+   "configs": 12,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "dxvk-sarek-v1.13.0-0"
+      ],
+      [
+       "FEXCore",
+       "FEXCore-2608-stable-unix-0"
+      ],
+      [
+       "GPU",
+       "v863.1"
+      ],
+      [
+       "VKD3D",
+       "None"
+      ]
+     ],
+     "count": 3,
+     "share": 25.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 3,
+     "share": 25.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.3.1-0"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "Mesa Turnip driver v26.0.0 - R8"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 1,
+     "share": 8.3
     }
    ]
   },
@@ -2148,7 +2290,7 @@
      "combo": [
       [
        "DXVK",
-       "2.3.1-arm64ec-gplasync"
+       "2.3.1-arm64ec-0"
       ],
       [
        "FEXCore",
@@ -2157,148 +2299,6 @@
       [
        "GPU",
        "System"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 1,
-     "share": 8.3
-    }
-   ]
-  },
-  "Xclipse-940": {
-   "configs": 12,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "1.10.3"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 3,
-     "share": 25.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
-      ],
-      [
-       "GPU",
-       "RADV Xclipse Wayland (Mesa 27.0.0-devel-fe9b894)"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 1,
-     "share": 8.3
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.1.1-sdk36-arm64ec"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
-      ],
-      [
-       "GPU",
-       "RADV Xclipse (Mesa 27.0.0-devel-cc87fdf)"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 1,
-     "share": 8.3
-    }
-   ]
-  },
-  "Mali-G78": {
-   "configs": 12,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 3,
-     "share": 25.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "dxvk-sarek-v1.13.0-0"
-      ],
-      [
-       "FEXCore",
-       "FEXCore-2608-stable-unix-0"
-      ],
-      [
-       "GPU",
-       "v863.1"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 3,
-     "share": 25.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.3.1-0"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "Mesa Turnip driver v26.0.0 - R8"
       ],
       [
        "VKD3D",
@@ -2339,104 +2339,11 @@
      "combo": [
       [
        "DXVK",
-       "dxvk-sarek-v1.13.0-0"
+       "1.7.2"
       ],
       [
        "FEXCore",
-       "FEXCore-2608-stable-0"
-      ],
-      [
-       "GPU",
-       "MdiEx 1480 v3.6"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 1,
-     "share": 10.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "1.10.3-arm64ec-async"
-      ],
-      [
-       "FEXCore",
-       "FEXCore-2609-unix-0"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 1,
-     "share": 10.0
-    }
-   ]
-  },
-  "Mali-G715": {
-   "configs": 10,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 2,
-     "share": 20.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.3.1-arm64ec-gplasync"
-      ],
-      [
-       "FEXCore",
-       "FEXCore-2608-stable-unix-0"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 1,
-     "share": 10.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "v2.3.1-stripped"
-      ],
-      [
-       "FEXCore",
-       "hybrid-x86"
+       "2507"
       ],
       [
        "GPU",
@@ -2445,6 +2352,20 @@
       [
        "VKD3D",
        "2.14.1"
+      ]
+     ],
+     "count": 1,
+     "share": 10.0
+    },
+    {
+     "combo": [
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "Turnip v26.2.0_R4_OneUI"
       ]
      ],
      "count": 1,
@@ -2481,19 +2402,19 @@
      "combo": [
       [
        "DXVK",
-       "2.7.1.1-sdk36-arm64ec"
+       "2.3.1-gplasync-1"
       ],
       [
        "FEXCore",
-       "FEXCore-2607-4"
+       "2609-unix"
       ],
       [
        "GPU",
-       "Turnip MTR v3.3.1-p Axxx"
+       "Turnip-Main"
       ],
       [
        "VKD3D",
-       "None"
+       "2.14.1"
       ]
      ],
      "count": 1,
@@ -2503,15 +2424,86 @@
      "combo": [
       [
        "DXVK",
-       "2.7.1.1-sdk36-arm64ec"
+       "v3.1.1"
       ],
       [
        "FEXCore",
-       "2512G-0"
+       "FEXCore-2609"
       ],
       [
        "GPU",
-       "turnip-sdk36"
+       "Mesa Turnip v27.0.0-20261017-r2-710-720-Test"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 1,
+     "share": 10.0
+    }
+   ]
+  },
+  "Mali-G715": {
+   "configs": 10,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 2,
+     "share": 20.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.14.1-0"
+      ]
+     ],
+     "count": 1,
+     "share": 10.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.3.1-arm64ec-gplasync"
+      ],
+      [
+       "FEXCore",
+       "FEXCore-2608-stable-unix-0"
+      ],
+      [
+       "GPU",
+       "System"
       ],
       [
        "VKD3D",
@@ -2570,11 +2562,11 @@
      "combo": [
       [
        "DXVK",
-       "1.7.2-0"
+       "1.10.3-arm64ec-async"
       ],
       [
        "FEXCore",
-       "2508"
+       "2609-unix"
       ],
       [
        "GPU",
@@ -2582,7 +2574,7 @@
       ],
       [
        "VKD3D",
-       "None"
+       "3.1-0"
       ]
      ],
      "count": 1,
@@ -2593,28 +2585,6 @@
   "Adreno-616": {
    "configs": 8,
    "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.3.1-gplasync-1"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
-      ],
-      [
-       "GPU",
-       "Turnip-v26.1.0-R4"
-      ],
-      [
-       "VKD3D",
-       "3.2-0"
-      ]
-     ],
-     "count": 2,
-     "share": 25.0
-    },
     {
      "combo": [
       [
@@ -2653,7 +2623,29 @@
       ],
       [
        "VKD3D",
-       "2.12-0"
+       "3.2-0"
+      ]
+     ],
+     "count": 2,
+     "share": 25.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.3.1-gplasync-1"
+      ],
+      [
+       "FEXCore",
+       "2609-unix"
+      ],
+      [
+       "GPU",
+       "Banners-AIO (all SoC) v27.0.0-20261205-r4"
+      ],
+      [
+       "VKD3D",
+       "3.2-0"
       ]
      ],
      "count": 1,
@@ -2661,9 +2653,31 @@
     }
    ]
   },
-  "Mali-G72": {
+  "Adreno-630": {
    "configs": 5,
    "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.11.1-60383b1"
+      ],
+      [
+       "FEXCore",
+       "FEXCore-2607-nightly-unix-0"
+      ],
+      [
+       "GPU",
+       "Mesa Turnip Driver v25.1.0 Revision 2"
+      ],
+      [
+       "VKD3D",
+       "None"
+      ]
+     ],
+     "count": 1,
+     "share": 20.0
+    },
     {
      "combo": [
       [
@@ -2676,11 +2690,11 @@
       ],
       [
        "GPU",
-       "System"
+       "Turnip-Autotuner-Ultimate"
       ],
       [
        "VKD3D",
-       "None"
+       "2.14.1"
       ]
      ],
      "count": 1,
@@ -2690,11 +2704,56 @@
      "combo": [
       [
        "DXVK",
-       "1.11.1-sarek"
+       "2.7.3"
       ],
       [
        "FEXCore",
        "2508"
+      ],
+      [
+       "GPU",
+       "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 1,
+     "share": 20.0
+    }
+   ]
+  },
+  "Mali-G72": {
+   "configs": 5,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.1-1-gplasync"
+      ],
+      [
+       "FEXCore",
+       "2605"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "3.0b-arm64ec"
+      ]
+     ],
+     "count": 1,
+     "share": 20.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.1"
       ],
       [
        "GPU",
@@ -2712,7 +2771,11 @@
      "combo": [
       [
        "DXVK",
-       "2.7.1"
+       "1.10.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
       ],
       [
        "GPU",
@@ -2795,98 +2858,9 @@
     }
    ]
   },
-  "Adreno-630": {
-   "configs": 5,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 1,
-     "share": 20.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "1.10.3"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "Turnip-Autotuner-Ultimate"
-      ],
-      [
-       "VKD3D",
-       "2.14.1"
-      ]
-     ],
-     "count": 1,
-     "share": 20.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "1.11.1-60383b1"
-      ],
-      [
-       "FEXCore",
-       "FEXCore-2607-nightly-unix-0"
-      ],
-      [
-       "GPU",
-       "Mesa Turnip Driver v25.1.0 Revision 2"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 1,
-     "share": 20.0
-    }
-   ]
-  },
   "Adreno-613": {
    "configs": 4,
    "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.3.1-arm64ec-gplasync"
-      ],
-      [
-       "FEXCore",
-       "2609-unix"
-      ],
-      [
-       "GPU",
-       "turnip-sdk36"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 1,
-     "share": 25.0
-    },
     {
      "combo": [
       [
@@ -2904,6 +2878,28 @@
       [
        "VKD3D",
        "2.14.1"
+      ]
+     ],
+     "count": 1,
+     "share": 25.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.10.3-arm64ec-async"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "Qualcomm v762.10 vulkan driver"
+      ],
+      [
+       "VKD3D",
+       "None"
       ]
      ],
      "count": 1,
@@ -2940,6 +2936,28 @@
      "combo": [
       [
        "DXVK",
+       "2.3.1-0"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "Mesa Turnip driver v26.0.0 - R8"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 1,
+     "share": 25.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
        "2.3.1"
       ],
       [
@@ -2971,28 +2989,6 @@
       [
        "GPU",
        "Mesa Turnip driver v26.0.0 - R8"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 1,
-     "share": 25.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.1.1-sdk36-arm64ec"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "turnip-sdk36"
       ],
       [
        "VKD3D",
@@ -3056,28 +3052,6 @@
      "combo": [
       [
        "DXVK",
-       "sarek-async-1.10.9-0"
-      ],
-      [
-       "FEXCore",
-       "FEXCore-2608-stable-0"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 1,
-     "share": 33.3
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
        "dxvk-sarek-v1.14.0-d3d10fix-1"
       ],
       [
@@ -3091,6 +3065,28 @@
       [
        "VKD3D",
        "2.14.1"
+      ]
+     ],
+     "count": 1,
+     "share": 33.3
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "sarek-async-1.10.9-0"
+      ],
+      [
+       "FEXCore",
+       "FEXCore-2608-stable-0"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "None"
       ]
      ],
      "count": 1,
@@ -3117,96 +3113,6 @@
      ],
      "count": 1,
      "share": 33.3
-    }
-   ]
-  },
-  "Adreno-644": {
-   "configs": 2,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "1.11.1-sarek"
-      ],
-      [
-       "GPU",
-       "Mesa Turnip v26.3.0-20261013-r4"
-      ],
-      [
-       "VKD3D",
-       "2.14.1"
-      ]
-     ],
-     "count": 1,
-     "share": 50.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.3.1-arm64ec-gplasync"
-      ],
-      [
-       "GPU",
-       "turnip-sdk36"
-      ],
-      [
-       "VKD3D",
-       "2.14.1-arm64ec-0"
-      ]
-     ],
-     "count": 1,
-     "share": 50.0
-    }
-   ]
-  },
-  "Mali-G710": {
-   "configs": 2,
-   "top": [
-    {
-     "combo": [
-      [
-       "DXVK",
-       "2.7.3"
-      ],
-      [
-       "FEXCore",
-       "2508"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "2.8"
-      ]
-     ],
-     "count": 1,
-     "share": 50.0
-    },
-    {
-     "combo": [
-      [
-       "DXVK",
-       "1.10.3"
-      ],
-      [
-       "FEXCore",
-       "Fex_20260509"
-      ],
-      [
-       "GPU",
-       "System"
-      ],
-      [
-       "VKD3D",
-       "None"
-      ]
-     ],
-     "count": 1,
-     "share": 50.0
     }
    ]
   },
@@ -3259,7 +3165,97 @@
     }
    ]
   },
-  "Adreno-850": {
+  "Mali-G710": {
+   "configs": 2,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.10.3"
+      ],
+      [
+       "FEXCore",
+       "Fex_20260509"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "None"
+      ]
+     ],
+     "count": 1,
+     "share": 50.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.7.3"
+      ],
+      [
+       "FEXCore",
+       "2508"
+      ],
+      [
+       "GPU",
+       "System"
+      ],
+      [
+       "VKD3D",
+       "2.8"
+      ]
+     ],
+     "count": 1,
+     "share": 50.0
+    }
+   ]
+  },
+  "Adreno-644": {
+   "configs": 2,
+   "top": [
+    {
+     "combo": [
+      [
+       "DXVK",
+       "1.11.1-sarek"
+      ],
+      [
+       "GPU",
+       "Mesa Turnip v26.3.0-20261013-r4"
+      ],
+      [
+       "VKD3D",
+       "2.14.1"
+      ]
+     ],
+     "count": 1,
+     "share": 50.0
+    },
+    {
+     "combo": [
+      [
+       "DXVK",
+       "2.3.1-arm64ec-gplasync"
+      ],
+      [
+       "GPU",
+       "turnip-sdk36"
+      ],
+      [
+       "VKD3D",
+       "2.14.1-arm64ec-0"
+      ]
+     ],
+     "count": 1,
+     "share": 50.0
+    }
+   ]
+  },
+  "Adreno-611": {
    "configs": 1,
    "top": [
     {
@@ -3270,7 +3266,7 @@
       ],
       [
        "FEXCore",
-       "2609-unix"
+       "2508"
       ],
       [
        "GPU",
@@ -3309,7 +3305,7 @@
     }
    ]
   },
-  "Xclipse-960": {
+  "Adreno-850": {
    "configs": 1,
    "top": [
     {
@@ -3320,7 +3316,7 @@
       ],
       [
        "FEXCore",
-       "2508"
+       "2609-unix"
       ],
       [
        "GPU",
@@ -3363,7 +3359,7 @@
     }
    ]
   },
-  "Adreno-611": {
+  "Xclipse-960": {
    "configs": 1,
    "top": [
     {
@@ -3704,7 +3700,7 @@
       ],
       [
        "Driver",
-       "wrapper-v2"
+       "wrapper-gamenative"
       ],
       [
        "DxWrapper",
@@ -3761,7 +3757,7 @@
       ],
       [
        "Driver",
-       "wrapper"
+       "wrapper-leegao"
       ],
       [
        "DxWrapper",
@@ -3773,7 +3769,7 @@
       ],
       [
        "Wine",
-       "11.0-2-arm64ec-15"
+       "proton-9.0-arm64ec"
       ]
      ],
      "count": 3,
@@ -3927,32 +3923,6 @@
       ],
       [
        "Driver",
-       "wrapper-gamenative"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2601"
-      ],
-      [
-       "Wine",
-       "proton-10-arm64ec"
-      ]
-     ],
-     "count": 2,
-     "share": 10.5
-    },
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
        "wrapper"
       ],
       [
@@ -3966,6 +3936,32 @@
       [
        "Wine",
        "10.0-4-arm64ec-16"
+      ]
+     ],
+     "count": 2,
+     "share": 10.5
+    },
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper-gamenative"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "proton-10-arm64ec"
       ]
      ],
      "count": 2,
@@ -4036,7 +4032,7 @@
       ],
       [
        "Driver",
-       "wrapper-gamenative"
+       "wrapper-leegao"
       ],
       [
        "DxWrapper",
@@ -4048,7 +4044,7 @@
       ],
       [
        "Wine",
-       "proton-10-arm64ec"
+       "proton-9.0-x86_64"
       ]
      ],
      "count": 1,
@@ -4105,7 +4101,7 @@
       ],
       [
        "Wine",
-       "11.0-2-x86_64-16"
+       "9.0-arm64ec-0"
       ]
      ],
      "count": 1,
@@ -4131,7 +4127,7 @@
       ],
       [
        "Wine",
-       "9.0-arm64ec-0"
+       "11.0-2-x86_64-16"
       ]
      ],
      "count": 1,
@@ -4202,7 +4198,7 @@
       ],
       [
        "Driver",
-       "wrapper-leegao"
+       "wrapper"
       ],
       [
        "DxWrapper",
@@ -4214,7 +4210,7 @@
       ],
       [
        "Wine",
-       "proton-10-arm64ec"
+       "proton-9.0-x86_64"
       ]
      ],
      "count": 1,
@@ -4267,11 +4263,11 @@
       ],
       [
        "FEX",
-       "2605"
+       "2601"
       ],
       [
        "Wine",
-       "proton-9.0-x86_64"
+       "proton-10-arm64ec"
       ]
      ],
      "count": 1,
@@ -4342,32 +4338,6 @@
       ],
       [
        "Driver",
-       "wrapper-gamenative"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2605"
-      ],
-      [
-       "Wine",
-       "proton-10-arm64ec"
-      ]
-     ],
-     "count": 1,
-     "share": 25.0
-    },
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
        "wrapper"
       ],
       [
@@ -4385,12 +4355,64 @@
      ],
      "count": 1,
      "share": 25.0
+    },
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper-gamenative"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "proton-10-arm64ec"
+      ]
+     ],
+     "count": 1,
+     "share": 25.0
     }
    ]
   },
   "Adreno-650": {
    "configs": 3,
    "top": [
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "proton-10-arm64ec"
+      ]
+     ],
+     "count": 1,
+     "share": 33.3
+    },
     {
      "combo": [
       [
@@ -4437,17 +4459,22 @@
       ],
       [
        "Wine",
-       "proton-10-arm64ec"
+       "10.0-X86_64-1"
       ]
      ],
      "count": 1,
      "share": 33.3
-    },
+    }
+   ]
+  },
+  "Mali-G78": {
+   "configs": 3,
+   "top": [
     {
      "combo": [
       [
        "Box64",
-       "0.4.3"
+       "0.3.7"
       ],
       [
        "Driver",
@@ -4463,17 +4490,12 @@
       ],
       [
        "Wine",
-       "10.0-X86_64-1"
+       "proton-9.0-x86_64"
       ]
      ],
      "count": 1,
      "share": 33.3
-    }
-   ]
-  },
-  "Mali-G78": {
-   "configs": 3,
-   "top": [
+    },
     {
      "combo": [
       [
@@ -4525,6 +4547,37 @@
      ],
      "count": 1,
      "share": 33.3
+    }
+   ]
+  },
+  "Mali-G71": {
+   "configs": 2,
+   "top": [
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "9.0-x86_64-0"
+      ]
+     ],
+     "count": 1,
+     "share": 50.0
     },
     {
      "combo": [
@@ -4550,7 +4603,7 @@
       ]
      ],
      "count": 1,
-     "share": 33.3
+     "share": 50.0
     }
    ]
   },
@@ -4668,249 +4721,6 @@
     }
    ]
   },
-  "Mali-G71": {
-   "configs": 2,
-   "top": [
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.3.7"
-      ],
-      [
-       "Driver",
-       "wrapper"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2605"
-      ],
-      [
-       "Wine",
-       "proton-9.0-x86_64"
-      ]
-     ],
-     "count": 1,
-     "share": 50.0
-    },
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
-       "wrapper"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2605"
-      ],
-      [
-       "Wine",
-       "9.0-x86_64-0"
-      ]
-     ],
-     "count": 1,
-     "share": 50.0
-    }
-   ]
-  },
-  "Mali-G72": {
-   "configs": 1,
-   "top": [
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
-       "wrapper-gamenative"
-      ],
-      [
-       "DxWrapper",
-       "wined3d"
-      ],
-      [
-       "FEX",
-       "2601"
-      ],
-      [
-       "Wine",
-       "proton-9.0-arm64ec"
-      ]
-     ],
-     "count": 1,
-     "share": 100.0
-    }
-   ]
-  },
-  "Adreno-644": {
-   "configs": 1,
-   "top": [
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
-       "wrapper"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2605"
-      ],
-      [
-       "Wine",
-       "proton-10-arm64ec"
-      ]
-     ],
-     "count": 1,
-     "share": 100.0
-    }
-   ]
-  },
-  "PowerVR-GE8322": {
-   "configs": 1,
-   "top": [
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
-       "wrapper-gamenative"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2605"
-      ],
-      [
-       "Wine",
-       "proton-9.0-arm64ec"
-      ]
-     ],
-     "count": 1,
-     "share": 100.0
-    }
-   ]
-  },
-  "Mali-G1": {
-   "configs": 1,
-   "top": [
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
-       "wrapper"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2605"
-      ],
-      [
-       "Wine",
-       "11.0-2-arm64ec-15"
-      ]
-     ],
-     "count": 1,
-     "share": 100.0
-    }
-   ]
-  },
-  "Adreno-735": {
-   "configs": 1,
-   "top": [
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
-       "wrapper"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2605"
-      ],
-      [
-       "Wine",
-       "proton-10-arm64ec"
-      ]
-     ],
-     "count": 1,
-     "share": 100.0
-    }
-   ]
-  },
-  "Adreno-619": {
-   "configs": 1,
-   "top": [
-    {
-     "combo": [
-      [
-       "Box64",
-       "0.4.3"
-      ],
-      [
-       "Driver",
-       "wrapper"
-      ],
-      [
-       "DxWrapper",
-       "dxvk+vkd3d"
-      ],
-      [
-       "FEX",
-       "2605"
-      ],
-      [
-       "Wine",
-       "proton-9.0-x86_64"
-      ]
-     ],
-     "count": 1,
-     "share": 100.0
-    }
-   ]
-  },
   "Adreno-642": {
    "configs": 1,
    "top": [
@@ -4973,6 +4783,37 @@
     }
    ]
   },
+  "Adreno-619": {
+   "configs": 1,
+   "top": [
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "proton-9.0-x86_64"
+      ]
+     ],
+     "count": 1,
+     "share": 100.0
+    }
+   ]
+  },
   "Adreno-740": {
    "configs": 1,
    "top": [
@@ -4989,6 +4830,161 @@
       [
        "DxWrapper",
        "wined3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "proton-9.0-arm64ec"
+      ]
+     ],
+     "count": 1,
+     "share": 100.0
+    }
+   ]
+  },
+  "Mali-G72": {
+   "configs": 1,
+   "top": [
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper-gamenative"
+      ],
+      [
+       "DxWrapper",
+       "wined3d"
+      ],
+      [
+       "FEX",
+       "2601"
+      ],
+      [
+       "Wine",
+       "proton-9.0-arm64ec"
+      ]
+     ],
+     "count": 1,
+     "share": 100.0
+    }
+   ]
+  },
+  "Adreno-735": {
+   "configs": 1,
+   "top": [
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "proton-10-arm64ec"
+      ]
+     ],
+     "count": 1,
+     "share": 100.0
+    }
+   ]
+  },
+  "Adreno-644": {
+   "configs": 1,
+   "top": [
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "proton-10-arm64ec"
+      ]
+     ],
+     "count": 1,
+     "share": 100.0
+    }
+   ]
+  },
+  "Mali-G1": {
+   "configs": 1,
+   "top": [
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
+      ],
+      [
+       "FEX",
+       "2605"
+      ],
+      [
+       "Wine",
+       "11.0-2-arm64ec-15"
+      ]
+     ],
+     "count": 1,
+     "share": 100.0
+    }
+   ]
+  },
+  "PowerVR-GE8322": {
+   "configs": 1,
+   "top": [
+    {
+     "combo": [
+      [
+       "Box64",
+       "0.4.3"
+      ],
+      [
+       "Driver",
+       "wrapper-gamenative"
+      ],
+      [
+       "DxWrapper",
+       "dxvk+vkd3d"
       ],
       [
        "FEX",
