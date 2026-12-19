@@ -235,7 +235,7 @@ internal fun RankingRowCard(
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     if (row.members > 1) {
-                        RankingChip("${row.members} 个分支")
+                        RankingChip(appString(R.string.ranking_branches_count, row.members))
                     }
                     if (row.official) {
                         RankingChip(appString(R.string.emulator_badge_official), accent = true)
@@ -249,7 +249,11 @@ internal fun RankingRowCard(
             }
             Spacer(Modifier.width(8.dp))
             Text(
-                rankingMetricText(boardKey, row),
+                when (boardKey) {
+                    "active" -> daysAgoLabel(row.familyDaysSincePush)
+                    "fresh" -> daysAgoLabel(row.daysSinceRelease)
+                    else -> rankingMetricText(boardKey, row)
+                },
                 style = MaterialTheme.typography.titleSmall,
                 fontWeight = FontWeight.Bold,
                 color = Fusion.Primary,
@@ -263,4 +267,12 @@ internal fun RankingRowCard(
 @Composable
 private fun RankingChip(text: String, accent: Boolean = false) {
     FusionTagChip(text = text, accent = accent)
+}
+
+/** 相对天数标签（双语）：null → 「—」，0 → 今天，N → N 天前 */
+@Composable
+private fun daysAgoLabel(days: Int?): String = when (days) {
+    null -> "—"
+    0 -> appString(R.string.time_today)
+    else -> appString(R.string.time_days_ago, days)
 }

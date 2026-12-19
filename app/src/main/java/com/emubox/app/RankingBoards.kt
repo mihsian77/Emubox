@@ -88,8 +88,7 @@ internal fun rankingMetricText(boardKey: String, row: RankingRow): String = when
         if (row.downloadsBasis == "latest-lower-bound") "≥$v" else v
     }
     "stars" -> formatRankCount(row.starsMax)
-    "active" -> daysAgoText(row.familyDaysSincePush)
-    "fresh" -> daysAgoText(row.daysSinceRelease)
+    // active / fresh 两轴由 UI 层 daysAgoLabel 走双语资源（需 appString），这里不再处理
     "rising" -> {
         val d = row.downloadsDelta
         val pct = row.growthPct
@@ -98,11 +97,11 @@ internal fun rankingMetricText(boardKey: String, row: RankingRow): String = when
     else -> "—"
 }
 
-/** 0 天 =「今天」，null = 无数据（写「—」，不冒充今天） */
-internal fun daysAgoText(days: Int?): String = when (days) {
-    null -> "—"
-    0 -> "今天"
-    else -> "$days 天前"
+/** 0 天 =「今天」，null = 无数据（写「—」，不冒充今天）；返回资源 id，UI 层用 appString 渲染 */
+internal fun daysAgoRes(days: Int?): Int? = when (days) {
+    null -> null
+    0 -> R.string.time_today
+    else -> R.string.time_days_ago
 }
 
 internal fun formatRankCount(n: Long): String = when {

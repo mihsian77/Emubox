@@ -433,14 +433,14 @@ class MainActivity : ComponentActivity() {
                                 .map { DriverMatchResult(it, 0, false, "") }
                         } else {
                             driverEntries.map { DriverMatchResult(it, 0, false, "") }
-                        }).map { DriverRegistryRepository.toTurnipSource(it.entry) }
+                        }).map { DriverRegistryRepository.toTurnipSource(it.entry, this@MainActivity) }
                         val existingDriverUrls = baseCatalog.turnipSources.map { it.apiUrl }.toSet()
                         val newDriverSources = matchedDriverSources.filter { it.apiUrl !in existingDriverUrls }
 
                         // 驱动包装器源：始终全量可见；开启设备匹配时按 本设备厂商→通用→其他 排序
                         val wrapperVendorKey = info?.gpuVendor?.name?.lowercase()
                         val wrapperSources = wrapperEntries
-                            .map { DriverRegistryRepository.toTurnipSource(it) }
+                            .map { DriverRegistryRepository.toTurnipSource(it, this@MainActivity) }
                             .sortedBy { source ->
                                 when {
                                     source.requiredVendor == "any" -> 1
@@ -714,7 +714,7 @@ class MainActivity : ComponentActivity() {
                     if (!fullyLoaded || registryEntries.isEmpty()) return@LaunchedEffect
                     val wrapperSources = registryEntries
                         .filter { it.driverType == "wrapper" }
-                        .map { DriverRegistryRepository.toTurnipSource(it) }
+                        .map { DriverRegistryRepository.toTurnipSource(it, this@MainActivity) }
                     if (wrapperSources.isEmpty()) return@LaunchedEffect
                     val selected = wrapperSources.firstOrNull { source ->
                         source.id == wrapperSourceId || source.name == wrapperSourceId
@@ -1027,7 +1027,7 @@ class MainActivity : ComponentActivity() {
                                             wrapperSourceId = wrapperSourceId,
                                             wrapperSources = registryEntries
                                                 .filter { it.driverType == "wrapper" }
-                                                .map { DriverRegistryRepository.toTurnipSource(it) },
+                                                .map { DriverRegistryRepository.toTurnipSource(it, this@MainActivity) },
                                             wrapperReleases = wrapperReleases,
                                             wrapperItems = wrapperItems,
                                             driverEntries = registryEntries,

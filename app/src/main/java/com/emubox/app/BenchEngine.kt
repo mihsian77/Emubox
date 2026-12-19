@@ -202,6 +202,17 @@ private fun cnPresence(devices: String): Int {
  * 数据来源：安兔兔 SoC 天梯、鲁大师五榜，由 CI 每日刷新。
  * 匹配失败/数据缺失一律返回可展示的空态，不编造。
  */
+/** 芯片品牌匹配模式（内部匹配值，数据非界面文案） */
+private val BRAND_PATTERNS = listOf("骁龙" to "骁龙", "天玑" to "天玑", "Exynos" to "Exynos")
+
+/** 模拟器体验档位中文值（数据值；当前无 UI 直接显示，保留中文口径） */
+private val TIER_ZH = mapOf(
+    "smooth" to "流畅",
+    "playable" to "可玩",
+    "heavy" to "吃力",
+    "none" to "不建议",
+)
+
 object BenchEngine {
 
     private var metaCache: JSONObject? = null
@@ -264,12 +275,8 @@ object BenchEngine {
         val gpuEquiv = entry.optJSONObject("gpu_equiv")
         val tiers = emulatorTiers(antutuTotal, m.optJSONObject("emulator_tiers"))
         val selfBrand = entry.optString("keys").let { k ->
-            when {
-                JSONArray(k).optString(0).contains("骁龙") -> "骁龙"
-                JSONArray(k).optString(0).contains("天玑") -> "天玑"
-                JSONArray(k).optString(0).contains("Exynos") -> "Exynos"
-                else -> ""
-            }
+            val first = JSONArray(k).optString(0)
+            BRAND_PATTERNS.firstOrNull { first.contains(it.first) }?.second ?: ""
         }
         val upgrade = antutuTotal?.let { upgradeFrom(it, arr, selfBrand, name, context) }
         val sameChip = sameChipDevices(family, m.optJSONArray("same_chip_devices"))
@@ -469,13 +476,13 @@ object BenchEngine {
             while (it.hasNext()) {
                 val id = it.next()
                 val o = tierObj.optJSONObject(id) ?: continue
-                val tier = when {
-                    score >= o.optLong("smooth", Long.MAX_VALUE) -> "流畅"
-                    score >= o.optLong("playable", Long.MAX_VALUE) -> "可玩"
-                    score >= o.optLong("heavy", Long.MAX_VALUE) -> "吃力"
-                    else -> "不建议"
+                val tierKey = when {
+                    score >= o.optLong("smooth", Long.MAX_VALUE) -> "smooth"
+                    score >= o.optLong("playable", Long.MAX_VALUE) -> "playable"
+                    score >= o.optLong("heavy", Long.MAX_VALUE) -> "heavy"
+                    else -> "none"
                 }
-                add(EmulatorTier(id, names[id] ?: id, tier, o.optString("note")))
+                add(EmulatorTier(id, names[id] ?: id, TIER_ZH.getValue(tierKey), o.optString("note")))
             }
         }.sortedBy { it.id }
     }

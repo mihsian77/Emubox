@@ -181,10 +181,14 @@ internal fun DeviceConclusionBlock(
         }.getOrNull()
     }
 
-    // 芯片名只出现一次：中文营销名优先，无映射时退回原名
-    val rawSoc = deviceInfo?.socName?.takeIf { it.isNotBlank() && !it.contains("未知") }
-    val cnName = (resolvedSoc?.displayName?.takeIf { it.isNotBlank() }
-        ?: deviceInfo?.let { socChineseName(it, context) }).orEmpty()
+    // 芯片名只出现一次：按界面语言取营销名（英文走 name_en 清洗），无映射时退回原名
+    val isZh = appIsChinese()
+    val rawSoc = deviceInfo?.socName?.takeIf { it.isNotBlank() }
+    val cnName = (resolvedSoc?.displayNameFor(isZh)?.takeIf { it.isNotBlank() }
+        ?: deviceInfo?.let {
+            if (isZh) socChineseName(it, context)
+            else SocResolver.englishNameFor(context, it.socName) ?: it.socName
+        }).orEmpty()
     val socPrimary = when {
         cnName.isNotBlank() && cnName != rawSoc -> cnName
         rawSoc != null -> rawSoc
@@ -429,6 +433,7 @@ internal data class DriverRouteRecommendation(
 
 internal enum class TurnipSupport { FULL, PARTIAL, NONE }
 
+@Composable
 internal fun recommendDriverRoute(deviceInfo: DeviceInfo): DriverRouteRecommendation {
     val model = deviceInfo.gpuModel
     val vendor = deviceInfo.gpuVendor
@@ -441,47 +446,47 @@ internal fun recommendDriverRoute(deviceInfo: DeviceInfo): DriverRouteRecommenda
             when {
                 weakModels.contains(model) -> DriverRouteRecommendation(
                     primaryRoute = "VirGL",
-                    secondaryRoute = "Turnip（可能不稳定）",
+                    secondaryRoute = appString(R.string.drv_route_sec_turnip_unstable),
                     turnipSupport = TurnipSupport.PARTIAL,
-                    note = "该 Adreno 型号 Turnip 支持有限，DX9 游戏用 VirGL 更稳，3D 游戏可尝试 Turnip"
+                    note = appString(R.string.drv_route_note_adreno_weak)
                 )
                 series == "8xx" -> DriverRouteRecommendation(
                     primaryRoute = "Turnip + Zink",
-                    secondaryRoute = "Eden 专用 Turnip（部分仓库）",
+                    secondaryRoute = appString(R.string.drv_route_sec_eden_turnip),
                     turnipSupport = TurnipSupport.FULL,
-                    note = "Adreno 8xx 为最新架构，推荐最新 Turnip 构建，部分驱动针对 Eden 模拟器优化"
+                    note = appString(R.string.drv_route_note_adreno_8xx)
                 )
                 else -> DriverRouteRecommendation(
                     primaryRoute = "Turnip + Zink",
-                    secondaryRoute = "VirGL（DX9 轻量游戏）",
+                    secondaryRoute = appString(R.string.drv_route_sec_virgl_dx9),
                     turnipSupport = TurnipSupport.FULL,
-                    note = "Adreno 6xx/7xx 主流型号，Turnip + Zink 是 Winlator 最佳性能组合，支持 DXVK/VKD3D"
+                    note = appString(R.string.drv_route_note_adreno_mainstream)
                 )
             }
         }
         GpuVendor.MALI -> DriverRouteRecommendation(
             primaryRoute = "Zink / Gladio",
-            secondaryRoute = "PanVK（部分型号实验性）",
+            secondaryRoute = appString(R.string.drv_route_sec_panvk_exp),
             turnipSupport = TurnipSupport.NONE,
-            note = "Mali GPU 不支持 Turnip，Winlator 用 Zink 或 Gladio 翻译层，兼容性和性能弱于 Adreno+Turnip"
+            note = appString(R.string.drv_route_note_mali)
         )
         GpuVendor.XCLIPSE -> DriverRouteRecommendation(
             primaryRoute = "VirGL",
-            secondaryRoute = "无成熟方案",
+            secondaryRoute = appString(R.string.drv_route_sec_none_mature),
             turnipSupport = TurnipSupport.NONE,
-            note = "Exynos Xclipse（AMD RDNA）在 Android 上无成熟 Vulkan 驱动，Winlator 兼容性差"
+            note = appString(R.string.drv_route_note_xclipse)
         )
         GpuVendor.POWERVR -> DriverRouteRecommendation(
             primaryRoute = "VirGL",
-            secondaryRoute = "Zink（实验性）",
+            secondaryRoute = appString(R.string.drv_route_sec_zink_exp),
             turnipSupport = TurnipSupport.NONE,
-            note = "PowerVR GPU 无 Turnip 支持，VirGL 是唯一较稳定的选择"
+            note = appString(R.string.drv_route_note_powervr)
         )
         GpuVendor.UNKNOWN -> DriverRouteRecommendation(
             primaryRoute = "VirGL",
-            secondaryRoute = "尝试 Zink",
+            secondaryRoute = appString(R.string.drv_route_sec_try_zink),
             turnipSupport = TurnipSupport.NONE,
-            note = "无法识别 GPU 厂商，建议先用 VirGL 兜底，再根据实际情况尝试其他驱动"
+            note = appString(R.string.drv_route_note_unknown)
         )
     }
 }

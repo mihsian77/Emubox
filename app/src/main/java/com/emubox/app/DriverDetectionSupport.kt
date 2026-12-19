@@ -41,29 +41,39 @@ internal fun stopDriverTestService(context: Context) {
  * 把「没结果」拆成三种：进程没起来 / 进程被杀死 / 进程还活着或状态未知。
  * 只有第二种是驱动的问题，另外两种不该让用户去换驱动。
  */
+/** 阶段名（调用方传的中文 key）→ 资源 id，供双语消息拼接 */
+private fun stageRes(stage: String): Int? = when (stage) {
+    "加载" -> R.string.detect_stage_load
+    "渲染" -> R.string.detect_stage_render
+    "跑分" -> R.string.detect_stage_bench
+    else -> null
+}
+
 internal fun classifyNoResult(context: Context, stage: String, resultId: String): NoResult {
+    val lang = SettingsManager.getAppLanguage()
+    val stageText = stageRes(stage)?.let { appStringFor(context, lang, it) } ?: stage
     val started = File(context.filesDir, "driver_test_${resultId}.started").exists()
     if (!started) {
         return NoResult(
             code = "SERVICE_NOT_STARTED",
-            message = "${stage}阶段独立进程未启动（多为系统后台限制或组件被禁用），与驱动本身无关，请重试",
+            message = appStringFor(context, lang, R.string.detect_stage_not_started, stageText),
             crashed = false, timedOut = false
         )
     }
     return when (driverTestProcessAlive(context)) {
         true -> NoResult(
             code = "DETECT_TIMEOUT",
-            message = "${stage}阶段超时：25 秒内未返回结果，独立进程仍在运行（可能是驱动加载慢或系统繁忙），请重试",
+            message = appStringFor(context, lang, R.string.detect_stage_timeout_alive, stageText),
             crashed = false, timedOut = true
         )
         null -> NoResult(
             code = "DETECT_TIMEOUT",
-            message = "${stage}阶段超时：25 秒内未返回结果，进程状态无法确认（可能是驱动加载慢或被系统限制），请重试",
+            message = appStringFor(context, lang, R.string.detect_stage_timeout_unknown, stageText),
             crashed = false, timedOut = true
         )
         false -> NoResult(
             code = "DRIVER_CRASHED_IN_SERVICE",
-            message = "${stage}阶段进程被系统杀死——驱动与本机 GPU 不兼容或驱动包损坏的明确信号",
+            message = appStringFor(context, lang, R.string.detect_stage_killed, stageText),
             crashed = true, timedOut = false
         )
     }

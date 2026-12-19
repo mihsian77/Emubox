@@ -125,7 +125,7 @@ object SocNameMapper {
      * Build.SOC 仅 API 31+ 可用，用反射获取；失败回退 Build.HARDWARE。
      * 若结果停留在厂商粒度（SOC/HARDWARE 只有 qcom 等代号）且 GPU 型号可反查，
      * 用 GPU 反查补全到具体芯片官方名，保证规格库/跑分引擎能精确命中。
-     * 优先级：SOC 映射 → HARDWARE 映射 → GPU 反查 → SOC/HARDWARE 原值 → "未知"
+     * 优先级：SOC 映射 → HARDWARE 映射 → GPU 反查 → SOC/HARDWARE 原值 → 空串（未知，UI 层再显示「未知」）
      */
     fun getCurrentSocName(
         context: Context,
@@ -154,7 +154,7 @@ object SocNameMapper {
             mapped != null -> mapped
             soc.isNotEmpty() -> soc
             hard.isNotEmpty() -> hard
-            else -> "未知"
+            else -> ""
         }
     }
 }

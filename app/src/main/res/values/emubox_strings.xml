@@ -1141,4 +1141,169 @@ Continuing means you understand the above.</string>
     <string name="compat_copy_bandwidth">Copy bandwidth</string>
     <string name="compat_render_chain">Render chain (fill+copy)</string>
     <string name="common_readback">Readback</string>
+
+    <string name="plat_windows_pc">Windows games</string>
+    <string name="plat_arcade">Arcade</string>
+    <string name="plat_terminal">Terminal</string>
+    <string name="plat_android">Android</string>
+    <string name="plat_visual_novel">Visual novel</string>
+    <string name="plat_multi">Multi-platform</string>
+    <string name="plat_nc2000">NC2000</string>
+    <string name="plat_bada">Bada</string>
+    <string name="plat_adventure">Text adventure</string>
+    <string name="plat_web">Web</string>
+    <string name="fam_sony">Sony</string>
+    <string name="fam_nintendo">Nintendo</string>
+    <string name="fam_microsoft">Microsoft</string>
+    <string name="fam_sega">Sega</string>
+    <string name="fam_arcade_handheld">Arcade &amp; handheld</string>
+    <string name="fam_retro_computer">Retro computers</string>
+    <string name="fam_mobile_legacy">Legacy mobile</string>
+    <string name="fam_pc">PC &amp; mobile</string>
+    <string name="fam_wc_winlator">Winlator family</string>
+    <string name="fam_wc_gamehub">GameHub family</string>
+    <string name="fam_wc_bannerhub">BannerHub family</string>
+    <string name="fam_wc_mobox">Mobox family</string>
+    <string name="fam_wc_other_container">Other containers</string>
+    <string name="fam_wc_launcher_tool">Launchers &amp; tools</string>
+    <string name="fam_wc_desktop">Desktop / console</string>
+    <string name="fam_ft_frontend">Frontends</string>
+    <string name="fam_ft_tool">Tools</string>
+    <string name="fam_ft_emulator">Standalone emulators</string>
+    <string name="fam_te_terminal_app">Terminal apps</string>
+    <string name="fam_te_linux_env">Linux environments</string>
+    <string name="fam_te_display_svc">Display services</string>
+
+    <string name="file_hint_wcp">Winlator component package (DXVK/FEXCore/VKD3D etc., loaded by emulators)</string>
+    <string name="file_hint_dxvk">DXVK component: DirectX 9/10/11 to Vulkan</string>
+    <string name="file_hint_vkd3d">VKD3D component: DirectX 12 to Vulkan</string>
+    <string name="file_hint_fex">FEXCore component: x86 instruction emulation core</string>
+    <string name="file_hint_proton">Proton component: Windows compatibility layer (incl. CachyOS builds)</string>
+    <string name="file_hint_wine">Wine component: Windows API compatibility layer</string>
+    <string name="file_hint_box64">Box64 component: x86_64 instruction translation</string>
+    <string name="file_hint_turnip">Turnip driver (Mesa open-source Adreno driver, loaded in emulator)</string>
+    <string name="file_hint_adreno">Qualcomm Adreno driver package (system-extracted proprietary driver)</string>
+    <string name="file_hint_panvk">PanVK driver (Mesa open-source Mali driver)</string>
+    <string name="file_hint_dll">DLL dynamic link library (Windows runtime component, goes into emulator system dir)</string>
+    <string name="file_hint_exe">Windows installer (run inside the emulator)</string>
+    <string name="file_hint_font">Font file (CJK fonts fix garbled text in emulators)</string>
+    <string name="file_hint_zip">Driver/component archive (driver binaries + meta.json)</string>
+    <string name="file_hint_other">Downloaded file (%1$s format)</string>
+    <string name="archive_kind_driver_icd">Driver package (Vulkan ICD)</string>
+    <string name="archive_kind_turnip">Turnip driver (Mesa Adreno)</string>
+    <string name="archive_kind_panvk">PanVK driver (Mesa Mali)</string>
+    <string name="archive_kind_dxvk">DXVK component (DX9-11 to Vulkan)</string>
+    <string name="archive_kind_vkd3d">VKD3D component (DX12 to Vulkan)</string>
+    <string name="archive_kind_box64">Box64 component (x86_64 translation)</string>
+    <string name="archive_kind_fex">FEXCore component (x86 emulation)</string>
+    <string name="archive_kind_glibc">glibc runtime component</string>
+    <string name="archive_kind_wine">Wine compatibility component</string>
+    <string name="archive_kind_font">Font package (CJK etc.)</string>
+    <string name="archive_kind_other">Component/resource archive</string>
+
+    <string name="source_official_web">Official site</string>
+    <string name="source_official_play">Play Store</string>
+    <string name="source_community_archive">Community archive</string>
+    <string name="asset_type_archive">Archive</string>
+    <string name="asset_type_patch">Patch</string>
+    <string name="asset_type_library">Library</string>
+    <string name="asset_type_installer">Installer</string>
+    <string name="asset_type_file">File</string>
+    <string name="asset_arch_universal">Universal</string>
+
+    <string name="driver_type_desc_vendor_system">Vendor system extraction (needs root/system-level install; cannot be loaded in-app)</string>
+    <string name="driver_type_desc_adrenotools">AdrenoTools package (injected by emulators; tested here in an isolated fork)</string>
+    <string name="driver_type_desc_other">Undeclared/other (tried via the generic path in-app)</string>
+    <string name="driver_compat_same_vendor">Same GPU vendor as this device (expected to load)</string>
+    <string name="driver_compat_other_vendor">Driver targets %1$s, this device is %2$s; rely on the actual test result</string>
+    <string name="detection_error_adrenotools_open_failed">Unavailable: driver failed to load (usually a driver/GPU mismatch or system permission limits). Package info is shown; verify by loading it in the target emulator.</string>
+    <string name="driver_type_short_vendor_system">Vendor system</string>
+    <string name="driver_type_short_adrenotools">AdrenoTools</string>
+    <string name="driver_type_short_other">Undeclared/other</string>
+    <string name="vendor_unknown_fmt">Unknown (0x%1$s)</string>
+
+    <string name="runtime_tag_fonts">Font pack</string>
+    <string name="runtime_tag_installer">Installer</string>
+    <string name="runtime_tag_dll_copy">DLL copy pack</string>
+    <string name="runtime_tag_system_env">System env</string>
+    <string name="runtime_reason_bundle">Bundle: %1$d sub-components</string>
+    <string name="runtime_reason_pending_manual">Manual install; no auto download yet</string>
+    <string name="runtime_reason_needs_upstream">Provided upstream; not packaged yet</string>
+    <string name="runtime_reason_no_steps">Manifest lists no install steps</string>
+    <string name="runtime_reason_auto_applied">Environment setting, applies when switching the emulator\'s system version; no download needed</string>
+    <string name="runtime_reason_official_installer">Get via the emulator\'s official installer (e.g. .NET direct link)</string>
+
+    <string name="time_just_now">Just now</string>
+    <string name="time_minutes_ago">%1$d min ago</string>
+    <string name="time_hours_ago">%1$d h ago</string>
+    <string name="time_days_ago">%1$d d ago</string>
+
+    <string name="guide_vulkan_measured">Measured on this device: Vulkan %1$s · %2$s (%3$d extensions)</string>
+    <string name="guide_vulkan_not_collected">Vulkan info not collected yet</string>
+    <string name="guide_bench_score">Measured score %1$d (fill bandwidth %2$s GB/s)</string>
+    <string name="guide_bench_restricted">Measurement is limited by the app process environment (SELinux/container); verify performance inside the emulator</string>
+    <string name="guide_bench_not_run">Not measured yet; run a driver test in "Test" to fill this in</string>
+    <string name="guide_soc_spec_antutu">Spec matched: %1$d cores · max %2$s; AnTuTu %3$d</string>
+    <string name="guide_soc_spec">Spec matched: %1$d cores · max %2$s (per-cluster frequencies included)</string>
+    <string name="guide_soc_bench_only">Benchmark matched: AnTuTu %1$d (no CPU details in the spec DB yet)</string>
+    <string name="guide_soc_not_found">Chip not in the spec DB; showing generic platform info</string>
+    <string name="guide_no_device">No device info detected</string>
+
+    <string name="drv_route_sec_turnip_unstable">Turnip (may be unstable)</string>
+    <string name="drv_route_sec_eden_turnip">Eden-specific Turnip (some repos)</string>
+    <string name="drv_route_sec_virgl_dx9">VirGL (lightweight DX9 games)</string>
+    <string name="drv_route_sec_panvk_exp">PanVK (experimental on some models)</string>
+    <string name="drv_route_sec_none_mature">No mature option</string>
+    <string name="drv_route_sec_zink_exp">Zink (experimental)</string>
+    <string name="drv_route_sec_try_zink">Try Zink</string>
+    <string name="drv_route_note_adreno_weak">Limited Turnip support on this Adreno model; VirGL is more stable for DX9 games, try Turnip for 3D games</string>
+    <string name="drv_route_note_adreno_8xx">Adreno 8xx is the newest architecture; use the latest Turnip builds — some are tuned for Eden</string>
+    <string name="drv_route_note_adreno_mainstream">Mainstream Adreno 6xx/7xx; Turnip + Zink is the best Winlator combo, supports DXVK/VKD3D</string>
+    <string name="drv_route_note_mali">Mali GPUs do not support Turnip; use Zink or Gladio in Winlator — compatibility and performance trail Adreno+Turnip</string>
+    <string name="drv_route_note_xclipse">Exynos Xclipse (AMD RDNA) has no mature Vulkan driver on Android; Winlator compatibility is poor</string>
+    <string name="drv_route_note_powervr">PowerVR GPUs have no Turnip support; VirGL is the only relatively stable option</string>
+    <string name="drv_route_note_unknown">GPU vendor not recognized; fall back to VirGL first, then try other drivers as needed</string>
+
+    <string name="news_cat_emulator">Emulators</string>
+    <string name="news_cat_driver">Drivers &amp; components</string>
+    <string name="news_cat_component">Components</string>
+    <string name="news_cat_runtime">Runtimes</string>
+    <string name="news_cat_device">Devices</string>
+    <string name="news_cat_eco">Ecosystem</string>
+    <string name="news_cat_general">Tech</string>
+
+    <string name="detect_stage_load">Load</string>
+    <string name="detect_stage_render">Render</string>
+    <string name="detect_stage_bench">Benchmark</string>
+    <string name="detect_stage_not_started">%1$s stage: the isolated process did not start (usually system background limits or a disabled component); unrelated to the driver, please retry</string>
+    <string name="detect_stage_timeout_alive">%1$s stage timed out: no result within 25s; the isolated process is still running (the driver may load slowly or the system is busy), please retry</string>
+    <string name="detect_stage_timeout_unknown">%1$s stage timed out: no result within 25s; process state unknown (the driver may load slowly or be restricted), please retry</string>
+    <string name="detect_stage_killed">%1$s stage: the process was killed by the system — a clear sign the driver is incompatible with this GPU or the package is corrupt</string>
+
+    <string name="component_channel_nightly">Nightly</string>
+    <string name="component_channel_stable">Stable</string>
+    <string name="component_asset_count">%1$d files</string>
+    <string name="component_downloaded_count">Downloaded %1$d files</string>
+    <string name="component_download_result">Success %1$d / Failed %2$d, failed: %3$s</string>
+
+    <string name="gpu_vendor_qualcomm_adreno">Qualcomm Adreno</string>
+    <string name="gpu_vendor_arm_mali">ARM Mali</string>
+    <string name="gpu_vendor_imagination_powervr">Imagination PowerVR</string>
+    <string name="gpu_vendor_samsung_xclipse">Samsung Xclipse</string>
+
+    <string name="bench_upgrade_same_brand">Same-brand pick</string>
+    <string name="bench_upgrade_alt">Alternative (cross-brand)</string>
+
+    <string name="time_today">Today</string>
+    <string name="ranking_branches_count">%1$d branches</string>
+
+    <string name="driver_maturity_ci">CI build</string>
+    <string name="driver_maturity_experimental">Experimental</string>
+    <string name="driver_maturity_suffix">" (%1$s)"</string>
+    <string name="driver_termux_only">[Termux only]</string>
+
+    <string name="soc_unknown">SOC: unknown</string>
+    <string name="driver_no_release_list">No release list; check the driver section</string>
+    <string name="emulator_release_detail_online">Release details need network; open the repo page to see files first</string>
+    <string name="runtime_bundle_subcount">%1$d sub-components</string>
 </resources>

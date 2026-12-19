@@ -17,12 +17,13 @@ enum class GpuVendor {
     XCLIPSE,     // 三星 Xclipse（Exynos + AMD RDNA）
     UNKNOWN;
 
-    val displayName: String get() = when (this) {
-        ADRENO -> "高通 Adreno"
-        MALI -> "ARM Mali"
-        POWERVR -> "Imagination PowerVR"
-        XCLIPSE -> "三星 Xclipse"
-        UNKNOWN -> "未知"
+    /** 厂商显示名资源键：UI 用 appString(displayNameRes) */
+    val displayNameRes: Int get() = when (this) {
+        ADRENO -> R.string.gpu_vendor_qualcomm_adreno
+        MALI -> R.string.gpu_vendor_arm_mali
+        POWERVR -> R.string.gpu_vendor_imagination_powervr
+        XCLIPSE -> R.string.gpu_vendor_samsung_xclipse
+        UNKNOWN -> R.string.common_unknown
     }
 }
 

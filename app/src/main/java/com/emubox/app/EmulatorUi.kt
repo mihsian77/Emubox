@@ -886,9 +886,9 @@ internal fun EmulatorCard(
         "gitea" -> "Gitea"
         "gitlab" -> "GitLab"
         "notabug" -> "NotABug"
-        "official-web" -> "官网"
-        "official-play" -> "Play 商店"
-        "community-archive" -> "社区归档"
+        "official-web" -> appString(R.string.source_official_web)
+        "official-play" -> appString(R.string.source_official_play)
+        "community-archive" -> appString(R.string.source_community_archive)
         else -> ""
     }
     // DMCA/停更仓库：社区归档（123盘历史包）保留下载，其余不跳仓库、隐藏下载
@@ -1368,9 +1368,9 @@ internal fun EmulatorListRow(
         "gitea" -> "Gitea"
         "gitlab" -> "GitLab"
         "notabug" -> "NotABug"
-        "official-web" -> "官网"
-        "official-play" -> "Play 商店"
-        "community-archive" -> "社区归档"
+        "official-web" -> appString(R.string.source_official_web)
+        "official-play" -> appString(R.string.source_official_play)
+        "community-archive" -> appString(R.string.source_community_archive)
         else -> ""
     }
     val canDownload = entry.latestApkUrl.isNotBlank()
@@ -1455,7 +1455,7 @@ internal fun EmulatorListRow(
                 // 之前只有「桌面 / 预发布 / 官方」这类状态标签，用户看不出项目是干嘛的。
                 val goalTags = buildList {
                     entry.platforms.take(3).forEach { p ->
-                        emulatorPlatformLabel(p).takeIf { it.isNotBlank() }?.let { add(it) }
+                        (platformLabelRes(p)?.let { appString(it) } ?: emulatorPlatformLabel(p)).takeIf { it.isNotBlank() }?.let { add(it) }
                     }
                     // 宿主系统不再在这里拼：平台简标（安卓/桌面）已经用带色徽章
                     // 挂在同一行最左边，再拼一遍 Windows/macOS/Linux 只是重复。
@@ -1661,14 +1661,14 @@ internal fun FullNameDialog(name: String, onDismiss: () -> Unit) {
     )
 }
 
-internal fun assetTypeLabel(name: String): String = when {
+@Composable internal fun assetTypeLabel(name: String): String = when {
     name.endsWith(".apk", true) -> "APK"
     name.endsWith(".zip", true) || name.endsWith(".7z", true) || name.endsWith(".tar.gz", true) ||
-        name.endsWith(".tgz", true) || name.endsWith(".tar", true) -> "压缩包"
-    name.endsWith(".patch", true) || name.endsWith(".diff", true) -> "补丁"
-    name.endsWith(".so", true) -> "库文件"
-    name.endsWith(".exe", true) -> "安装程序"
-    else -> "文件"
+        name.endsWith(".tgz", true) || name.endsWith(".tar", true) -> appString(R.string.asset_type_archive)
+    name.endsWith(".patch", true) || name.endsWith(".diff", true) -> appString(R.string.asset_type_patch)
+    name.endsWith(".so", true) -> appString(R.string.asset_type_library)
+    name.endsWith(".exe", true) -> appString(R.string.asset_type_installer)
+    else -> appString(R.string.asset_type_file)
 }
 
 /** 模拟器详情：全部 releases 全部文件，每个文件可下载，日志可翻译 */
@@ -1690,14 +1690,14 @@ internal fun isNoiseAsset(name: String): Boolean {
  * 从文件名认架构。选包时这是第二个要判断的东西（第一是「是不是安卓包」），
  * 但文件名长到必被截断，截掉的多半正是 arm64/armeabi 这一段。
  */
-internal fun assetArchLabel(name: String): String {
+@Composable internal fun assetArchLabel(name: String): String {
     val n = name.lowercase()
     return when {
         "arm64-v8a" in n || "arm64" in n || "aarch64" in n -> "arm64"
         "armeabi-v7a" in n || "armv7" in n || "armeabi" in n -> "armv7"
         "x86_64" in n || "x64" in n || "amd64" in n -> "x64"
         "x86" in n || "i686" in n || "i386" in n -> "x86"
-        "universal" in n || "all" in n.split('.', '-', '_') -> "通用"
+        "universal" in n || "all" in n.split('.', '-', '_') -> appString(R.string.asset_arch_universal)
         else -> ""
     }
 }

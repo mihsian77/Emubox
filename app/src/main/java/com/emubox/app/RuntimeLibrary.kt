@@ -1,5 +1,6 @@
 package com.emubox.app
 
+import androidx.compose.runtime.Composable
 import androidx.annotation.StringRes
 import org.json.JSONArray
 import org.json.JSONObject
@@ -39,37 +40,39 @@ data class RuntimeComponent(
         get() = primaryFile == null && steps.isNotEmpty() &&
             steps.all { it.action.startsWith("set_") || it.action == "override_dll" }
 
-    /** 安装方式子标签：安装包 / DLL 复制包 / 字体包 / 系统环境 */
-    val installTag: String get() {
-        val actions = steps.map { it.action }
-        return when {
-            actions.contains("install_fonts") || actions.contains("register_font") ||
-                actions.contains("replace_font") -> "字体包"
-            // 标签要能塞进半屏卡片的窄列：原来写「安装包（解压拷贝）」，
-            // 在 130dp 宽的推荐位里被折成「解压 / 拷贝」两行，还把右侧大小挤掉。
-            // 解压拷贝是安装方式，属于详情页信息，标签只留「安装包」。
-            actions.contains("install_exe") || actions.contains("install_msi") -> "安装包"
-            actions.contains("archive_extract") || actions.contains("copy_dll") ||
-                actions.contains("copy_file") -> "DLL 复制包"
-            actions.contains("set_windows") || actions.contains("set_register_key") -> "系统环境"
-            else -> ""
-        }
-    }
-
     /** 总包组件：无自身文件，由 dependencies 子组件拼装（如 DirectMusic/DirectShow 全家桶） */
     val isBundle: Boolean get() = primaryFile == null && steps.isEmpty() && dependencies.isNotEmpty()
+}
 
-    /** 无下载文件时的原因说明 */
-    val noDownloadReason: String get() = when {
-        isBundle -> "总包：由 ${dependencies.size} 个子组件组成"
-        status == "pending-manual" -> "需手动安装，暂无自动下载"
-        status == "needs-upstream" -> "依赖上游提供，暂未打包"
-        primaryFile == null && steps.isEmpty() -> "清单未提供安装步骤"
-        primaryFile == null && steps.all { it.action.startsWith("set_") || it.action == "override_dll" } ->
-            "环境设置包，随模拟器切换系统版本生效，无需下载"
-        primaryFile == null -> "通过模拟器内官方安装器获取（如 .NET 官方直链）"
+/** 安装方式子标签（双语）：字体包 / 安装包 / DLL 复制包 / 系统环境 */
+@Composable
+fun runtimeInstallTag(c: RuntimeComponent): String {
+    val actions = c.steps.map { it.action }
+    return when {
+        actions.contains("install_fonts") || actions.contains("register_font") ||
+            actions.contains("replace_font") -> appString(R.string.runtime_tag_fonts)
+        // 标签要能塞进半屏卡片的窄列：原来写「安装包（解压拷贝）」，
+        // 在 130dp 宽的推荐位里被折成「解压 / 拷贝」两行，还把右侧大小挤掉。
+        // 解压拷贝是安装方式，属于详情页信息，标签只留「安装包」。
+        actions.contains("install_exe") || actions.contains("install_msi") -> appString(R.string.runtime_tag_installer)
+        actions.contains("archive_extract") || actions.contains("copy_dll") ||
+            actions.contains("copy_file") -> appString(R.string.runtime_tag_dll_copy)
+        actions.contains("set_windows") || actions.contains("set_register_key") -> appString(R.string.runtime_tag_system_env)
         else -> ""
     }
+}
+
+/** 无下载文件时的原因说明（双语） */
+@Composable
+fun runtimeNoDownloadReason(c: RuntimeComponent): String = when {
+    c.isBundle -> appString(R.string.runtime_reason_bundle, c.dependencies.size)
+    c.status == "pending-manual" -> appString(R.string.runtime_reason_pending_manual)
+    c.status == "needs-upstream" -> appString(R.string.runtime_reason_needs_upstream)
+    c.primaryFile == null && c.steps.isEmpty() -> appString(R.string.runtime_reason_no_steps)
+    c.primaryFile == null && c.steps.all { it.action.startsWith("set_") || it.action == "override_dll" } ->
+        appString(R.string.runtime_reason_auto_applied)
+    c.primaryFile == null -> appString(R.string.runtime_reason_official_installer)
+    else -> ""
 }
 
 /** 单个安装步骤 */

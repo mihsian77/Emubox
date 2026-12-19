@@ -651,9 +651,9 @@ private fun DriverMetaSection(meta: DriverMetaParser.DriverMeta?) {
         InfoRow(
             "驱动类型",
             when (meta.driverType()) {
-                DriverMetaParser.DriverType.VENDOR_SYSTEM -> "厂商系统提取（需 root/系统级安装，App 内不可加载）"
-                DriverMetaParser.DriverType.ADRENOTOOLS_PACKAGE -> "AdrenoTools 打包（模拟器注入加载，App 内以 fork 隔离实测）"
-                else -> "未声明/其他（App 内按通用路径尝试）"
+                DriverMetaParser.DriverType.VENDOR_SYSTEM -> appString(R.string.driver_type_desc_vendor_system)
+                DriverMetaParser.DriverType.ADRENOTOOLS_PACKAGE -> appString(R.string.driver_type_desc_adrenotools)
+                else -> appString(R.string.driver_type_desc_other)
             }
         )
     }
@@ -720,8 +720,12 @@ private fun DriverAdrenoToolsSection(
                 // 兼容徽章：驱动面向 GPU 厂商 vs 当前设备 GPU 厂商
                 val sysVendor = systemDevice?.vendorId
                 val compat = when (dev.vendorId) {
-                    sysVendor -> "与当前设备 GPU 同厂商（预计可加载）"
-                    else -> "驱动面向 ${vendorName(dev.vendorId)}，本机为 ${vendorName(sysVendor)}，加载结果以实测为准"
+                    sysVendor -> appString(R.string.driver_compat_same_vendor)
+                    else -> appString(
+                        R.string.driver_compat_other_vendor,
+                        vendorName(dev.vendorId),
+                        vendorName(sysVendor)
+                    )
                 }
                 InfoRow("GPU 兼容", compat)
             if (adtBench.success) {
@@ -1031,7 +1035,7 @@ private fun DriverDetectionResultSection(
                     ?: appString(R.string.unknown_package_hint))
                 "DL_OPEN_FAILED", "NO_VK_ENTRY", "CREATE_INSTANCE_FAILED",
                 "ENUM_DEVICES_MISSING", "DRIVER_CRASHED" -> appString(R.string.detection_error_adrenotools)
-                "ADRENOTOOLS_OPEN_FAILED" -> "实测不可用：驱动加载失败（多为驱动与当前 GPU 不匹配或系统权限限制）。包信息已展示，可在对应模拟器内加载验证"
+                "ADRENOTOOLS_OPEN_FAILED" -> appString(R.string.detection_error_adrenotools_open_failed)
                 // 下面四个此前都没有分支，全部落到 else 靠 message 关键词碰运气：
                 // ADT_EXCEPTION 会把 "Not allowed to start service..." 这类英文异常直接甩给用户。
                 // 原 DETECT_EXCEPTION 分支是死代码——仓库里没有任何一处产生这个值。
@@ -1209,13 +1213,6 @@ private fun DriverComparePanel(
                         // ── meta.json 静态对比：实测未跑/失败时也有真实信息可比 ──
                         val metaA = driverMetas[idA]
                         val metaB = driverMetas[idB]
-                        val typeLabel: (DriverMetaParser.DriverType) -> String = { t ->
-                            when (t) {
-                                DriverMetaParser.DriverType.VENDOR_SYSTEM -> "厂商系统提取"
-                                DriverMetaParser.DriverType.ADRENOTOOLS_PACKAGE -> "AdrenoTools 打包"
-                                else -> "未声明/其他"
-                            }
-                        }
                         CompareRow("驱动", shortName(dlA.fileName), shortName(dlB.fileName))
                         if (metaA != null && metaB != null) {
                             CompareRow("名称", metaA.name, metaB.name)
@@ -1223,7 +1220,7 @@ private fun DriverComparePanel(
                             CompareRow("驱动版本", metaA.driverVersion, metaB.driverVersion)
                             CompareRow("厂商", metaA.vendor, metaB.vendor)
                             CompareRow("作者", metaA.author, metaB.author)
-                            CompareRow("驱动类型", typeLabel(metaA.driverType()), typeLabel(metaB.driverType()))
+                            CompareRow("驱动类型", driverTypeShortLabel(metaA.driverType()), driverTypeShortLabel(metaB.driverType()))
                         } else {
                             Text(
                                 appString(R.string.det_meta_pending),
@@ -1306,7 +1303,16 @@ internal fun InfoRow(label: String, value: String) {
     }
 }
 
+/** 驱动类型短标签（meta.json 静态对比用） */
+@Composable
+private fun driverTypeShortLabel(t: DriverMetaParser.DriverType): String = when (t) {
+    DriverMetaParser.DriverType.VENDOR_SYSTEM -> appString(R.string.driver_type_short_vendor_system)
+    DriverMetaParser.DriverType.ADRENOTOOLS_PACKAGE -> appString(R.string.driver_type_short_adrenotools)
+    else -> appString(R.string.driver_type_short_other)
+}
+
 /** Vulkan 厂商 ID → 名称（用于驱动与设备兼容性对比）。 */
+@Composable
 private fun vendorName(vendorId: Int?): String {
     return when (vendorId) {
         0x5143 -> "Qualcomm Adreno"
@@ -1316,7 +1322,7 @@ private fun vendorName(vendorId: Int?): String {
         0x8086 -> "Intel"
         0x106B -> "Apple"
         0x1AE0 -> "Google"
-        else -> "未知 (0x${vendorId?.toString(16) ?: "?"})"
+        else -> appString(R.string.vendor_unknown_fmt, vendorId?.toString(16) ?: "?")
     }
 }
 
@@ -1566,7 +1572,7 @@ internal fun DriverNewsCard(
                         listOf("all").plus(families).forEach { f ->
                             FusionFilterChip(
                                 label = when (f) {
-                                    "all" -> "全部"
+                                    "all" -> appString(R.string.driver_tab_all)
                                     "panvk" -> appString(R.string.driver_family_panvk)
                                     "qualcomm" -> appString(R.string.driver_family_qualcomm)
                                     "turnip" -> appString(R.string.driver_family_turnip)
@@ -1844,7 +1850,8 @@ private fun DriverCompareDialog(
             }
             val first = rel?.firstOrNull()
             latestBySource[c.sourceId] = if (first != null) {
-                first.tagName to formatRelativeTime(first.publishedAt)
+                // 协程里不能调 @Composable：存原始 ISO，渲染时再格式化
+                first.tagName to first.publishedAt
             } else {
                 "" to ""
             }
@@ -1882,7 +1889,11 @@ private fun DriverCompareDialog(
                     CompareRow(appString(R.string.driver_cmp_name), a.name, b.name)
                     CompareRow(appString(R.string.driver_cmp_type), a.type, b.type)
                     CompareRow(appString(R.string.driver_cmp_latest), latestA.first.ifBlank { "—" }, latestB.first.ifBlank { "—" })
-                    CompareRow(appString(R.string.driver_cmp_updated), latestA.second.ifBlank { "—" }, latestB.second.ifBlank { "—" })
+                    CompareRow(
+                        appString(R.string.driver_cmp_updated),
+                        latestA.second.takeIf { it.isNotBlank() }?.let { formatRelativeTime(it) } ?: "—",
+                        latestB.second.takeIf { it.isNotBlank() }?.let { formatRelativeTime(it) } ?: "—"
+                    )
                     CompareRow(appString(R.string.driver_cmp_gpu), a.supportedSeries, b.supportedSeries)
                     CompareRow(appString(R.string.driver_cmp_platform), a.targetRuntime, b.targetRuntime)
                     CompareRow(
@@ -1957,7 +1968,7 @@ private fun DriverCompareDialog(
                                     Text(
                                         buildString {
                                             if (latest.first.isNotBlank()) append("${latest.first} · ")
-                                            if (latest.second.isNotBlank()) append(latest.second)
+                                            if (latest.second.isNotBlank()) append(formatRelativeTime(latest.second))
                                             if (c.stars.isNotBlank()) append(" · ${c.stars}")
                                         }.ifBlank { c.targetRuntime },
                                         style = MaterialTheme.typography.bodySmall,

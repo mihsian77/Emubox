@@ -158,26 +158,27 @@ internal fun ProjectAvatar(
     )
 }
 
+@Composable
 internal fun formatRelativeTime(iso: String): String {
-    return try {
-        val parsed = java.time.Instant.parse(iso)
-        val now = java.time.Instant.now()
-        val diffMs = java.time.Duration.between(parsed, now).toMillis()
-        when {
-            diffMs < 0 -> "刚刚"
-            diffMs < 60_000 -> "刚刚"
-            diffMs < 3_600_000 -> "${diffMs / 60_000} 分钟前"
-            diffMs < 86_400_000 -> "${diffMs / 3_600_000} 小时前"
-            // 一周内说「N 天前」，超过就写死日期：避免「28 天前」这种
-            // 既算不清又跟发布日期混淆的口径。
-            diffMs < 7L * 86_400_000 -> "${diffMs / 86_400_000} 天前"
-            else -> {
-                val sdf = SimpleDateFormat("yyyy-MM-dd", Locale.getDefault())
-                sdf.format(Date(parsed.toEpochMilli()))
-            }
-        }
+    // Composable 调用不能包在 try/catch 里：只把解析放进 try，文案分支放外面
+    val parsed = try {
+        java.time.Instant.parse(iso)
     } catch (_: Exception) {
-        iso
+        return iso
+    }
+    val diffMs = java.time.Duration.between(parsed, java.time.Instant.now()).toMillis()
+    return when {
+        diffMs < 0 -> appString(R.string.time_just_now)
+        diffMs < 60_000 -> appString(R.string.time_just_now)
+        diffMs < 3_600_000 -> appString(R.string.time_minutes_ago, diffMs / 60_000)
+        diffMs < 86_400_000 -> appString(R.string.time_hours_ago, diffMs / 3_600_000)
+        // 一周内说「N 天前」，超过就写死日期：避免「28 天前」这种
+        // 既算不清又跟发布日期混淆的口径。
+        diffMs < 7L * 86_400_000 -> appString(R.string.time_days_ago, diffMs / 86_400_000)
+        else -> {
+            val sdf = SimpleDateFormat("yyyy-MM-dd", Locale.getDefault())
+            sdf.format(Date(parsed.toEpochMilli()))
+        }
     }
 }
 
@@ -194,16 +195,17 @@ internal fun shortDate(iso: String): String {
 }
 
 /** 基于 epoch 毫秒的相对时间（组件源仓库更新时间用） */
+@Composable
 internal fun formatRelativeTimeMs(epochMs: Long): String {
     val diffMs = System.currentTimeMillis() - epochMs
     return when {
-        diffMs < 0 -> "刚刚"
-        diffMs < 60_000 -> "刚刚"
-        diffMs < 3_600_000 -> "${diffMs / 60_000} 分钟前"
+        diffMs < 0 -> appString(R.string.time_just_now)
+        diffMs < 60_000 -> appString(R.string.time_just_now)
+        diffMs < 3_600_000 -> appString(R.string.time_minutes_ago, diffMs / 60_000)
         // 48 小时内精确到小时：25h 显示"25 小时前"而非"1 天前"，驱动/组件源统一
-        diffMs < 48L * 3_600_000 -> "${diffMs / 3_600_000} 小时前"
+        diffMs < 48L * 3_600_000 -> appString(R.string.time_hours_ago, diffMs / 3_600_000)
         // 与 formatRelativeTime 同口径：一周以上直接给日期
-        diffMs < 7L * 86_400_000 -> "${diffMs / 86_400_000} 天前"
+        diffMs < 7L * 86_400_000 -> appString(R.string.time_days_ago, diffMs / 86_400_000)
         else -> {
             val sdf = SimpleDateFormat("yyyy-MM-dd", Locale.getDefault())
             sdf.format(Date(epochMs))

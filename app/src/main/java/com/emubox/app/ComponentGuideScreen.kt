@@ -846,26 +846,30 @@ internal fun DeviceGuideDialog(
     val guideContext = LocalContext.current
     // 动态附注：全部来自本机实测/本地规格库，不编造
     val vulkanExtra = vulkanPayload?.devices?.firstOrNull()?.let { d ->
-        "本机实测：Vulkan ${d.apiVersion} · ${d.driverName}（${d.extensions.size} 个扩展）"
-    } ?: "本机 Vulkan 信息暂未采集"
+        appString(R.string.guide_vulkan_measured, d.apiVersion, d.driverName, d.extensions.size)
+    } ?: appString(R.string.guide_vulkan_not_collected)
     val benchExtra = when {
-        benchmarkResult?.success == true -> "本机实测总分 ${benchmarkResult.totalScore}（填充带宽 ${benchmarkResult.fillBandwidthGBs} GB/s）"
-        benchmarkResult != null -> "实测受 App 进程环境限制（SELinux/容器），性能请在模拟器内验证"
-        else -> "尚未实测；在「实测」里跑一次驱动实测后自动填充"
+        benchmarkResult?.success == true -> appString(
+            R.string.guide_bench_score,
+            benchmarkResult.totalScore,
+            benchmarkResult.fillBandwidthGBs
+        )
+        benchmarkResult != null -> appString(R.string.guide_bench_restricted)
+        else -> appString(R.string.guide_bench_not_run)
     }
     val socExtra = if (deviceInfo != null) {
         val spec = SocSpecStore.find(deviceInfo.socName, guideContext)
         val bench = BenchEngine.resolve(deviceInfo.socName, deviceInfo.gpuModel, guideContext)
         when {
             spec != null && bench?.antutuTotal != null ->
-                "规格命中：${spec.totalCores} 核 · 最高 ${formatFreq(spec.maxFreqGhZ)}；安兔兔 ${bench.antutuTotal}"
+                appString(R.string.guide_soc_spec_antutu, spec.totalCores, formatFreq(spec.maxFreqGhZ), bench.antutuTotal)
             spec != null ->
-                "规格命中：${spec.totalCores} 核 · 最高 ${formatFreq(spec.maxFreqGhZ)}（含各簇频率）"
+                appString(R.string.guide_soc_spec, spec.totalCores, formatFreq(spec.maxFreqGhZ))
             bench?.antutuTotal != null ->
-                "跑分命中：安兔兔 ${bench.antutuTotal}（规格库暂无 CPU 明细）"
-            else -> "规格库未收录当前芯片，按平台通用信息展示"
+                appString(R.string.guide_soc_bench_only, bench.antutuTotal)
+            else -> appString(R.string.guide_soc_not_found)
         }
-    } else "未检测到设备信息"
+    } else appString(R.string.guide_no_device)
     Dialog(onDismissRequest = onDismiss) {
         Card(
             shape = RoundedCornerShape(24.dp),

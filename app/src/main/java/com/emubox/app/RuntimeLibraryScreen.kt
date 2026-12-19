@@ -271,8 +271,8 @@ private fun RuntimeRecommendedStrip(
                     )
                     Text(
                         if (comp.isReady && comp.downloadUrl.isNotBlank())
-                            "${formatFileSize(comp.fileSize)} · ${comp.installTag}"
-                        else comp.noDownloadReason,
+                            "${formatFileSize(comp.fileSize)} · ${runtimeInstallTag(comp)}"
+                        else runtimeNoDownloadReason(comp),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.primary
                     )
@@ -502,7 +502,7 @@ private fun RuntimeComponentCard(
             // 元信息压成一行：安装方式 · 提供方 · 大小。
             // 三段各占一个 Text 时，窄卡片里必然互相挤，最后一段被裁到卡片外。
             val meta = listOfNotNull(
-                component.installTag.takeIf { it.isNotBlank() },
+                runtimeInstallTag(component).takeIf { it.isNotBlank() },
                 component.provider.takeIf { it.isNotBlank() },
                 component.fileSize.takeIf { it > 0L }?.let { formatFileSize(it) },
             )
@@ -531,7 +531,7 @@ private fun RuntimeComponentCard(
                     color = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.7f)
                 ) {
                     Text(
-                        text = "${component.dependencies.size} 个子组件",
+                        text = appString(R.string.runtime_bundle_subcount, component.dependencies.size),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSecondaryContainer,
                         modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
@@ -605,7 +605,7 @@ private fun RuntimeComponentCard(
 
                 else -> {
                     Text(
-                        text = component.noDownloadReason.ifBlank { appString(R.string.runtime_no_download) },
+                        text = runtimeNoDownloadReason(component).ifBlank { appString(R.string.runtime_no_download) },
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.tertiary,
                         modifier = Modifier.fillMaxWidth()

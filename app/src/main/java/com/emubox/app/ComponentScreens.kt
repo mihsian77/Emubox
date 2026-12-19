@@ -257,7 +257,7 @@ private fun ComponentBundleSection(sources: List<ComponentSource>) {
                                     else Fusion.GradientStart.copy(alpha = 0.15f)
                                 ) {
                                     Text(
-                                        text = if (result.prerelease) "夜版" else "稳定",
+                                        text = appString(if (result.prerelease) R.string.component_channel_nightly else R.string.component_channel_stable),
                                         style = MaterialTheme.typography.labelSmall,
                                         color = if (result.prerelease) Fusion.GradientStart else Fusion.GradientStart,
                                         modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
@@ -266,7 +266,7 @@ private fun ComponentBundleSection(sources: List<ComponentSource>) {
                                 if (result.assetCount > 0) {
                                     Spacer(Modifier.width(6.dp))
                                     Text(
-                                        text = "${result.assetCount} 个文件",
+                                        text = appString(R.string.component_asset_count, result.assetCount),
                                         style = MaterialTheme.typography.labelSmall,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant
                                     )
@@ -277,13 +277,13 @@ private fun ComponentBundleSection(sources: List<ComponentSource>) {
                         if (result != null && (result.success.isNotEmpty() || result.failed.isNotEmpty())) {
                             if (result.failed.isEmpty()) {
                                 Text(
-                                    text = "已下载 ${result.success.size} 个文件",
+                                    text = appString(R.string.component_downloaded_count, result.success.size),
                                     style = MaterialTheme.typography.bodySmall,
                                     color = Fusion.GradientStart
                                 )
                             } else {
                                 Text(
-                                    text = "成功 ${result.success.size} / 失败 ${result.failed.size}，失败项：${result.failed.take(3).joinToString("、")}",
+                                    text = appString(R.string.component_download_result, result.success.size, result.failed.size, result.failed.take(3).joinToString(if (appIsChinese()) "、" else ", ")),
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.error,
                                     maxLines = 2,
