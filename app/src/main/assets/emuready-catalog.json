@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T22:39:12Z",
+ "generated_at": "2026-12-19T21:52:23Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -3850,6 +3850,17 @@
    ]
   },
   {
+   "id": "5942f0c8-8880-42bd-bac8-b475b996b9d9",
+   "modelName": "Edge+ (2020)",
+   "brandName": "Motorola",
+   "socName": "Snapdragon 865",
+   "listingsCount": 3,
+   "keys": [
+    "edge",
+    "motorolaedge"
+   ]
+  },
+  {
    "id": "39f3a85c-03dd-4889-a2ec-2851e5b125e5",
    "modelName": "G67 Power 5G",
    "brandName": "Motorola",
@@ -4496,17 +4507,6 @@
    "keys": [
     "claw",
     "msiclaw"
-   ]
-  },
-  {
-   "id": "5942f0c8-8880-42bd-bac8-b475b996b9d9",
-   "modelName": "Edge+ (2020)",
-   "brandName": "Motorola",
-   "socName": "Snapdragon 865",
-   "listingsCount": 2,
-   "keys": [
-    "edge",
-    "motorolaedge"
    ]
   },
   {
@@ -9714,7 +9714,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6380,
+   "listings": 6381,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
