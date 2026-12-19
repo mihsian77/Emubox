@@ -38,8 +38,7 @@ DEAD_SOURCES = {"yuzu-official", "citron-emulator",
                 "jayeldragon-pokemon-legends-arceus", "mekcck-mhgu-relink",
                 "mrzgamingv20-cyber-ezbox", "deli5150-pocketpal",
                 # 2026-12-09：每日刷新标了 botchan-21/coffin-android（dead_auto）。
-                # 实测 API 404，搜索无同名新仓（非改名），确认删库或转私有，同步清单。
-                "botchan-21-coffin-android",
+                # 2026-12-18 刷新又恢复（API 200，最新 shell-v22），从清单移除。
                 # 2026-12-11：每日刷新又标了三条（dead_auto）没同步清单。逐个按
                 # registry 的 repo 全名实测 GitHub API 均 404，确认删库或转私有。
                 "meller2-pgr4-android", "retrogameworld-forgotten-sands",
@@ -49,7 +48,10 @@ DEAD_SOURCES = {"yuzu-official", "citron-emulator",
                 "crownparkcomputing-akka-arrh-recomp",
                 # 2026-12-18：每日刷新标了 Quor-a/Seltran-Emulator、rupeex/rupeex（dead_auto）。
                 # 按 repo 全名实测 GitHub API 均 404，确认删库或转私有，同步清单。
-                "quor-a-seltran-emulator", "rupeex-rupeex"}
+                "quor-a-seltran-emulator", "rupeex-rupeex",
+                # 2026-12-19：12-18 刷新标了 eendor/battle-realms-recomp（dead_auto）。
+                # 按 repo 全名实测 GitHub API 404，确认删库或转私有，同步清单。
+                "eendor-battle-realms-recomp"}
 # 注：2026-12-12 曾把法律 A 档 5 条（game-data-pack）登进本清单做下架，
 # 12-12 晚经用户裁决反悔恢复（不上架平台，策展卫生前提不成立，库完整性优先）。
 # 清单只登记「仓库确实打不开」的条目——法律处置如需做，应走 status/dead_reason

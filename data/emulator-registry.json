@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-18T22:39:09Z",
+  "updated_at": "2026-12-19T10:51:29Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -110092,7 +110092,7 @@
       "platform_families": [
         "pc"
       ],
-      "download_kind": "source-only",
+      "download_kind": "github-release",
       "android_ready_source": "unknown",
       "downloads_basis": "lifetime",
       "downloads_lifetime": 232,
@@ -133194,7 +133194,7 @@
         "total": 6
       },
       "note": "PC 侧工具，无安卓直装包。",
-      "download_kind": "desktop-build",
+      "download_kind": "github-release",
       "android_ready": false,
       "android_ready_source": "release",
       "platform_families": [
@@ -173470,7 +173470,588 @@
         "microsoft"
       ],
       "subcategory": "microsoft"
+    },
+    {
+      "id": "retrowave64-re2-recomp",
+      "name": "re2-recomp",
+      "name_zh": "《生化危机 2》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "retrowave64-re2-recomp",
+      "family_label": "re2-recomp",
+      "owner": "RetroWave64",
+      "repo": "RetroWave64/re2-recomp",
+      "repo_url": "https://github.com/RetroWave64/re2-recomp",
+      "homepage": "",
+      "description": "PC 版《生化危机 2》（1998 GOG 版）静态重编译到安卓 ARM64，双屏追踪，需自备游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 13,
+      "pushed_at": "2026-12-18T03:09:03Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.2.1",
+          "name": "v0.2.1: room names",
+          "date": "2026-12-18T02:42:33Z",
+          "body": "**re2-recomp-v0.2.1-android-arm64.apk** is the app without any of the game in it. You need your own GOG copy of Resident Evil 2; the app recompiles your own LeonU.exe and ClaireU.exe on the device.\n\n### Install\n1. Copy these from your GOG Resident Evil 2 folder to the device, for example to `Download/RE2`: `LeonU.exe`, `ClaireU.exe` and the `Common`, `Pl0`, `Pl1`, `Zmovie` and `Gallery` folders (about 880 MB; add `Saves` to bring your PC saves along).\n2. Install `re2-recomp-v0.2.1-android-arm64.apk` (arm64, Android 11 or newer; made for the AYN Thor's two screens, and so far tested only on it).\n3. Open \"RE2 (builds on device)\" and choose that folder. The app checks the exes are the GOG builds, copies the game files and recompiles both exes on the device, side by side: about 4 minutes for both on the Thor, once.\n\n**Coming from v0.2.0?** Install this over it: your saves and setup stay, and the update only relinks the games (seconds). From v0.1.0, the first start recompiles both games once more (about 4 minutes). Uninstalling the app deletes its saves, so copy `Android/data/com.re2thor.game.ondevice/files/Saves` somewhere first if you ever need to uninstall.\n\n### New since v0.2.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "re2-recomp-v0.2.1-android-arm64.apk",
+              "size": 91675113,
+              "url": "https://github.com/RetroWave64/re2-recomp/releases/download/v0.2.1/re2-recomp-v0.2.1-android-arm64.apk"
+            },
+            {
+              "name": "recomplauncher.json",
+              "size": 521,
+              "url": "https://github.com/RetroWave64/re2-recomp/releases/download/v0.2.1/recomplauncher.json"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "v0.2.0: GPU renderer, modern controls, tactical reload",
+          "date": "2026-12-15T22:38:09Z",
+          "body": "**re2-recomp-v0.2.0-android-arm64.apk** is the app without any of the game in it. You need your own GOG copy of Resident Evil 2; the app recompiles your own LeonU.exe and ClaireU.exe on the device.\n\n### Install\n1. Copy these from your GOG Resident Evil 2 folder to the device, for example to `Download/RE2`: `LeonU.exe`, `ClaireU.exe` and the `Common`, `Pl0`, `Pl1`, `Zmovie` and `Gallery` folders (about 880 MB; add `Saves` to bring your PC saves along).\n2. Install `re2-recomp-v0.2.0-android-arm64.apk` (arm64, Android 11 or newer; made for the AYN Thor's two screens, and so far tested only on it).\n3. Open \"RE2 (builds on device)\" and choose that folder. The app checks the exes are the GOG builds, copies the game files and recompiles both exes on the device, side by side: about 4 minutes for both on the Thor, once.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "re2-recomp-v0.2.0-android-arm64.apk",
+              "size": 91667609,
+              "url": "https://github.com/RetroWave64/re2-recomp/releases/download/v0.2.0/re2-recomp-v0.2.0-android-arm64.apk"
+            },
+            {
+              "name": "recomplauncher.json",
+              "size": 521,
+              "url": "https://github.com/RetroWave64/re2-recomp/releases/download/v0.2.0/recomplauncher.json"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.0",
+          "name": "v0.1.0: first release",
+          "date": "2026-12-10T16:23:27Z",
+          "body": "The first release. **re2-recomp-v0.1.0-android-arm64.apk** is the app without any of the game in it. You need your own GOG copy of Resident Evil 2; the app recompiles your own LeonU.exe and ClaireU.exe on the device.\n\n### Install\n1. Copy these from your GOG Resident Evil 2 folder to the device, for example to `Download/RE2`: `LeonU.exe`, `ClaireU.exe` and the `Common`, `Pl0`, `Pl1`, `Zmovie` and `Gallery` folders (about 880 MB; add `Saves` to bring your PC saves along).\n2. Install `re2-recomp-v0.1.0-android-arm64.apk` (arm64, Android 11 or newer; made for the AYN Thor's two screens, and so far tested only on it).\n3. Open \"RE2 (builds on device)\" and choose that folder. The app checks the exes are the GOG builds, copies the game files and recompiles both exes on the device: a few minutes each on the Thor, once.\n\n**Updating later:** install the new APK over this one. Your saves and setup stay, because every release is signed with the same key. Uninstalling the app deletes its saves, so copy `Android/data/com.re2thor.game.ondevice/files/Saves` somewhere first if you ever need to uninstall.\n\n### What you get",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "re2-recomp-v0.1.0-android-arm64.apk",
+              "size": 91587924,
+              "url": "https://github.com/RetroWave64/re2-recomp/releases/download/v0.1.0/re2-recomp-v0.1.0-android-arm64.apk"
+            },
+            {
+              "name": "recomplauncher.json",
+              "size": 521,
+              "url": "https://github.com/RetroWave64/re2-recomp/releases/download/v0.1.0/recomplauncher.json"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.2.1",
+      "latest_date": "2026-12-18T02:42:33Z",
+      "latest_body": "**re2-recomp-v0.2.1-android-arm64.apk** is the app without any of the game in it. You need your own GOG copy of Resident Evil 2; the app recompiles your own LeonU.exe and ClaireU.exe on the device.\n\n### Install\n1. Copy these from your GOG Resident Evil 2 folder to the device, for example to `Download/RE2`: `LeonU.exe`, `ClaireU.exe` and the `Common`, `Pl0`, `Pl1`, `Zmovie` and `Gallery` folders (about 880 MB; add `Saves` to bring your PC saves along).\n2. Install `re2-recomp-v0.2.1-android-arm64.apk` (arm64, Android 11 or newer; made for the AYN Thor's two screens, and so far tested only on it).\n3. Open \"RE2 (builds on device)\" and choose that folder. The app checks the exes are the GOG builds, copies the game files and recompiles both exes on the device, side by side: about 4 minutes for both on the Thor, once.\n\n**Coming from v0.2.0?** Install this over it: your saves and setup stay, and the update only relinks the games (seconds). From v0.1.0, the first start recompiles both games once more (about 4 minutes). Uninstalling the app deletes its saves, so copy `Android/data/com.re2thor.game.ondevice/files/Saves` somewhere first if you ever need to uninstall.\n\n### New since v0.2.0",
+      "channel": "stable",
+      "latest_apk_name": "re2-recomp-v0.2.1-android-arm64.apk",
+      "latest_apk_url": "https://github.com/RetroWave64/re2-recomp/releases/download/v0.2.1/re2-recomp-v0.2.1-android-arm64.apk",
+      "latest_apk_size": 91675113,
+      "latest_apk_tag": "v0.2.1",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "pc"
+    },
+    {
+      "id": "nelynes-z2e-plus",
+      "name": "Z2E-Plus",
+      "name_zh": "Z2E Plus（Zelda II Enhanced 安卓版）",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "nelynes-z2e-plus",
+      "family_label": "Z2E-Plus",
+      "owner": "nelynes",
+      "repo": "nelynes/Z2E-Plus",
+      "repo_url": "https://github.com/nelynes/Z2E-Plus",
+      "homepage": "",
+      "description": "把 HoverBat 的《Zelda II Enhanced》重编译为安卓原生应用，需自备游戏 zip。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "nes"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 2,
+      "pushed_at": "2026-12-18T17:14:01Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.3.0",
+          "name": "Z2E Plus v0.3.0 (test release)",
+          "date": "2026-12-14T03:48:18Z",
+          "body": "Z2E Plus 0.3.0 adds Hardcore mode, dark room settings, and settings that belong to each save file. This is a pre-release. \n\n<img width=\"1280\" height=\"720\" alt=\"z2e_plus_0 3_promo\" src=\"https://github.com/user-attachments/assets/9fdf069d-7386-4a09-9ce9-74d79a5e6ad1\" />\n\n### New Features\n- **Hardcore mode.** Choose it when you create a file. The normal 3 lives, and a game over ends the file for good.\n- **Hall of Fame.** Erase a fallen Hardcore file and it goes here, with its name, Link's skin, levels and crystals placed.\n- **Dark Rooms** setting: Normal, Dim or Fully Lit.\n\n### Changed\n- Gameplay & Accessibility settings are now saved with each file. The ones on the title screen are what a new file starts with. Files you already have keep the settings you use now.\n- Knockback moved from Accessibility to Difficulty.\n- Locked settings are shown in dark gray.",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "NOTICE.txt",
+              "size": 5794,
+              "url": "https://github.com/nelynes/Z2E-Plus/releases/download/v0.3.0/NOTICE.txt"
+            },
+            {
+              "name": "Z2E-Plus.apk",
+              "size": 5121817,
+              "url": "https://github.com/nelynes/Z2E-Plus/releases/download/v0.3.0/Z2E-Plus.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "Z2E Plus v0.2.0 (test release)",
+          "date": "2026-12-13T19:00:56Z",
+          "body": "## New\n- Smaller install: music is compressed during setup, which now shows a progress bar\n- Picture Width changes without a restart\n- Lava & Water Rescue (Difficulty)\n- Some enemies drain XP on hit: Normal, Half Drain, No Drain (Difficulty)\n- Reduced Flashing (Accessibility)\n\n## Fixed\n- Letter cursor on the name screen in narrower picture widths\n- Link could appear solid black on some phones",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "NOTICE.txt",
+              "size": 5794,
+              "url": "https://github.com/nelynes/Z2E-Plus/releases/download/v0.2.0/NOTICE.txt"
+            },
+            {
+              "name": "Z2E-Plus.apk",
+              "size": 5089049,
+              "url": "https://github.com/nelynes/Z2E-Plus/releases/download/v0.2.0/Z2E-Plus.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.0",
+          "name": "Z2E Plus 0.1.0 (test release)",
+          "date": "2026-12-13T00:28:25Z",
+          "body": "First public test release of Z2E Plus: HoverBat's Zelda II Enhanced as a native Android app.\n\nThis is a pre-release. It has been tested on four devices (AYN Odin 3 Portal, Retroid Pocket Nova, Anbernic RG Rotate and a Samsung phone), but expect rough edges.\n\n**Install**\nDownload Z2E-Plus.apk below and install it (arm64 Android, about 450 MB free space).\nOpen it and choose the free ZALiA 1.7.12 Windows zip from [HoverBat's itch.io page](https://hoverbat.itch.io/ziiaol).\nWhen it says Install complete, close the app and open it again.\nThe full [guide](https://github.com/nelynes/Z2E-Plus/blob/patcher-v1/docs/GUIDE.md) covers controls, hotkeys, options and troubleshooting.\n\n**What's in it**\n\n- Touch controls with a layout editor, plus full controller support\n- Save states (Hotkey + R1 / L1), screenshots and other hotkeys\n- Quick spell on R1\n- Picture width, Smooth Pixels filter and integer scaling, with menus fitted to 4:3 and square screens\n- Gameplay & Accessibility options with a Z2E Stock preset",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "NOTICE.txt",
+              "size": 2650,
+              "url": "https://github.com/nelynes/Z2E-Plus/releases/download/v0.1.0/NOTICE.txt"
+            },
+            {
+              "name": "Z2E-Plus.apk",
+              "size": 4179689,
+              "url": "https://github.com/nelynes/Z2E-Plus/releases/download/v0.1.0/Z2E-Plus.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.3.0",
+      "latest_date": "2026-12-14T03:48:18Z",
+      "latest_body": "Z2E Plus 0.3.0 adds Hardcore mode, dark room settings, and settings that belong to each save file. This is a pre-release. \n\n<img width=\"1280\" height=\"720\" alt=\"z2e_plus_0 3_promo\" src=\"https://github.com/user-attachments/assets/9fdf069d-7386-4a09-9ce9-74d79a5e6ad1\" />\n\n### New Features\n- **Hardcore mode.** Choose it when you create a file. The normal 3 lives, and a game over ends the file for good.\n- **Hall of Fame.** Erase a fallen Hardcore file and it goes here, with its name, Link's skin, levels and crystals placed.\n- **Dark Rooms** setting: Normal, Dim or Fully Lit.\n\n### Changed\n- Gameplay & Accessibility settings are now saved with each file. The ones on the title screen are what a new file starts with. Files you already have keep the settings you use now.\n- Knockback moved from Accessibility to Difficulty.\n- Locked settings are shown in dark gray.",
+      "channel": "prerelease",
+      "latest_apk_name": "Z2E-Plus.apk",
+      "latest_apk_url": "https://github.com/nelynes/Z2E-Plus/releases/download/v0.3.0/Z2E-Plus.apk",
+      "latest_apk_size": 5121817,
+      "latest_apk_tag": "v0.3.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ],
+      "subcategory": "nintendo"
+    },
+    {
+      "id": "baldfrog231-spore-mali",
+      "name": "Spore Mali",
+      "name_zh": "《孢子》安卓移植（Mali 构建）",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "baldfrog231-spore-mali",
+      "family_label": "Spore Mali",
+      "owner": "Baldfrog231",
+      "repo": "Baldfrog231/Spore-Mali",
+      "repo_url": "https://github.com/Baldfrog231/Spore-Mali",
+      "homepage": "",
+      "description": "《孢子》安卓移植（VinTeRuS spore-re 分支）的 Mali 构建，Vulkan 1.1 / DXVK 路径，需自备游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 2,
+      "pushed_at": "2026-12-08T16:06:40Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v1",
+          "name": "Spore Mali 1.0",
+          "date": "2026-11-15T12:25:25Z",
+          "body": "Spore Android port APK (Mali / DXVK 1.9.2b).\n\n- Screen and Safe zone have **Auto**: the picture fills the window at its own ratio inside the system cutout and\n  rounded corners. Manual ratios and margins apply on the next start, so they never corrupt the running picture.\n- Touch mode **Cursor** (renamed from Touchpad): a joystick in the bottom right moves the pointer;\n  **Cursor joystick sensitivity** sets how fast. **Direct** acts where the finger lands; editors always use the\n  cursor.\n- Layout editor: **Hide** / **Restore** the selected control (joystick, stick, jump, action buttons). Hidden controls\n  are filled red in the editor and never drawn in game; **Reset** brings them all back.\n- The WASD menu button is now **Controls**, with a wider button that fits the word.\n- Settings fit on one screen (Controls on More).\n- Black picture after app switch fixed.\n- Layout editor: per-control size bar under Reset.\n- Creature editor part drag fixed for the virtual cursor.\n- Editor Undo / Redo fixed.\n\nSHA-256: eaab45b6d9e0a279b8111ad9e62c92295abcf9c97113d159a2b08544a42a8df9\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "spore-vk11-fixed.apk",
+              "size": 98228642,
+              "url": "https://github.com/Baldfrog231/Spore-Mali/releases/download/v1/spore-vk11-fixed.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1",
+      "latest_date": "2026-11-15T12:25:25Z",
+      "latest_body": "Spore Android port APK (Mali / DXVK 1.9.2b).\n\n- Screen and Safe zone have **Auto**: the picture fills the window at its own ratio inside the system cutout and\n  rounded corners. Manual ratios and margins apply on the next start, so they never corrupt the running picture.\n- Touch mode **Cursor** (renamed from Touchpad): a joystick in the bottom right moves the pointer;\n  **Cursor joystick sensitivity** sets how fast. **Direct** acts where the finger lands; editors always use the\n  cursor.\n- Layout editor: **Hide** / **Restore** the selected control (joystick, stick, jump, action buttons). Hidden controls\n  are filled red in the editor and never drawn in game; **Reset** brings them all back.\n- The WASD menu button is now **Controls**, with a wider button that fits the word.\n- Settings fit on one screen (Controls on More).\n- Black picture after app switch fixed.\n- Layout editor: per-control size bar under Reset.\n- Creature editor part drag fixed for the virtual cursor.\n- Editor Undo / Redo fixed.\n\nSHA-256: eaab45b6d9e0a279b8111ad9e62c92295abcf9c97113d159a2b08544a42a8df9\n",
+      "channel": "stable",
+      "latest_apk_name": "spore-vk11-fixed.apk",
+      "latest_apk_url": "https://github.com/Baldfrog231/Spore-Mali/releases/download/v1/spore-vk11-fixed.apk",
+      "latest_apk_size": 98228642,
+      "latest_apk_tag": "v1",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "pc"
+    },
+    {
+      "id": "barusatu002-bit-tag-force-3-android",
+      "name": "Tag Force 3 Android",
+      "name_zh": "《游戏王 GX 卡片力量 3》安卓移植",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "barusatu002-bit-tag-force-3-android",
+      "family_label": "Tag Force 3 Android",
+      "owner": "barusatu002-bit",
+      "repo": "barusatu002-bit/Tag-Force-3-Android",
+      "repo_url": "https://github.com/barusatu002-bit/Tag-Force-3-Android",
+      "homepage": "",
+      "description": "《游戏王 GX 卡片力量 3》（PSP）安卓 ARM64 原生移植，无需 PSP 模拟器，需自备欧版 ISO。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "psp"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 0,
+      "pushed_at": "2026-12-19T10:28:04Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.80",
+          "name": "Tag Force 3 Android v0.80",
+          "date": "2026-12-19T10:28:04Z",
+          "body": "# Tag Force 3 Android v0.80\n\nPort native Android untuk Yu-Gi-Oh! GX Tag Force 3 (PSP) — main langsung di HP **tanpa emulator**.\n\n> Aplikasi ini **tidak menyediakan ISO/data game/patch**. Gunakan salinan game milikmu sendiri, versi Eropa **ULES-01183**.\n\n## Yang baru sejak v0.52\n\n- **Hologram 3 kartu dewa** — Obelisk, Slifer, dan Ra yang face-up di monster zone menampilkan hologram orisinal tepat di atas kartunya, nempel selama face-up, sembunyi saat cutscene, dan tidak pindah saat monster lawan dicuri. Bisa dimatikan di MENU → Mod.\n- **MENU baru** — tombol ☰ langsung membuka MENU pengaturan berkategori (Grafis/Kontrol/Audio/Game/Cheat/Mod/Shader/Sistem), tanpa dialog jeda lama.\n- **Home baru** — tampilan selaras MENU dan bisa discroll di landscape sampai tombol terbawah.\n- **Perbaikan HP baru (Snapdragon/page-size 16KB)** — library native kini align 16KB untuk Android 15+; klik Main yang gagal (ISO bukan ULES-01183, gagal start) sekarang menampilkan pesan error jelas + tombol Bagikan Log, tidak diam saja.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 94,
+              "url": "https://github.com/barusatu002-bit/Tag-Force-3-Android/releases/download/v0.80/SHA256SUMS.txt"
+            },
+            {
+              "name": "Tag-Force-3-Android-v80.apk",
+              "size": 6346378,
+              "url": "https://github.com/barusatu002-bit/Tag-Force-3-Android/releases/download/v0.80/Tag-Force-3-Android-v80.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.52",
+          "name": "Tag Force 3 Android v0.52",
+          "date": "2026-12-18T12:58:22Z",
+          "body": "# Tag Force 3 Android v0.52\n\nPerbaikan kecepatan game: slow-motion diatasi dengan frameskip auto (raster frame selang-seling dilewati saat beban berat) agar laju logika game mendekati kecepatan PSP, visual tetap sekitar 30 fps. Gerbang presentasi dilonggarkan agar frame tidak terbuang.\n\n## Unduhan\n- `Tag-Force-3-Android-v52.apk`\n- SHA256: `ea046a3671fa794471175f11f90a089cc59477af5b27797fea1e729f42e10878`\n\n## Cara pasang\nPasang menimpa versi sebelumnya, jangan uninstall — save dan cache tetap aman. Aplikasi tidak menyediakan ISO/data game; gunakan salinan ULES-01183 milikmu sendiri.\n\nFan project, tidak berafiliasi dengan Konami.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Tag-Force-3-Android-v52.apk",
+              "size": 2282903,
+              "url": "https://github.com/barusatu002-bit/Tag-Force-3-Android/releases/download/v0.52/Tag-Force-3-Android-v52.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.51",
+          "name": "Tag Force 3 Android v0.51",
+          "date": "2026-12-18T12:42:02Z",
+          "body": "# Tag Force 3 Android v0.51\n\nPort native Android untuk Yu-Gi-Oh! GX Tag Force 3 (PSP) — main langsung di HP **tanpa emulator**.\n\n> Aplikasi ini **tidak menyediakan ISO/data game**. Gunakan salinan game milikmu sendiri, versi Eropa **ULES-01183**.\n\n## Sorotan v0.51\n- Nama produk resmi **Tag Force 3 Android** + ikon baru.\n- Presentasi FPS dibuat rata (frame pacing) agar tidak terasa melonjak-lonjak.\n- Pengumuman Impor Deck bersih dan jelas.\n- Impor Deck dari Website terbukti menulis ke deck aktif.\n- Deck Karakter Terbuka Semua, No Banlist, semua kartu ×3, DP maksimum.\n- Mode HD 2×/Ultra 3×, tekstur kartu HD, overlay FPS, editor layout tombol, preset Maksimal/Seimbang/Hemat.\n\n## Unduhan\n- `Tag-Force-3-Android-v51.apk` (2.282.903 byte)\n- SHA256: `66598615a1a8069af22beaf5ed1622dbbac2eaa8e9b39341e94fc39ddc2c825b`\n\n## Syarat\n- Android 8.0+, prosesor ARM64.\n- ISO Yu-Gi-Oh! GX Tag Force 3 versi Eropa **ULES-01183** milikmu sendiri.\n\n## Cara pasang\n1. Instal APK.\n2. Buka aplikasi, pilih file ISO dari penyimpanan HP.\n3. Ketuk **Main**, tunggu proses pertama selesai.\n4. Masuk **Continue** dan main.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 176,
+              "url": "https://github.com/barusatu002-bit/Tag-Force-3-Android/releases/download/v0.51/SHA256SUMS.txt"
+            },
+            {
+              "name": "Tag-Force-3-Android-v51.apk",
+              "size": 2282903,
+              "url": "https://github.com/barusatu002-bit/Tag-Force-3-Android/releases/download/v0.51/Tag-Force-3-Android-v51.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.80",
+      "latest_date": "2026-12-19T10:28:04Z",
+      "latest_body": "# Tag Force 3 Android v0.80\n\nPort native Android untuk Yu-Gi-Oh! GX Tag Force 3 (PSP) — main langsung di HP **tanpa emulator**.\n\n> Aplikasi ini **tidak menyediakan ISO/data game/patch**. Gunakan salinan game milikmu sendiri, versi Eropa **ULES-01183**.\n\n## Yang baru sejak v0.52\n\n- **Hologram 3 kartu dewa** — Obelisk, Slifer, dan Ra yang face-up di monster zone menampilkan hologram orisinal tepat di atas kartunya, nempel selama face-up, sembunyi saat cutscene, dan tidak pindah saat monster lawan dicuri. Bisa dimatikan di MENU → Mod.\n- **MENU baru** — tombol ☰ langsung membuka MENU pengaturan berkategori (Grafis/Kontrol/Audio/Game/Cheat/Mod/Shader/Sistem), tanpa dialog jeda lama.\n- **Home baru** — tampilan selaras MENU dan bisa discroll di landscape sampai tombol terbawah.\n- **Perbaikan HP baru (Snapdragon/page-size 16KB)** — library native kini align 16KB untuk Android 15+; klik Main yang gagal (ISO bukan ULES-01183, gagal start) sekarang menampilkan pesan error jelas + tombol Bagikan Log, tidak diam saja.",
+      "channel": "stable",
+      "latest_apk_name": "Tag-Force-3-Android-v80.apk",
+      "latest_apk_url": "https://github.com/barusatu002-bit/Tag-Force-3-Android/releases/download/v0.80/Tag-Force-3-Android-v80.apk",
+      "latest_apk_size": 6346378,
+      "latest_apk_tag": "v0.80",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "sony"
+      ],
+      "subcategory": "sony"
+    },
+    {
+      "id": "keduzbyte-nfsu2-ptbr-dublado",
+      "name": "NFSU2 PT-BR Dublado",
+      "name_zh": "《极品飞车：地下狂飙 2》安卓重编译（PT-BR 配音）",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "keduzbyte-nfsu2-ptbr-dublado",
+      "family_label": "NFSU2 PT-BR Dublado",
+      "owner": "keduzbyte",
+      "repo": "keduzbyte/nfsu2-ptbr-dublado",
+      "repo_url": "https://github.com/keduzbyte/nfsu2-ptbr-dublado",
+      "homepage": "",
+      "description": "《极品飞车：地下狂飙 2》PC 版静态重编译安卓移植，带葡萄牙语配音与触控布局，需自备游戏数据。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 0,
+      "pushed_at": "2026-12-19T03:54:00Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v2.4",
+          "name": "NFSU2 PT-BR Dublado v2.4 — APK Android ARM64",
+          "date": "2026-12-18T23:19:32Z",
+          "body": "APK nativo ARM64 do Need for Speed Underground 2 PT-BR dublado (v2.4-ptbr, versionCode 240).\n\n**Novidades da v2.4**\n- Cria automaticamente `/storage/emulated/0/nfsu2/SDATA/profile.txt` (conteúdo `ok`) no launcher — sem isso, uma instalação nova feita só com o APK + dados do jogo fechava com “Cannot read game directory: …/SDATA” / “Empty game directory: …/SDATA”.\n- Guia `docs/INSTALAR-SEM-PC.md` reescrito e **validado de ponta a ponta só pelo celular** (moto g54 5G): Chrome → Play Protect (“Mais detalhes” → rolar → “Instalar sem análise”) → Archive.org (mesmo 7z, MD5 d639426f6694578a10e5d47c76a68040) → app RAR (senha NFS) → copiar jogo + dublagem para /storage/emulated/0/nfsu2 → “Permitir acesso ao armazenamento” → “Jogo pronto” + Modo Deus + datafix → corrida.\n- Links dos dados no README: Archive.org (recomendado, sem cota), MEGA (aviso de cota grátis ~1,5 GB), MediaFire = só patch de dublagem, Google Drive = ISO PS2 (não usada pelo APK).\n\n**Mantido da v2.3**\n- Fix do crash no PowerVR (moto g54 5G / BXM-8-256): patch binário DXVK (VK_ATTACHMENT_UNUSED).\n- Datafix embutido no APK (assets/datafix) instalado automaticamente na 1ª execução.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "NFSU2-PTBR-v2.4.apk",
+              "size": 75926785,
+              "url": "https://github.com/keduzbyte/nfsu2-ptbr-dublado/releases/download/v2.4/NFSU2-PTBR-v2.4.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v2.3",
+          "name": "NFSU2 PT-BR Dublado v2.3 — APK Android ARM64",
+          "date": "2026-12-18T21:39:38Z",
+          "body": "APK nativo ARM64 do Need for Speed Underground 2 PT-BR dublado (v2.3-ptbr, versionCode 230).\n\n- Correção do crash no PowerVR (moto g54 5G / BXM-8-256): patch binário DXVK (VK_ATTACHMENT_UNUSED).\n- Datafix embutido no APK (assets/datafix) instalado automaticamente na 1ª execução.\n- Modo Deus (60% resolução, LOD mínimo), controles NFS U2, FPS counter, PULAR CUTSCENE, N2O auto-acelerador, handbrake custom.\n- Testado do zero (desinstalar → instalar APK) no moto g54 5G (PowerVR) e no moto g47 5G (Mali).\n- Dados do jogo (3,3 GB) não inclusos — links na seção Download dos dados do jogo do README (pacote PC dublado + ISO PS2 no Google Drive da PortalPower).\n- Documentação completa, capturas de tela, GIF de gameplay e diagrama de arquitetura: https://github.com/keduzbyte/nfsu2-ptbr-dublado",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "NFSU2-PTBR-v2.3.apk",
+              "size": 75926295,
+              "url": "https://github.com/keduzbyte/nfsu2-ptbr-dublado/releases/download/v2.3/NFSU2-PTBR-v2.3.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v2.4",
+      "latest_date": "2026-12-18T23:19:32Z",
+      "latest_body": "APK nativo ARM64 do Need for Speed Underground 2 PT-BR dublado (v2.4-ptbr, versionCode 240).\n\n**Novidades da v2.4**\n- Cria automaticamente `/storage/emulated/0/nfsu2/SDATA/profile.txt` (conteúdo `ok`) no launcher — sem isso, uma instalação nova feita só com o APK + dados do jogo fechava com “Cannot read game directory: …/SDATA” / “Empty game directory: …/SDATA”.\n- Guia `docs/INSTALAR-SEM-PC.md` reescrito e **validado de ponta a ponta só pelo celular** (moto g54 5G): Chrome → Play Protect (“Mais detalhes” → rolar → “Instalar sem análise”) → Archive.org (mesmo 7z, MD5 d639426f6694578a10e5d47c76a68040) → app RAR (senha NFS) → copiar jogo + dublagem para /storage/emulated/0/nfsu2 → “Permitir acesso ao armazenamento” → “Jogo pronto” + Modo Deus + datafix → corrida.\n- Links dos dados no README: Archive.org (recomendado, sem cota), MEGA (aviso de cota grátis ~1,5 GB), MediaFire = só patch de dublagem, Google Drive = ISO PS2 (não usada pelo APK).\n\n**Mantido da v2.3**\n- Fix do crash no PowerVR (moto g54 5G / BXM-8-256): patch binário DXVK (VK_ATTACHMENT_UNUSED).\n- Datafix embutido no APK (assets/datafix) instalado automaticamente na 1ª execução.",
+      "channel": "stable",
+      "latest_apk_name": "NFSU2-PTBR-v2.4.apk",
+      "latest_apk_url": "https://github.com/keduzbyte/nfsu2-ptbr-dublado/releases/download/v2.4/NFSU2-PTBR-v2.4.apk",
+      "latest_apk_size": 75926785,
+      "latest_apk_tag": "v2.4",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "pc"
+    },
+    {
+      "id": "ziqi-yang-steam-depot-android",
+      "name": "Steam Depot",
+      "name_zh": "Steam Depot（安卓 Steam 文件下载器）",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "ziqi-yang-steam-depot-android",
+      "family_label": "Steam Depot",
+      "owner": "Ziqi-Yang",
+      "repo": "Ziqi-Yang/steam-depot-android",
+      "repo_url": "https://github.com/Ziqi-Yang/steam-depot-android",
+      "homepage": "",
+      "description": "安卓上的 Steam 库文件下载与 Steam Cloud 存档管理工具，为 Winlator 与自备文件移植游戏准备游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "tool",
+      "runtime": "android-native",
+      "platforms": [
+        "multi"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": null,
+      "stars": 8,
+      "pushed_at": "2026-12-17T06:12:22Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.3.1",
+          "name": "Steam Depot v0.3.1",
+          "date": "2026-12-17T06:14:00Z",
+          "body": "# Steam Depot v0.3.1\n\nPatch release fixing the Steam Mobile app launch button on Android 11+ during username/password Steam Guard confirmation, alongside Steam3 connection, authentication recovery, and library sync reliability improvements.\n\n## Downloads\n\nChoose the APK that matches your device (**Android 8.0 / API 26+**):\n\n| File | Architecture | Size | Recommended For |\n| --- | --- | --- | --- |\n| `steam-depot-v0.3.1-arm64-v8a.apk` | 64-bit ARM (`arm64-v8a`) | ~6.3 MiB | Most modern Android phones & tablets |\n| `steam-depot-v0.3.1-armeabi-v7a.apk` | 32-bit ARM (`armeabi-v7a`) | ~6.2 MiB | Older 32-bit ARM Android devices |\n| `steam-depot-v0.3.1-universal.apk` | Universal (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) | ~7.9 MiB | Unsure of architecture, emulators, or Chromebooks |\n| `SHA256SUMS.txt` | Checksums | — | Verifying downloaded APK integrity |\n\n### Verification\n\n```bash\nsha256sum -c SHA256SUMS.txt\n```\n\n- **APK Signing Certificate SHA-256**: `7e:56:6b:03:3c:ba:3d:2d:0b:10:4e:af:c6:98:5b:db:ab:43:9f:32:aa:23:6d:5d:43:1b:65:f6:5d:44:bb:c6`\n- Signed with the same release key as `v0.3.0` (`versionCode` bumped to `3`), so existing installations can update directly in place.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 299,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.3.1/SHA256SUMS.txt"
+            },
+            {
+              "name": "steam-depot-v0.3.1-arm64-v8a.apk",
+              "size": 6646463,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.3.1/steam-depot-v0.3.1-arm64-v8a.apk"
+            },
+            {
+              "name": "steam-depot-v0.3.1-armeabi-v7a.apk",
+              "size": 6529813,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.3.1/steam-depot-v0.3.1-armeabi-v7a.apk"
+            },
+            {
+              "name": "steam-depot-v0.3.1-universal.apk",
+              "size": 8257817,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.3.1/steam-depot-v0.3.1-universal.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.0",
+          "name": "Steam Depot v0.3.0",
+          "date": "2026-12-16T09:15:27Z",
+          "body": "# Steam Depot v0.3.0\n\nRelease featuring faster, more reliable Steam Cloud sync and fast, recoverable background game deletion.\n\n## Downloads\n\nChoose the APK that matches your device (**Android 8.0 / API 26+**):\n\n| File | Architecture | Size | Recommended For |\n| --- | --- | --- | --- |\n| `steam-depot-v0.3.0-arm64-v8a.apk` | 64-bit ARM (`arm64-v8a`) | ~6.3 MiB | Most modern Android phones & tablets |\n| `steam-depot-v0.3.0-armeabi-v7a.apk` | 32-bit ARM (`armeabi-v7a`) | ~6.2 MiB | Older 32-bit ARM Android devices |\n| `steam-depot-v0.3.0-universal.apk` | Universal (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) | ~7.8 MiB | Unsure of architecture, emulators, or Chromebooks |\n| `SHA256SUMS.txt` | Checksums | — | Verifying downloaded APK integrity |\n\n### Verification\n\n```bash\nsha256sum -c SHA256SUMS.txt\n```\n\n- **APK Signing Certificate SHA-256**: `7e:56:6b:03:3c:ba:3d:2d:0b:10:4e:af:c6:98:5b:db:ab:43:9f:32:aa:23:6d:5d:43:1b:65:f6:5d:44:bb:c6`\n- Signed with the same release key as `v0.2.0` (`versionCode` bumped to `2`), so existing installations can update directly in place.\n\n## What's Changed\n\n### Steam Cloud Sync",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 299,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.3.0/SHA256SUMS.txt"
+            },
+            {
+              "name": "steam-depot-v0.3.0-arm64-v8a.apk",
+              "size": 6613631,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.3.0/steam-depot-v0.3.0-arm64-v8a.apk"
+            },
+            {
+              "name": "steam-depot-v0.3.0-armeabi-v7a.apk",
+              "size": 6496981,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.3.0/steam-depot-v0.3.0-armeabi-v7a.apk"
+            },
+            {
+              "name": "steam-depot-v0.3.0-universal.apk",
+              "size": 8224985,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.3.0/steam-depot-v0.3.0-universal.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "Steam Depot v0.2.0",
+          "date": "2026-12-14T09:15:16Z",
+          "body": "# Steam Depot v0.2.0\n\nFirst public release of **Steam Depot** — a fast, native Android Steam depot downloader and Steam Cloud save manager connecting directly to official Steam3 servers with zero third-party backend.\n\n## Downloads\n\nChoose the APK that matches your device (**Android 8.0 / API 26+**):\n\n| File | Architecture | Size | Recommended For |\n| --- | --- | --- | --- |\n| `steam-depot-v0.2.0-arm64-v8a.apk` | 64-bit ARM (`arm64-v8a`) | ~6.3 MB | Most modern Android phones & tablets |\n| `steam-depot-v0.2.0-armeabi-v7a.apk` | 32-bit ARM (`armeabi-v7a`) | ~6.2 MB | Older 32-bit ARM Android devices |\n| `steam-depot-v0.2.0-universal.apk` | Universal (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) | ~7.9 MB | Unsure of architecture, emulators, or Chromebooks |\n| `SHA256SUMS.txt` | Checksums | — | Verifying downloaded APK integrity |\n\n### Verification\n\n```bash\nsha256sum -c SHA256SUMS.txt\n```\n\n- **APK Signing Certificate SHA-256**: `7e:56:6b:03:3c:ba:3d:2d:0b:10:4e:af:c6:98:5b:db:ab:43:9f:32:aa:23:6d:5d:43:1b:65:f6:5d:44:bb:c6`\n\n## Highlights",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 299,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.2.0/SHA256SUMS.txt"
+            },
+            {
+              "name": "steam-depot-v0.2.0-arm64-v8a.apk",
+              "size": 6597247,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.2.0/steam-depot-v0.2.0-arm64-v8a.apk"
+            },
+            {
+              "name": "steam-depot-v0.2.0-armeabi-v7a.apk",
+              "size": 6480597,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.2.0/steam-depot-v0.2.0-armeabi-v7a.apk"
+            },
+            {
+              "name": "steam-depot-v0.2.0-universal.apk",
+              "size": 8208601,
+              "url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.2.0/steam-depot-v0.2.0-universal.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.3.1",
+      "latest_date": "2026-12-17T06:14:00Z",
+      "latest_body": "# Steam Depot v0.3.1\n\nPatch release fixing the Steam Mobile app launch button on Android 11+ during username/password Steam Guard confirmation, alongside Steam3 connection, authentication recovery, and library sync reliability improvements.\n\n## Downloads\n\nChoose the APK that matches your device (**Android 8.0 / API 26+**):\n\n| File | Architecture | Size | Recommended For |\n| --- | --- | --- | --- |\n| `steam-depot-v0.3.1-arm64-v8a.apk` | 64-bit ARM (`arm64-v8a`) | ~6.3 MiB | Most modern Android phones & tablets |\n| `steam-depot-v0.3.1-armeabi-v7a.apk` | 32-bit ARM (`armeabi-v7a`) | ~6.2 MiB | Older 32-bit ARM Android devices |\n| `steam-depot-v0.3.1-universal.apk` | Universal (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) | ~7.9 MiB | Unsure of architecture, emulators, or Chromebooks |\n| `SHA256SUMS.txt` | Checksums | — | Verifying downloaded APK integrity |\n\n### Verification\n\n```bash\nsha256sum -c SHA256SUMS.txt\n```\n\n- **APK Signing Certificate SHA-256**: `7e:56:6b:03:3c:ba:3d:2d:0b:10:4e:af:c6:98:5b:db:ab:43:9f:32:aa:23:6d:5d:43:1b:65:f6:5d:44:bb:c6`\n- Signed with the same release key as `v0.3.0` (`versionCode` bumped to `3`), so existing installations can update directly in place.",
+      "channel": "stable",
+      "latest_apk_name": "steam-depot-v0.3.1-arm64-v8a.apk",
+      "latest_apk_url": "https://github.com/Ziqi-Yang/steam-depot-android/releases/download/v0.3.1/steam-depot-v0.3.1-arm64-v8a.apk",
+      "latest_apk_size": 6646463,
+      "latest_apk_tag": "v0.3.1",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "tool"
     }
   ],
-  "count": 964
+  "count": 970
 }
