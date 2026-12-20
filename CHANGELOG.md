@@ -10,7 +10,7 @@
 - EmuReady 逐 SoC 兼容数据纳入每日刷新（`refresh-emuready-soc.py`，此前未挂定时，数据停在 11-09）；11-09 → 12-20，160 → 166 个 SoC
 
 ### Changed
-- 安装包瘦身：删除两份零引用过期内嵌资产（`assets/emulator-registry.json` 853 条、`emulator-index.json` 650 条，合计 9.4MB），包体从约 11MB 降到约 2MB 量级
+- 安装包瘦身：删除两份零引用过期内嵌资产（`assets/emulator-registry.json` 853 条、`emulator-index.json` 650 条，合计 9.4MB），包体 11.3MB → 9.6MB（删掉的旧 JSON 压缩后约占 1.6MB）
 - 驱动注册表 `latest_tag` 改为按条目 filters 匹配选取（含原地重建按资产更新时间、非预发布优先），并过滤 amd64/x86_64-only 构建；`mesa-for-android-container` 的 latest 从 `panvk-…-r1-amd64` 回到 arm64 的 `panvk-…-r1`
 - 混装驱动仓库拆条并加严过滤：`droiddeck-nonadreno` 保留为 Mali PanVK（strict PanVK），新增 `droiddeck-radv-xclipse`（xclipse/rdna/radv，latest `radv-xclipse-1.9.0-test`）；`mesa-for-android-container` filters 由数组改为对象并 strict 收 panvk；驱动注册表 134 → 135 条
 - 配置聚合清理跨厂商键（`mali_combos` 只留 Mali 键，剔除 12 个 Adreno/Xclipse/PowerVR 残留键）与版本别名（FEXCore/DXVK/VKD3D/Box64/Turnip 写法归一，保留 unix/PPA/gplasync 等构建变体）；口径文案改为「社区上传等权样本、非兼容性验证/成功率」，界面改「样本占比 / uploads share」
