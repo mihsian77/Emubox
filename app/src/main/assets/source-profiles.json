@@ -217,7 +217,7 @@
       "generated": true
     },
     "droiddeck-nonadreno": {
-      "fit": "DroidDeck 的非 Adreno（PanVK/Mali）驱动包。",
+      "fit": "DroidDeck 的 Mali PanVK 驱动包（同仓库另有 Xclipse RADV / gamescope / 测试 APK，本条目按 release 过滤只收 PanVK）。",
       "how": [
         "下载 zip 解压或直接导入",
         "模拟器「设置 → 驱动」里选中",
@@ -252,6 +252,16 @@
         "下载 .wcp 组件包",
         "Winlator「组件」里导入",
         "容器组件设置里切成这个版本"
+      ],
+      "caution": "",
+      "generated": true
+    },
+    "droiddeck-radv-xclipse": {
+      "fit": "DroidDeck 的 Samsung Xclipse RADV 驱动包（与 Mali PanVK / gamescope 同仓，按 release 过滤）。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
       ],
       "caution": "",
       "generated": true
@@ -514,7 +524,7 @@
       "generated": true
     },
     "mesa-for-android-container": {
-      "fit": "面向安卓容器（PRoot/Chroot/LXC）的 Mesa PanVK 构建集合。",
+      "fit": "面向安卓容器（PRoot/Chroot/LXC）的 Mesa PanVK 构建集合（同仓库另有 Turnip 构建，本条目只按 panvk 过滤）。",
       "how": [
         "下载驱动包",
         "Winlator 容器「显卡驱动」里导入",
