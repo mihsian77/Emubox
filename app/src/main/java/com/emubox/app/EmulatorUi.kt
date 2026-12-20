@@ -1238,7 +1238,7 @@ internal fun EmulatorCompareDialog(
                 )
                 CompareDimensionRow(
                     label = appString(R.string.compare_dim_update),
-                    values = stats.map { s -> if (s.daysSinceUpdate >= 0) "${s.daysSinceUpdate} 天" else "—" },
+                    values = stats.map { s -> if (s.daysSinceUpdate >= 0) appString(R.string.emulator_days_update_fmt, s.daysSinceUpdate) else "—" },
                     scores = stats.map { s -> if (s.daysSinceUpdate >= 0) (365 - s.daysSinceUpdate).toFloat() else 0f }
                 )
                 // 版本维度（文本行）

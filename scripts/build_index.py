@@ -79,10 +79,11 @@ def main():
         # 下载包归属版本按 URL 反查，不信 registry 里存的值：
         # 旧数据里这一栏是手工补的，和 URL 对不上时详情页会弹出错误的版本提示。
         item["latest_apk_tag"] = derive_apk_tag(e.get("latest_apk_url"), e.get("releases"))
-        item["detail_shard"] = shard_of[e["id"]]
-        index_entries.append(item)
-
         detail = {k: e[k] for k in DETAIL_FIELDS if k in e}
+        # 没有详情字段的条目（如 dead 的 rupeex-rupeex）不进分片；detail_shard 写 -1，
+        # 别让 App 拉一片必然查不到的详情（loadDetail 见到负值会直接返回）。
+        item["detail_shard"] = shard_of[e["id"]] if detail else -1
+        index_entries.append(item)
         if detail:
             shards[shard_of[e["id"]]][e["id"]] = detail
 

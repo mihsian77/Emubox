@@ -181,7 +181,7 @@ private suspend fun runCompatRenderTest(
             if (cause.timedOut) stopDriverTestService(context)
             return@withContext CompatRenderResult(
                 false,
-                error = cause.message + (if (steps.isNotEmpty()) "；最后步骤：$steps" else "")
+                error = cause.message + (if (steps.isNotEmpty()) appStringFor(context, SettingsManager.getAppLanguage(), R.string.driver_check_steps_suffix, steps) else "")
             )
         }
         val r = json.optJSONObject("render")
@@ -192,7 +192,7 @@ private suspend fun runCompatRenderTest(
                 .takeIf { it.exists() }?.readLines()?.takeLast(8)?.joinToString(" > ").orEmpty()
             return@withContext CompatRenderResult(
                 false,
-                error = msg + (if (steps.isNotEmpty()) "；最后步骤：$steps" else "")
+                error = msg + (if (steps.isNotEmpty()) appStringFor(context, SettingsManager.getAppLanguage(), R.string.driver_check_steps_suffix, steps) else "")
             )
         }
         CompatRenderResult(
@@ -353,8 +353,8 @@ fun DriverRenderCheckCard(
                         val result = LogExporter.save(context, "emubox-drivercheck", log)
                         Toast.makeText(
                             context,
-                            if (result.ok) "日志已保存：${result.displayPath}"
-                            else "日志保存失败：${result.error}",
+                            if (result.ok) appStringFor(context, SettingsManager.getAppLanguage(), R.string.driver_check_log_saved_fmt, result.displayPath)
+                            else appStringFor(context, SettingsManager.getAppLanguage(), R.string.driver_check_log_failed_fmt, result.error ?: ""),
                             Toast.LENGTH_LONG
                         ).show()
                     }) {

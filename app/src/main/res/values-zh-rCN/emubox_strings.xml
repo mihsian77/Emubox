@@ -1333,4 +1333,22 @@
     <string name="guide_drv_rec_fmt">驱动：%1$s%2$s — %3$s%4$s</string>
     <string name="guide_drv_tag_fmt">（%1$s）</string>
     <string name="guide_drv_rec_suffix">（按当前设备推荐）</string>
+    <string name="device_unavailable">不可用</string>
+    <string name="device_cpu_usage_fmt">%1$s %2$s × %3$d 线程</string>
+    <string name="device_no_fmt_props3_note">%1$s：\n下列仅含 32 位特性位，高位特性显示为「—」不代表设备真的不支持。</string>
+    <string name="show_translation">译文</string>
+    <string name="driver_check_steps_suffix">；最后步骤：%1$s</string>
+    <string name="driver_check_log_saved_fmt">日志已保存：%1$s</string>
+    <string name="driver_check_log_failed_fmt">日志保存失败：%1$s</string>
+    <string name="driver_detect_steps_crashed_fmt">\n崩溃步骤：%1$s</string>
+    <string name="driver_detect_steps_last_fmt">\n最后步骤：%1$s</string>
+    <string name="driver_detect_scores_kept">，跑分结果已保留</string>
+    <string name="driver_detect_compare_selected">已选对比（点击取消）</string>
+    <string name="driver_detect_compare_add">加入对比</string>
+    <string name="emulator_log_collapse">收起日志</string>
+    <string name="emulator_log_expand">展开全部日志</string>
+    <string name="emulator_all_vendors">全部厂商</string>
+    <string name="emulator_days_update_fmt">%1$d 天</string>
+    <string name="soc_max_freq_suffix"> · 最高 %1$s</string>
+    <string name="soc_cores_fmt">%1$d 核</string>
 </resources>

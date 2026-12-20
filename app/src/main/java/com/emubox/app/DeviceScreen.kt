@@ -327,7 +327,7 @@ fun DeviceScreen(
                             } else {
                                 if (!device.formatFlags2) {
                                     Text(
-                                        appString(R.string.device_no_fmt_props3) + "：\n下列仅含 32 位特性位，高位特性显示为「—」不代表设备真的不支持。",
+                                        appString(R.string.device_no_fmt_props3_note, appString(R.string.device_no_fmt_props3)),
                                         style = MaterialTheme.typography.labelSmall,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant
                                     )
@@ -797,7 +797,7 @@ private fun ComputeRow(label: String, gflops: Double) {
         ) {
             Text(label, style = MaterialTheme.typography.bodyMedium)
             Text(
-                if (gflops > 0) String.format("%.1f GFLOPS", gflops) else "不可用",
+                if (gflops > 0) String.format("%.1f GFLOPS", gflops) else appString(R.string.device_unavailable),
                 style = MaterialTheme.typography.bodyMedium,
                 fontWeight = FontWeight.Bold
             )
@@ -833,7 +833,7 @@ private fun CpuRow(label: String, value: Double, unit: String, threads: Int) {
         ) {
             Text(label, style = MaterialTheme.typography.bodyMedium)
             Text(
-                if (value > 0) String.format("%.0f %s × %d 线程", value, unit, threads) else "不可用",
+                if (value > 0) appString(R.string.device_cpu_usage_fmt, String.format("%.0f", value), unit, threads) else appString(R.string.device_unavailable),
                 style = MaterialTheme.typography.bodyMedium,
                 fontWeight = FontWeight.Bold
             )

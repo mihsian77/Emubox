@@ -98,6 +98,12 @@ jobs:
         continue-on-error: true
         run: python3 scripts/refresh-emuready.py
 
+      # 逐 SoC 兼容（约 160 SoC × 3 台设备；此前未挂定时，数据停在 11-09）
+      - name: 刷新 EmuReady 逐 SoC 兼容
+        id: emuready_soc
+        continue-on-error: true
+        run: python3 scripts/refresh-emuready-soc.py
+
       # ── 4) 跑分数据 ────────────────────────────────────────────
       - name: 安装 Playwright 与 Chromium
         id: playwright
@@ -165,6 +171,7 @@ jobs:
           check 重建索引          "${{ steps.build_index.outcome }}"
           check 重建源说明        "${{ steps.source_profiles.outcome }}"
           check 刷新EmuReady      "${{ steps.emuready.outcome }}"
+          check 刷新EmuReadySoC   "${{ steps.emuready_soc.outcome }}"
           check 安装Playwright    "${{ steps.playwright.outcome }}"
           check 抓取跑分          "${{ steps.bench_fetch.outcome }}"
           check 解析跑分          "${{ steps.bench_parse.outcome }}"
@@ -206,6 +213,7 @@ jobs:
                  data/emulator-registry.json \
                  app/src/main/assets/winlator-recipes.json \
                  app/src/main/assets/emuready-catalog.json \
+                 app/src/main/assets/emuready-soc-compat.json \
                  data/emulator-index.json \
                  data/emulator-details-*.json \
                  app/src/main/assets/emulator-offline.json \

@@ -201,8 +201,8 @@ internal fun SocKnowledgeCard(
                         InfoRow(label = appString(R.string.soc_caches), value = resolved.caches)
                     }
                     if (spec != null && spec.totalCores > 0) {
-                        val freq = if (spec.maxFreqGhZ > 0) " · 最高 ${formatFreq(spec.maxFreqGhZ)}" else ""
-                        InfoRow(label = appString(R.string.soc_cpu_cores), value = "${spec.totalCores} 核$freq")
+                        val freq = if (spec.maxFreqGhZ > 0) appString(R.string.soc_max_freq_suffix, formatFreq(spec.maxFreqGhZ)) else ""
+                        InfoRow(label = appString(R.string.soc_cpu_cores), value = appString(R.string.soc_cores_fmt, spec.totalCores) + freq)
                     }
                     // GPU 规格合成一行：Adreno 840 · 1536ALUs · 1200MHz
                     val gpuSpec = if (resolved != null) {

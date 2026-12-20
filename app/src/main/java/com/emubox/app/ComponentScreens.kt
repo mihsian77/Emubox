@@ -328,7 +328,7 @@ private fun ComponentBundleSection(sources: List<ComponentSource>) {
                             Icon(Icons.Default.Download, contentDescription = null, modifier = Modifier.size(15.dp))
                             Spacer(Modifier.width(6.dp))
                             Text(
-                                text = if (result != null && result.failed.isNotEmpty()) "重试" else appString(R.string.source_bundle_btn),
+                                text = if (result != null && result.failed.isNotEmpty()) appString(R.string.retry) else appString(R.string.source_bundle_btn),
                                 maxLines = 1
                             )
                         }

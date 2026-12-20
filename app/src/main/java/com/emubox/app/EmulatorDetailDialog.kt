@@ -328,7 +328,7 @@ internal fun EmulatorDetailDialog(
                                     )
                                     if (logText.count { it == '\n' } > 3) {
                                         Text(
-                                            if (logExpanded) "收起日志" else "展开全部日志",
+                                            if (logExpanded) appString(R.string.emulator_log_collapse) else appString(R.string.emulator_log_expand),
                                             style = MaterialTheme.typography.labelSmall,
                                             color = MaterialTheme.colorScheme.primary,
                                             modifier = Modifier

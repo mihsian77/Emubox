@@ -602,7 +602,7 @@ private fun EmulatorFilterPanel(
                 listOf("all").plus(familyOrder).forEach { f ->
                     FusionFilterChip(
                         label = if (f == "all") {
-                            if (filterSection == "console-emulation") "全部厂商" else "全部"
+                            if (filterSection == "console-emulation") appString(R.string.emulator_all_vendors) else appString(R.string.emulator_cat_all)
                         } else familyLabelRes(filterSection, f)?.let { appString(it) } ?: emulatorFamilyLabel(filterSection, f),
                         selected = filterFamily == f,
                         onClick = { onFamilyClick(f) }
