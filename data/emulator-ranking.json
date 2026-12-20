@@ -1,164 +1,164 @@
 {
- "updated_at": "2026-12-19T21:32:43.511Z",
+ "updated_at": "2026-12-20T21:32:47.725Z",
  "source": "the412banner/emulator-ranking + t3st31/Ranking-Emulators-Download（每日自动刷新）",
  "insights": {
   "total_projects": 59,
-  "total_downloads": 72563090,
-  "total_stars": 104786,
+  "total_downloads": 72708997,
+  "total_stars": 104947,
   "trending14": [
    {
     "repo": "azahar-emu/azahar",
-    "delta": 315206,
-    "date": "2026-12-19"
+    "delta": 324867,
+    "date": "2026-12-20"
    },
    {
     "repo": "brunodev85/winlator",
-    "delta": 296594,
-    "date": "2026-12-19"
+    "delta": 304005,
+    "date": "2026-12-20"
    },
    {
     "repo": "k11mch1/adrenotoolsdrivers",
-    "delta": 265115,
-    "date": "2026-12-19"
+    "delta": 266728,
+    "date": "2026-12-20"
    },
    {
     "repo": "stevenmxz/freedreno_turnip-ci",
-    "delta": 213181,
-    "date": "2026-12-19"
+    "delta": 217838,
+    "date": "2026-12-20"
    },
    {
     "repo": "armsx2/armsx2",
-    "delta": 138928,
-    "date": "2026-12-19"
+    "delta": 136330,
+    "date": "2026-12-20"
    },
    {
     "repo": "jacojayy/star",
-    "delta": 121467,
-    "date": "2026-12-19"
+    "delta": 124040,
+    "date": "2026-12-20"
    },
    {
     "repo": "the412banner/banners-turnip",
-    "delta": 97475,
-    "date": "2026-12-19"
+    "delta": 98388,
+    "date": "2026-12-20"
    },
    {
     "repo": "armsx2/armsx3",
-    "delta": 84002,
-    "date": "2026-12-19"
+    "delta": 89472,
+    "date": "2026-12-20"
    },
    {
     "repo": "utkarshdalal/gamenative",
-    "delta": 69792,
-    "date": "2026-12-19"
+    "delta": 71307,
+    "date": "2026-12-20"
    },
    {
     "repo": "stevenmxz/winlator-ludashi",
-    "delta": 60725,
-    "date": "2026-12-19"
+    "delta": 61900,
+    "date": "2026-12-20"
    },
    {
     "repo": "trixarian/nethersx2-patch",
-    "delta": 58563,
-    "date": "2026-12-19"
+    "delta": 59414,
+    "date": "2026-12-20"
    },
    {
     "repo": "producdevity/gamehub-lite",
-    "delta": 49653,
-    "date": "2026-12-19"
+    "delta": 50812,
+    "date": "2026-12-20"
    },
    {
     "repo": "ashnar2602/x360-mobile---official",
-    "delta": 37050,
-    "date": "2026-12-19"
+    "delta": 37722,
+    "date": "2026-12-20"
+   },
+   {
+    "repo": "aenu1/aps3e",
+    "delta": 37700,
+    "date": "2026-12-20"
    },
    {
     "repo": "whitebelyash/adrenotoolsdrivers",
-    "delta": 36672,
-    "date": "2026-12-19"
-   },
-   {
-    "repo": "whitebelyash/freedreno_turnip-ci",
-    "delta": 36672,
-    "date": "2026-12-19"
+    "delta": 36677,
+    "date": "2026-12-20"
    }
   ],
-  "trend_base_date": "2026-12-06",
-  "trend_latest_date": "2026-12-19",
+  "trend_base_date": "2026-12-07",
+  "trend_latest_date": "2026-12-20",
   "category_downloads": [
    {
     "category": "Winlator",
     "label": "Winlator 专区",
-    "downloads": 25061495
+    "downloads": 25104557
    },
    {
     "category": "Nintendo 3DS",
     "label": "任天堂 3DS",
-    "downloads": 18333389
+    "downloads": 18359403
    },
    {
     "category": "Emulator PS2",
     "label": "PS2 模拟",
-    "downloads": 7002646
+    "downloads": 7015545
    },
    {
     "category": "PC Emulator",
     "label": "PC 模拟器",
-    "downloads": 4431695
+    "downloads": 4463318
    },
    {
     "category": "PSVITA",
     "label": "PS Vita",
-    "downloads": 4366557
+    "downloads": 4367255
    },
    {
     "category": "Wii U Emulator",
     "label": "Wii U 模拟",
-    "downloads": 3024551
+    "downloads": 3026962
    },
    {
     "category": "GameHub",
     "label": "GameHub 专区",
-    "downloads": 2999984
+    "downloads": 3007141
    },
    {
     "category": "Emulator PS3",
     "label": "PS3 模拟",
-    "downloads": 2670332
+    "downloads": 2681174
    },
    {
     "category": "GameNative",
     "label": "GameNative 专区",
-    "downloads": 1636939
+    "downloads": 1641079
    },
    {
     "category": "Xbox",
     "label": "Xbox 模拟",
-    "downloads": 1091255
+    "downloads": 1094796
    },
    {
     "category": "Sega Dreamcast",
     "label": "Dreamcast 模拟",
-    "downloads": 997810
+    "downloads": 1000003
    },
    {
     "category": "Nintendo GameCube / Wii",
     "label": "NGC-Wii 模拟",
-    "downloads": 817707
+    "downloads": 818237
    },
    {
     "category": "All In One",
     "label": "聚合前端",
-    "downloads": 122828
+    "downloads": 123362
    },
    {
     "category": "Emulator PS5",
     "label": "PS5 模拟",
-    "downloads": 3383
+    "downloads": 3393
    },
    {
     "category": "GAME",
     "label": "游戏",
-    "downloads": 2519
+    "downloads": 2772
    },
    {
     "category": "Nintendo Switch Emulator",
@@ -166,7 +166,7 @@
     "downloads": 0
    }
   ],
-  "weekly_releases": 26
+  "weekly_releases": 33
  },
  "recipes": [
   {
@@ -442,13 +442,13 @@
    "category": "Winlator",
    "official": true,
    "channel": "stable",
-   "downloads_total": 17742197,
-   "stars": 20633,
+   "downloads_total": 17765351,
+   "stars": 20654,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2026-12-10T20:12:28Z",
    "homepage": "https://winlator.org",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/winlator.png",
-   "forks": 2169,
+   "forks": 2174,
    "watchers": 374,
    "created_at": "2023-07-26T13:02:11Z",
    "license": "LGPL-2.1",
@@ -465,13 +465,13 @@
    "category": "Nintendo 3DS",
    "official": false,
    "channel": "stable",
-   "downloads_total": 10112157,
-   "stars": 9014,
+   "downloads_total": 10136001,
+   "stars": 9019,
    "description": "An open-source 3DS emulator project based on Citra.",
    "pushed_at": "2026-12-17T19:06:47Z",
    "homepage": "https://azahar-emu.org/",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/azahar.png",
-   "forks": 991,
+   "forks": 997,
    "watchers": 153,
    "created_at": "2024-03-04T21:08:59Z",
    "license": "GPL-3.0",
@@ -488,7 +488,7 @@
    "category": "Nintendo 3DS",
    "official": false,
    "channel": "stable",
-   "downloads_total": 8221232,
+   "downloads_total": 8223402,
    "stars": 2783,
    "description": "A Nintendo 3DS Emulator",
    "pushed_at": "2025-11-14T11:04:59Z",
@@ -516,8 +516,8 @@
    "category": "PSVITA",
    "official": false,
    "channel": "stable",
-   "downloads_total": 4366557,
-   "stars": 1670,
+   "downloads_total": 4367255,
+   "stars": 1669,
    "description": "Public releases and CI for the Vita3K Android app",
    "pushed_at": "2025-02-22T16:30:58Z",
    "homepage": "https://vita3k.org",
@@ -539,13 +539,13 @@
    "category": "Emulator PS2",
    "official": false,
    "channel": "stable",
-   "downloads_total": 3844886,
-   "stars": 2878,
+   "downloads_total": 3849268,
+   "stars": 2881,
    "description": "Continuation of NetherSX2 based on AetherSX2 4248",
    "pushed_at": "2026-09-22T04:21:34Z",
    "homepage": "https://discord.gg/xRh3NnYyMa",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/nethersx2.png",
-   "forks": 109,
+   "forks": 110,
    "watchers": 80,
    "created_at": "2023-08-22T20:28:33Z",
    "license": "Unlicense",
@@ -569,14 +569,14 @@
    "category": "Wii U Emulator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 3024551,
-   "stars": 1280,
+   "downloads_total": 3026962,
+   "stars": 1281,
    "description": "Android port for the cemu emulator",
    "pushed_at": "2026-09-12T17:30:42Z",
    "homepage": "https://cemu.info",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/cemu.png",
-   "forks": 114,
-   "watchers": 92,
+   "forks": 115,
+   "watchers": 93,
    "created_at": "2022-11-19T20:04:09Z",
    "license": "MPL-2.0",
    "topics": [
@@ -598,13 +598,13 @@
    "category": "PC Emulator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 2692554,
-   "stars": 25278,
+   "downloads_total": 2723345,
+   "stars": 25360,
    "description": "DroidDeck brings the SteamOS experience to Android",
-   "pushed_at": "2026-12-19T21:30:31Z",
+   "pushed_at": "2026-12-20T21:16:59Z",
    "homepage": "https://droid-deck.dev/",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/droiddeck.png",
-   "forks": 1298,
+   "forks": 1302,
    "watchers": 133,
    "created_at": "2026-09-24T15:14:13Z",
    "license": "GPL-3.0",
@@ -621,13 +621,13 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 1904195,
-   "stars": 1493,
+   "downloads_total": 1908685,
+   "stars": 1497,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2026-12-13T21:52:24Z",
    "homepage": "https://winlator.org",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/winlator.png",
-   "forks": 151,
+   "forks": 152,
    "watchers": 47,
    "created_at": "2025-08-21T16:37:04Z",
    "license": "GPL-3.0",
@@ -644,13 +644,13 @@
    "category": "GameHub",
    "official": false,
    "channel": "stable",
-   "downloads_total": 1792883,
-   "stars": 2151,
+   "downloads_total": 1796877,
+   "stars": 2154,
    "description": "GameHub Lite is a community-maintained modified version of GameHub for education purposes",
    "pushed_at": "2026-07-03T18:28:52Z",
    "homepage": "https://www.emuready.com/",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/gamehub.png",
-   "forks": 80,
+   "forks": 81,
    "watchers": 34,
    "created_at": "2025-11-10T17:41:06Z",
    "license": "",
@@ -674,8 +674,8 @@
    "category": "Emulator PS2",
    "official": false,
    "channel": "stable",
-   "downloads_total": 1648519,
-   "stars": 1271,
+   "downloads_total": 1650557,
+   "stars": 1272,
    "description": "Continuation of NetherSX2 based on AetherSX2 3668",
    "pushed_at": "2026-06-29T12:01:14Z",
    "homepage": "https://discord.gg/xRh3NnYyMa",
@@ -704,13 +704,13 @@
    "category": "GameNative",
    "official": false,
    "channel": "stable",
-   "downloads_total": 1636939,
-   "stars": 12439,
+   "downloads_total": 1641079,
+   "stars": 12454,
    "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
-   "pushed_at": "2026-12-19T19:28:46Z",
+   "pushed_at": "2026-12-20T19:51:17Z",
    "homepage": "https://gamenative.app",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/gamenative.png",
-   "forks": 560,
+   "forks": 563,
    "watchers": 75,
    "created_at": "2025-04-21T11:25:27Z",
    "license": "GPL-3.0",
@@ -732,20 +732,20 @@
    "category": "Emulator PS2",
    "official": false,
    "channel": "stable",
-   "downloads_total": 1509241,
-   "stars": 2864,
+   "downloads_total": 1515720,
+   "stars": 2874,
    "description": "ARMSX2 - The Playstation 2 Emulator for ARM64 Platforms",
-   "pushed_at": "2026-12-19T19:44:20Z",
+   "pushed_at": "2026-12-20T20:55:56Z",
    "homepage": "https://armsx2.net/",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/armsx2.png",
-   "forks": 314,
+   "forks": 318,
    "watchers": 53,
    "created_at": "2025-08-11T19:27:45Z",
    "license": "GPL-3.0",
    "topics": [],
    "archived": false,
-   "latest_tag": "3.0.4",
-   "latest_date": "2026-12-18T03:38:11Z"
+   "latest_tag": "nightly-20261220",
+   "latest_date": "2026-12-20T11:08:48Z"
   },
   {
    "id": "longjunyu2-winlator",
@@ -755,13 +755,13 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 1036312,
+   "downloads_total": 1036496,
    "stars": 546,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2026-01-05T23:43:15Z",
    "homepage": "https://winlator.org",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/winlator.png",
-   "forks": 227,
+   "forks": 228,
    "watchers": 24,
    "created_at": "2024-07-13T16:12:07Z",
    "license": "MIT",
@@ -778,13 +778,13 @@
    "category": "Sega Dreamcast",
    "official": false,
    "channel": "stable",
-   "downloads_total": 997810,
-   "stars": 2735,
+   "downloads_total": 1000003,
+   "stars": 2734,
    "description": "Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator",
-   "pushed_at": "2026-12-19T01:14:32Z",
+   "pushed_at": "2026-12-20T11:06:06Z",
    "homepage": "https://www.flyca.st",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/flycast.png",
-   "forks": 452,
+   "forks": 453,
    "watchers": 75,
    "created_at": "2018-04-27T11:14:36Z",
    "license": "GPL-2.0",
@@ -806,7 +806,7 @@
    "category": "Emulator PS3",
    "official": false,
    "channel": "stable",
-   "downloads_total": 937719,
+   "downloads_total": 945979,
    "stars": 0,
    "description": "",
    "pushed_at": "",
@@ -818,8 +818,8 @@
    "license": "",
    "topics": [],
    "archived": false,
-   "latest_tag": "1.9.4",
-   "latest_date": "2026-12-18T02:58:38Z"
+   "latest_tag": "1.9.5",
+   "latest_date": "2026-12-19T23:34:28Z"
   },
   {
    "id": "rpcsx-rpcsx-ui-android",
@@ -829,7 +829,7 @@
    "category": "Emulator PS3",
    "official": false,
    "channel": "stable",
-   "downloads_total": 888559,
+   "downloads_total": 889080,
    "stars": 1357,
    "description": "",
    "pushed_at": "2026-08-29T13:27:19Z",
@@ -852,13 +852,13 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 884393,
-   "stars": 1130,
+   "downloads_total": 884968,
+   "stars": 1131,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2025-12-09T22:36:49Z",
    "homepage": "https://winlator.org",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/winlator.png",
-   "forks": 88,
+   "forks": 89,
    "watchers": 44,
    "created_at": "2024-09-08T06:33:44Z",
    "license": "MIT",
@@ -875,13 +875,13 @@
    "category": "Emulator PS3",
    "official": false,
    "channel": "stable",
-   "downloads_total": 844054,
-   "stars": 788,
+   "downloads_total": 846115,
+   "stars": 790,
    "description": "An experimental Android PS3 emulator, ported and optimized based on RPCS3. ",
    "pushed_at": "2026-12-08T19:21:49Z",
    "homepage": "https://aenu.cc/aps3e",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/aps3e.png",
-   "forks": 78,
+   "forks": 79,
    "watchers": 23,
    "created_at": "2025-06-03T03:43:05Z",
    "license": "",
@@ -898,8 +898,8 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 840169,
-   "stars": 697,
+   "downloads_total": 840435,
+   "stars": 698,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2026-04-19T02:53:06Z",
    "homepage": "https://winlator.org",
@@ -921,8 +921,8 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 831104,
-   "stars": 587,
+   "downloads_total": 833145,
+   "stars": 588,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2026-12-17T12:56:42Z",
    "homepage": "https://winlator.org",
@@ -1080,7 +1080,7 @@
    "category": "Nintendo GameCube / Wii",
    "official": false,
    "channel": "stable",
-   "downloads_total": 817707,
+   "downloads_total": 818237,
    "stars": 285,
    "description": "A fork of Dolphin MMJR2 - with added VBI Skip hack and further fixes ported over from Dolphin Official.",
    "pushed_at": "2025-08-03T09:27:46Z",
@@ -1103,13 +1103,13 @@
    "category": "PC Emulator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 796834,
+   "downloads_total": 797274,
    "stars": 775,
    "description": "",
    "pushed_at": "2026-12-18T13:48:39Z",
    "homepage": "",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/xodos.png",
-   "forks": 74,
+   "forks": 75,
    "watchers": 33,
    "created_at": "2025-01-31T22:08:17Z",
    "license": "NOASSERTION",
@@ -1126,7 +1126,7 @@
    "category": "Xbox",
    "official": false,
    "channel": "prerelease",
-   "downloads_total": 763592,
+   "downloads_total": 765855,
    "stars": 0,
    "description": "",
    "pushed_at": "",
@@ -1149,8 +1149,8 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 614325,
-   "stars": 470,
+   "downloads_total": 625014,
+   "stars": 471,
    "description": "WinHub - The brand new, opensource one-stop place for all your games, now on Android.",
    "pushed_at": "2026-12-12T18:27:07Z",
    "homepage": "https://winhub-emu.vercel.app/",
@@ -1741,7 +1741,7 @@
    "category": "PC Emulator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 505941,
+   "downloads_total": 506095,
    "stars": 793,
    "description": "",
    "pushed_at": "2025-02-28T07:48:56Z",
@@ -1764,8 +1764,8 @@
    "category": "GameHub",
    "official": false,
    "channel": "stable",
-   "downloads_total": 444732,
-   "stars": 585,
+   "downloads_total": 445483,
+   "stars": 587,
    "description": "GameHub ReVanced — extended with GOG, Epic & Amazon game libraries, Component Manager, Winlator HUD, per-game controls & configs, and more. Built via apktool smali patching.",
    "pushed_at": "2026-09-28T21:24:36Z",
    "homepage": "",
@@ -1787,7 +1787,7 @@
    "category": "Xbox",
    "official": false,
    "channel": "stable",
-   "downloads_total": 324364,
+   "downloads_total": 325642,
    "stars": 0,
    "description": "",
    "pushed_at": "",
@@ -1810,7 +1810,7 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 312933,
+   "downloads_total": 313180,
    "stars": 573,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2025-03-18T01:28:27Z",
@@ -1840,10 +1840,10 @@
    "category": "GameHub",
    "official": false,
    "channel": "stable",
-   "downloads_total": 288452,
-   "stars": 653,
+   "downloads_total": 289905,
+   "stars": 659,
    "description": "Bannerlator — run Windows PC games and apps on Android (Wine + Box64/86). A personal, community-driven continuation of the discontinued Winlator Star Bionic project. GitHub Actions builds + releases.",
-   "pushed_at": "2026-12-19T21:23:05Z",
+   "pushed_at": "2026-12-20T21:11:25Z",
    "homepage": "",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/bannerlator.png",
    "forks": 82,
@@ -1863,10 +1863,10 @@
    "category": "GameHub",
    "official": false,
    "channel": "stable",
-   "downloads_total": 287735,
-   "stars": 201,
+   "downloads_total": 288639,
+   "stars": 202,
    "description": "ReVanced patches for GameHub — BannerHub features as true ReVanced patches",
-   "pushed_at": "2026-12-19T19:10:58Z",
+   "pushed_at": "2026-12-20T18:39:25Z",
    "homepage": "",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/bannerhub-v6.png",
    "forks": 13,
@@ -1886,8 +1886,8 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 217974,
-   "stars": 790,
+   "downloads_total": 218695,
+   "stars": 789,
    "description": "An Android app for playing Windows games from Steam, Epic Games, GOG, and more on your device.",
    "pushed_at": "2026-11-02T13:31:16Z",
    "homepage": "",
@@ -1916,8 +1916,8 @@
    "category": "PC Emulator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 197077,
-   "stars": 342,
+   "downloads_total": 197266,
+   "stars": 343,
    "description": "Simple Modification of ExaGear: Windows Emulator (^^)",
    "pushed_at": "2025-02-25T11:41:52Z",
    "homepage": "",
@@ -1942,8 +1942,8 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 161630,
-   "stars": 235,
+   "downloads_total": 161826,
+   "stars": 237,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2026-05-12T18:19:19Z",
    "homepage": "https://winlator.org",
@@ -1965,13 +1965,13 @@
    "category": "All In One",
    "official": false,
    "channel": "stable",
-   "downloads_total": 122828,
-   "stars": 4620,
+   "downloads_total": 123362,
+   "stars": 4621,
    "description": "All in one emulator on Android!",
-   "pushed_at": "2026-11-24T22:35:31Z",
+   "pushed_at": "2026-12-20T20:52:54Z",
    "homepage": "https://lemuroid.com",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/lemuroid.png",
-   "forks": 461,
+   "forks": 465,
    "watchers": 54,
    "created_at": "2019-12-09T13:55:34Z",
    "license": "GPL-3.0",
@@ -2018,7 +2018,7 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 104390,
+   "downloads_total": 104467,
    "stars": 140,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2026-06-28T11:07:57Z",
@@ -2041,7 +2041,7 @@
    "category": "PC Emulator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 101166,
+   "downloads_total": 101207,
    "stars": 1722,
    "description": "Lightweight unofficial Steam client for Android",
    "pushed_at": "2026-02-23T19:23:53Z",
@@ -2068,7 +2068,7 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 100415,
+   "downloads_total": 100516,
    "stars": 140,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2026-12-07T11:38:22Z",
@@ -2091,7 +2091,7 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 87506,
+   "downloads_total": 87549,
    "stars": 34,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2025-05-26T11:10:39Z",
@@ -2114,7 +2114,7 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 75572,
+   "downloads_total": 75669,
    "stars": 150,
    "description": "Android application for running Steam games with Proton/Wine and Box86/Box64",
    "pushed_at": "2026-04-29T14:09:07Z",
@@ -2137,7 +2137,7 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 65515,
+   "downloads_total": 65526,
    "stars": 154,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2025-08-24T22:41:56Z",
@@ -2160,7 +2160,7 @@
    "category": "GameHub",
    "official": false,
    "channel": "stable",
-   "downloads_total": 37413,
+   "downloads_total": 37462,
    "stars": 68,
    "description": "BannerHub Lite — BannerHub features patched into GameHub Lite 5.1.4",
    "pushed_at": "2026-05-21T21:17:38Z",
@@ -2183,7 +2183,7 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 31417,
+   "downloads_total": 31425,
    "stars": 29,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2026-03-22T01:01:37Z",
@@ -2206,7 +2206,7 @@
    "category": "PC Emulator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 22509,
+   "downloads_total": 22517,
    "stars": 81,
    "description": "",
    "pushed_at": "2025-06-26T21:09:18Z",
@@ -2229,7 +2229,7 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 15152,
+   "downloads_total": 15294,
    "stars": 230,
    "description": "Windows apps/games wrapper for standalone OpenXR headsets.",
    "pushed_at": "2026-10-09T17:41:04Z",
@@ -2259,7 +2259,7 @@
    "category": "GameHub",
    "official": false,
    "channel": "stable",
-   "downloads_total": 8545,
+   "downloads_total": 8548,
    "stars": 47,
    "description": "GameHub Lite is a community-maintained modified version of GameHub for education purposes",
    "pushed_at": "2026-01-06T21:01:46Z",
@@ -2282,7 +2282,7 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 7324,
+   "downloads_total": 7327,
    "stars": 0,
    "description": "",
    "pushed_at": "",
@@ -2305,7 +2305,7 @@
    "category": "Emulator PS5",
    "official": false,
    "channel": "stable",
-   "downloads_total": 3383,
+   "downloads_total": 3393,
    "stars": 0,
    "description": "",
    "pushed_at": "",
@@ -2344,29 +2344,6 @@
    "latest_date": "2026-03-08T18:10:12Z"
   },
   {
-   "id": "alexoqool-winlator-bionic-build",
-   "name": "Winlator Bionic Alexoqool",
-   "repo": "Alexoqool/winlator-bionic-build",
-   "repo_url": "https://github.com/Alexoqool/winlator-bionic-build",
-   "category": "Winlator",
-   "official": false,
-   "channel": "stable",
-   "downloads_total": 2578,
-   "stars": 21,
-   "description": "APKs of Pipetto-crypto's Winlator Bionic",
-   "pushed_at": "2026-05-07T20:44:04Z",
-   "homepage": "",
-   "logo_url": "https://the412banner.github.io/emulator-ranking/logos/winlator.png",
-   "forks": 1,
-   "watchers": 1,
-   "created_at": "2025-11-16T23:20:10Z",
-   "license": "",
-   "topics": [],
-   "archived": true,
-   "latest_tag": "2026-05-03",
-   "latest_date": "2026-05-03T01:49:34Z"
-  },
-  {
    "id": "winlatorbrasil-exiled-kingdoms-multiplayer",
    "name": "Exiled Kingdoms Multiplayer",
    "repo": "winlatorbrasil/Exiled-Kingdoms-Multiplayer",
@@ -2374,13 +2351,97 @@
    "category": "GAME",
    "official": false,
    "channel": "stable",
-   "downloads_total": 2519,
+   "downloads_total": 2772,
    "stars": 11,
    "description": "Multiplayer",
-   "pushed_at": "2026-12-19T20:42:48Z",
+   "pushed_at": "2026-12-20T18:48:14Z",
    "homepage": "",
    "logo_url": "https://the412banner.github.io/emulator-ranking/logos/drivers.png",
    "releases": [
+    {
+     "tag": "Exiled-Kingdoms-Multiplayer-4.7.3",
+     "name": "Exiled-Kingdoms-Multiplayer-4.7.3",
+     "date": "2026-12-20T18:48:12Z",
+     "body": "# 🛡️ Exiled Kingdoms Multiplayer 4.7.3\n\n<p align=\"center\"><a href=\"https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/tag/Exiled-Kingdoms-Multiplayer-4.7.3\"><img src=\"https://img.shields.io/github/downloads/gamehub-brasil/Exiled-Kingdoms-Multiplayer/Exiled-Kingdoms-Multiplayer-4.7.3/total?style=for-the-badge&label=%E2%9A%94%20EXILED%20KINGDOMS%20MULTIPLAYER%204.7.3%20%20%E2%9C%A6%20DOWNLOADS&labelColor=1E140F&color=B68A2A&cacheSeconds=300\" alt=\"Exiled Kingdoms Multiplayer 4.7.3 Downloads\" height=\"38\" /></a></p>\n\n## 🛠️ Correções\n- **Missão do Adaon travada no multiplayer:** quando um jogador derrotava o chefe da masmorra de New Garand, quem tinha ficado para trás encontrava a grade fechada e não conseguia sair. Agora a grade abre e a missão continua também para quem chegou depois. Se o seu jogo já está preso ali, entre com ele na 4.7.3 e espere alguns segundos: a grade abre sozinha.\n- **Investida atravessava grades:** a habilidade do Guerreiro podia passar por uma grade fechada. Agora ela para na grade.",
+     "prerelease": false,
+     "assets": [
+      {
+       "name": "Exiled-Kingdoms-Multiplayer-4.7.3.apk",
+       "size": 246911526,
+       "url": "https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-4.7.3/Exiled-Kingdoms-Multiplayer-4.7.3.apk"
+      }
+     ]
+    },
+    {
+     "tag": "Exiled-Kingdoms-Multiplayer-4.7.2",
+     "name": "Exiled-Kingdoms-Multiplayer-4.7.2",
+     "date": "2026-12-20T17:07:55Z",
+     "body": "# 🛡️ Exiled Kingdoms Multiplayer 4.7.2\n\n<p align=\"center\"><a href=\"https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/tag/Exiled-Kingdoms-Multiplayer-4.7.2\"><img src=\"https://img.shields.io/github/downloads/gamehub-brasil/Exiled-Kingdoms-Multiplayer/Exiled-Kingdoms-Multiplayer-4.7.2/total?style=for-the-badge&label=%E2%9A%94%20EXILED%20KINGDOMS%20MULTIPLAYER%204.7.2%20%20%E2%9C%A6%20DOWNLOADS&labelColor=1E140F&color=B68A2A&cacheSeconds=300\" alt=\"Exiled Kingdoms Multiplayer 4.7.2 Downloads\" height=\"38\" /></a></p>\n\n## 🛠️ Correções\n- **Curar Feridas em dobro no multiplayer:** nas salas, a habilidade de cura do Clérigo curava duas vezes a cada uso. Agora ela cura uma vez só, com o valor certo. Poções e descanso continuam como antes.\n\n**Como atualizar:** toque em **ATUALIZAR** no jogo ou baixe o APK abaixo e instale por cima. **Não desinstale o jogo:** isso apaga os jogos salvos. Instalando por cima, eles continuam.\n\n📖 [Guia completo, com todas as funções](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/blob/main/docs/4.0/README.pt-BR.md)\n\n---\n\n## 🇬🇧 English\n\n### 🛠️ Fixes",
+     "prerelease": false,
+     "assets": [
+      {
+       "name": "Exiled-Kingdoms-Multiplayer-4.7.2.apk",
+       "size": 246911526,
+       "url": "https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-4.7.2/Exiled-Kingdoms-Multiplayer-4.7.2.apk"
+      }
+     ]
+    },
+    {
+     "tag": "Exiled-Kingdoms-Multiplayer-4.7.1",
+     "name": "Exiled-Kingdoms-Multiplayer-4.7.1",
+     "date": "2026-12-20T16:24:17Z",
+     "body": "# 🛡️ Exiled Kingdoms Multiplayer 4.7.1\n\n<p align=\"center\"><a href=\"https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/tag/Exiled-Kingdoms-Multiplayer-4.7.1\"><img src=\"https://img.shields.io/github/downloads/gamehub-brasil/Exiled-Kingdoms-Multiplayer/Exiled-Kingdoms-Multiplayer-4.7.1/total?style=for-the-badge&label=%E2%9A%94%20EXILED%20KINGDOMS%20MULTIPLAYER%204.7.1%20%20%E2%9C%A6%20DOWNLOADS&labelColor=1E140F&color=B68A2A&cacheSeconds=300\" alt=\"Exiled Kingdoms Multiplayer 4.7.1 Downloads\" height=\"38\" /></a></p>\n\n## 🛠️ Correções\n- **Proteção contra travamento nos visuais novos:** um jogador relatou que a tela congelava ao abrir o inventário no visual Forja. Se isso acontecer, feche e abra o jogo: a ficha do personagem passa a abrir sem animação naquele visual. Se travar de novo, ela abre com a aparência original. Os outros visuais não mudam.\n- **Abas da ficha em telas menos largas:** nos visuais novos, as abas da direita cobriam o botão Voltar, o ouro e parte da mochila. Agora elas só aparecem quando há espaço. Os botões Atributos, Habilidades, Diário, Reputação e Detalhes continuam na ficha.",
+     "prerelease": false,
+     "assets": [
+      {
+       "name": "Exiled-Kingdoms-Multiplayer-4.7.1.apk",
+       "size": 246911526,
+       "url": "https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-4.7.1/Exiled-Kingdoms-Multiplayer-4.7.1.apk"
+      }
+     ]
+    },
+    {
+     "tag": "Exiled-Kingdoms-Multiplayer-4.7",
+     "name": "Exiled-Kingdoms-Multiplayer-4.7",
+     "date": "2026-12-20T15:11:56Z",
+     "body": "# 🛡️ Exiled Kingdoms Multiplayer 4.7\n\n<p align=\"center\"><a href=\"https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/tag/Exiled-Kingdoms-Multiplayer-4.7\"><img src=\"https://img.shields.io/github/downloads/gamehub-brasil/Exiled-Kingdoms-Multiplayer/Exiled-Kingdoms-Multiplayer-4.7/total?style=for-the-badge&label=%E2%9A%94%20EXILED%20KINGDOMS%20MULTIPLAYER%204.7%20%20%E2%9C%A6%20DOWNLOADS&labelColor=1E140F&color=B68A2A&cacheSeconds=300\" alt=\"Exiled Kingdoms Multiplayer 4.7 Downloads\" height=\"38\" /></a></p>\n\n## 🛠️ Correções\n- **Loot que ficava no chão da sala:** as gemas e o ouro deixados por chefes e monstros só podiam ser pegos pelo painel ITENS, e o saco continuava no chão. Agora é só passar por cima: o item vai para a mochila e o saco some. O que você larga para um amigo não volta sozinho para você.\n- **Caçada sem pontos:** quando uma caçada não dá pontos, o jogo agora mostra o motivo certo. Antes podia pedir para escolher uma facção a quem já tinha uma.\n- **Diário no perfil:** as missões não mostram mais marcas como [BLUE] no meio do texto.\n\n## ✨ Novidades\n\n🎬 [Ver os seis visuais da 4.7 no YouTube](https://youtu.be/znrrlEQ7PP8)",
+     "prerelease": false,
+     "assets": [
+      {
+       "name": "Exiled-Kingdoms-Multiplayer-4.7.apk",
+       "size": 246911526,
+       "url": "https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-4.7/Exiled-Kingdoms-Multiplayer-4.7.apk"
+      }
+     ]
+    },
+    {
+     "tag": "Exiled-Kingdoms-Multiplayer-4.6",
+     "name": "Exiled-Kingdoms-Multiplayer-4.6",
+     "date": "2026-12-20T10:13:31Z",
+     "body": "# 🛡️ Exiled Kingdoms Multiplayer 4.6\n\n<p align=\"center\"><a href=\"https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/tag/Exiled-Kingdoms-Multiplayer-4.6\"><img src=\"https://img.shields.io/github/downloads/gamehub-brasil/Exiled-Kingdoms-Multiplayer/Exiled-Kingdoms-Multiplayer-4.6/total?style=for-the-badge&label=%E2%9A%94%20EXILED%20KINGDOMS%20MULTIPLAYER%204.6%20%20%E2%9C%A6%20DOWNLOADS&labelColor=1E140F&color=B68A2A&cacheSeconds=300\" alt=\"Exiled Kingdoms Multiplayer 4.6 Downloads\" height=\"38\" /></a></p>\n\n## 🛠️ Correções\n- **Caçada sem chefe:** em alguns momentos o chefe não aparecia na Grande Arena e o tempo acabava. O servidor foi corrigido e o chefe volta a aparecer.\n- **Corrida mais justa:** personagens de jogos salvos que nunca foram abertos no Multiplayer, ou que aparecem já em nível alto, ficam fora da Corrida.\n\n## ✨ Novidades\n- **Ranking com detalhes:** na Guerra das Facções, toque numa facção do Ranking para ver os membros, quem conta para a facção, de onde vêm os pontos e os jogos da Copa. Toque num jogador para ver os pontos da semana e de onde vieram, as lutas e os personagens na Corrida, com o botão **Ver perfil**.",
+     "prerelease": false,
+     "assets": [
+      {
+       "name": "Exiled-Kingdoms-Multiplayer-4.6.apk",
+       "size": 246813222,
+       "url": "https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-4.6/Exiled-Kingdoms-Multiplayer-4.6.apk"
+      }
+     ]
+    },
+    {
+     "tag": "Exiled-Kingdoms-Multiplayer-4.5",
+     "name": "Exiled-Kingdoms-Multiplayer-4.5",
+     "date": "2026-12-20T05:59:51Z",
+     "body": "# 🛡️ Exiled Kingdoms Multiplayer 4.5\n\n<p align=\"center\"><a href=\"https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/tag/Exiled-Kingdoms-Multiplayer-4.5\"><img src=\"https://img.shields.io/github/downloads/gamehub-brasil/Exiled-Kingdoms-Multiplayer/Exiled-Kingdoms-Multiplayer-4.5/total?style=for-the-badge&label=%E2%9A%94%20EXILED%20KINGDOMS%20MULTIPLAYER%204.5%20%20%E2%9C%A6%20DOWNLOADS&labelColor=1E140F&color=B68A2A&cacheSeconds=300\" alt=\"Exiled Kingdoms Multiplayer 4.5 Downloads\" height=\"38\" /></a></p>\n\n## 🛠️ Correções\n- **Experiência nas salas com Servidor autoritativo:** depois de trocar de mapa, os primeiros monstros mortos às vezes não davam experiência. Agora todos contam.\n- **Chaves da Copa alinhadas:** cada jogo fica no meio dos dois jogos que levam a ele, e a disputa do 3º lugar aparece embaixo da final.\n- **Técnicas:** segurar o botão de técnica volta a abrir a lista para escolher qual técnica fica nele.\n\n## ✨ Novidades\n- **Versão no perfil:** o perfil do jogador mostra a versão do jogo que ele está usando.\n- **MODS reconhecidos na hora:** ao trocar para um jogo que usou MODS, a Guerra das Facções reconhece no mesmo instante.",
+     "prerelease": false,
+     "assets": [
+      {
+       "name": "Exiled-Kingdoms-Multiplayer-4.5.apk",
+       "size": 246796838,
+       "url": "https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-4.5/Exiled-Kingdoms-Multiplayer-4.5.apk"
+      }
+     ]
+    },
     {
      "tag": "Exiled-Kingdoms-Multiplayer-4.4",
      "name": "Exiled-Kingdoms-Multiplayer-4.4",
@@ -2575,8 +2636,31 @@
    "license": "",
    "topics": [],
    "archived": false,
-   "latest_tag": "Exiled-Kingdoms-Multiplayer-4.4",
-   "latest_date": "2026-12-19T20:39:40Z"
+   "latest_tag": "Exiled-Kingdoms-Multiplayer-4.7.3",
+   "latest_date": "2026-12-20T18:48:12Z"
+  },
+  {
+   "id": "alexoqool-winlator-bionic-build",
+   "name": "Winlator Bionic Alexoqool",
+   "repo": "Alexoqool/winlator-bionic-build",
+   "repo_url": "https://github.com/Alexoqool/winlator-bionic-build",
+   "category": "Winlator",
+   "official": false,
+   "channel": "stable",
+   "downloads_total": 2593,
+   "stars": 21,
+   "description": "APKs of Pipetto-crypto's Winlator Bionic",
+   "pushed_at": "2026-05-07T20:44:04Z",
+   "homepage": "",
+   "logo_url": "https://the412banner.github.io/emulator-ranking/logos/winlator.png",
+   "forks": 1,
+   "watchers": 1,
+   "created_at": "2025-11-16T23:20:10Z",
+   "license": "",
+   "topics": [],
+   "archived": true,
+   "latest_tag": "2026-05-03",
+   "latest_date": "2026-05-03T01:49:34Z"
   },
   {
    "id": "duckyduckg-winlator",
@@ -2586,7 +2670,7 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 1787,
+   "downloads_total": 1788,
    "stars": 11,
    "description": "Android application for running Windows applications with Wine and Box86/Box64",
    "pushed_at": "2026-05-17T23:18:19Z",
@@ -2609,7 +2693,7 @@
    "category": "GameHub",
    "official": false,
    "channel": "stable",
-   "downloads_total": 733,
+   "downloads_total": 736,
    "stars": 2,
    "description": "This version of Gamehub Lite aims to reduce Input Latency and add Interpolated Frames for overall smoothness.",
    "pushed_at": "2026-02-26T13:11:42Z",
@@ -2632,7 +2716,7 @@
    "category": "Winlator",
    "official": false,
    "channel": "stable",
-   "downloads_total": 561,
+   "downloads_total": 562,
    "stars": 13,
    "description": "",
    "pushed_at": "2025-10-18T17:16:22Z",
