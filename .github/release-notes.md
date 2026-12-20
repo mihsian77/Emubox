@@ -7,7 +7,7 @@
 
 ### 安装包与数据
 
-- 删掉两份无人引用的过期内嵌数据（`emulator-registry.json` 853 条、`emulator-index.json` 650 条），安装包从约 11 MB 降到约 2 MB 量级。这两份是 12-01/12-10 的旧快照，App 实际用的是 `data/emulator-index.json` + 离线兜底，它们躺在包里没人读
+- 删掉两份无人引用的过期内嵌数据（`emulator-registry.json` 853 条、`emulator-index.json` 650 条），安装包从 11.3 MB 降到 9.6 MB（这 9.4MB 旧 JSON 在包内压缩后约占 1.6MB）。这两份是 12-01/12-10 的旧快照，App 实际用的是 `data/emulator-index.json` + 离线兜底，它们躺在包里没人读
 - 12-20 补收的 18 条模拟器补上一句话摘要（README 16 条 + 仓库 About 2 条），摘要覆盖回到 960+/987
 - EmuReady 逐 SoC 兼容报告从 11-09 刷到 12-20（160 → 166 个 SoC），并且挂进每日数据刷新——此前这个脚本没定时，数据停了 6 周没人发现
 - 修复索引分片指针：dead 条目（rupeex）不再指向不存在的详情分片
