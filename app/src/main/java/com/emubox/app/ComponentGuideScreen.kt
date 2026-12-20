@@ -619,19 +619,19 @@ private fun QuickPickGuideCard(adrenoSeries: String?, driverMode: Boolean, devic
                 when (vendor) {
                     GpuVendor.ADRENO -> {
                         QuickPickRow(appString(R.string.gpu_driver), appString(R.string.quick_gpu))
-                        QuickPickRow("Turnip (Mesa)", "Adreno 专用开源驱动，推荐首选")
-                        QuickPickRow("AdrenoTools", "驱动包实测：加载/扩展/实例对比")
+                        QuickPickRow("Turnip (Mesa)", appString(R.string.quick_drv_turnip_desc))
+                        QuickPickRow("AdrenoTools", appString(R.string.quick_drv_adrenotools_desc))
                     }
                     GpuVendor.MALI -> {
-                        QuickPickRow("PanVK", "Mali 专用 Vulkan 驱动（实验）")
-                        QuickPickRow("厂商驱动", "优先使用系统自带 Mali 驱动")
+                        QuickPickRow("PanVK", appString(R.string.quick_drv_panvk_desc))
+                        QuickPickRow(appString(R.string.quick_drv_vendor), appString(R.string.quick_drv_vendor_mali_desc))
                     }
                     GpuVendor.POWERVR -> {
-                        QuickPickRow("厂商驱动", "PowerVR 无开源驱动，用系统自带")
+                        QuickPickRow(appString(R.string.quick_drv_vendor), appString(R.string.quick_drv_vendor_powervr_desc))
                     }
                     else -> {
                         QuickPickRow(appString(R.string.gpu_driver), appString(R.string.quick_gpu))
-                        QuickPickRow("Turnip (Mesa)", "Adreno 专用开源驱动，推荐首选")
+                        QuickPickRow("Turnip (Mesa)", appString(R.string.quick_drv_turnip_desc))
                     }
                 }
             } else {
@@ -983,38 +983,39 @@ private fun DeviceGuideComponentRec(deviceInfo: DeviceInfo?) {
     val recs = when {
         registryDrivers.isNotEmpty() -> registryDrivers.map { m ->
             val e = m.entry
-            val tag = if (e.latestTag.isNotBlank()) "（${e.latestTag}）" else ""
-            "驱动：${e.name}$tag — ${e.description}${if (m.recommended) "（按当前设备推荐）" else ""}"
+            val tag = if (e.latestTag.isNotBlank()) appString(R.string.guide_drv_tag_fmt, e.latestTag) else ""
+            val suffix = if (m.recommended) appString(R.string.guide_drv_rec_suffix) else ""
+            appString(R.string.guide_drv_rec_fmt, e.name, tag, e.description, suffix)
         } + when {
             isAdreno -> listOf(
-                "DXVK 2.x：D3D9/10/11 转译层，Adreno 7xx 推荐 2.5+；VKD3D-Proton 2.x 处理 D3D12",
-                "Wine/Proton：WOW64 + Box64 基础组件，优先用各源最新发布"
+                appString(R.string.guide_rec_dx_adv),
+                appString(R.string.guide_rec_wine_adv)
             )
             isMali -> listOf(
-                "DXVK 2.x + VKD3D-Proton：转译层与 PanVK 搭配，官方日志含 Mali 修复",
-                "Box64/WOWBox64：x86 转译基础组件，按模拟器内置版本对应选择"
+                appString(R.string.guide_rec_mali_dx),
+                appString(R.string.guide_rec_mali_box)
             )
             else -> listOf(
-                "组件：DXVK 2.x 转译 D3D9/10/11，VKD3D-Proton 转译 D3D12，按游戏 API 需求安装",
-                "Wine/Proton + Box64：Winlator 运行环境基础，跟随组件源最新版本"
+                appString(R.string.guide_rec_other_comp),
+                appString(R.string.guide_rec_other_wine)
             )
         }
         else -> when {
             isAdreno -> listOf(
-                "驱动路线：Turnip（Mesa 开源）为 Winlator 首选，AdrenoTools 自定义驱动可解锁更高版本；备选高通官方驱动",
-                "DXVK 2.x：D3D9/10/11 转译层，官方日志持续改进动态渲染与内存管理，Adreno 7xx 推荐 2.5+",
-                "VKD3D-Proton 2.x：D3D12 转译层，支持光追后备；游戏要求 D3D12 时安装",
-                "Wine/Proton：WOW64 组件配合 Box64 使用，优先用各源最新发布"
+                appString(R.string.guide_fb_adreno_route),
+                appString(R.string.guide_fb_adreno_dx),
+                appString(R.string.guide_fb_adreno_vk3d),
+                appString(R.string.guide_fb_wine)
             )
             isMali -> listOf(
-                "驱动路线：PanVK（Mesa Panfrost 开源 Mali 驱动）首选，备选 Mali 厂商驱动",
-                "DXVK 2.x + VKD3D-Proton：转译层与 PanVK 搭配，官方日志含 Mali 相关修复",
-                "Box64/WOWBox64：x86 转译基础组件，按模拟器内置版本对应选择"
+                appString(R.string.guide_fb_mali_route),
+                appString(R.string.guide_fb_mali_dx),
+                appString(R.string.guide_rec_mali_box)
             )
             else -> listOf(
-                "驱动：按 GPU 厂商选择对应开源驱动（Adreno→Turnip，Mali→PanVK），或厂商官方驱动",
-                "组件：DXVK 2.x 转译 D3D9/10/11，VKD3D-Proton 转译 D3D12，两者按游戏 API 需求安装",
-                "Wine/Proton + Box64：Winlator 运行环境基础，建议跟随组件源最新版本"
+                appString(R.string.guide_fb_other_driver),
+                appString(R.string.guide_fb_other_comp),
+                appString(R.string.guide_fb_other_wine)
             )
         }
     }
