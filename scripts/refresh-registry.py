@@ -95,6 +95,16 @@ def pick_latest(releases, patterns):
                 if any(p.lower() in release_search_text(r) for p in patterns)]
         if cand:
             rels = cand
+    # Android 侧驱动只取 ARM 包：amd64/x86_64 构建不能当 latest
+    # （mesa-for-android-container 曾把 panvk-...-r1-amd64 当 latest，ARM64 包在
+    # 不带 -amd64 的同版本里；过滤规则=出现 amd64/x86_64 且无 arm64/aarch64 的跳过）。
+    def is_x86_only(r):
+        t = release_search_text(r)
+        return (("amd64" in t or "x86_64" in t)
+                and not ("arm64" in t or "aarch64" in t))
+    arm_rels = [r for r in rels if not is_x86_only(r)]
+    if arm_rels:
+        rels = arm_rels
     nonpre = [r for r in rels if not r.get("prerelease")]
     pool = nonpre or rels
     return max(pool, key=lambda r: (release_effective_date(r), r.get("published_at") or ""))

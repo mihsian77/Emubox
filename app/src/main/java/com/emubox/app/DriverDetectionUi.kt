@@ -218,7 +218,7 @@ internal fun DriverDetectionList(
                             success = false,
                             errorCode = cause.code,
                             errorMessage = cause.message +
-                                (if (steps.isNotEmpty()) "\n${if (cause.crashed) "崩溃步骤" else "最后步骤"}：$steps" else ""),
+                                (if (steps.isNotEmpty()) appStringFor(context, SettingsManager.getAppLanguage(), if (cause.crashed) R.string.driver_detect_steps_crashed_fmt else R.string.driver_detect_steps_last_fmt, steps) else ""),
                             loader = "", instanceExtCount = 0, instanceExtensions = emptyList(),
                             deviceCount = 0, devices = emptyList()
                         ))
@@ -248,9 +248,9 @@ internal fun DriverDetectionList(
                                 val cause = classifyNoResult(context, "渲染", renderId)
                                 if (cause.timedOut) stopDriverTestService(context)
                                 org.json.JSONObject().put("success", false).put("errorCode", cause.code)
-                                    .put("errorMessage", cause.message + "，跑分结果已保留" +
+                                    .put("errorMessage", cause.message + appStringFor(context, SettingsManager.getAppLanguage(), R.string.driver_detect_scores_kept) +
                                         (if (renderSteps.isNotEmpty())
-                                            "\n${if (cause.crashed) "崩溃步骤" else "最后步骤"}：$renderSteps" else ""))
+                                            appStringFor(context, SettingsManager.getAppLanguage(), if (cause.crashed) R.string.driver_detect_steps_crashed_fmt else R.string.driver_detect_steps_last_fmt, renderSteps) else ""))
                             }))
                     } else {
                         val cause = classifyNoResult(context, "跑分", benchId)
@@ -260,7 +260,7 @@ internal fun DriverDetectionList(
                             success = false,
                             errorCode = cause.code,
                             errorMessage = cause.message +
-                                (if (steps.isNotEmpty()) "\n${if (cause.crashed) "崩溃步骤" else "最后步骤"}：$steps" else ""),
+                                (if (steps.isNotEmpty()) appStringFor(context, SettingsManager.getAppLanguage(), if (cause.crashed) R.string.driver_detect_steps_crashed_fmt else R.string.driver_detect_steps_last_fmt, steps) else ""),
                             deviceName = "", fillBandwidthGBs = 0.0, copyBandwidthGBs = 0.0,
                             computeGFLOPS = 0.0, computeError = "", cpuIntMIPS = 0.0, cpuFloatMFLOPS = 0.0, cpuThreads = 1,
                             totalScore = 0, bufferSizeMB = 0, fillIterations = 0, copyIterations = 0, timestampPeriodNs = 0.0
@@ -369,7 +369,7 @@ internal fun DriverDetectionList(
                         success = false,
                         errorCode = cause.code,
                         errorMessage = cause.message +
-                            (if (steps.isNotEmpty()) "\n${if (cause.crashed) "崩溃步骤" else "最后步骤"}：$steps" else ""),
+                            (if (steps.isNotEmpty()) appStringFor(context, SettingsManager.getAppLanguage(), if (cause.crashed) R.string.driver_detect_steps_crashed_fmt else R.string.driver_detect_steps_last_fmt, steps) else ""),
                         deviceName = "", fillBandwidthGBs = 0.0, copyBandwidthGBs = 0.0,
                         computeGFLOPS = 0.0, computeError = "", cpuIntMIPS = 0.0, cpuFloatMFLOPS = 0.0, cpuThreads = 1,
                         totalScore = 0, bufferSizeMB = 0, fillIterations = 0, copyIterations = 0, timestampPeriodNs = 0.0
@@ -1121,7 +1121,7 @@ private fun DriverCompareToggle(
         Icon(Icons.Default.CompareArrows, contentDescription = null, modifier = Modifier.size(15.dp))
         Spacer(Modifier.width(6.dp))
         Text(
-            if (inCompare) "已选对比（点击取消）" else "加入对比",
+            if (inCompare) appString(R.string.driver_detect_compare_selected) else appString(R.string.driver_detect_compare_add),
             style = MaterialTheme.typography.bodySmall
         )
     }

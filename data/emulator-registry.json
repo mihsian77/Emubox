@@ -174739,7 +174739,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator"
+      "subcategory": "winlator",
+      "summary": "Winlator is an Android application that lets you to run Windows (x86_64) applications with Wine and Box86/Box64."
     },
     {
       "id": "mihsian77-emubox",
@@ -174841,7 +174842,8 @@
       "download_kind": "github-release",
       "android_ready_source": "release",
       "platform_families": [],
-      "subcategory": "frontend"
+      "subcategory": "frontend",
+      "summary": "安卓 Windows 模拟环境的驱动、组件与运行库下载管理器。完整中文界面、国内下载加速、按设备自动匹配。"
     },
     {
       "id": "emucnmod-winlator-cn",
@@ -174971,7 +174973,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator"
+      "subcategory": "winlator",
+      "summary": "Winlator is an Android application that lets you to run Windows (x86_64) applications with Wine and Box86/Box64."
     },
     {
       "id": "nznmc-galaether",
@@ -175087,7 +175090,8 @@
       "download_kind": "github-release",
       "android_ready_source": "release",
       "platform_families": [],
-      "subcategory": "engine"
+      "subcategory": "engine",
+      "summary": "想看另一条结局，又舍不得覆盖现在的进度？在选项出现前先用游戏自己的功能存档，点右侧小钟，选「保存此刻」。以后打开「游戏库 → 游戏空间 → 分支」，恢复这份快照，再进入游戏读档，就能从那次选择重新出发。"
     },
     {
       "id": "cm586x-re1-remake-recomp-android",
@@ -175149,7 +175153,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "pc"
+      "subcategory": "pc",
+      "summary": "Instead of emulating x86 at runtime, this port runs natively on Android ARM64 with a custom Vulkan renderer, on-device setup, and mobile GPU/control optimizations."
     },
     {
       "id": "chosen-man-driver-driver",
@@ -175285,7 +175290,8 @@
       "download_kind": "github-release",
       "android_ready_source": "release",
       "platform_families": [],
-      "subcategory": "tool"
+      "subcategory": "tool",
+      "summary": "Find and download Turnip and Qualcomm Adreno GPU drivers for Android emulators. Follow your favourite creators on GitHub and remember which build worked for each game."
     },
     {
       "id": "aloyshf-retrodroid",
@@ -175451,7 +175457,8 @@
       "download_kind": "github-release",
       "android_ready_source": "release",
       "platform_families": [],
-      "subcategory": "frontend"
+      "subcategory": "frontend",
+      "summary": "An all-in-one libretro frontend for Android. One APK, fourteen systems, no in-app core downloads: every emulator core ships inside the app and is updated together with the app."
     },
     {
       "id": "netherfiles-revelations2android",
@@ -175513,7 +175520,8 @@
       "platform_families": [
         "microsoft"
       ],
-      "subcategory": "microsoft"
+      "subcategory": "microsoft",
+      "summary": "《生化危机：启示录 2》（Xbox 360）静态重编译到 Android ARM64，含全部章节与 DLC，需自备 Xbox 360 游戏文件。"
     },
     {
       "id": "alexandercorp287-the-suffering-android",
@@ -175617,7 +175625,8 @@
       "platform_families": [
         "microsoft"
       ],
-      "subcategory": "microsoft"
+      "subcategory": "microsoft",
+      "summary": "Unofficial Android arm64 port of *The Suffering* (Xbox, 2004, USA). Source code is published in this repository."
     },
     {
       "id": "messy-mess90-emusync",
@@ -175733,7 +175742,8 @@
       "download_kind": "github-release",
       "android_ready_source": "release",
       "platform_families": [],
-      "subcategory": "tool"
+      "subcategory": "tool",
+      "summary": "Wireless LAN emulator save sync for Android gaming handhelds (Peanuts, Eden, Azahar RF, Dolphin) with OTA updates."
     },
     {
       "id": "jonathanzair9-tenshi-launcher",
@@ -175821,7 +175831,8 @@
       "download_kind": "github-release",
       "android_ready_source": "release",
       "platform_families": [],
-      "subcategory": "frontend"
+      "subcategory": "frontend",
+      "summary": "Android 极简黑白风格游戏与模拟器启动器，支持手柄导航、3D 卡片与本地资料进度系统。"
     },
     {
       "id": "alexandercorp287-the-suffering2-android",
@@ -175939,7 +175950,8 @@
       "platform_families": [
         "microsoft"
       ],
-      "subcategory": "microsoft"
+      "subcategory": "microsoft",
+      "summary": "Unofficial Android arm64 port of The Suffering: Ties That Bind (Xbox, 2005, USA/Europe). Source code is published in this repository."
     },
     {
       "id": "prdnid-nsv3-android",
@@ -176057,7 +176069,8 @@
       "platform_families": [
         "microsoft"
       ],
-      "subcategory": "microsoft"
+      "subcategory": "microsoft",
+      "summary": "Port tidak resmi NBA Street V3 (Xbox) ke Android lewat rekompilasi statis. Dibangun dengan XboxXBE-Recomp, Vulkan, dan SDL3."
     },
     {
       "id": "victorgnw-moonfallcurse-android",
@@ -176153,7 +176166,8 @@
       "platform_families": [
         "nintendo"
       ],
-      "subcategory": "nintendo"
+      "subcategory": "nintendo",
+      "summary": "[!WARNING] This Android port is experimental. Development moved quickly, and playtesting has covered only the beginning of the story."
     },
     {
       "id": "customgpter-torusretrotv",
@@ -176241,7 +176255,8 @@
       "download_kind": "github-release",
       "android_ready_source": "release",
       "platform_families": [],
-      "subcategory": "multi"
+      "subcategory": "multi",
+      "summary": "Torus Retro TV turns an Android TV or Google TV into one home for eleven classic systems: NES, Super NES, Mega Drive (and Master System and Game Gear), Game Boy, Game Boy Color, Ga…"
     },
     {
       "id": "jsphgei-dot-moonlight-htpc",
@@ -176384,7 +176399,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "tool"
+      "subcategory": "tool",
+      "summary": "A fork of Moonlight for Android for streaming an emulator's screens to a phone from the HTPC suite, with its Sunshine fork."
     },
     {
       "id": "binamar-voltswf-android-architect",
@@ -176451,7 +176467,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "pc"
+      "subcategory": "pc",
+      "summary": "A standalone, zero-WebView native Android Flash emulator built on top of the open-source Ruffle Rust core (`ruffle_core` + `ruffle_render_wgpu`), C++20 JNI + Oboe (AAudio / OpenSL…"
     },
     {
       "id": "siki0721-galgame-hub",
@@ -176511,7 +176528,8 @@
       "download_kind": "github-release",
       "android_ready_source": "release",
       "platform_families": [],
-      "subcategory": "engine"
+      "subcategory": "engine",
+      "summary": "一个 Android 上的 Galgame 聚合启动器：导入压缩包后自动解压、识别游戏引擎，并优先用内置运行时直接启动；已经解压好的游戏目录也可以直接登记。"
     }
   ],
   "count": 987

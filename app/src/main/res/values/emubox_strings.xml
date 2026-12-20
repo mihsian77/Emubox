@@ -1334,4 +1334,22 @@ Continuing means you understand the above.</string>
     <string name="guide_fb_other_driver">Driver: pick the open-source driver for your GPU vendor (Adreno → Turnip, Mali → PanVK), or the vendor official driver</string>
     <string name="guide_fb_other_comp">Components: DXVK 2.x translates D3D9/10/11, VKD3D-Proton translates D3D12; install each as your game API needs</string>
     <string name="guide_fb_other_wine">Wine/Proton + Box64: Winlator runtime base; we suggest following the latest from each component source</string>
+    <string name="device_unavailable">N/A</string>
+    <string name="device_cpu_usage_fmt">%1$s %2$s × %3$d threads</string>
+    <string name="device_no_fmt_props3_note">%1$s:\nOnly 32-bit feature bits are listed; a high bit shown as — does not mean unsupported.</string>
+    <string name="show_translation">Translation</string>
+    <string name="driver_check_steps_suffix">; last step: %1$s</string>
+    <string name="driver_check_log_saved_fmt">Log saved: %1$s</string>
+    <string name="driver_check_log_failed_fmt">Failed to save log: %1$s</string>
+    <string name="driver_detect_steps_crashed_fmt">\nCrash step: %1$s</string>
+    <string name="driver_detect_steps_last_fmt">\nLast step: %1$s</string>
+    <string name="driver_detect_scores_kept">; benchmark result kept</string>
+    <string name="driver_detect_compare_selected">Selected (tap to remove)</string>
+    <string name="driver_detect_compare_add">Add to compare</string>
+    <string name="emulator_log_collapse">Collapse log</string>
+    <string name="emulator_log_expand">Expand full log</string>
+    <string name="emulator_all_vendors">All vendors</string>
+    <string name="emulator_days_update_fmt">%1$d d</string>
+    <string name="soc_max_freq_suffix"> · max %1$s</string>
+    <string name="soc_cores_fmt">%1$d cores</string>
 </resources>

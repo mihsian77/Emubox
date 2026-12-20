@@ -2025,7 +2025,7 @@ private fun WrapperCatalogSection(
                         }
                         // 译文/原文切换（记忆到条目级）
                         Text(
-                            if (useZh) "译文" else "原文",
+                            if (useZh) appString(R.string.show_translation) else appString(R.string.show_original),
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.primary,
                             modifier = Modifier

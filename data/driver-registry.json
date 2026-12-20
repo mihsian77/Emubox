@@ -1,6 +1,6 @@
 {
   "version": "1.1.2",
-  "updated_at": "2026-12-20T19:10:43Z",
+  "updated_at": "2026-12-20T21:08:06Z",
   "description": "EmuHub 驱动仓库注册表，按 GPU 厂商/架构/型号自动分类匹配",
   "repositories": [
     {
@@ -333,7 +333,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "ci",
-      "stars": 326,
+      "stars": 328,
       "description": "自动构建最新 Mesa Turnip，bleeding-edge",
       "notes": "CI 自动构建，最新但可能不稳定",
       "companion": [],
@@ -843,7 +843,7 @@
       "target_emulator": "winlator",
       "package_format": "zip",
       "maturity": "beta",
-      "stars": 288,
+      "stars": 287,
       "description": "Mali-G57 PanVK 驱动，D3D11+DXVK 2.x 已可用，专为 Winlator 调优",
       "notes": "G57 用户首选，需配合 FristOneRR-Wrapper",
       "companion": [
@@ -1251,7 +1251,7 @@
       "target_emulator": "generic",
       "package_format": "adpkg",
       "maturity": "experimental",
-      "stars": 127,
+      "stars": 128,
       "description": "JimVulkan 的 radv-xclipse：把 Mesa RADV 移植到三星 Xclipse GPU",
       "notes": "v1.6.0 2026-10-13；替代原 Matheus-TestUser1 停更仓库",
       "companion": [],
@@ -3568,10 +3568,10 @@
       "filters": {
         "default": []
       },
-      "updated_at": "2026-05-31T14:20:54Z",
-      "latest_tag": "Wine",
-      "latest_date": "2026-05-31T14:20:54Z",
-      "latest_body": "# Wine\n- wine-11.0-proton\n- wine-9.13-custom\n- wine-9.15-custom\n- wine-11.10-custom\n- wine-10.15-amd64"
+      "updated_at": "2026-06-01T05:45:09Z",
+      "latest_tag": "DXVK",
+      "latest_date": "2026-06-01T05:45:09Z",
+      "latest_body": "# DXVK\n- dxvk-2.6.2\n- dxvk-2.7.1"
     },
     {
       "id": "slaker222-wcp",
@@ -3738,10 +3738,10 @@
       "filters": {
         "default": []
       },
-      "updated_at": "2026-12-19T20:10:34Z",
-      "latest_tag": "proton-bleeding-edge-20261219",
-      "latest_date": "2026-12-19T20:10:34Z",
-      "latest_body": "# Proton Bleeding Edge WCP\n- **VERSION**: bleeding-edge-20261219\n- **AppID**: 1493710\n- **Compatibility**: Winlator (Bionic) & GameNative\n"
+      "updated_at": "2026-12-20T20:34:16Z",
+      "latest_tag": "proton-bleeding-edge-20261220",
+      "latest_date": "2026-12-20T20:34:16Z",
+      "latest_body": "# Proton Bleeding Edge WCP\n- **VERSION**: bleeding-edge-20261220\n- **AppID**: 1493710\n- **Compatibility**: Winlator (Bionic) & GameNative\n"
     },
     {
       "id": "proton-builder-vsc",
@@ -3846,10 +3846,10 @@
       "filters": {
         "default": []
       },
-      "updated_at": "2025-12-20T04:01:22Z",
-      "latest_tag": "Wine_txz",
-      "latest_date": "2025-12-20T04:01:22Z",
-      "latest_body": "Wine comprimido en tar-xz para la nueva versión de micewine"
+      "updated_at": "2025-11-25T21:39:18Z",
+      "latest_tag": "Dxvk_mali",
+      "latest_date": "2025-11-25T21:39:18Z",
+      "latest_body": "### Dxvk para gpu mali-xclipse-powervr\n\n_Dxvk_ _parcheados_ _para_ _solucionar_ _errores_ _gráficos,mejorar_ _el_ _rendimiento_ _etc_"
     },
     {
       "id": "micewine-box64",
@@ -3981,10 +3981,10 @@
       "filters": {
         "default": []
       },
-      "updated_at": "2026-12-20T00:44:17Z",
-      "latest_tag": "DroidDeck-Proton-11-19.4",
-      "latest_date": "2026-12-20T00:44:17Z",
-      "latest_body": "DroidDeck-Proton 11-19.4 for ARM64 (aarch64) Linux.\n\nInstall: extract into `compatibilitytools.d` and pick \"DroidDeck-Proton 11-19.4\" in Steam.\n\n| Pin | Value |\n|---|---|\n| GE-Proton (proton-ge-custom GE-Proton11-19) | `ba902ccae8f8a56cce149154490078c8f0b780be` |\n| Valve wine bleeding-edge | `7f082c6bc0fefc57c20b6081f65046a22ee8441e` |\n| CachyOS (cachyos-11.0-20261203-slr) wine | `cachyos_11.0_20261203/main` @ `2f5e30a7f25bdfebfff2f224f9aec2787f1b559e` |"
+      "updated_at": "2026-12-20T20:43:22Z",
+      "latest_tag": "DroidDeck-Proton-11-19.5",
+      "latest_date": "2026-12-20T20:43:22Z",
+      "latest_body": "DroidDeck-Proton 11-19.5 for ARM64 (aarch64) Linux.\n\nInstall: extract into `compatibilitytools.d` and pick \"DroidDeck-Proton 11-19.5\" in Steam.\n\n| Pin | Value |\n|---|---|\n| GE-Proton (proton-ge-custom GE-Proton11-19) | `ba902ccae8f8a56cce149154490078c8f0b780be` |\n| Valve wine bleeding-edge | `7f082c6bc0fefc57c20b6081f65046a22ee8441e` |\n| CachyOS (cachyos-11.0-20261203-slr) wine | `cachyos_11.0_20261203/main` @ `2f5e30a7f25bdfebfff2f224f9aec2787f1b559e` |"
     },
     {
       "id": "droiddeck-proton-banner",
@@ -4503,10 +4503,10 @@
           "nouveau"
         ]
       },
-      "updated_at": "2026-12-16T18:47:50Z",
-      "latest_tag": "v3.1.1-rc7",
-      "latest_date": "2026-12-16T18:47:50Z",
-      "latest_body": "Release v3.1.1-rc7: Multi-kernel DKMS package (Linux 6.18 – 7.3)"
+      "updated_at": "2026-10-04T19:25:53Z",
+      "latest_tag": "v2.1.0",
+      "latest_date": "2026-10-04T19:25:53Z",
+      "latest_body": "6.18.55 rebase, VRAM telemetry, battery cap, VBlank alignment. See CHANGELOG.md."
     },
     {
       "id": "mesa-for-android-container",
@@ -4535,10 +4535,10 @@
           "panvk"
         ]
       },
-      "updated_at": "2026-12-12T13:41:27Z",
-      "latest_tag": "panvk-27.0.0-devel-20261025-r1-amd64",
-      "latest_date": "2026-12-12T13:41:27Z",
-      "latest_body": "# [AMD64 BUILD] PanVK (kbase) 27.0.0-devel-20261025 Revision 1\n\n> [!NOTE]\n> This release provides PanVK (kbase) drivers for **AMD64**, for use in scenarios such as cross-architecture emulation. In the vast majority of cases, you should use the regular **ARM64** builds: <https://github.com/lfdevs/mesa-for-android-container/releases/tag/panvk-27.0.0-devel-20261025-r1>",
+      "updated_at": "2026-12-05T04:44:49Z",
+      "latest_tag": "panvk-27.0.0-devel-20261025-r1",
+      "latest_date": "2026-12-05T04:44:49Z",
+      "latest_body": "# PanVK (kbase) 27.0.0-devel-20261025 Revision 1\n\nThis release provides **PanVK (kbase)** drivers. Most of patches are from zenithblue-oss's repo: <https://github.com/zenithblue-oss/panvk-kbase-android/tree/cf70e02b918e1864cbcd746a7fefa57b96c673ce>\n\n**Credits:** <https://github.com/zenithblue-oss/panvk-kbase-android/tree/cf70e02b918e1864cbcd746a7fefa57b96c673ce#driver>\n\n## Changelog",
       "strict_filter": true
     },
     {
