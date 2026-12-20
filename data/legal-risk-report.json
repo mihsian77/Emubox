@@ -1,5 +1,5 @@
 {
-  "scanned": 970,
+  "scanned": 987,
   "tier_a": [
     {
       "id": "cherepavel-nfsu1-android",
@@ -16,6 +16,14 @@
       "needs_review": false,
       "byo_disclaimer": true,
       "hint": "《忍者神龟》1989 街机版移植，基于反编译工程，安卓包为压缩格式，需自备 MAME ROM。"
+    },
+    {
+      "id": "en-nagakiro-winlator-cmod-zh",
+      "class": "reverse-engineered",
+      "repo": "En-nagakiro/winlator-cmod-zh",
+      "needs_review": true,
+      "byo_disclaimer": false,
+      "hint": "Winlator CMOD 全中文定制版，适配 Android 16 并修复魅族机型闪退。"
     },
     {
       "id": "harbourmasters-ghostship",
@@ -66,6 +74,14 @@
       "hint": "HOI4 游戏数据与俄文模组打包（版权数据，使用者自担）。"
     },
     {
+      "id": "lapothecary-bloodborne-pc-vulkan",
+      "class": "reverse-engineered",
+      "repo": "lapothecary/bloodborne-pc-vulkan",
+      "needs_review": true,
+      "byo_disclaimer": false,
+      "hint": "《血源诅咒》Windows/Linux 优化 Vulkan 构建。"
+    },
+    {
       "id": "muffism-gta-vice-city-android-mods",
       "class": "game-data-pack",
       "repo": "muffism/gta-vice-city-android-mods",
@@ -112,6 +128,14 @@
       "needs_review": true,
       "byo_disclaimer": false,
       "hint": "Exagear 非官方改版，面向 Termux 与 PRoot 环境运行 x86 应用。"
+    },
+    {
+      "id": "sidihakim744-bot-recompdeck-mobile",
+      "class": "reverse-engineered",
+      "repo": "sidihakim744-bot/RecompDeck-Mobile",
+      "needs_review": false,
+      "byo_disclaimer": false,
+      "hint": "RecompDeck 重编译作品聚合安卓版。"
     }
   ],
   "tier_b": [
@@ -121,6 +145,13 @@
       "source": "github",
       "status": "active",
       "family": "eden"
+    },
+    {
+      "id": "anka-windows",
+      "repo": "eddizege/anka",
+      "source": "github",
+      "status": "active",
+      "family": "anka-windows"
     },
     {
       "id": "azahar-emu-azahar",
@@ -233,6 +264,13 @@
       "source": "gitea",
       "status": "active",
       "family": "kenji-nx-android-releases"
+    },
+    {
+      "id": "leredirect-redroid",
+      "repo": "leredirect/redroid",
+      "source": "github",
+      "status": "active",
+      "family": "leredirect-redroid"
     },
     {
       "id": "lime3ds-3ds",
@@ -429,6 +467,13 @@
       "source": "github",
       "status": "active",
       "family": "baruabee-azahar-rf-gp"
+    },
+    {
+      "id": "messy-mess90-emusync",
+      "repo": "Messy-Mess90/EmuSync",
+      "source": "github",
+      "status": "active",
+      "family": "messy-mess90-emusync"
     }
   ],
   "tier_c": [
