@@ -482,8 +482,8 @@ private fun WinlatorConfigRecsCard(deviceInfo: DeviceInfo?) {
                 else -> "Adreno $gpuModel"
             }
             Text(
-                if (matchIsExact) "当前 GPU：$gpuLabel · 本机型号配置"
-                else "当前 GPU：$gpuLabel · 暂无该型号数据，显示社区最热",
+                if (matchIsExact) appString(R.string.winlator_recs_gpu_match, gpuLabel)
+                else appString(R.string.winlator_recs_gpu_fallback, gpuLabel),
                 style = MaterialTheme.typography.labelLarge
             )
             Spacer(Modifier.height(8.dp))
@@ -517,7 +517,8 @@ private fun WinlatorConfigRecsCard(deviceInfo: DeviceInfo?) {
             }
             Spacer(Modifier.height(4.dp))
             Text(
-                if (matched == null) "当前 GPU 无独立统计，显示全库最热组合" else "数据来源：bannerlator-game-configs + Winlator-Mali-Community-Configs（自动聚合）",
+                if (matched == null) appString(R.string.winlator_recs_no_gpu_stats)
+                else appString(R.string.winlator_recs_source_note),
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )

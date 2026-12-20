@@ -80,7 +80,7 @@
     <string name="using_managed_catalog">Using EmuBox managed catalog</string>
     <string name="using_custom_catalog">Using custom catalog</string>
     <string name="winlator_config_recs_title">Config Recommendations (Community Heat)</string>
-    <string name="winlator_config_recs_desc">Aggregated from bannerlator-game-configs and Winlator-Mali-Community-Configs, ranked by GPU usage frequency</string>
+    <string name="winlator_config_recs_desc">Aggregated from bannerlator-game-configs and Winlator-Mali-Community-Configs; equal-weight upload samples, not a compatibility test</string>
     <string name="winlator_official_recs_title">Official Starting Point</string>
     <string name="match_drivers_by_device">Match drivers by device</string>
     <string name="match_drivers_by_device_desc">Only show GPU drivers compatible with this device. Turn off to list all available drivers.</string>
@@ -993,7 +993,7 @@ Continuing means you understand the above.</string>
     <string name="ranking_status_quiet">Quiet</string>
     <string name="ranking_status_archived">Archived</string>
     <string name="artifact_other_platforms">Other platforms: %1$d</string>
-    <string name="guide_combo_stats">%1$d community configs · %2$s%% share</string>
+    <string name="guide_combo_stats">%1$d uploads · %2$s%% share</string>
     <string name="guide_component_rec_title">Component recommendations (this device)</string>
     <string name="device_key_features">Key features</string>
     <string name="device_no_vulkan12">Device/driver reports no Vulkan 1.2+ features (old ROM or driver)</string>
@@ -1306,4 +1306,8 @@ Continuing means you understand the above.</string>
     <string name="driver_no_release_list">No release list; check the driver section</string>
     <string name="emulator_release_detail_online">Release details need network; open the repo page to see files first</string>
     <string name="runtime_bundle_subcount">%1$d sub-components</string>
+    <string name="winlator_recs_gpu_match">Current GPU: %1$s · matching your model</string>
+    <string name="winlator_recs_gpu_fallback">Current GPU: %1$s · no data for this model, showing community top</string>
+    <string name="winlator_recs_no_gpu_stats">No per-GPU stats for this device; showing overall top combos</string>
+    <string name="winlator_recs_source_note">Source: bannerlator-game-configs + Winlator-Mali-Community-Configs (auto-aggregated uploads, not a compatibility test)</string>
 </resources>

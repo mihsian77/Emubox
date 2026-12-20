@@ -39,10 +39,10 @@ def norm_gpu(s):
     if not s:
         return None
     s = str(s)
-    m = re.search(r'adreno[^\d]*(\d{2,4})', s, re.I)
+    m = re.search(r'adreno[^\d]*(\d{3,4})', s, re.I)
     if m:
         return 'Adreno-' + m.group(1)
-    m = re.search(r'(?:mali|immortalis)[\s-]*(g\d{1,3})', s, re.I)
+    m = re.search(r'(?:mali|immortalis)[\s-]*(g\d{1,3}(?:-ultra)?)', s, re.I)
     if m:
         return 'Mali-' + m.group(1).upper()
     m = re.search(r'xclipse\s*(\d{2,4})', s, re.I)
@@ -54,11 +54,35 @@ def norm_gpu(s):
     m = re.search(r'powervr.*?(ge\d{4}|bxm[-\w]*)', s, re.I)
     if m:
         return 'PowerVR-' + m.group(1).upper()
-    if 'adreno' in s.lower():
-        return 'Adreno'
-    if 'mali' in s.lower():
-        return 'Mali'
     return None
+
+
+# 组件版本别名归一：只做可判定的前缀/分隔符归一，不合并不同构建变体。
+def norm_comp(kind, value):
+    v = str(value or '').strip()
+    if not v:
+        return v
+    if kind == 'GPU':
+        # turnip-sdk36 / Turnip SDK 36 / Turnip_sdk36 → 同一写法
+        if re.match(r'(?i)^turnip[\s_-]*sdk[\s_-]*36$', v):
+            return 'turnip-sdk36'
+        # Turnip v26.x.y / turnip-26.x.y → Turnip 26.x.y；紧跟 R 序号统一为 -R#
+        m = re.match(r'(?i)^turnip[\s_-]*v?(\d+\.\d+\.\d+)(.*)$', v)
+        if m:
+            rest = m.group(2).strip()
+            if re.match(r'(?i)^[-_ ]?r\d+', rest):
+                rest = re.sub(r'(?i)^[-_ ]?', '-', rest, count=1)
+            return 'Turnip ' + m.group(1) + rest
+        return v
+    if kind == 'FEXCore':
+        # 去掉产品前缀，版本号在前（2508 / 2609-unix 等保持原样）
+        v = re.sub(r'(?i)^(?:fexcore|fex)[\s_-]*', '', v)
+        return v or str(value)
+    if kind in ('DXVK', 'VKD3D', 'Box64'):
+        v = re.sub(r'(?i)^' + kind.lower() + r'[-_ ]*', '', v)
+        v = re.sub(r'(?i)^v(?=\d)', '', v)
+        return v or str(value)
+    return v
 
 
 def walk_json(root):
@@ -93,7 +117,9 @@ def main():
         try:
             d = json.load(open(fp))
             gpu = norm_gpu(d.get('meta', {}).get('soc', ''))
-            comps = [(c.get('type', ''), c.get('name', '')) for c in d.get('components', [])]
+            comps = [('GPU' if c.get('type', '') == '显卡' else c.get('type', ''), c.get('name', ''))
+                     for c in d.get('components', [])]
+            comps = [(t, norm_comp(t, n)) for t, n in comps]
             key = json.dumps(sorted(comps), ensure_ascii=False)
             banner_cnt[gpu] += 1
             if gpu:
@@ -111,12 +137,13 @@ def main():
             gpu = norm_gpu(dev.get('gpu', '') if isinstance(dev, dict) else '')
             c = d.get('container', {})
             comps = [('Wine', c.get('wineVersion', '')), ('DxWrapper', c.get('dxwrapper', '')),
-                     ('Box64', c.get('box64Version', '')), ('FEX', c.get('fexcoreVersion', '')),
+                     ('Box64', norm_comp('Box64', c.get('box64Version', ''))),
+                     ('FEX', norm_comp('FEXCore', c.get('fexcoreVersion', ''))),
                      ('Driver', c.get('graphicsDriver', ''))]
             comps = [x for x in comps if x[1]]
             key = json.dumps(sorted(comps), ensure_ascii=False)
-            mali_cnt[gpu] += 1
-            if gpu:
+            if gpu and gpu.startswith('Mali-'):
+                mali_cnt[gpu] += 1
                 mali_by_gpu[gpu][key] += 1
         except Exception:
             pass
@@ -126,9 +153,9 @@ def main():
                  'share': round(v / sum(c.values()) * 100, 1)} for k, v in c.most_common(3)]
 
     out = {
-        "version": "1.2.0",
+        "version": "1.2.1",
         "updated_at": datetime.datetime.now().strftime('%Y-%m-%dT00:00:00Z'),
-        "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + Winlator-Mali-Community-Configs；官方层：入门配置指引）",
+        "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + Winlator-Mali-Community-Configs，按社区上传样本等权计数，非兼容性验证/成功率；官方层：入门配置指引）",
         "generated": True,
         "gpu_combos": {g: {'configs': banner_cnt[g], 'top': top3(c)}
                        for g, c in sorted(banner_by_gpu.items(), key=lambda x: -sum(x[1].values()))},
@@ -144,6 +171,7 @@ def main():
             out['official_recipes'] = recipes
     except Exception as e:
         print('warn: 未同步 official_recipes', e, file=sys.stderr)
+    assert all(k.startswith('Mali-') for k in out['mali_combos']), 'mali_combos 混入非 Mali 键'
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     save(OUT, out)
     print(f'OK  gpu={len(out["gpu_combos"])} mali={len(out["mali_combos"])} -> {OUT}')
