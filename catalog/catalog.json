@@ -25,8 +25,8 @@
           "Rutabaga"
         ]
       },
-      "updatedAt": 1797752782000,
-      "stars": 1539
+      "updatedAt": 1797781582000,
+      "stars": 1540
     },
     {
       "id": "whitebelyash",
@@ -48,7 +48,7 @@
           "stu_"
         ]
       },
-      "updatedAt": 1789796263000,
+      "updatedAt": 1789825063000,
       "stars": 510
     },
     {
@@ -66,7 +66,7 @@
           "Turnip"
         ]
       },
-      "updatedAt": 1794078993000,
+      "updatedAt": 1794107793000,
       "stars": 5236
     },
     {
@@ -87,7 +87,7 @@
           "turnip_mrpurple"
         ]
       },
-      "updatedAt": 1796987539000,
+      "updatedAt": 1797016339000,
       "stars": 1060
     },
     {
@@ -123,8 +123,8 @@
           "710-720-Test"
         ]
       },
-      "updatedAt": 1797764305000,
-      "stars": 328
+      "updatedAt": 1797793105000,
+      "stars": 329
     },
     {
       "id": "s1mptom",
@@ -145,7 +145,7 @@
           "Mesa"
         ]
       },
-      "updatedAt": 1779190837000,
+      "updatedAt": 1779219637000,
       "stars": 53
     },
     {
@@ -167,7 +167,7 @@
           "A81"
         ]
       },
-      "updatedAt": 1797519185000,
+      "updatedAt": 1797547985000,
       "stars": 2
     },
     {
@@ -189,7 +189,7 @@
           "Turnip"
         ]
       },
-      "updatedAt": 1797050926000,
+      "updatedAt": 1797079726000,
       "stars": 48
     },
     {
@@ -213,7 +213,7 @@
           "720"
         ]
       },
-      "updatedAt": 1796522927000,
+      "updatedAt": 1796551727000,
       "stars": 176
     },
     {
@@ -233,7 +233,7 @@
           "vulkan"
         ]
       },
-      "updatedAt": 1791576640000,
+      "updatedAt": 1791605440000,
       "stars": 58
     }
   ],
@@ -247,8 +247,8 @@
       "filters": [
         "Qualcomm"
       ],
-      "stars": 1539,
-      "updatedAt": 1797752782000
+      "stars": 1540,
+      "updatedAt": 1797781582000
     },
     {
       "id": "k11mch1-qualcomm",
@@ -261,7 +261,7 @@
         "Qualcomm"
       ],
       "stars": 5236,
-      "updatedAt": 1794078993000
+      "updatedAt": 1794107793000
     },
     {
       "id": "stevenmxz-collection",
@@ -272,7 +272,7 @@
       "filters": [],
       "stars": 23,
       "archived": true,
-      "updatedAt": 1767580565000
+      "updatedAt": 1767609365000
     }
   ],
   "componentSources": [
@@ -283,7 +283,7 @@
       "description": "WinNative 的 Windows 兼容组件包。",
       "experimental": false,
       "archived": true,
-      "updatedAt": 1795149191000
+      "updatedAt": 1795177991000
     },
     {
       "id": "xnick",
@@ -291,7 +291,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/nicholasx417/WinNative-Components/refs/heads/main/contents.json",
       "description": "WinNative 与 Winlator 的自动构建组件，含 Sarek 与 GPLAsync 分支。",
       "experimental": true,
-      "updatedAt": 1797738079000
+      "updatedAt": 1797766879000
     },
     {
       "id": "banner-components",
@@ -299,7 +299,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/The412Banner/winlator-contents/main/contents.json",
       "description": "Winlator 夜间构建的组件清单。",
       "experimental": true,
-      "updatedAt": 1797388332000
+      "updatedAt": 1797417132000
     },
     {
       "id": "ref4ik",
@@ -308,7 +308,7 @@
       "description": "AdrenoTools 组件合集，含 Wine、Box64、DXVK 等。",
       "experimental": true,
       "archived": false,
-      "updatedAt": 1769666196000
+      "updatedAt": 1769694996000
     },
     {
       "id": "arihany",
@@ -316,7 +316,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/Arihany/WinlatorWCPHub/refs/heads/main/pack.json",
       "description": "WCP 组件包合集，含 DXVK、FEXCore、VKD3D。",
       "experimental": true,
-      "updatedAt": 1797682068000
+      "updatedAt": 1797710868000
     },
     {
       "id": "stevenmxz-wcp",
@@ -324,7 +324,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/StevenMXZ/Winlator-Contents/main/contents.json",
       "description": "StevenMXZ 的 WCP 组件集，含 Wine、DXVK 等 Windows 兼容组件。",
       "experimental": false,
-      "updatedAt": 1796822996000
+      "updatedAt": 1796851796000
     }
   ]
 }
