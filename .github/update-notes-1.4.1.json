@@ -1,0 +1,6 @@
+[
+  {"type": "new", "text": "安装包瘦身：删掉 9.4MB 无人读的旧数据，包体明显变小"},
+  {"type": "new", "text": "配置推荐接入 bannerhub-game-configs 第三源，GPU 组合 63 个键、样本更全"},
+  {"type": "fix", "text": "驱动注册表修正混装仓库厂商错配（DroidDeck 拆 Mali PanVK / Xclipse RADV；过滤 amd64 包）"},
+  {"type": "fix", "text": "英文界面主路径与指南页补完；EmuReady 逐 SoC 兼容数据刷新到 12-20（166 SoC）"}
+]

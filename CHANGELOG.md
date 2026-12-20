@@ -2,6 +2,26 @@
 
 版本规则：正式版 `x.y.0`（y = 功能批次，定稿发布）；预发布**不编号**——每个功能批次只对应一条 `vx.y.0-pre` 的 Release，CI 每次构建移动 tag、覆盖 APK、刷新本文件对应段落的正文。本文件每个正式版一节，记录该批全部改动；预发布阶段持续往这一节里追加。
 
+## [1.4.1] - 2026-12-21
+
+### Added
+- 配置推荐（winlator-recipes 1.3.0）接入第三源 `bannerhub-game-configs`：19089 份配置 / 3135 个游戏（与 bannerlator 的 upload_token 零重叠），可用样本 14628 份；`gpu_combos` 52 → 63 键（Xclipse-950、Maleoon-920、Adreno-504/506/508/512/612、Mali-G310/G71、PowerVR-GE8300/GE8322 等），新增顶层 `source_counts`；`gpu_combos` / `mali_combos` / `official_recipes` 结构向后兼容
+- 发版后自动同步更新通道：`release.yml` 打 tag 构建后自动上传 `app-latest` 资产并写 `Emubox-releases/version.json`（pre/stable 双通道），客户端冷启动即提示更新（依赖 repo secret `RELEASES_TOKEN`）
+- EmuReady 逐 SoC 兼容数据纳入每日刷新（`refresh-emuready-soc.py`，此前未挂定时，数据停在 11-09）；11-09 → 12-20，160 → 166 个 SoC
+
+### Changed
+- 安装包瘦身：删除两份零引用过期内嵌资产（`assets/emulator-registry.json` 853 条、`emulator-index.json` 650 条，合计 9.4MB），包体从约 11MB 降到约 2MB 量级
+- 驱动注册表 `latest_tag` 改为按条目 filters 匹配选取（含原地重建按资产更新时间、非预发布优先），并过滤 amd64/x86_64-only 构建；`mesa-for-android-container` 的 latest 从 `panvk-…-r1-amd64` 回到 arm64 的 `panvk-…-r1`
+- 混装驱动仓库拆条并加严过滤：`droiddeck-nonadreno` 保留为 Mali PanVK（strict PanVK），新增 `droiddeck-radv-xclipse`（xclipse/rdna/radv，latest `radv-xclipse-1.9.0-test`）；`mesa-for-android-container` filters 由数组改为对象并 strict 收 panvk；驱动注册表 134 → 135 条
+- 配置聚合清理跨厂商键（`mali_combos` 只留 Mali 键，剔除 12 个 Adreno/Xclipse/PowerVR 残留键）与版本别名（FEXCore/DXVK/VKD3D/Box64/Turnip 写法归一，保留 unix/PPA/gplasync 等构建变体）；口径文案改为「社区上传等权样本、非兼容性验证/成功率」，界面改「样本占比 / uploads share」
+- 英文界面：内容说明类硬编码 185 处清零（D-87）+ 指南页 24 条（#35）+ if/else 硬编码 20 处（#36 部分），新增双语词条 18×2；芯片名英文化（SocResolver.socEnglishName：骁龙→Snapdragon、天玑→Dimensity 等 18 条）。驱动实测页与芯片页仍留约 100+ 条次级文案待译
+- 12-20 补收 18 条模拟器补一句话摘要（README 16 + About 2），摘要空白 27 → 9（官网无仓条目）
+
+### Fixed
+- 索引分片指针：无 detail 字段的条目（rupeex）不再指向不存在的分片，`build_index` 写 `detail_shard=-1`
+- 校验加固：`validate-registry` 拦 filters 非对象、strict_filter 非布尔、厂商/架构跨系、重复 id；`aggregate-recipes` 断言 `mali_combos` 不得混非 Mali 键
+- 外部审计修复（D-86）：8 条驱动源 repo 去 owner 前缀、panvk-jm-kirin 补 /releases 与厂商归一、maturity/gpu_arch 词表归一、删重复条 zfitness-driverscope-web、summary 补 625 条、norm_gpu 厂商前缀必填
+
 ## [1.4.0] - 2026-12-14
 
 ### Added
