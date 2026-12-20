@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-19T21:52:20Z",
+  "updated_at": "2026-12-20T10:58:14Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -174621,7 +174621,1898 @@
       "platform_families": [],
       "subcategory": "tool",
       "summary": "A fast, native Android Steam depot downloader & Steam Cloud save manager."
+    },
+    {
+      "id": "succubussix-winlator-bionic-glibc",
+      "name": "Winlator Bionic Glibc",
+      "name_zh": "Winlator Bionic Glibc（Succubussix）",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "succubussix-winlator-bionic-glibc",
+      "family_label": "Winlator Bionic Glibc",
+      "owner": "Succubussix",
+      "repo": "Succubussix/winlator-bionic-glibc",
+      "repo_url": "https://github.com/Succubussix/winlator-bionic-glibc",
+      "homepage": "",
+      "description": "Winlator bionic/glibc 分支，提供 bionic、Ludashi 构建 APK，在 Android 用 Wine 与 Box64 跑 Windows 应用。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "winlator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "archived",
+      "needs_review": false,
+      "method": "translation",
+      "stars": 191,
+      "pushed_at": "2025-06-23T11:12:14Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "仓库已归档停更，release 为预发布构建。",
+      "releases": [
+        {
+          "tag": "Adreno-Build",
+          "name": "Custom Adreno Build for Winlator Bionic ",
+          "date": "2025-06-19T18:08:18Z",
+          "body": "> Use [K11MCH1/AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers) instead.\n",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Turnip-25.2.0-S1-BIONIC.zip",
+              "size": 3237282,
+              "url": "https://github.com/Succubussix/winlator-bionic-glibc/releases/download/Adreno-Build/Turnip-25.2.0-S1-BIONIC.zip"
+            }
+          ]
+        },
+        {
+          "tag": "Custom-Build",
+          "name": "Custom Box64 Builds for Winlator Bionic",
+          "date": "2025-06-17T20:02:43Z",
+          "body": "# ⚠️ For `proton-9.0-x86_64` only!!\n\nFor some reason, I couldn't upload it as a `.wcp`, so I just renamed the extension to `.zip`—and it works.  \nYou can still download it and install it as content on **Bionic**:\n\n**Steps:**\n\n1. Open **Bionic**\n2. Go to `Contents` → `Box64` → `Install Content`\n3. Tap `OK`\n4. Select the file: `Box64-0.x.x-xxxxx.zip`\n",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "BOX64-0.3.7-1d9cbf1.zip",
+              "size": 3610535,
+              "url": "https://github.com/Succubussix/winlator-bionic-glibc/releases/download/Custom-Build/BOX64-0.3.7-1d9cbf1.zip"
+            },
+            {
+              "name": "box64-0.3.7-58f4cc3.zip",
+              "size": 3609222,
+              "url": "https://github.com/Succubussix/winlator-bionic-glibc/releases/download/Custom-Build/box64-0.3.7-58f4cc3.zip"
+            },
+            {
+              "name": "box64-0.3.7-f6d9caf.zip",
+              "size": 3651804,
+              "url": "https://github.com/Succubussix/winlator-bionic-glibc/releases/download/Custom-Build/box64-0.3.7-f6d9caf.zip"
+            }
+          ]
+        },
+        {
+          "tag": "just-bionic",
+          "name": "Just Bionic - No GLIBC",
+          "date": "2025-06-10T12:58:04Z",
+          "body": "# 🕷️ **About Gecko.**\n\nThe **automatic Gecko installation** on startup **might install** —  \n**But** you might still be prompted to install it when opening **`Internet Explorer`**. XD lol\n\n### ✅ To fix this:\n\n1. ~~Install **`VCREDIST`** from **`START → EXTRA → VCREDIST`**~~  \n   **(Fixed in v1.2 — no longer needed)**  \n2. Open **Internet Explorer** manually:  \n   **`START → PROGRAMS → Internet Explorer`**  \n3. Wait for the **Gecko installer prompt** to appear.  \n4. Accept the installation.  \n5. **Restart the container.**  \n6. Gecko should now work properly in your application.\n\n---\n\nThank you! :computer::sparkles:\n\n<details>\n  <summary>📜 Changelog – June 9-10, 2025 </summary>\n  \n## ✨ Major Changes\n\n- **Switched from Proton arm64ec to Proton with Box64**\n  - Migrated core compatibility layer to use Box64 instead of arm64ec-based Proton\n  - Updated relevant assets and presets to match the Box64 setup\n  - Made Box64 0.3.6fix the default version\n  - Re-enabled callret in performance and intermediate presets\n  - Added Box64 0.3.2 and updated other Box64 versions\n  - Updated Box64 contents to match new Winlator changes\n\n- **Initial handling of ARM64EC switching logic**",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "bionic-ludashi-1.5.2.apk",
+              "size": 919121370,
+              "url": "https://github.com/Succubussix/winlator-bionic-glibc/releases/download/just-bionic/bionic-ludashi-1.5.2.apk"
+            },
+            {
+              "name": "bionic-vanilla-1.5.2.apk",
+              "size": 919121306,
+              "url": "https://github.com/Succubussix/winlator-bionic-glibc/releases/download/just-bionic/bionic-vanilla-1.5.2.apk"
+            }
+          ]
+        },
+        {
+          "tag": "Personalize",
+          "name": "Test Build #5 (Build 5 / 5/8/2025)",
+          "date": "2025-04-12T07:45:01Z",
+          "body": "<details>\n  <summary>📜 Old Changelog</summary>\n\n## 🧪 Initial Test (Test Build #1)\n- 🧬 Based on @Pipetto-crypto (Bionic) & @coffincolors (GLIBC)\n- 🐛 Fixed crash when pressing \"?\" on certain Box64 presets (`maxcpu`, `weakbarrier`, `dirty`)\n- 🌙 Enabled **Dark Theme** by default\n- 🐞 [GLIBC] Fixed bug where games wouldn’t launch unless Turnip version was manually changed (didn't respect default)\n- ⚙️ Added extra default environment configs\n- ❌ ~~Added Unity Video CG Enc/Dec~~\n- 📦 Added Box64 versions: `0.3.4`, `0.3.5`\n- 🌱 Added Turnip `25.1.0.2`\n- 🎬 [GLIBC] Fixed Unity black screen during intros/cutscenes using `.mp4`\n\n## 📆 4/16/2025 (Test Build #2)\n- 🍷 [GLIBC] Updated Wine:  \n  - [`90be8cf`](https://github.com/brunodev85/wine-9.2-custom/commit/90be8cf803678b6f1955f1906bd3eb8cd5b65177)\n\n## 📆 4/24/2025 (Test Build #3)\n- 🐛 [Bionic] Fixed 32-bit app execution\n- 🛠️ [GLIBC] Fixed stuck graphic driver option\n- 🧪 Fixed Release build issues\n- 🖋️ Added fonts\n- 🧹 Cleaned up old dark mode implementation (1700+ lines!)\n- 🧠 Rewrote theme system for maintainability\n- 🧪 Added experimental GPU drivers: `710`, `720`\n\n## ⚠️ Some Fixes (Test Build #3 Fix 1)",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "app-release-vkd3d-ce-icon-no-cutout-06-05-25.apk",
+              "size": 726426245,
+              "url": "https://github.com/Succubussix/winlator-bionic-glibc/releases/download/Personalize/app-release-vkd3d-ce-icon-no-cutout-06-05-25.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "Adreno-Build",
+      "latest_date": "2025-06-19T18:08:18Z",
+      "latest_body": "> Use [K11MCH1/AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers) instead.\n",
+      "channel": "prerelease",
+      "latest_apk_name": "bionic-ludashi-1.5.2.apk",
+      "latest_apk_url": "https://github.com/Succubussix/winlator-bionic-glibc/releases/download/just-bionic/bionic-ludashi-1.5.2.apk",
+      "latest_apk_size": 919121370,
+      "latest_apk_tag": "just-bionic",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator"
+    },
+    {
+      "id": "mihsian77-emubox",
+      "name": "EmuBox",
+      "name_zh": "EmuBox（Windows 模拟环境工具箱）",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "mihsian77-emubox",
+      "family_label": "EmuBox",
+      "owner": "mihsian77",
+      "repo": "mihsian77/Emubox",
+      "repo_url": "https://github.com/mihsian77/Emubox",
+      "homepage": "",
+      "description": "安卓 Windows 模拟环境的驱动、组件与运行库下载管理器，按机型匹配 GPU 驱动，内置模拟器库与国内下载加速。",
+      "official": false,
+      "source": "github",
+      "kind": "frontend",
+      "runtime": "android-native",
+      "platforms": [
+        "multi"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": null,
+      "stars": 48,
+      "pushed_at": "2026-12-20T08:32:01Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v1.4.0",
+          "name": "EmuBox 1.4.0",
+          "date": "2026-12-14T07:47:09Z",
+          "body": "## EmuBox 1.4.0\n\n> 文中条目、平台与文件数量为发布当时的快照，发新版时按当前数据更新。\n> **1.4.0 发布快照（2026-12-14）**：模拟器条目 903 · 驱动注册表 134 条 · 资讯 300 · SoC 兼容表 160 · 图标 497 · 作者头像 715\n> **适用设备**：Android 9 及以上，arm64-v8a（64 位）。\n> 本版起只打 64 位包，安装包从上一版的 47 MB 降到约 11 MB（含 715 张作者头像与全部图标离线副本）；32 位机型（armeabi-v7a）没有对应安装包。\n\n这一版把分区重新排了一遍：每个分区一次只显示一块内容，顶部一条切换条；资讯从四个分区里收出来合成第 6 个底部入口；模拟器区补到三级筛选；驱动区首屏直接回答「我这台该装哪个」；详情页第一屏告诉你「这版到底给了什么」。\n\n### 界面与分区\n\n- 设备页新增「可玩库」子分区：按本机芯片 GPU 参考分（极客湾手机芯片 GPU 排行，骁龙 865 = 100）与物理内存，把 15 个平台分成「流畅 / 勉强 / 吃力」三档。顶部一条分布条给出整体比例和一句结论（「15 个平台跑得动，Nintendo Switch 差 111 分」）；每行收起时是「本机分 / 门槛 + 能力说明 + 一条按门槛填充的进度条」（刻度线即达标线，远超门槛与刚好过线一眼可分），点开补上流畅线 / 能玩线、同芯片社区报告与推荐模拟器，并可直接跳到库里该平台的项目。差一口气时页面末尾给一张「装 Turnip / PanVK 驱动」的卡片。分数优先用极客湾实测，缺的借同族变体，再按安兔兔 GPU 分保序回归折算（乘 0.85 保守系数，界面显示「≈」）；电视盒子与老款芯片共几十颗没有分数，如实标「无参考分」而不是猜\n- 每个分区改成「一屏一个子分区」：设备（概览 / 性能 / 可玩库）、驱动（全部 / 动态 / Turnip / 高通 / PanVK / Xclipse / Wrapper）、运行库、模拟器（项目 / 推荐 / 动态）、组件。原来所有模块竖排成一条长列表，资讯被压在最后，要看最底下那块得滑六七屏\n- 底部导航增加「资讯」：设备 / 组件 / 运行库 / 模拟器四处的资讯子分区全部撤掉，合成一个入口。同一份数据原来被四个页面各加载一次、切成四段，255 条里驱动类 44 条一条入口都没有\n- 驱动 / 组件 / 运行库三页标题下加一行「相关分区」，直接跳到另外两栏。在运行库列表里翻 DXVK（其实在组件区）这类找错门的情况，不用再回底部导航猜",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "EmuBox-1.4.0.apk",
+              "size": 11262953,
+              "url": "https://github.com/mihsian77/Emubox/releases/download/v1.4.0/EmuBox-1.4.0.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.3.0",
+          "name": "EmuBox 1.3.0",
+          "date": "2026-10-25T07:18:17Z",
+          "body": "## EmuBox 1.3.0\n\n- 模拟器区：补 Flycast / Dolphin MMJR2 VBI / MiceWine / Lemuroid / Vita3K / Cemu 官网链接\n- 模拟器区：Eden / Citron / Sumi / Kenji-NX / GameNative Performance 等 7 个仓库被封项目标注\"暂无可用下载\"\n- 模拟器区：图标改为项目 logo → 作者头像 → 首字母占位三级回退\n- GameNative 仓库修正为 utkarshdalal/GameNative\n- 运行库：组件卡加\"来源·XX\"链接（.NET→微软、VulkanRT→LunarG、PhysX→NVIDIA 等），按名称规则自动匹配\n- 资讯：模拟器新闻改分页（每页 8 条）\n- 跑分：清理 antutu 解析错位的 4 条脏数据，生成脚本加字母过滤\n- 组件捆绑包按钮移到组件区主页\n- 来源弹窗型号支持展开\n- 下载区删\"授权下载目录\"按钮，进下载库自动补扫\n- 升级建议改双条（同厂商首选 / 跨厂商次选）\n- 驱动区/wrapper 区：作者头像、Rutabaga 归类、WinXclipse release 过滤修复\n\n已知问题：\n- 自定义驱动实测仍失败（vktest 同款渲染测试）。native 层缺 adrenotools 用户内存导入，映射为空回落真驱动被杀\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "EmuBox-v1.3.0.apk",
+              "size": 49445279,
+              "url": "https://github.com/mihsian77/Emubox/releases/download/v1.3.0/EmuBox-v1.3.0.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.1.0",
+          "name": "EmuBox 1.1.0",
+          "date": "2026-10-22T11:26:16Z",
+          "body": "## EmuBox 1.1.0\n\n从 EmuHub-CN 独立更名的首个正式稳定版（包名 `com.emubox.app`，正式签名）。\n\n**新增**\n- 驱动专区 / 组件专区 / 运行库专区统一双列网格\n- 按设备匹配驱动推荐（厂商中文名 + 适配路线卡片）\n- 驱动实测采集（AdrenoTools 原生实例）与静态能力对比\n- 游戏支持评估（按驱动类型与 GPU 能力分级，标注非实测）\n- 代理加速节点自动选择 + 带宽测速\n- 下载管理：断点续传 / 自动重试 / 多线程 / 本地文件扫描\n- 每日 CI 刷新驱动与组件源元数据\n\n**修复**\n- 驱动源全量显示、来源切换闪退、下载路径与命名等历史问题\n\n> 说明：历史记录因清理非源码工作产物已重写，APK 构建产物与正式签名保持不变。",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "EmuBox-v1.1.0.apk",
+              "size": 48854210,
+              "url": "https://github.com/mihsian77/Emubox/releases/download/v1.1.0/EmuBox-v1.1.0.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.2.0",
+          "name": "EmuBox 1.2.0",
+          "date": "2026-10-22T11:25:55Z",
+          "body": "## EmuBox 1.2.0\n\n安卓模拟器驱动与组件仓库管理工具，专注 Winlator / GameHub / Eden 生态的驱动、组件、模拟器一站式发现与下载。\n\n## 本次更新亮点\n\n### 模拟器专区\n- 双社区数据源（emulator-ranking × Ranking-Emulators-Download）每小时自动同步，131 个模拟器项目全覆盖\n- 趋势榜、更新动态、版本对比、兼容矩阵、全局搜索\n- Switch 模拟器分类补全，GameHub 官方源与多种下载方式\n\n### 驱动专区\n- 44+ 驱动仓库全量接入，Turnip / PanVK / 高通提取三区划分\n- 组件 Turnip（Rutabaga WCP 构建）并入驱动专区 Turnip 分区，与驱动仓库统一管理\n- 按设备匹配推荐（开关可关闭）：骁龙用户默认隐藏 PanVK 分区，Mali 用户默认隐藏 Turnip 分区\n- 每个仓库标注更新时间（按 releases 计算）、星标、适用处理器型号\n\n### 组件专区\n- 6 大组件源自动同步（Wine / Proton / DXVK / VKD3D / FEXCore / WOWBox64 等）\n- 来源级捆绑下载：一键下载某来源的特色组件包\n- 发布日志按官方段落分类展示，可按兴趣自选\n\n### 设备页\n- SOC / 处理器显示修复为厂商中文全名（高通骁龙、联发科天玑、三星 Exynos 等），大小写不敏感兜底\n- 厂商专属图标徽章（文字+品牌色，避免版权风险）\n- 设备型号、GPU 归类、Android 版本、内存等完整展示\n\n### 指南\n- 驱动指南 / 组件指南主题按当前设备 GPU 自动排序（Adreno→Turnip 优先，Mali→PanVK 优先）\n- 设备指南补组件类型推荐（按 GPU + 官方发布日志要点）\n- 社区配置热度聚合（两社区配置源，按 GPU 型号精确匹配热度 TOP3，无该型号数据时回退社区最热，远程自动刷新）\n\n### 驱动检测\n- AdrenoTools 实测：以模拟器同款加载路径（namespace 绕过+GPU 映射）在 App 内采集驱动能力（实例/设备扩展、设备属性），fork 子进程隔离崩溃不影响 App\n- 驱动 meta 信息（说明、类型标注）+ 关键扩展缺失提示（DXVK/VKD3D 转译依赖对照）\n- 游戏支持静态评估（基于驱动能力，非实测运行，已标注）\n- 系统硬件跑分（带宽/拷贝/计算）作为硬件底力参考；自定义驱动跑分受 App 容器系统限制，以模拟器内实测为准\n\n### 下载与加速\n- MirrorHub 多节点加速，自动选择最快节点\n- 断点续传 + 自动重试 + 多线程下载\n- 下载分类子文件夹 + 自定义目录\n\n## 修复",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "EmuBox-v1.2.0.apk",
+              "size": 48926850,
+              "url": "https://github.com/mihsian77/Emubox/releases/download/v1.2.0/EmuBox-v1.2.0.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.4.0",
+      "latest_date": "2026-12-14T07:47:09Z",
+      "latest_body": "## EmuBox 1.4.0\n\n> 文中条目、平台与文件数量为发布当时的快照，发新版时按当前数据更新。\n> **1.4.0 发布快照（2026-12-14）**：模拟器条目 903 · 驱动注册表 134 条 · 资讯 300 · SoC 兼容表 160 · 图标 497 · 作者头像 715\n> **适用设备**：Android 9 及以上，arm64-v8a（64 位）。\n> 本版起只打 64 位包，安装包从上一版的 47 MB 降到约 11 MB（含 715 张作者头像与全部图标离线副本）；32 位机型（armeabi-v7a）没有对应安装包。\n\n这一版把分区重新排了一遍：每个分区一次只显示一块内容，顶部一条切换条；资讯从四个分区里收出来合成第 6 个底部入口；模拟器区补到三级筛选；驱动区首屏直接回答「我这台该装哪个」；详情页第一屏告诉你「这版到底给了什么」。\n\n### 界面与分区\n\n- 设备页新增「可玩库」子分区：按本机芯片 GPU 参考分（极客湾手机芯片 GPU 排行，骁龙 865 = 100）与物理内存，把 15 个平台分成「流畅 / 勉强 / 吃力」三档。顶部一条分布条给出整体比例和一句结论（「15 个平台跑得动，Nintendo Switch 差 111 分」）；每行收起时是「本机分 / 门槛 + 能力说明 + 一条按门槛填充的进度条」（刻度线即达标线，远超门槛与刚好过线一眼可分），点开补上流畅线 / 能玩线、同芯片社区报告与推荐模拟器，并可直接跳到库里该平台的项目。差一口气时页面末尾给一张「装 Turnip / PanVK 驱动」的卡片。分数优先用极客湾实测，缺的借同族变体，再按安兔兔 GPU 分保序回归折算（乘 0.85 保守系数，界面显示「≈」）；电视盒子与老款芯片共几十颗没有分数，如实标「无参考分」而不是猜\n- 每个分区改成「一屏一个子分区」：设备（概览 / 性能 / 可玩库）、驱动（全部 / 动态 / Turnip / 高通 / PanVK / Xclipse / Wrapper）、运行库、模拟器（项目 / 推荐 / 动态）、组件。原来所有模块竖排成一条长列表，资讯被压在最后，要看最底下那块得滑六七屏\n- 底部导航增加「资讯」：设备 / 组件 / 运行库 / 模拟器四处的资讯子分区全部撤掉，合成一个入口。同一份数据原来被四个页面各加载一次、切成四段，255 条里驱动类 44 条一条入口都没有\n- 驱动 / 组件 / 运行库三页标题下加一行「相关分区」，直接跳到另外两栏。在运行库列表里翻 DXVK（其实在组件区）这类找错门的情况，不用再回底部导航猜",
+      "channel": "stable",
+      "latest_apk_name": "EmuBox-1.4.0.apk",
+      "latest_apk_url": "https://github.com/mihsian77/Emubox/releases/download/v1.4.0/EmuBox-1.4.0.apk",
+      "latest_apk_size": 11262953,
+      "latest_apk_tag": "v1.4.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "frontend"
+    },
+    {
+      "id": "emucnmod-winlator-cn",
+      "name": "Winlator CN Mod",
+      "name_zh": "Winlator 中文修改版（emuCNmod）",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "emucnmod-winlator-cn",
+      "family_label": "Winlator CN Mod",
+      "owner": "emuCNmod",
+      "repo": "emuCNmod/winlator-CN",
+      "repo_url": "https://github.com/emuCNmod/winlator-CN",
+      "homepage": "",
+      "description": "Winlator 6.0/5.1 中文修改版，提供 6.0fixmod、5.1.0fix6 等整合 APK，内置中文界面与常用组件。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "winlator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "stale",
+      "needs_review": false,
+      "method": "translation",
+      "stars": 31,
+      "pushed_at": "2024-03-30T11:58:19Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "2024 年停更的老分支。",
+      "releases": [
+        {
+          "tag": "5.1.0fix6",
+          "name": "",
+          "date": "2024-03-30T07:53:47Z",
+          "body": "理论上兼容好过6.0！等待作者6.1吧\n修复无法切换手柄控制器\n删除部分变量，解决游戏卡死\nobb使用fix4的！也可以在线安装！有可能需要vpn\n添加24.0.2驱动，适合通用，修复a7xx花屏\n添加新box！\n尝试修复控制器\n添加dxvk2.3.1\n修复部分已知bug\n",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "winlator5.1.0fix6.1.apk",
+              "size": 105168007,
+              "url": "https://github.com/emuCNmod/winlator-CN/releases/download/5.1.0fix6/winlator5.1.0fix6.1.apk"
+            },
+            {
+              "name": "winlator5.1.0fix6.1_clone.apk",
+              "size": 105168009,
+              "url": "https://github.com/emuCNmod/winlator-CN/releases/download/5.1.0fix6/winlator5.1.0fix6.1_clone.apk"
+            }
+          ]
+        },
+        {
+          "tag": "6.0fixmod",
+          "name": "",
+          "date": "2024-03-29T14:02:28Z",
+          "body": "修复内容:\n修复2.3.1安装后不生效的问题\n修复驱动v5文件丢失的问题\n修复新装其他wine没有菜单的问题\n修复其他\n目前屏幕旋转依旧没修复！",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Winlator_6.0fixmod-clone.apk",
+              "size": 904405346,
+              "url": "https://github.com/emuCNmod/winlator-CN/releases/download/6.0fixmod/Winlator_6.0fixmod-clone.apk"
+            },
+            {
+              "name": "Winlator_6.0fixmod.apk",
+              "size": 904405348,
+              "url": "https://github.com/emuCNmod/winlator-CN/releases/download/6.0fixmod/Winlator_6.0fixmod.apk"
+            },
+            {
+              "name": "Winlator_6.0fixmodAndro2.apk",
+              "size": 904405346,
+              "url": "https://github.com/emuCNmod/winlator-CN/releases/download/6.0fixmod/Winlator_6.0fixmodAndro2.apk"
+            }
+          ]
+        },
+        {
+          "tag": "5.1.0fix4mod",
+          "name": "",
+          "date": "2024-03-17T04:08:33Z",
+          "body": "   5.1.0fix4更新内容\n   \n   1-默认a6xx驱动！需要其他的请自己更换，！\n   \n   2-修复gta5内存爆了的问题！\n   \n   3-新增部分变量。修复部分闪屏问题！请自测！有些可能需要关闭dri3或者(sw改成sw，速度可能会慢！\n   \n   4-数据包可以直接下载，链接是afeimod的obb，非官方obb！有时可能需要v！\n   \n   5-其他修复！",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "main.5.com.winlator.obb",
+              "size": 991586287,
+              "url": "https://github.com/emuCNmod/winlator-CN/releases/download/5.1.0fix4mod/main.5.com.winlator.obb"
+            },
+            {
+              "name": "Winlator5.1.0fix4.apk",
+              "size": 111652060,
+              "url": "https://github.com/emuCNmod/winlator-CN/releases/download/5.1.0fix4mod/Winlator5.1.0fix4.apk"
+            },
+            {
+              "name": "Winlator5.1.0fix4anbench2.apk",
+              "size": 111652058,
+              "url": "https://github.com/emuCNmod/winlator-CN/releases/download/5.1.0fix4mod/Winlator5.1.0fix4anbench2.apk"
+            },
+            {
+              "name": "Winlator5.1.0fix4Antutu.apk",
+              "size": 111652060,
+              "url": "https://github.com/emuCNmod/winlator-CN/releases/download/5.1.0fix4mod/Winlator5.1.0fix4Antutu.apk"
+            },
+            {
+              "name": "Winlator5.1.0fix4Ludashi.apk",
+              "size": 111652062,
+              "url": "https://github.com/emuCNmod/winlator-CN/releases/download/5.1.0fix4mod/Winlator5.1.0fix4Ludashi.apk"
+            },
+            {
+              "name": "Winlator5.1.0fix4LudashiAI.apk",
+              "size": 111652060,
+              "url": "https://github.com/emuCNmod/winlator-CN/releases/download/5.1.0fix4mod/Winlator5.1.0fix4LudashiAI.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "5.1.0fix6",
+      "latest_date": "2024-03-30T07:53:47Z",
+      "latest_body": "理论上兼容好过6.0！等待作者6.1吧\n修复无法切换手柄控制器\n删除部分变量，解决游戏卡死\nobb使用fix4的！也可以在线安装！有可能需要vpn\n添加24.0.2驱动，适合通用，修复a7xx花屏\n添加新box！\n尝试修复控制器\n添加dxvk2.3.1\n修复部分已知bug\n",
+      "channel": "prerelease",
+      "latest_apk_name": "winlator5.1.0fix6.1.apk",
+      "latest_apk_url": "https://github.com/emuCNmod/winlator-CN/releases/download/5.1.0fix6/winlator5.1.0fix6.1.apk",
+      "latest_apk_size": 105168007,
+      "latest_apk_tag": "5.1.0fix6",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator"
+    },
+    {
+      "id": "nznmc-galaether",
+      "name": "GalAether",
+      "name_zh": "GalAether（视觉小说游戏库）",
+      "category": "视觉小说引擎",
+      "section": "vn-engine",
+      "family": "nznmc-galaether",
+      "family_label": "GalAether",
+      "owner": "NZNMC",
+      "repo": "NZNMC/GalAether",
+      "repo_url": "https://github.com/NZNMC/GalAether",
+      "homepage": "",
+      "description": "Android 视觉小说游戏库与聚合启动器，支持内置引擎或 Winlator 运行本地游戏、对白嵌字翻译与存档分支管理。",
+      "official": false,
+      "source": "github",
+      "kind": "engine",
+      "runtime": "android-native",
+      "platforms": [
+        "visual-novel"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "engine",
+      "stars": 26,
+      "pushed_at": "2026-12-20T07:33:56Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v1.8.1",
+          "name": "GalAether 1.8.1",
+          "date": "2026-12-20T07:16:41Z",
+          "body": "## 游戏内操作\n\n- 安卓引擎里点右侧小钟，选择「退出游戏」。退出前请先在游戏中存档，收起工具后仍可点小钟重新打开。\n- 新增嵌字翻译，适用于 RPG Maker MV/MZ、Tyrano 的标准对白和部分文字选项。支持本机词典、系统日中翻译及自选在线服务。PC 模式和吉里吉里可使用看图翻译。\n- 新增游戏空间、存档快照、分支记录、文件检查和存档接力。快照仅备份已识别的存档文件，无法恢复未存档的剧情。\n\n## 启动与更新\n\n- 改进电脑模式启动和 EXE 选择，吉里吉里支持手动指定 XP3。遇到启动问题可到游戏库试用「兼容性助手」。\n- 完成引导后，每次启动自动检查新版本。可选「稍后」或「跳过此版本」，确认后才下载。隐私说明已更新，首次打开需要重新确认。\n- 调整首页配色和游戏库运行设置，改进资源搜索及下载恢复。\n\n## 使用提示\n\n请下载 **GalAether-1.8.1.apk**，支持 Android 8.0 及以上的 ARM64 设备。从 1.8 升级可直接覆盖安装，建议先另存重要存档。系统翻译取决于设备是否提供模型。在线翻译需自己配置服务，可能收费。游戏兼容性和存档位置因作品而异。\n\n[游戏空间与翻译说明](https://github.com/NZNMC/GalAether/blob/v1.8.1/docs/GAME_SPACE.md) · [Windows 存档接力工具](https://github.com/NZNMC/GalAether/blob/v1.8.1/tools/GalAetherRelay.pyw) · [词典示例](https://github.com/NZNMC/GalAether/blob/v1.8.1/docs/GalAether-嵌字词典示例.json)\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "GalAether-1.8.1.apk",
+              "size": 101164590,
+              "url": "https://github.com/NZNMC/GalAether/releases/download/v1.8.1/GalAether-1.8.1.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.8",
+          "name": "GalAether 1.8",
+          "date": "2026-12-19T18:59:13Z",
+          "body": "**Android 8.0+ · ARM64 · 96.36 MiB**\n\n请下载下方 Assets 中的 `GalAether-1.8.apk`。已安装官方 1.7.7 的用户可以直接覆盖更新。应用不含游戏本体。\n\n### 游戏库与游玩\n\n- 新增回坑手账，记录路线、存档编号、上次剧情和下次要做的事。\n- 可以为每款游戏指定 Windows 启动程序，支持进入子目录和恢复自动选择。自动选择优先匹配游戏名与配套文件，跳过常见卸载器、工具和引擎宿主。\n- 电脑模式右下角新增控制菜单入口，支持手柄阅读操作、切换画面模式和按游戏保存图形设置。\n- 调整 VirGL、Gladio 和窗口刷新，修复部分画面没有更新的问题。补充 RealLive 和 Siglus 游戏识别。\n\n### 发现与下载\n\n- 新增安卓游戏和移植资讯入口，优化发售日历、分类浏览、别名检索和资源匹配。\n- 后台下载支持断网等待、断点续传和待下载任务恢复。应用更新与 PC 运行包增加加速线路及回退。\n\n### 界面与操作\n\n- 调整首页、发现、游戏库、设置和横屏布局，游戏库默认使用单行列表。\n- 普通悬浮底栏和发现页支持按住滑动。优化液态玻璃、主题取色和动画，页面与组件大小支持图形预览。\n\n### 使用提示\n\nPC 游戏的兼容性取决于作品、素材完整性和设备。遇到黑屏请先确认 EXE，再尝试右下角菜单里的图形模式。[查看排查步骤](https://github.com/NZNMC/GalAether/blob/v1.8/docs/GUIDE.md#black-screen)\n\n[使用指南](https://github.com/NZNMC/GalAether/blob/v1.8/docs/GUIDE.md) · [反馈问题](https://github.com/NZNMC/GalAether/issues/new/choose) · [版本对比](https://github.com/NZNMC/GalAether/compare/v1.7.7...v1.8)\n\nSHA-256\n\n`ee74907552b9ce571d6a4596c88fa5ffeac297a303195b2277c4e203f233e8c6`\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "GalAether-1.8.apk",
+              "size": 101044251,
+              "url": "https://github.com/NZNMC/GalAether/releases/download/v1.8/GalAether-1.8.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.7.7",
+          "name": "GalAether 1.7.7",
+          "date": "2026-12-15T15:21:00Z",
+          "body": "## GalAether 1.7.7\n\n### 电脑（PC）游戏\n- **一键即玩**：内置 Winlator，安卓引擎打不开的游戏，失败页面可以直接选「用电脑模式运行」。\n- **游戏语言**：默认日语，每个游戏可以单独改成简体中文、繁体中文、英语或韩语。修复了部分游戏黑屏、乱码和方块字。\n- **画面居中 / 缩放**：游戏窗口不在正中间时，可以在游戏设置或游戏内菜单里开启「居中缩放」。\n- 默认渲染方式改为 WineD3D，兼容性更好。\n\n### 体验优化\n- **安装包更小**：从约 109 MB 减到约 96 MB。功能和界面都没有删减，压缩是无损的。\n- **更流畅**：启动更快，液态玻璃等界面的绘制更省资源。\n- **新图标**：换成全新的 B 图标。\n\n### 说明\n- 只支持 arm64，Android 9 – 16\n- 电脑模式基于 Winlator（brunodev85/winlator-app），GPL-2.0 许可证。修改过的源码在本仓库的 winlator/ 目录，改动见 WINLATOR_CHANGES.md。\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "GalAether-1.7.7.apk",
+              "size": 100836557,
+              "url": "https://github.com/NZNMC/GalAether/releases/download/v1.7.7/GalAether-1.7.7.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.7.5",
+          "name": "GalAether 1.7.5",
+          "date": "2026-12-15T04:52:51Z",
+          "body": "## GalAether 1.7.5\n\n### 修复与改进\n- **电脑（PC）游戏**：游戏库里每个游戏都可以设置「运行方式」：自动 / 安卓引擎 / 电脑模式。安卓引擎认不出、但文件夹里有 .exe 的游戏，会询问是否改用电脑模式运行，并可以记住选择。\n- **ONS 游戏黑屏**：启动前会检查素材包是否齐全。如果只剩脚本、缺少 arc.nsa 等素材包，会直接提示「资源不完整」，不再打开后一直黑屏。\n- **下载归属**：在某个游戏页面下载了别的游戏的资源，游戏库现在能识别出正确的游戏；认错时可以长按选择「改成正确的游戏」。\n- **首页精品区**：卡片和详情页的标题、全年龄 / R18 标签保持一致。\n- **本地导入**：改进游戏识别。\n- **启动失败提示**：改成更容易看懂的说明，并告诉你可以怎么解决。\n\n### 说明\n- 仅支持 arm64，Android 9 – 16\n- 安装包约 109 MB",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "GalAether-1.7.5.apk",
+              "size": 114549763,
+              "url": "https://github.com/NZNMC/GalAether/releases/download/v1.7.5/GalAether-1.7.5.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.7.4",
+          "name": "GalAether 1.7.4 — 内置 Winlator，PC 游戏支持",
+          "date": "2026-12-15T02:26:41Z",
+          "body": "GalAether 1.7.4\n\n新功能\n- 内置 Winlator（LGPL-2.1），支持 PC（Windows）游戏：首次开始游戏时按提示下载 PC 运行包（约 115 MB）\n- 设置页新增「PC 运行包」：下载 / 检查 / 删除\n- 游戏库一键扫描多个目录\n- 压缩包游戏（7z 等）新增「解压」按钮，解压有进度与完成通知\n- 下载目录设置现在会真正生效\n\n已知问题（下个版本修复）\n- 部分 PC 游戏可能启动失败\n- 部分本地导入的 ONS 游戏可能黑屏\n\n安装包：仅 arm64-v8a，支持安卓 9 及以上\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "GalAether-1.7.4.apk",
+              "size": 114516999,
+              "url": "https://github.com/NZNMC/GalAether/releases/download/v1.7.4/GalAether-1.7.4.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.8.1",
+      "latest_date": "2026-12-20T07:16:41Z",
+      "latest_body": "## 游戏内操作\n\n- 安卓引擎里点右侧小钟，选择「退出游戏」。退出前请先在游戏中存档，收起工具后仍可点小钟重新打开。\n- 新增嵌字翻译，适用于 RPG Maker MV/MZ、Tyrano 的标准对白和部分文字选项。支持本机词典、系统日中翻译及自选在线服务。PC 模式和吉里吉里可使用看图翻译。\n- 新增游戏空间、存档快照、分支记录、文件检查和存档接力。快照仅备份已识别的存档文件，无法恢复未存档的剧情。\n\n## 启动与更新\n\n- 改进电脑模式启动和 EXE 选择，吉里吉里支持手动指定 XP3。遇到启动问题可到游戏库试用「兼容性助手」。\n- 完成引导后，每次启动自动检查新版本。可选「稍后」或「跳过此版本」，确认后才下载。隐私说明已更新，首次打开需要重新确认。\n- 调整首页配色和游戏库运行设置，改进资源搜索及下载恢复。\n\n## 使用提示\n\n请下载 **GalAether-1.8.1.apk**，支持 Android 8.0 及以上的 ARM64 设备。从 1.8 升级可直接覆盖安装，建议先另存重要存档。系统翻译取决于设备是否提供模型。在线翻译需自己配置服务，可能收费。游戏兼容性和存档位置因作品而异。\n\n[游戏空间与翻译说明](https://github.com/NZNMC/GalAether/blob/v1.8.1/docs/GAME_SPACE.md) · [Windows 存档接力工具](https://github.com/NZNMC/GalAether/blob/v1.8.1/tools/GalAetherRelay.pyw) · [词典示例](https://github.com/NZNMC/GalAether/blob/v1.8.1/docs/GalAether-嵌字词典示例.json)\n",
+      "channel": "stable",
+      "latest_apk_name": "GalAether-1.8.1.apk",
+      "latest_apk_url": "https://github.com/NZNMC/GalAether/releases/download/v1.8.1/GalAether-1.8.1.apk",
+      "latest_apk_size": 101164590,
+      "latest_apk_tag": "v1.8.1",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "engine"
+    },
+    {
+      "id": "cm586x-re1-remake-recomp-android",
+      "name": "RE1-Remake-Recomp-Android",
+      "name_zh": "《生化危机 HD 重制版》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "cm586x-re1-remake-recomp-android",
+      "family_label": "RE1-Remake-Recomp-Android",
+      "owner": "CM586x",
+      "repo": "CM586x/RE1-Remake-Recomp-Android",
+      "repo_url": "https://github.com/CM586x/RE1-Remake-Recomp-Android",
+      "homepage": "",
+      "description": "《生化危机 HD 重制版》（Steam/GOG PC 版）的安卓 ARM64 静态重编译，Vulkan 渲染，需自备正版 PC 游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 17,
+      "pushed_at": "2026-12-19T10:46:10Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "需自备 Steam/GOG 正版 PC 文件（BYO）。",
+      "releases": [
+        {
+          "tag": "v0.1-beta",
+          "name": "RE1 HD Remaster Recomp Android v0.1-beta (Steam + GOG)",
+          "date": "2026-12-19T10:46:11Z",
+          "body": "## First Public Beta (`v0.1-beta`) — Unified Steam + GOG Android APK\n\n> **Note:** This is an unofficial community port (built with extensive AI assistance). You must supply your own legal PC copy of **Resident Evil HD Remaster** (`bhd.exe` + `nativePC/`). No game files are included.\n\n### Supported Official PC Versions ONLY\nAuto-detected on-device by this single APK (cracked/repacked/modified builds are not supported):\n- **Official Steam PC Build:** Latest Steam release — Build `24426527` / Manifest `6699874012183562949` (`v1.1.0`)\n- **Official GOG.com DRM-Free Build:** `gameId 1999933307` / `buildId 59009469064206917`\n\n### Highlights\n- **100% On-Device Setup (No PC tools required):** Copy `bhd.exe` and `nativePC/` to a folder on your phone, select it in the app, and first launch automatically verifies/unwraps `bhd.exe` and converts all 3,152 shaders to Vulkan SPIR-V.\n- **Native ARM64 Vulkan Renderer:** Mobile TBDR optimizations, persistent pipeline caching, Adreno lighting/shadow fixes, and AAudio + FFmpeg FMV playback (both Steam XAudio 2.9 and GOG XAudio 2.7).",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "RE1Recomp-arm64.apk",
+              "size": 103703826,
+              "url": "https://github.com/CM586x/RE1-Remake-Recomp-Android/releases/download/v0.1-beta/RE1Recomp-arm64.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.1-beta",
+      "latest_date": "2026-12-19T10:46:11Z",
+      "latest_body": "## First Public Beta (`v0.1-beta`) — Unified Steam + GOG Android APK\n\n> **Note:** This is an unofficial community port (built with extensive AI assistance). You must supply your own legal PC copy of **Resident Evil HD Remaster** (`bhd.exe` + `nativePC/`). No game files are included.\n\n### Supported Official PC Versions ONLY\nAuto-detected on-device by this single APK (cracked/repacked/modified builds are not supported):\n- **Official Steam PC Build:** Latest Steam release — Build `24426527` / Manifest `6699874012183562949` (`v1.1.0`)\n- **Official GOG.com DRM-Free Build:** `gameId 1999933307` / `buildId 59009469064206917`\n\n### Highlights\n- **100% On-Device Setup (No PC tools required):** Copy `bhd.exe` and `nativePC/` to a folder on your phone, select it in the app, and first launch automatically verifies/unwraps `bhd.exe` and converts all 3,152 shaders to Vulkan SPIR-V.\n- **Native ARM64 Vulkan Renderer:** Mobile TBDR optimizations, persistent pipeline caching, Adreno lighting/shadow fixes, and AAudio + FFmpeg FMV playback (both Steam XAudio 2.9 and GOG XAudio 2.7).",
+      "channel": "stable",
+      "latest_apk_name": "RE1Recomp-arm64.apk",
+      "latest_apk_url": "https://github.com/CM586x/RE1-Remake-Recomp-Android/releases/download/v0.1-beta/RE1Recomp-arm64.apk",
+      "latest_apk_size": 103703826,
+      "latest_apk_tag": "v0.1-beta",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "pc"
+    },
+    {
+      "id": "chosen-man-driver-driver",
+      "name": "Driver Driver",
+      "name_zh": "Driver Driver（GPU 驱动管理器）",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "chosen-man-driver-driver",
+      "family_label": "Driver Driver",
+      "owner": "chosen-man",
+      "repo": "chosen-man/driver-driver",
+      "repo_url": "https://github.com/chosen-man/driver-driver",
+      "homepage": "",
+      "description": "查找、下载并记录 Turnip 与 Adreno GPU 驱动的安卓工具，可按游戏记录可用驱动版本。",
+      "official": false,
+      "source": "github",
+      "kind": "tool",
+      "runtime": "android-native",
+      "platforms": [
+        "multi"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": null,
+      "stars": 12,
+      "pushed_at": "2026-12-19T18:00:15Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.9.2",
+          "name": "Driver Driver 0.9.2",
+          "date": "2026-12-19T15:46:27Z",
+          "body": "# Driver Driver 0.9.2\n\n[Download Driver-Driver-v0.9.2.apk](https://github.com/chosen-man/driver-driver/releases/download/v0.9.2/Driver-Driver-v0.9.2.apk) · [Step-by-step guide](https://github.com/chosen-man/driver-driver/blob/v0.9.2/README.md#your-first-game)\n\n**Coming from 0.9.1 or earlier?** Download the APK above, open it and choose **Update**. Leave the existing app installed to keep your settings, drivers and notes. Starting with 0.9.2, Driver Driver can tell you when a new version is available on GitHub.\n\n## Appearance and navigation\n\n- Preview Auto, Light, Dark and Black in **Settings → Appearance**. Pick from six highlight colors. Existing theme and color preferences carry over.\n- Switch tabs at the bottom on phones or across the top on wide handhelds. Find app updates, downloads and creator rules in separate Settings sections.\n- Tap the bookmark beside an archive to save it. Use the pin icon and the **Known good only** filter in **My drivers** to find a favorite.\n- In **Games**, tap a recently tested title to fill in the search box. Choose **Find games** to search EmuReady.\n\n## App updates",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Driver-Driver-v0.9.2.apk",
+              "size": 2600786,
+              "url": "https://github.com/chosen-man/driver-driver/releases/download/v0.9.2/Driver-Driver-v0.9.2.apk"
+            },
+            {
+              "name": "Driver-Driver-v0.9.2.apk.sha256",
+              "size": 91,
+              "url": "https://github.com/chosen-man/driver-driver/releases/download/v0.9.2/Driver-Driver-v0.9.2.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "v0.9.1",
+          "name": "Driver Driver 0.9.1",
+          "date": "2026-12-17T17:24:00Z",
+          "body": "# Driver Driver 0.9.1\n\nDownload **Driver-Driver-v0.9.1.apk** below and install it over your existing GitHub release. Your creator selections carry over.\n\n## GitHub sign-in\n\nDriver Driver now keeps checking for approval when you hide the dialog or switch to your browser. If Android closes the app, reopen it to resume a pending sign-in. Use **View code** to return to the dialog or **Cancel sign-in** to stop. We verified automatic approval detection and sign-in persistence on the Retroid Pocket 6.\n\n## Delete or forget a driver\n\nIn **My drivers**, **Delete file** removes the downloaded archive and keeps your test history. **Forget** removes the library entry and its notes while leaving the file in your folder. Both ask for confirmation. Unpin protected drivers first.\n\n## Pocket Duo and creator discovery\n\n- **Creators** now has **Recommended** and **All creators** views. **Suggest a creator** opens a GitHub issue for you to review before submitting.\n- Fresh Adreno 722 setups start with Turnip Duo by sherft2607, Vauzi and faux123. If you're upgrading, you can enable them in **Creators**.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Driver-Driver-v0.9.1.apk",
+              "size": 14247683,
+              "url": "https://github.com/chosen-man/driver-driver/releases/download/v0.9.1/Driver-Driver-v0.9.1.apk"
+            },
+            {
+              "name": "Driver-Driver-v0.9.1.apk.sha256",
+              "size": 91,
+              "url": "https://github.com/chosen-man/driver-driver/releases/download/v0.9.1/Driver-Driver-v0.9.1.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "v0.9.0",
+          "name": "Driver Driver 0.9.0",
+          "date": "2026-12-17T16:12:00Z",
+          "body": "# Driver Driver 0.9.0\n\nDownload **Driver-Driver-v0.9.0.apk** below. If you already use the GitHub release, install it over your existing app. You can export your library first from **My drivers**. Android 8.0 or newer is required.\n\n## Find your way back to a working driver\n\nLog a test in **My drivers** and mark the result **Known good**. When you look up the same game in **Games**, you can return to your last working archive for that GPU and emulator. If you later report issues with it, Driver Driver looks for an earlier successful test.\n\n## Other changes\n\n- Browse older GitHub releases, compare release notes and pin your favorite builds.\n- Load more EmuReady reports and filter by your GPU. On our RP6, Mario Kart 8 Deluxe returned 39 Adreno 740 reports across all four pages.\n- Choose automatic downloads, notifications or no updates for each creator. Set file size and network limits.\n- Keep manual downloads running through rotation and check linked archives under **My drivers → Storage & backup**. The app distinguishes checksum verification from a size match.\n- Preview library imports and share a setup without including private test notes.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Driver-Driver-v0.9.0.apk",
+              "size": 14231299,
+              "url": "https://github.com/chosen-man/driver-driver/releases/download/v0.9.0/Driver-Driver-v0.9.0.apk"
+            },
+            {
+              "name": "Driver-Driver-v0.9.0.apk.sha256",
+              "size": 91,
+              "url": "https://github.com/chosen-man/driver-driver/releases/download/v0.9.0/Driver-Driver-v0.9.0.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "v0.8.0",
+          "name": "Driver Driver v0.8.0",
+          "date": "2026-09-15T00:49:19Z",
+          "body": "# Driver Driver v0.8.0\n\nYou can now keep track of the drivers you've tried and look up community reports by game. This update also includes the new DD logo.\n\n## What's new\n\n- **My drivers:** save a driver for later, add game and emulator notes, and mark your own results as known good or having issues. Search your library by game, file or notes.\n- **Games:** search EmuReady's community reports and check the device, GPU, emulator and settings used. Filter reports by your GPU and follow the link to the original report. You can download a named driver if its exact filename appears in the loaded GitHub releases.\n- **Downloads:** watch byte progress, cancel a transfer, and open or share a downloaded archive. Driver Driver checks the published file size and preserves an existing file if a new download has the same name but a different size.\n- **Browsing:** switch between Drivers, My drivers and Games; collapse the setup controls; read release notes; and hide prereleases. You can browse saved catalog results during a refresh or a connection failure, with source errors shown in the feed.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Driver-Driver-v0.8.0.apk",
+              "size": 13353939,
+              "url": "https://github.com/chosen-man/driver-driver/releases/download/v0.8.0/Driver-Driver-v0.8.0.apk"
+            },
+            {
+              "name": "Driver-Driver-v0.8.0.apk.sha256",
+              "size": 91,
+              "url": "https://github.com/chosen-man/driver-driver/releases/download/v0.8.0/Driver-Driver-v0.8.0.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "v0.7.0",
+          "name": "Driver Driver v0.7.0",
+          "date": "2026-08-29T03:26:07Z",
+          "body": "First production-signed release of Driver Driver. Download the APK below and allow installation from your browser or file manager if Android prompts you.\n\nIf you installed v0.7.0-preview, uninstall that debug-signed preview before installing this release. Future production releases will use the same Chosen Man Studio signing identity and can be installed as normal upgrades.\n\nSHA-256: d5faae6be1943593e8209f7ac64f43f92a7caf89b451a86f296bf5adcaa772ed\n\n## Screenshots\n\n![Driver Driver home screen](https://raw.githubusercontent.com/chosen-man/driver-driver/main/docs/screenshots/home.png)\n\n![Recommended driver release and download options](https://raw.githubusercontent.com/chosen-man/driver-driver/main/docs/screenshots/release-feed.png)",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Driver-Driver-v0.7.0.apk",
+              "size": 13304627,
+              "url": "https://github.com/chosen-man/driver-driver/releases/download/v0.7.0/Driver-Driver-v0.7.0.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.9.2",
+      "latest_date": "2026-12-19T15:46:27Z",
+      "latest_body": "# Driver Driver 0.9.2\n\n[Download Driver-Driver-v0.9.2.apk](https://github.com/chosen-man/driver-driver/releases/download/v0.9.2/Driver-Driver-v0.9.2.apk) · [Step-by-step guide](https://github.com/chosen-man/driver-driver/blob/v0.9.2/README.md#your-first-game)\n\n**Coming from 0.9.1 or earlier?** Download the APK above, open it and choose **Update**. Leave the existing app installed to keep your settings, drivers and notes. Starting with 0.9.2, Driver Driver can tell you when a new version is available on GitHub.\n\n## Appearance and navigation\n\n- Preview Auto, Light, Dark and Black in **Settings → Appearance**. Pick from six highlight colors. Existing theme and color preferences carry over.\n- Switch tabs at the bottom on phones or across the top on wide handhelds. Find app updates, downloads and creator rules in separate Settings sections.\n- Tap the bookmark beside an archive to save it. Use the pin icon and the **Known good only** filter in **My drivers** to find a favorite.\n- In **Games**, tap a recently tested title to fill in the search box. Choose **Find games** to search EmuReady.\n\n## App updates",
+      "channel": "stable",
+      "latest_apk_name": "Driver-Driver-v0.9.2.apk",
+      "latest_apk_url": "https://github.com/chosen-man/driver-driver/releases/download/v0.9.2/Driver-Driver-v0.9.2.apk",
+      "latest_apk_size": 2600786,
+      "latest_apk_tag": "v0.9.2",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "tool"
+    },
+    {
+      "id": "aloyshf-retrodroid",
+      "name": "RetroDroid",
+      "name_zh": "RetroDroid（libretro 全能前端）",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "aloyshf-retrodroid",
+      "family_label": "RetroDroid",
+      "owner": "AloysHF",
+      "repo": "AloysHF/RetroDroid",
+      "repo_url": "https://github.com/AloysHF/RetroDroid",
+      "homepage": "",
+      "description": "Android 全合一 libretro 前端，内置十余套模拟器核心，单个 APK 覆盖多平台复古游戏。",
+      "official": false,
+      "source": "github",
+      "kind": "frontend",
+      "runtime": "libretro",
+      "platforms": [
+        "multi"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "stars": 4,
+      "pushed_at": "2026-12-20T01:27:07Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "nightly-build",
+          "name": "Nightly Build 20261220 (09ee5e8)",
+          "date": "2026-12-20T01:27:07Z",
+          "body": "Automated nightly build — **for testing only**.\n\n- Built: 2026-12-20 01:26:57 UTC\n- Commit: [`09ee5e8`](https://github.com/AloysHF/RetroDroid/commit/09ee5e885e54c47d643a3a201d59f3bf32a4f60a)\n- Universal APK plus per-ABI APKs for `arm64-v8a` and `x86_64`\n- All nine emulator cores are bundled; nothing is downloaded at runtime\n\n⚠️ Signed with the debug key: uninstall a release build before installing this one.",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "app-arm64-v8a-release.apk",
+              "size": 37377288,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/nightly-build/app-arm64-v8a-release.apk"
+            },
+            {
+              "name": "app-universal-release.apk",
+              "size": 64756576,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/nightly-build/app-universal-release.apk"
+            },
+            {
+              "name": "app-x86_64-release.apk",
+              "size": 38259952,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/nightly-build/app-x86_64-release.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.4.0",
+          "name": "RetroDroid v0.4.0",
+          "date": "2026-12-18T14:16:10Z",
+          "body": "RetroDroid v0.4.0\n\nRetroDroid 第四个正式版本。RetroDroid 是 Android 平台的一体化 libretro 模拟器前端，一个 APK 内置十二个模拟核心，运行时不下载任何内容。本版本重点改进游戏内体验：新增触摸输入转发以支持核心自绘虚拟键盘，游戏期间进入沉浸全屏，虚拟按键改为手动开关并避开系统导航栏，屏幕方向新增自动旋转与跟随模拟器推荐两种选项。\n\n## ✨ 新功能\n\n### 触摸输入与核心自绘虚拟键盘（#57）\n- 前端新增 `RETRO_DEVICE_POINTER` 触摸输入转发，支持核心在画面下方绘制自带虚拟键盘\n- 核心自绘键盘开启时自动隐藏应用自带的虚拟手柄层，避免遮挡\n- 核心调整画面尺寸（例如显示键盘区）时布局自动跟随\n\n## 🎮 操控与显示\n\n- 游戏期间进入沉浸全屏，隐藏状态栏和导航栏，下滑可临时呼出；移除游戏内顶部的文件名与「菜单」覆盖条，暂停菜单仍可通过返回键或返回手势打开\n- 设置项「手柄接入时隐藏屏幕按键」改为「显示屏幕按键」手动开关（默认开启），不再因机型内置或虚拟输入设备自动隐藏虚拟按键（#65）\n- 新增「传感器自动旋转」与「跟随模拟器推荐」屏幕方向选项，并移除只旋转画面、导致按键方向不一致的「画面旋转」设置（#67）\n- 虚拟按键与键盘面板为系统导航栏预留安全区，不再与底部三键导航重叠（#69）\n\n## ⬆️ 依赖升级\n\n- 升级 Kotlin 插件、Compose BOM、Gradle Wrapper 及 `cc`、`serde_json` 等依赖（#51–#63）\n\n## 📦 下载\n\n| 变体 | 适用设备 | 文件 |\n|------|---------|------|\n| 通用版 | 包含全部支持的 ABI，不确定时选这个 | `app-universal-release.apk` |\n| 64 位 ARM | arm64-v8a 设备 | `app-arm64-v8a-release.apk` |\n| x86_64 | x86_64 模拟器与 Chromebook | `app-x86_64-release.apk` |\n\n所有 APK 内置十二个模拟核心，运行时不下载任何内容；ROM 与固件请自备。\n\n**Full Changelog**: https://github.com/AloysHF/RetroDroid/compare/v0.3.0...v0.4.0\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "app-arm64-v8a-release.apk",
+              "size": 34386292,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.4.0/app-arm64-v8a-release.apk"
+            },
+            {
+              "name": "app-universal-release.apk",
+              "size": 58879944,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.4.0/app-universal-release.apk"
+            },
+            {
+              "name": "app-x86_64-release.apk",
+              "size": 35195250,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.4.0/app-x86_64-release.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.0",
+          "name": "RetroDroid v0.3.0",
+          "date": "2026-12-09T13:54:32Z",
+          "body": "RetroDroid v0.3.0\n\nRetroDroid 第三个正式版本。RetroDroid 是 Android 平台的一体化 libretro 模拟器前端，一个 APK 内置十二个模拟核心，运行时不下载任何内容。本版本新增 MRP（Mythroad）、SnowFish（雪鲤鱼）与 VXP（VRE/MRE）三个系统，覆盖的功能机生态进一步扩大。\n\n## ✨ 新增系统\n\n### MRP (Mythroad) 与 SnowFish（雪鲤鱼）（#46）\n- 新增 Mythroad（MRP）应用平台模拟核心（GPL-3.0）\n- 新增 SnowFish（雪鲤鱼）模拟核心（BSD-3-Clause）\n- 游戏库新增 `mrp/` 与 `snowfish/` 目录\n\n### VXP (VRE/MRE)（#50）\n- 新增 Vogins VRE / MediaTek MRE 功能机应用模拟核心（GPL-3.0）\n- 支持 `.vxp` 与 `.axf` 扩展名，竖屏 RGB565 显示\n- 游戏库新增 `vxp/` 目录；该核心处于实验阶段，兼容性有限且暂无声音\n\n## 🐛 Bug 修复\n\n- HyperScan 标记为免固件系统，不再要求导入 BIOS（#49）\n\n## 🎵 音视频\n\n- 收缩音频管线，声音与画面保持同步（#32）\n\n## ⬆️ 依赖升级\n\n- 升级 Compose BOM、Android Gradle Plugin、Gradle Wrapper 及 `cc`、`libloading` 等依赖（#33–#48）\n\n## 📦 下载\n\n| 变体 | 适用设备 | 文件 |\n|------|---------|------|\n| 通用版 | 包含全部支持的 ABI，不确定时选这个 | `app-universal-release.apk` |\n| 64 位 ARM | arm64-v8a 设备 | `app-arm64-v8a-release.apk` |\n| x86_64 | x86_64 模拟器与 Chromebook | `app-x86_64-release.apk` |\n\n所有 APK 内置十二个模拟核心，运行时不下载任何内容；ROM 与固件请自备。\n\n**Full Changelog**: https://github.com/AloysHF/RetroDroid/compare/v0.2.0...v0.3.0\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "app-arm64-v8a-release.apk",
+              "size": 33730072,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.3.0/app-arm64-v8a-release.apk"
+            },
+            {
+              "name": "app-universal-release.apk",
+              "size": 57569140,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.3.0/app-universal-release.apk"
+            },
+            {
+              "name": "app-x86_64-release.apk",
+              "size": 34525494,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.3.0/app-x86_64-release.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "RetroDroid v0.2.0",
+          "date": "2026-11-07T14:10:11Z",
+          "body": "RetroDroid v0.2.0\n\nRetroDroid 第二个正式版本。RetroDroid 是 Android 平台的一体化 libretro 模拟器前端，一个 APK 内置九个模拟核心（BBK、Coolbar、Dingoo、HyperScan、LavaX、Native32、Playdia、SPMP8000、WQX），运行时不下载任何内容。本版本带来游戏库管理、手柄支持、外部前端启动等大量新功能，并完善了应用整体界面。\n\n## ✨ 新功能\n\n### 游戏库\n- 支持按文件夹逐级浏览游戏库（#4）\n- 游戏搜索、排序与游玩时长统计（#24）\n- 系统列表显示各模拟器图标（#17）\n\n### 运行与操控\n- 手柄支持，连接后自动隐藏屏幕虚拟按键（#31）\n- 暂停菜单升级：多存档槽位、截图与内嵌设置（#25）\n- 支持从外部前端（天马 G）直接启动游戏（#30）\n\n### 应用界面\n- 新增设置页与关于页（#21）\n- 新增游戏与固件设置帮助页（#22）\n- 支持手动与自动检查更新（#23）\n\n### 固件与兼容性\n- 统一固件处理，支持仅需固件即可启动的系统（#1）\n- 列出全部 WQX 机型及其固件导入状态（#5）\n\n### 官网\n- 上线双语展示网站（zh/en），部署于 GitHub Pages（#29）\n\n## 🐛 Bug 修复\n\n### 游戏库\n- 不再把 Native32 的 `.ssl` 场景文件列为游戏（#6）\n\n## 📦 下载\n\n| 变体 | 适用设备 | 文件 |\n|------|---------|------|\n| 通用版 | 包含全部支持的 ABI，不确定时选这个 | `app-universal-release.apk` |\n| 64 位 ARM | arm64-v8a 设备 | `app-arm64-v8a-release.apk` |\n| x86_64 | x86_64 模拟器与 Chromebook | `app-x86_64-release.apk` |\n\n所有 APK 内置九个模拟核心，运行时不下载任何内容；ROM 与固件请自备。\n\n**Full Changelog**: https://github.com/AloysHF/RetroDroid/compare/v0.1.0...v0.2.0\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "app-arm64-v8a-release.apk",
+              "size": 16020531,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.2.0/app-arm64-v8a-release.apk"
+            },
+            {
+              "name": "app-universal-release.apk",
+              "size": 23178971,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.2.0/app-universal-release.apk"
+            },
+            {
+              "name": "app-x86_64-release.apk",
+              "size": 16711630,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.2.0/app-x86_64-release.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.0",
+          "name": "v0.1.0",
+          "date": "2026-10-31T19:04:08Z",
+          "body": "One app, nine systems. RetroDroid bundles the BBK, Coolbar, Dingoo, HyperScan, LavaX, Native32, Playdia, SPMP8000 and WQX emulators as libretro cores.\n\n## 下载 / Download\n\nPick the APK for your device's CPU:\n\n| File | Use it when |\n| --- | --- |\n| `app-arm64-v8a-release.apk` | Almost every phone/tablet from 2017 onwards |\n| `app-x86_64-release.apk` | Emulators, Chromebooks, WSA |\n| `app-universal-release.apk` | Unsure — contains both |\n\nNo ROMs or firmware are included; supply your own.\n\n## 使用 / Usage\n\n1. Open the app and pick a system.\n2. Choose the folder that holds your ROMs (the picker asks for persistent access).\n3. Tap a game. Firmware (WQX, HyperScan) is imported from the banner at the top of the game list.\n4. In game: on-screen controls, menu button for save/load state, core options, screen scaling and rotation. `.cue` sheets automatically bring their referenced tracks.\n\n## 说明 / Notes\n\n- Cores ship inside the APK and update together with it. There is no in-app core download.\n- BBK text rendering can look garbled on some ROMs; this is a core/ROM font fidelity issue, not the frontend.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "app-arm64-v8a-release.apk",
+              "size": 12341929,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.1.0/app-arm64-v8a-release.apk"
+            },
+            {
+              "name": "app-universal-release.apk",
+              "size": 19421416,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.1.0/app-universal-release.apk"
+            },
+            {
+              "name": "app-x86_64-release.apk",
+              "size": 13091687,
+              "url": "https://github.com/AloysHF/RetroDroid/releases/download/v0.1.0/app-x86_64-release.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "nightly-build",
+      "latest_date": "2026-12-20T01:27:07Z",
+      "latest_body": "Automated nightly build — **for testing only**.\n\n- Built: 2026-12-20 01:26:57 UTC\n- Commit: [`09ee5e8`](https://github.com/AloysHF/RetroDroid/commit/09ee5e885e54c47d643a3a201d59f3bf32a4f60a)\n- Universal APK plus per-ABI APKs for `arm64-v8a` and `x86_64`\n- All nine emulator cores are bundled; nothing is downloaded at runtime\n\n⚠️ Signed with the debug key: uninstall a release build before installing this one.",
+      "channel": "prerelease",
+      "latest_apk_name": "app-arm64-v8a-release.apk",
+      "latest_apk_url": "https://github.com/AloysHF/RetroDroid/releases/download/nightly-build/app-arm64-v8a-release.apk",
+      "latest_apk_size": 37377288,
+      "latest_apk_tag": "nightly-build",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "frontend"
+    },
+    {
+      "id": "netherfiles-revelations2android",
+      "name": "revelations2android",
+      "name_zh": "《生化危机：启示录 2》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "netherfiles-revelations2android",
+      "family_label": "revelations2android",
+      "owner": "netherfiles",
+      "repo": "netherfiles/revelations2android",
+      "repo_url": "https://github.com/netherfiles/revelations2android",
+      "homepage": "",
+      "description": "《生化危机：启示录 2》（Xbox 360）静态重编译到 Android ARM64，含全部章节与 DLC，需自备 Xbox 360 游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "xbox360"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 5,
+      "pushed_at": "2026-12-19T19:35:04Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "需自备 Xbox 360 游戏文件（BYO）。",
+      "releases": [
+        {
+          "tag": "1.1",
+          "name": "1.1",
+          "date": "2026-12-19T19:35:04Z",
+          "body": "**Resident Evil Revelations 2** completo, recompilado estaticamente do Xbox 360 para Android ARM64 com ReXGlue e Vulkan — roda nativamente, sem emulador.\n\n## Conteúdo completo\n\n- **Episódios 1–4:** Penal Colony, Contemplation, Judgment e Metamorphosis.\n- **DLCs:** The Struggle, Little Miss e Compatibility Pack (Raid Mode).\n\n## Novidades da 1.1\n\n- Pré-compilação de shaders/pipelines com barrinha de progresso (2931).\n- O launcher procura o jogo sozinho.\n- Melhoria do som estéreo no Red Magic.\n\n## Desempenho e drivers\n\n- Testado no Galaxy S24 FE (Exynos 2400e, Xclipse 940), cap 30, economia desligada.\n- Média de FPS medida em log: 30,4 fps; área pesada estável em média de 30,5 fps. O alvo original do jogo é 30 fps.\n- Drivers PowerVR, Mali, Adreno e Xclipse embutidos — escolha no launcher.\n\n## Instalação\n\nRequisito: Android ARM64, Android 10 (API 29) ou superior.\n\n1. Baixe o APK em **Assets** e instale.\n2. Abra o app e conceda o acesso aos arquivos — ele cria a pasta `/sdcard/Revelations2/`.\n3. Copie os pacotes do jogo (Title ID `5841144C`) soltos dentro dessa pasta, sem subpasta e sem zip.\n4. Se quiser, escolha o driver de GPU em **Ajustes → Driver GPU** e aperte **Jogar**.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "revelations2-1.1.apk",
+              "size": 64334368,
+              "url": "https://github.com/netherfiles/revelations2android/releases/download/1.1/revelations2-1.1.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "1.1",
+      "latest_date": "2026-12-19T19:35:04Z",
+      "latest_body": "**Resident Evil Revelations 2** completo, recompilado estaticamente do Xbox 360 para Android ARM64 com ReXGlue e Vulkan — roda nativamente, sem emulador.\n\n## Conteúdo completo\n\n- **Episódios 1–4:** Penal Colony, Contemplation, Judgment e Metamorphosis.\n- **DLCs:** The Struggle, Little Miss e Compatibility Pack (Raid Mode).\n\n## Novidades da 1.1\n\n- Pré-compilação de shaders/pipelines com barrinha de progresso (2931).\n- O launcher procura o jogo sozinho.\n- Melhoria do som estéreo no Red Magic.\n\n## Desempenho e drivers\n\n- Testado no Galaxy S24 FE (Exynos 2400e, Xclipse 940), cap 30, economia desligada.\n- Média de FPS medida em log: 30,4 fps; área pesada estável em média de 30,5 fps. O alvo original do jogo é 30 fps.\n- Drivers PowerVR, Mali, Adreno e Xclipse embutidos — escolha no launcher.\n\n## Instalação\n\nRequisito: Android ARM64, Android 10 (API 29) ou superior.\n\n1. Baixe o APK em **Assets** e instale.\n2. Abra o app e conceda o acesso aos arquivos — ele cria a pasta `/sdcard/Revelations2/`.\n3. Copie os pacotes do jogo (Title ID `5841144C`) soltos dentro dessa pasta, sem subpasta e sem zip.\n4. Se quiser, escolha o driver de GPU em **Ajustes → Driver GPU** e aperte **Jogar**.",
+      "channel": "stable",
+      "latest_apk_name": "revelations2-1.1.apk",
+      "latest_apk_url": "https://github.com/netherfiles/revelations2android/releases/download/1.1/revelations2-1.1.apk",
+      "latest_apk_size": 64334368,
+      "latest_apk_tag": "1.1",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "microsoft"
+      ],
+      "subcategory": "microsoft"
+    },
+    {
+      "id": "alexandercorp287-the-suffering-android",
+      "name": "The-Suffering-Android",
+      "name_zh": "《The Suffering》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "alexandercorp287-the-suffering-android",
+      "family_label": "The-Suffering-Android",
+      "owner": "alexandercorp287",
+      "repo": "alexandercorp287/The-Suffering-Android",
+      "repo_url": "https://github.com/alexandercorp287/The-Suffering-Android",
+      "homepage": "",
+      "description": "《The Suffering》（Xbox）安卓 ARM64 静态重编译，Vulkan 渲染与触屏控制，需自备 Xbox 游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "xbox"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 2,
+      "pushed_at": "2026-12-19T15:10:45Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "需自备 Xbox 游戏文件（BYO）。",
+      "releases": [
+        {
+          "tag": "v1.6.4-ru",
+          "name": "The Suffering Android 1.6.4 — Русская версия",
+          "date": "2026-12-19T00:19:46Z",
+          "body": "**Русская версия (русский интерфейс).** Android arm64-порт The Suffering (Xbox, USA). Исходный код опубликован в репозитории (папки `src/`, `XboxXBERecomp/`, `android/`, инструкция `BUILD_ANDROID.md`).\n\n**Что нового в 1.6.4:**\n- **Мягкий автоаим (кнопка «АИМ», включён по умолчанию):** срабатывает только при нажатии **ОГОНЬ / RT** (плюс короткий довод 350 мс после быстрого тапа), быстро доворачивает камеру на ближайшего врага у прицела и сопровождает его. Цели фильтруются по конусу, дальности и этажу; исправлено направление вертикальной доводки, убраны рывки и перелёты.\n- **Регулировка яркости (кнопка «ЯРК»):** гамма-усиление **100% / 130% / 160% / 195% / 235%**, выбор сохраняется на устройстве.\n- **Опубликован исходный код порта** с инструкцией по сборке и указанием авторства.\n\n**Авторство:** основной код статической рекомпиляции взят из [Anthonyp85/TheSuffering-Recomp](https://github.com/Anthonyp85/TheSuffering-Recomp) и адаптирован под Android (arm64, Vulkan, SDL3, сенсорное управление, редактор раскладки, автоаим, яркость) — **alexandercorp287**.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TheSuffering-Android-1.6.4-RU.apk",
+              "size": 9085658,
+              "url": "https://github.com/alexandercorp287/The-Suffering-Android/releases/download/v1.6.4-ru/TheSuffering-Android-1.6.4-RU.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.6.4-en",
+          "name": "The Suffering Android 1.6.4 — English",
+          "date": "2026-12-19T00:19:40Z",
+          "body": "**English interface build.** Android arm64 port of The Suffering (Xbox, USA). Source code is published in this repository (`src/`, `XboxXBERecomp/`, `android/`, build guide `BUILD_ANDROID.md`).\n\n**What's new in 1.6.4:**\n- **Soft aim assist (`AIM` button, on by default):** activates only while **FIRE / RT** is pressed (with a 350 ms follow-through after a quick tap), quickly snaps the camera to a hostile enemy near the crosshair and tracks it. Targets are filtered by aim cone, range and floor height; vertical aim direction is fixed and overshoot is removed.\n- **Brightness control (`BRIGHT` button):** host gamma boost **100% / 130% / 160% / 195% / 235%**, saved on the device.\n- **Port source code published** with build instructions and credits.\n\n**Credits:** the main static recompilation code is based on [Anthonyp85/TheSuffering-Recomp](https://github.com/Anthonyp85/TheSuffering-Recomp) and was adapted for Android (arm64, Vulkan, SDL3, touch controls, layout editor, aim assist, brightness) by **alexandercorp287**.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TheSuffering-Android-1.6.4-EN.apk",
+              "size": 9085658,
+              "url": "https://github.com/alexandercorp287/The-Suffering-Android/releases/download/v1.6.4-en/TheSuffering-Android-1.6.4-EN.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.6.3-ru",
+          "name": "The Suffering Android 1.6.3 — Русская версия",
+          "date": "2026-12-18T22:02:12Z",
+          "body": "**Русская версия (русский интерфейс).** Android arm64-порт The Suffering (Xbox, USA).\n\nУстановка: скопируйте папку `thesuffering` из репозитория в корень внутренней памяти (`/storage/emulated/0/thesuffering/`), положите внутрь `Suffering, The (USA).iso`, установите этот APK, разрешите **«Доступ ко всем файлам»** и нажмите **ЗАПУСТИТЬ ИГРУ**. ISO в релиз не входит.\n\nЭкранные кнопки на русском, их можно двигать и менять размер через **⚙ РЕД.** слева сверху. В меню касание работает как мышь, кнопка **«◄ Назад»** — назад/пропуск логотипов.\n\nПолное описание установки и управления (RU/EN) — в README репозитория.\n\n*English UI build: see release v1.6.3-en.*",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TheSuffering-Android-1.6.3-RU.apk",
+              "size": 9081562,
+              "url": "https://github.com/alexandercorp287/The-Suffering-Android/releases/download/v1.6.3-ru/TheSuffering-Android-1.6.3-RU.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.6.3-en",
+          "name": "The Suffering Android 1.6.3 — English",
+          "date": "2026-12-18T22:02:05Z",
+          "body": "**English version (English UI).** Android arm64 port of The Suffering (Xbox, USA).\n\nInstall: copy the `thesuffering` folder from the repository to internal storage (`/storage/emulated/0/thesuffering/`), put `Suffering, The (USA).iso` inside, install this APK, allow **All files access**, then press **START GAME**. The ISO is not included.\n\nOn-screen buttons are in English and can be moved/resized via **⚙ EDIT** top-left. In menus, touch works as a mouse and **◄ Back** returns/skips logos.\n\nSee the repository README for full English/Russian instructions and controls.\n\n*Русская версия интерфейса — в релизе v1.6.3-ru.*",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TheSuffering-Android-1.6.3-EN.apk",
+              "size": 9081562,
+              "url": "https://github.com/alexandercorp287/The-Suffering-Android/releases/download/v1.6.3-en/TheSuffering-Android-1.6.3-EN.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.6.4-ru",
+      "latest_date": "2026-12-19T00:19:46Z",
+      "latest_body": "**Русская версия (русский интерфейс).** Android arm64-порт The Suffering (Xbox, USA). Исходный код опубликован в репозитории (папки `src/`, `XboxXBERecomp/`, `android/`, инструкция `BUILD_ANDROID.md`).\n\n**Что нового в 1.6.4:**\n- **Мягкий автоаим (кнопка «АИМ», включён по умолчанию):** срабатывает только при нажатии **ОГОНЬ / RT** (плюс короткий довод 350 мс после быстрого тапа), быстро доворачивает камеру на ближайшего врага у прицела и сопровождает его. Цели фильтруются по конусу, дальности и этажу; исправлено направление вертикальной доводки, убраны рывки и перелёты.\n- **Регулировка яркости (кнопка «ЯРК»):** гамма-усиление **100% / 130% / 160% / 195% / 235%**, выбор сохраняется на устройстве.\n- **Опубликован исходный код порта** с инструкцией по сборке и указанием авторства.\n\n**Авторство:** основной код статической рекомпиляции взят из [Anthonyp85/TheSuffering-Recomp](https://github.com/Anthonyp85/TheSuffering-Recomp) и адаптирован под Android (arm64, Vulkan, SDL3, сенсорное управление, редактор раскладки, автоаим, яркость) — **alexandercorp287**.",
+      "channel": "stable",
+      "latest_apk_name": "TheSuffering-Android-1.6.4-RU.apk",
+      "latest_apk_url": "https://github.com/alexandercorp287/The-Suffering-Android/releases/download/v1.6.4-ru/TheSuffering-Android-1.6.4-RU.apk",
+      "latest_apk_size": 9085658,
+      "latest_apk_tag": "v1.6.4-ru",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "microsoft"
+      ],
+      "subcategory": "microsoft"
+    },
+    {
+      "id": "messy-mess90-emusync",
+      "name": "EmuSync",
+      "name_zh": "EmuSync（存档同步工具）",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "messy-mess90-emusync",
+      "family_label": "EmuSync",
+      "owner": "Messy-Mess90",
+      "repo": "Messy-Mess90/EmuSync",
+      "repo_url": "https://github.com/Messy-Mess90/EmuSync",
+      "homepage": "",
+      "description": "面向安卓掌机的局域网模拟器存档同步工具，支持 Peanuts、Eden、Azahar RF 与 Dolphin，带 OTA 更新。",
+      "official": false,
+      "source": "github",
+      "kind": "tool",
+      "runtime": "android-native",
+      "platforms": [
+        "multi"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": null,
+      "stars": 1,
+      "pushed_at": "2026-12-19T19:27:56Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v1.2.1",
+          "name": "EmuSync v1.2.1",
+          "date": "2026-12-19T19:27:56Z",
+          "body": "Radial Emulator Wheel Latch Polish!\n- Holding down (or tapping) the active emulator pill now pops open the translucent radial wheel and keeps it open after you lift your finger, so you can comfortably tap an emulator or pick with D-Pad + A (tap outside or press B to close)",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "EmuSync.apk",
+              "size": 13299727,
+              "url": "https://github.com/Messy-Mess90/EmuSync/releases/download/v1.2.1/EmuSync.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.2.0",
+          "name": "EmuSync v1.2.0",
+          "date": "2026-12-19T19:14:51Z",
+          "body": "Handheld UI Overhaul & Translucent Radial Emulator Wheel!\n- Replaced the middle emulator bar with a frosted translucent radial wheel selector: hold-and-drag (or tap) the active emulator pill in the top bar—or press L1/R1 bumpers—to switch between Peanuts, Eden, Azahar RF, and Dolphin\n- Moved the Push/Pull bar and saves list straight up into the freed space so 3–4+ games fit comfortably on screen\n- Moved \"Check Updates\" / \"Update vX.Y.Z\" cleanly into the bottom-right corner and fixed footer text overlap\n- Slimmed the left handheld sidebar and tightened timestamps, status pills (Push / Pull / Synced), and Push/Pull labels so nothing truncates",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "EmuSync.apk",
+              "size": 13316121,
+              "url": "https://github.com/Messy-Mess90/EmuSync/releases/download/v1.2.0/EmuSync.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.1.0",
+          "name": "EmuSync v1.1.0",
+          "date": "2026-12-19T17:48:20Z",
+          "body": "Game Art Tiles in the Saves List & Single-Game Sync Dialog!\n- Added crisp rounded game art tiles beside every game title across Peanuts, Eden, Azahar RF, and Dolphin\n- Hybrid loader: checks local emulator cover caches first (e.g. Dolphin GameCovers), then fetches official Switch eShop icons / 3DS box art / Wii covers from a compact 33,544-title art index\n- Permanently caches downscaled artwork on-device for instant offline display, plus console-themed badges for GameCube Memory Cards and offline/homebrew titles",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "EmuSync.apk",
+              "size": 13299724,
+              "url": "https://github.com/Messy-Mess90/EmuSync/releases/download/v1.1.0/EmuSync.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.1",
+          "name": "EmuSync v1.0.1",
+          "date": "2026-12-19T04:05:09Z",
+          "body": "Landscape header & OTA bar polish!\n- Moved the wireless OTA update button cleanly to the right side of the Emulator bar (\"Check Updates\" / \"Update vX.Y.Z\")\n- Fixed top header bar crowding on compact landscape screens so Folder, Name, and Rescan always fit cleanly without clipping",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "EmuSync.apk",
+              "size": 12171006,
+              "url": "https://github.com/Messy-Mess90/EmuSync/releases/download/v1.0.1/EmuSync.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0",
+          "name": "EmuSync v1.0.0",
+          "date": "2026-12-19T03:55:35Z",
+          "body": "Initial release-signed EmuSync build with wireless OTA updates.\n- Wireless LAN save sync for Peanuts (Switch), Eden (Switch), Azahar RF (3DS), and Dolphin (GC/Wii)\n- Offline 32,326-game TitleDB\n- Shizuku + One-Tap SAF unlock & atomic pre-overwrite ZIP backups\n- Dual wireless OTA self-updates (GitHub Releases + Peer-to-Peer local Wi-Fi APK pull)",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "EmuSync.apk",
+              "size": 12171004,
+              "url": "https://github.com/Messy-Mess90/EmuSync/releases/download/v1.0.0/EmuSync.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.2.1",
+      "latest_date": "2026-12-19T19:27:56Z",
+      "latest_body": "Radial Emulator Wheel Latch Polish!\n- Holding down (or tapping) the active emulator pill now pops open the translucent radial wheel and keeps it open after you lift your finger, so you can comfortably tap an emulator or pick with D-Pad + A (tap outside or press B to close)",
+      "channel": "stable",
+      "latest_apk_name": "EmuSync.apk",
+      "latest_apk_url": "https://github.com/Messy-Mess90/EmuSync/releases/download/v1.2.1/EmuSync.apk",
+      "latest_apk_size": 13299727,
+      "latest_apk_tag": "v1.2.1",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "tool"
+    },
+    {
+      "id": "jonathanzair9-tenshi-launcher",
+      "name": "Tenshi Launcher",
+      "name_zh": "Tenshi（极简游戏启动器）",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "jonathanzair9-tenshi-launcher",
+      "family_label": "Tenshi Launcher",
+      "owner": "jonathanzair9",
+      "repo": "jonathanzair9/tenshi-launcher",
+      "repo_url": "https://github.com/jonathanzair9/tenshi-launcher",
+      "homepage": "",
+      "description": "Android 极简黑白风格游戏与模拟器启动器，支持手柄导航、3D 卡片与本地资料进度系统。",
+      "official": false,
+      "source": "github",
+      "kind": "frontend",
+      "runtime": "android-native",
+      "platforms": [
+        "multi"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": null,
+      "stars": 1,
+      "pushed_at": "2026-12-20T08:19:44Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v1.1.0",
+          "name": "Tenshi v1.1.0 — Paper Theme, 3D Booster Packs & 6 Languages",
+          "date": "2026-12-20T08:19:45Z",
+          "body": "## ✨ What's New in v1.1.0\n\n- **Paper (Light) & Obsidian (Dark) Themes:** Full global light/dark theme support plus customizable Home backgrounds.\n- **Redesigned Tenshi Shop & 3D Booster Packs:** Airy minimalist shop, interactive 3D foil packs with progressive tear, 180° rotation, 9 category palettes, TCG-style card reveal deck, and purchase confirmation.\n- **Gold Edition Recap Pack:** Updated weekly Recap pack with the new 3D interactive gold foil design.\n- **New Cosmetics & 120fps Polish:** New die-cut photographic stickers, upgraded profile card backgrounds & avatar rings, and smoother rendering across the app.\n- **6 Languages:** Expanded localization for Spanish, English, French, Japanese, German, and Portuguese.\n- **Smarter ROM Scanner & Reliability:** Ignores BIOS/saves folders, protects manually edited titles/covers from overwrites, adds custom RetroArch core support, and includes an in-app changelog under *About*.\n\n---\n\n### 📥 How to Install\n1. Download **`Tenshi-v1.1.0.apk`** below.\n2. Tap the file on your Android device (Android 8.0+) and allow installation from unknown sources if prompted.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Tenshi-v1.1.0.apk",
+              "size": 37271883,
+              "url": "https://github.com/jonathanzair9/tenshi-launcher/releases/download/v1.1.0/Tenshi-v1.1.0.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.1",
+          "name": "Tenshi v1.0.1",
+          "date": "2026-12-19T17:33:38Z",
+          "body": "## What's New in v1.0.1\n\n### Fixes\n- **Fixed startup crash-loop** when linking multiple emulators to the same ROM folder (e.g., PPSSPP + Lemuroid).\n- **Fixed Weekly Recap lock bug** where profiles with `0m` playtime could accidentally scan and consume their weekly recap.\n- Added startup and library-scanning safety guards to prevent unexpected crashes.\n\n### New & Improved\n- **Language Selector (Auto / Español / English):** Switch languages anytime from **Settings → About**, applied instantly across the app.\n- **In-App Update Checker:** Check for new Tenshi releases directly from **Settings → About** and download the latest APK.\n- **Upgraded Gamepad Support:** Automatic **Xbox & PlayStation** controller detection with matching button prompts (`A/B/X/Y` vs `✕/○/□/△`), global Left Stick navigation, and improved controller support across Home, Settings, 3D Card Inspect, Recap, and Ticket Archive.\n\n> **Updating from v1.0.0:** Just install the new APK over your current version — your profiles, themes, and playtime stay intact.\n\n---\n\n## Novedades en v1.0.1\n\n### Correcciones",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "Tenshi-v1.0.1.apk",
+              "size": 15451457,
+              "url": "https://github.com/jonathanzair9/tenshi-launcher/releases/download/v1.0.1/Tenshi-v1.0.1.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0",
+          "name": "tenshi v1.0.0",
+          "date": "2026-12-19T04:31:28Z",
+          "body": "[release_notes_v1_0_0.md](https://github.com/user-attachments/files/36579312/release_notes_v1_0_0.md)\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "app-release.apk",
+              "size": 15451425,
+              "url": "https://github.com/jonathanzair9/tenshi-launcher/releases/download/v1.0.0/app-release.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.1.0",
+      "latest_date": "2026-12-20T08:19:45Z",
+      "latest_body": "## ✨ What's New in v1.1.0\n\n- **Paper (Light) & Obsidian (Dark) Themes:** Full global light/dark theme support plus customizable Home backgrounds.\n- **Redesigned Tenshi Shop & 3D Booster Packs:** Airy minimalist shop, interactive 3D foil packs with progressive tear, 180° rotation, 9 category palettes, TCG-style card reveal deck, and purchase confirmation.\n- **Gold Edition Recap Pack:** Updated weekly Recap pack with the new 3D interactive gold foil design.\n- **New Cosmetics & 120fps Polish:** New die-cut photographic stickers, upgraded profile card backgrounds & avatar rings, and smoother rendering across the app.\n- **6 Languages:** Expanded localization for Spanish, English, French, Japanese, German, and Portuguese.\n- **Smarter ROM Scanner & Reliability:** Ignores BIOS/saves folders, protects manually edited titles/covers from overwrites, adds custom RetroArch core support, and includes an in-app changelog under *About*.\n\n---\n\n### 📥 How to Install\n1. Download **`Tenshi-v1.1.0.apk`** below.\n2. Tap the file on your Android device (Android 8.0+) and allow installation from unknown sources if prompted.",
+      "channel": "stable",
+      "latest_apk_name": "Tenshi-v1.1.0.apk",
+      "latest_apk_url": "https://github.com/jonathanzair9/tenshi-launcher/releases/download/v1.1.0/Tenshi-v1.1.0.apk",
+      "latest_apk_size": 37271883,
+      "latest_apk_tag": "v1.1.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "frontend"
+    },
+    {
+      "id": "alexandercorp287-the-suffering2-android",
+      "name": "The-Suffering2-Android",
+      "name_zh": "《The Suffering: Ties That Bind》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "alexandercorp287-the-suffering2-android",
+      "family_label": "The-Suffering2-Android",
+      "owner": "alexandercorp287",
+      "repo": "alexandercorp287/The-Suffering2-Android",
+      "repo_url": "https://github.com/alexandercorp287/The-Suffering2-Android",
+      "homepage": "",
+      "description": "《The Suffering: Ties That Bind》（Xbox）安卓 ARM64 静态重编译，Vulkan 渲染与触屏控制，需自备 Xbox 游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "xbox"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 1,
+      "pushed_at": "2026-12-19T21:39:41Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "需自备 Xbox 游戏文件（BYO）。",
+      "releases": [
+        {
+          "tag": "v1.0.4-en",
+          "name": "The Suffering: Ties That Bind Android 1.0.4 — English",
+          "date": "2026-12-19T21:39:41Z",
+          "body": "# The Suffering: Ties That Bind — Android 1.0.4 (EN)\n\nUnofficial Android **arm64** port of **The Suffering: Ties That Bind** (Xbox, USA/Europe).\n\n## What's new in 1.0.4\n\n- Removed the **TAKE** button.\n- Picking up weapons now works by **holding SWAP WEAPON (Y)**.\n- **CROUCH** = L3 (hold left stick click), **THROW** = LT.\n- Other buttons: FIRE (RT), JUMP (A), USE (X), MELEE (B), SWAP WEAPON (Y), VIEW (D-pad Up), RELOAD (D-pad Down), GRENADE (D-pad Right), HEAL (Black), FLASH (R3), ARCHIVE (Back), MENU (Start), BRIGHT (gamma).\n\n## Installation\n\n1. Install `TheSuffering2-Android-1.0.4-EN.apk` (Android 8.0+, arm64-v8a, Vulkan 1.2).\n2. Download the ISO: https://drive.google.com/file/d/11uAR3Ul0X5ZZ3ISDFCHMiQ3FCVSQtUo_/view?usp=sharing.\n3. Put the `.iso` into `/storage/emulated/0/tiesthatbind/`.\n4. Grant **All files access** and start the game.\n\nSource: https://github.com/alexandercorp287/The-Suffering2-Android\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TheSuffering2-Android-1.0.4-EN.apk",
+              "size": 11410128,
+              "url": "https://github.com/alexandercorp287/The-Suffering2-Android/releases/download/v1.0.4-en/TheSuffering2-Android-1.0.4-EN.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.4-ru",
+          "name": "The Suffering: Ties That Bind Android 1.0.4 — Русская версия",
+          "date": "2026-12-19T21:39:29Z",
+          "body": "# The Suffering: Ties That Bind — Android 1.0.4 (RU)\n\nНеофициальный Android-порт (arm64) **The Suffering: Ties That Bind** (Xbox, USA/Europe).\n\n## Что нового в 1.0.4\n\n- Убрана кнопка **ВЗЯТЬ**.\n- Подбор оружия работает через **удержание кнопки СМЕНА ОРУЖИЯ (Y)**.\n- **ПРИСЕСТЬ** — L3 (удерживать клик левого стика), **БРОСОК** — LT.\n- Остальные кнопки: ОГОНЬ (RT), ПРЫЖОК (A), ДЕЙСТВИЕ (X), УДАР (B), СМЕНА ОРУЖИЯ (Y), ВИД (D-pad вверх), ЗАРЯД (D-pad вниз), ГРАНАТЫ (D-pad вправо), ЛЕЧИТЬ (Black), ФОНАРЬ (R3), АРХИВ (Back), МЕНЮ (Start), ЯРК (гамма).\n\n## Установка\n\n1. Установите `TheSuffering2-Android-1.0.4-RU.apk` (Android 8.0+, arm64-v8a, Vulkan 1.2).\n2. Скачайте ISO: https://drive.google.com/file/d/11uAR3Ul0X5ZZ3ISDFCHMiQ3FCVSQtUo_/view?usp=sharing.\n3. Положите `.iso` в `/storage/emulated/0/tiesthatbind/`.\n4. Выдайте доступ **All files access** и запустите игру.\n\nИсходники: https://github.com/alexandercorp287/The-Suffering2-Android\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TheSuffering2-Android-1.0.4-RU.apk",
+              "size": 11410148,
+              "url": "https://github.com/alexandercorp287/The-Suffering2-Android/releases/download/v1.0.4-ru/TheSuffering2-Android-1.0.4-RU.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.3-en",
+          "name": "The Suffering: Ties That Bind Android 1.0.3 — English",
+          "date": "2026-12-19T21:19:38Z",
+          "body": "# The Suffering: Ties That Bind — Android 1.0.3 (EN)\n\nUnofficial Android **arm64** port of **The Suffering: Ties That Bind** (Xbox, USA/Europe).\n\n## What's new in 1.0.3\n\n- Weapon switch button is now clearly labeled **SWAP WEAPON** (Y) — switches the carried weapon / cycles weapon-item.\n- Added **TAKE** button (X, hold) — pick up another weapon or item.\n- **CROUCH** = L3 (hold left stick click), **THROW** = LT.\n- Other buttons: FIRE (RT), JUMP (A), USE (X), MELEE (B), VIEW (D-pad Up), RELOAD (D-pad Down), GRENADE (D-pad Right), HEAL (Black), FLASH (R3), ARCHIVE (Back), MENU (Start), BRIGHT (gamma).\n\n## Installation\n\n1. Install `TheSuffering2-Android-1.0.3-EN.apk` (Android 8.0+, arm64-v8a, Vulkan 1.2).\n2. Download the ISO: https://drive.google.com/file/d/11uAR3Ul0X5ZZ3ISDFCHMiQ3FCVSQtUo_/view?usp=sharing.\n3. Put the `.iso` into `/storage/emulated/0/tiesthatbind/`.\n4. Grant **All files access** and start the game.\n\nSource: https://github.com/alexandercorp287/The-Suffering2-Android\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TheSuffering2-Android-1.0.3-EN.apk",
+              "size": 11410188,
+              "url": "https://github.com/alexandercorp287/The-Suffering2-Android/releases/download/v1.0.3-en/TheSuffering2-Android-1.0.3-EN.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.3-ru",
+          "name": "The Suffering: Ties That Bind Android 1.0.3 — Русская версия",
+          "date": "2026-12-19T21:19:21Z",
+          "body": "# The Suffering: Ties That Bind — Android 1.0.3 (RU)\n\nНеофициальный Android-порт (arm64) **The Suffering: Ties That Bind** (Xbox, USA/Europe).\n\n## Что нового в 1.0.3\n\n- Кнопка смены оружия теперь явно подписана **СМЕНА ОРУЖИЯ** (Y) — переключение оружия в руках / оружие-предмет.\n- Добавлена кнопка **ВЗЯТЬ** (X, удерживать) — поднять/взять другое оружие или предмет.\n- **ПРИСЕСТЬ** — L3 (удерживать клик левого стика), **БРОСОК** — LT.\n- Остальные кнопки: ОГОНЬ (RT), ПРЫЖОК (A), ДЕЙСТВИЕ (X), УДАР (B), ВИД (D-pad вверх), ЗАРЯД (D-pad вниз), ГРАНАТЫ (D-pad вправо), ЛЕЧИТЬ (Black), ФОНАРЬ (R3), АРХИВ (Back), МЕНЮ (Start), ЯРК (гамма).\n\n## Установка\n\n1. Установите `TheSuffering2-Android-1.0.3-RU.apk` (Android 8.0+, arm64-v8a, Vulkan 1.2).\n2. Скачайте ISO: https://drive.google.com/file/d/11uAR3Ul0X5ZZ3ISDFCHMiQ3FCVSQtUo_/view?usp=sharing.\n3. Положите `.iso` в `/storage/emulated/0/tiesthatbind/`.\n4. Выдайте доступ **All files access** и запустите игру.\n\nИсходники: https://github.com/alexandercorp287/The-Suffering2-Android\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TheSuffering2-Android-1.0.3-RU.apk",
+              "size": 11410188,
+              "url": "https://github.com/alexandercorp287/The-Suffering2-Android/releases/download/v1.0.3-ru/TheSuffering2-Android-1.0.3-RU.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.2-en",
+          "name": "The Suffering: Ties That Bind Android 1.0.2 — English",
+          "date": "2026-12-19T20:56:52Z",
+          "body": "# The Suffering: Ties That Bind — Android 1.0.2 (EN)\n\nUnofficial Android **arm64** port of **The Suffering: Ties That Bind** (Xbox, USA/Europe).\n\n## What's new in 1.0.2\n\n- **CROUCH** is now mapped to **L3** (press and hold left stick click), matching the in-game prompt.\n- **THROW** restored to **LT**.\n- Other buttons: FIRE (RT), JUMP (A), USE (X), MELEE (B), WEAPON (Y), VIEW (D-pad Up), RELOAD (D-pad Down), GRENADE (D-pad Right), HEAL (Black), FLASH (R3), ARCHIVE (Back), MENU (Start), BRIGHT (gamma).\n\n## Installation\n\n1. Install `TheSuffering2-Android-1.0.2-EN.apk` (Android 8.0+, arm64-v8a, Vulkan 1.2).\n2. Download the ISO: https://drive.google.com/file/d/11uAR3Ul0X5ZZ3ISDFCHMiQ3FCVSQtUo_/view?usp=sharing.\n3. Put the `.iso` into `/storage/emulated/0/tiesthatbind/`.\n4. Grant the app **All files access**.\n5. Launch the app and tap **START GAME** (first launch 15–40 s).\n\nSource and build instructions: https://github.com/alexandercorp287/The-Suffering2-Android\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TheSuffering2-Android-1.0.2-EN.apk",
+              "size": 11410140,
+              "url": "https://github.com/alexandercorp287/The-Suffering2-Android/releases/download/v1.0.2-en/TheSuffering2-Android-1.0.2-EN.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.0.4-en",
+      "latest_date": "2026-12-19T21:39:41Z",
+      "latest_body": "# The Suffering: Ties That Bind — Android 1.0.4 (EN)\n\nUnofficial Android **arm64** port of **The Suffering: Ties That Bind** (Xbox, USA/Europe).\n\n## What's new in 1.0.4\n\n- Removed the **TAKE** button.\n- Picking up weapons now works by **holding SWAP WEAPON (Y)**.\n- **CROUCH** = L3 (hold left stick click), **THROW** = LT.\n- Other buttons: FIRE (RT), JUMP (A), USE (X), MELEE (B), SWAP WEAPON (Y), VIEW (D-pad Up), RELOAD (D-pad Down), GRENADE (D-pad Right), HEAL (Black), FLASH (R3), ARCHIVE (Back), MENU (Start), BRIGHT (gamma).\n\n## Installation\n\n1. Install `TheSuffering2-Android-1.0.4-EN.apk` (Android 8.0+, arm64-v8a, Vulkan 1.2).\n2. Download the ISO: https://drive.google.com/file/d/11uAR3Ul0X5ZZ3ISDFCHMiQ3FCVSQtUo_/view?usp=sharing.\n3. Put the `.iso` into `/storage/emulated/0/tiesthatbind/`.\n4. Grant **All files access** and start the game.\n\nSource: https://github.com/alexandercorp287/The-Suffering2-Android\n",
+      "channel": "stable",
+      "latest_apk_name": "TheSuffering2-Android-1.0.4-EN.apk",
+      "latest_apk_url": "https://github.com/alexandercorp287/The-Suffering2-Android/releases/download/v1.0.4-en/TheSuffering2-Android-1.0.4-EN.apk",
+      "latest_apk_size": 11410128,
+      "latest_apk_tag": "v1.0.4-en",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "microsoft"
+      ],
+      "subcategory": "microsoft"
+    },
+    {
+      "id": "prdnid-nsv3-android",
+      "name": "NSV3-Android",
+      "name_zh": "《NBA Street V3》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "prdnid-nsv3-android",
+      "family_label": "NSV3-Android",
+      "owner": "PrdnID",
+      "repo": "PrdnID/NSV3-Android",
+      "repo_url": "https://github.com/PrdnID/NSV3-Android",
+      "homepage": "",
+      "description": "《NBA Street V3》（Xbox）静态重编译安卓移植，Vulkan 与 SDL3，需自备正版游戏光盘文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "xbox"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 1,
+      "pushed_at": "2026-12-20T04:07:14Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "需自备 Xbox 游戏文件（BYO）。",
+      "releases": [
+        {
+          "tag": "v0.2.6",
+          "name": "NSV3 Recomp 0.2.6",
+          "date": "2026-12-20T04:07:15Z",
+          "body": "## Apa Yang Baru:\n**Fix Glitch Videos**\nPerbaikan bug glitch di video intro\n\n**Fix kotak 4:3 menutupi layar**\nPerbaikan bug kotak 4:3 yang menutupi layar\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "NbaStreetV3.apk",
+              "size": 42906225,
+              "url": "https://github.com/PrdnID/NSV3-Android/releases/download/v0.2.6/NbaStreetV3.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.5",
+          "name": "NSV3 Recomp 0.2.5",
+          "date": "2026-12-20T02:46:39Z",
+          "body": "## Apa Yang Baru?\n**Perbaikan Widescreen**\n• Penyempurnaan Mode widescreen\n\n**Fitur Notifikasi**\n• Sekarang Notifikasi muncul di splash game\n\n**Optimasi GPU**\n• Sedikit optimalisasi untuk pemakaian GPU\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "NbaStreetV3.apk",
+              "size": 42905969,
+              "url": "https://github.com/PrdnID/NSV3-Android/releases/download/v0.2.5/NbaStreetV3.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.4",
+          "name": "NSV3 Recomp 0.2.4",
+          "date": "2026-12-19T23:53:18Z",
+          "body": "## Apa Yang Baru\n**Perbaikan Bug Widescreen**\n• Perbaikan bug widescreen menu: judul \"MAIN MENU\", gambar ring/bola, \"Help\" di bar bawah, dan \"SP\" di layar CONGRATULATIONS tidak lagi melebar di FULL SCREEN.\n• Kini draw yang menjangkau KEDUA tepi (latar, fade) dibiarkan utuh dan draw lain dimampatkan utuh (fixed-function ortografis dan XYZRHW; program vertex tetap aturan lama).\n\n**Pembaruan HUD LOG**\n• HUD LOG menulis baris baru `menuk:` untuk draw menu di target 4:3 yang kena pemampatan HUD (stride, tekstur, 4 vertex pertama), untuk diagnosis bila masih ada teks yang melebar.\n\n**Pembaruan Layar Awal**\n• Judul Game ditulis kapital\n• Pembaruan deskripsi baru\n• Layar awal (game sudah terpasang): plat path dengan tombol SALIN dihapus; tanpa game plat itu tetap tampil.\n• Banner \"UPDATE TERSEDIA\" menampilkan daftar perubahan dari catatan rilis GitHub (maks 5 baris); tanpa daftar, kalimat lama.\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "NbaStreetV3.apk",
+              "size": 42904753,
+              "url": "https://github.com/PrdnID/NSV3-Android/releases/download/v0.2.4/NbaStreetV3.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.2",
+          "name": "NSV3 Recomp 0.2.2",
+          "date": "2026-12-19T22:00:17Z",
+          "body": "## Apa Yang Baru?\n**Fix Widescreen**\n• Menu (Main Menu, submenu, dll.) tidak lagi ketarik melebar di layar wide atau full screen\n• Pemampatan HUD ke bentuk 4:3 kini berlaku di luar pertandingan juga. Latar penuh, fade, dan video yang menyentuh tepi bingkai tetap memenuhi layar.\n\n**GPU LOG** (mode developer)\n• Sekarang GPU LOG jauh lebih rinci untuk mencari sumber beban GPU\n• Settingan ini hanya tersedia di mode developer dan tidak tersedia untuk umum\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "NbaStreetV3.apk",
+              "size": 42902873,
+              "url": "https://github.com/PrdnID/NSV3-Android/releases/download/v0.2.2/NbaStreetV3.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "NSV3 Recomp 0.2.0",
+          "date": "2026-12-19T06:54:48Z",
+          "body": "## Apa Yang Baru?\n**Gambreaker Lebih Mudah**\n• Sekarang Tombol B menyala berapi-api selama Gamebreaker siap: halo oranye berdenyut, lidah api tiga lapis (merah, oranye, kuning) yang bergoyang dan menjulang ke atas, bunga api yang naik, serta cincin panas di atas gambar tombol. Api padam saat meter belum penuh, saat bertahan, dan di luar pertandingan.\n• Cukup tekan B saat berapi-api untuk mengaktifkan game breaker (Tidak perlu L+R+B)",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "NbaStreetV3.apk",
+              "size": 42873357,
+              "url": "https://github.com/PrdnID/NSV3-Android/releases/download/v0.2.0/NbaStreetV3.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.2.6",
+      "latest_date": "2026-12-20T04:07:15Z",
+      "latest_body": "## Apa Yang Baru:\n**Fix Glitch Videos**\nPerbaikan bug glitch di video intro\n\n**Fix kotak 4:3 menutupi layar**\nPerbaikan bug kotak 4:3 yang menutupi layar\n",
+      "channel": "stable",
+      "latest_apk_name": "NbaStreetV3.apk",
+      "latest_apk_url": "https://github.com/PrdnID/NSV3-Android/releases/download/v0.2.6/NbaStreetV3.apk",
+      "latest_apk_size": 42906225,
+      "latest_apk_tag": "v0.2.6",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "microsoft"
+      ],
+      "subcategory": "microsoft"
+    },
+    {
+      "id": "victorgnw-moonfallcurse-android",
+      "name": "Moonfall Curse",
+      "name_zh": "《塞尔达传说：姆吉拉的假面 3D》安卓移植",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "victorgnw-moonfallcurse-android",
+      "family_label": "Moonfall Curse",
+      "owner": "VictorGNW",
+      "repo": "VictorGNW/MoonfallCurse-Android",
+      "repo_url": "https://github.com/VictorGNW/MoonfallCurse-Android",
+      "homepage": "",
+      "description": "《塞尔达传说：姆吉拉的假面 3D》安卓 ARM64 移植（TriAevum），Vulkan 渲染与触屏控制，实验性，需自备游戏。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "3ds"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 1,
+      "pushed_at": "2026-12-20T10:36:54Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "实验性移植，需自备游戏文件。",
+      "releases": [
+        {
+          "tag": "v0.5.2",
+          "name": "Moonfall Curse Android 0.5.2",
+          "date": "2026-12-19T16:40:50Z",
+          "body": "## 0.5.2 · Drivers Vulkan, tradução e estabilidade\n\n19 de dezembro de 2026 · Android ARM64 · Código de versão 502900\n\n### Instalação e compatibilidade\n\n- O Forge reconhece também a edição americana **USA v1.1**, além da europeia. Use uma imagem descriptografada do seu próprio cartucho.\n- A seleção automática usa **Turnip 26.3.0** na série Adreno 600 e testa **PanVK faux123 2.0.0** em Mali-G57, G68 e G78 com páginas de 4 KiB. Nos demais aparelhos, o padrão é o driver do sistema. Escolhas manuais continuam valendo.\n- Em **Driver da GPU**, é possível importar um ZIP compatível ou voltar ao sistema. Use apenas arquivos de confiança. O jogo prepara os pipelines para o driver selecionado e pode voltar ao sistema se a inicialização falhar.\n- Corrigido o tratamento de limites de framebuffer anunciados pelo PanVK que podiam causar tela preta com áudio. O painel completo mostra o driver ativo.\n\n### Texturas e tradução\n\n- Em conflitos com a interface preparada pelo Forge, o arquivo substituído pelo mod RomFS tem prioridade. Pacotes HD com hash moderno também preservam texturas CTXB reconhecidas no mod, inclusive em arquivos GAR v2. Outros formatos e hashes antigos ficam fora desse filtro.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "CHANGELOG.md",
+              "size": 2063,
+              "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/CHANGELOG.md"
+            },
+            {
+              "name": "Moonfall-Curse-0.5.2-arm64.apk",
+              "size": 335393075,
+              "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/Moonfall-Curse-0.5.2-arm64.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 176,
+              "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v0.5.1",
+          "name": "Moonfall Curse Android 0.5.1",
+          "date": "2026-12-13T16:04:10Z",
+          "body": "# Moonfall Curse Android 0.5.1\n13 de dezembro de 2026 · Android ARM64 · versionCode 501900\n\nEsta versão reúne 29 commits de desenvolvimento e a atualização de versão desde a [beta.1 experimental para Xclipse](https://github.com/VictorGNW/MoonfallCurse-Android/releases/tag/v0.5.0-beta.1-xclipse-sgsr-test). O foco foi reduzir trabalho repetido na CPU e na GPU durante o gameplay.\n\n## Mudanças para jogadores\n\n- Novo painel opcional de desempenho no Android.\n- Interpolação limitada a 2×, com ajustes na leitura dos controles e no modo de baixa latência adaptativa durante a geração de quadros em taxa fixa.\n- Variantes separadas de SGSR com e sem FXAA. Quando o renderizador identifica a separação entre cena e interface, amplia a cena antes de desenhar o HUD. A escala convencional continua disponível.\n- No Xclipse 960, preferência pela criação monolítica de pipelines PICA para reduzir o custo de preparação.\n\n## Renderização e memória\n\n- O render híbrido agrupa geometria e amplia a especialização de materiais com canais de cor e alfa independentes, projeções, sombras e texturas procedurais. A rota PICA continua ativa.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "CHANGELOG.md",
+              "size": 3263,
+              "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.1/CHANGELOG.md"
+            },
+            {
+              "name": "Moonfall-Curse-0.5.1-arm64.apk",
+              "size": 331167995,
+              "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.1/Moonfall-Curse-0.5.1-arm64.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 176,
+              "url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.1/SHA256SUMS.txt"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.5.2",
+      "latest_date": "2026-12-19T16:40:50Z",
+      "latest_body": "## 0.5.2 · Drivers Vulkan, tradução e estabilidade\n\n19 de dezembro de 2026 · Android ARM64 · Código de versão 502900\n\n### Instalação e compatibilidade\n\n- O Forge reconhece também a edição americana **USA v1.1**, além da europeia. Use uma imagem descriptografada do seu próprio cartucho.\n- A seleção automática usa **Turnip 26.3.0** na série Adreno 600 e testa **PanVK faux123 2.0.0** em Mali-G57, G68 e G78 com páginas de 4 KiB. Nos demais aparelhos, o padrão é o driver do sistema. Escolhas manuais continuam valendo.\n- Em **Driver da GPU**, é possível importar um ZIP compatível ou voltar ao sistema. Use apenas arquivos de confiança. O jogo prepara os pipelines para o driver selecionado e pode voltar ao sistema se a inicialização falhar.\n- Corrigido o tratamento de limites de framebuffer anunciados pelo PanVK que podiam causar tela preta com áudio. O painel completo mostra o driver ativo.\n\n### Texturas e tradução\n\n- Em conflitos com a interface preparada pelo Forge, o arquivo substituído pelo mod RomFS tem prioridade. Pacotes HD com hash moderno também preservam texturas CTXB reconhecidas no mod, inclusive em arquivos GAR v2. Outros formatos e hashes antigos ficam fora desse filtro.",
+      "channel": "stable",
+      "latest_apk_name": "Moonfall-Curse-0.5.2-arm64.apk",
+      "latest_apk_url": "https://github.com/VictorGNW/MoonfallCurse-Android/releases/download/v0.5.2/Moonfall-Curse-0.5.2-arm64.apk",
+      "latest_apk_size": 335393075,
+      "latest_apk_tag": "v0.5.2",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ],
+      "subcategory": "nintendo"
+    },
+    {
+      "id": "customgpter-torusretrotv",
+      "name": "Torus Retro TV",
+      "name_zh": "Torus Retro TV（Android TV 模拟器）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "customgpter-torusretrotv",
+      "family_label": "Torus Retro TV",
+      "owner": "CustomGPTer",
+      "repo": "CustomGPTer/torusretrotv",
+      "repo_url": "https://github.com/CustomGPTer/torusretrotv",
+      "homepage": "",
+      "description": "面向 Android TV 的多平台复古模拟器，内置 9 套核心覆盖 11 个经典系统，支持手柄与遥控器。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "multi"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "stars": 0,
+      "pushed_at": "2026-12-19T17:15:17Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v1.0.2",
+          "name": "Torus Retro TV 1.0.2",
+          "date": "2026-12-19T17:15:17Z",
+          "body": "**Torus Retro TV 1.0.2**\n\n- Games packed as .7z now play, like .zip ones: they're named and sorted from the catalogue, and a disc's cue sheet comes out with its tracks\n- Network folders reconnect by themselves after the NAS or computer sleeps or restarts, instead of showing as offline until the app is reopened\n- A double press of OK (or the TV and a phone at the same moment) no longer starts the same game twice\n\nOfficial download and privacy X-ray: https://torusapps.com/torusretrotv/\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TorusRetroTV.apk",
+              "size": 60898044,
+              "url": "https://github.com/CustomGPTer/torusretrotv/releases/download/v1.0.2/TorusRetroTV.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.1",
+          "name": "Torus Retro TV 1.0.1",
+          "date": "2026-12-19T16:26:18Z",
+          "body": "**Torus Retro TV 1.0.1: fixes**\n\n- Back in the pause menu now steps back from Save, Load, Picture, Disc and Controls to the main list, instead of closing the whole menu\n- Rewind and fast-forward stop properly when you let go of the triggers on Xbox and PlayStation-style pads (they could stay on)\n- PlayStation games zipped as a cue sheet with its tracks now start: the whole disc is unpacked, and the zip is listed as a PlayStation game\n- The TV remote no longer takes a player slot, so the first controller you pick up is always player 1 alongside it\n- A phone that drops out while holding rewind, fast-forward or a button no longer leaves the game stuck\n- Smaller tidy-ups to the engines\n\nOfficial download and privacy X-ray: https://torusapps.com/torusretrotv/\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TorusRetroTV.apk",
+              "size": 60484234,
+              "url": "https://github.com/CustomGPTer/torusretrotv/releases/download/v1.0.1/TorusRetroTV.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0",
+          "name": "Torus Retro TV 1.0.0",
+          "date": "2026-12-19T11:42:12Z",
+          "body": "**The first release of Torus Retro TV.**\n\nEleven classic systems in one Android TV app: NES, Super NES, Mega Drive, Game Boy, Game Boy Color, Game Boy Advance, Nintendo 64, PlayStation, PSP, ZX Spectrum and Amiga.\n\n- Games from a USB stick, a network folder (SMB 2 and 3) or sent from your phone, named and sorted from a built-in catalogue, with optional box art\n- Instant resume, nine save slots with pictures, rewind and fast-forward\n- TV scanlines, handheld screen grid, sharp or smooth pictures, and a low-latency mode\n- Bluetooth and USB controllers, up to four players, and your phone as a controller by QR code\n- Profiles with a Kids mode, collections, search and an attract-mode screensaver\n- Updates itself from torusapps.com\n\nFree, with no adverts, no account and no tracking. Needs Android TV or Google TV, Android 9 or later.\n\nOfficial download and privacy X-ray: https://torusapps.com/torusretrotv/\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TorusRetroTV.apk",
+              "size": 60480890,
+              "url": "https://github.com/CustomGPTer/torusretrotv/releases/download/v1.0.0/TorusRetroTV.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.0.2",
+      "latest_date": "2026-12-19T17:15:17Z",
+      "latest_body": "**Torus Retro TV 1.0.2**\n\n- Games packed as .7z now play, like .zip ones: they're named and sorted from the catalogue, and a disc's cue sheet comes out with its tracks\n- Network folders reconnect by themselves after the NAS or computer sleeps or restarts, instead of showing as offline until the app is reopened\n- A double press of OK (or the TV and a phone at the same moment) no longer starts the same game twice\n\nOfficial download and privacy X-ray: https://torusapps.com/torusretrotv/\n",
+      "channel": "stable",
+      "latest_apk_name": "TorusRetroTV.apk",
+      "latest_apk_url": "https://github.com/CustomGPTer/torusretrotv/releases/download/v1.0.2/TorusRetroTV.apk",
+      "latest_apk_size": 60898044,
+      "latest_apk_tag": "v1.0.2",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "multi"
+    },
+    {
+      "id": "jsphgei-dot-moonlight-htpc",
+      "name": "Moonlight HTPC",
+      "name_zh": "Moonlight HTPC（串流客户端）",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "jsphgei-dot-moonlight-htpc",
+      "family_label": "Moonlight HTPC",
+      "owner": "jsphgei-dot",
+      "repo": "jsphgei-dot/moonlight-htpc",
+      "repo_url": "https://github.com/jsphgei-dot/moonlight-htpc",
+      "homepage": "",
+      "description": "Moonlight 安卓分支，为 HTPC 套件提供竖屏串流、二维码配对与手机体感/麦克风回传。",
+      "official": false,
+      "source": "github",
+      "kind": "tool",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": null,
+      "stars": 0,
+      "pushed_at": "2026-12-20T09:31:07Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "12.2-htpc9",
+          "name": "Moonlight HTPC 12.2-htpc9",
+          "date": "2026-12-20T09:31:07Z",
+          "body": "Moonlight 12.2 with the htpc changes (see the README). Install moonlight-htpc.apk on the phone; it sits beside the official Moonlight. Signing certificate SHA256: E9:63:FD:70:5A:81:C8:25:4A:C7:05:DA:AE:E2:4F:ED:E3:E3:58:E3:8C:CE:B2:2D:09:3C:C0:47:60:9F:F2:70",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "moonlight-htpc.apk",
+              "size": 11653246,
+              "url": "https://github.com/jsphgei-dot/moonlight-htpc/releases/download/12.2-htpc9/moonlight-htpc.apk"
+            },
+            {
+              "name": "moonlight-htpc.apk.sha256",
+              "size": 85,
+              "url": "https://github.com/jsphgei-dot/moonlight-htpc/releases/download/12.2-htpc9/moonlight-htpc.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "12.2-htpc8",
+          "name": "Moonlight HTPC 12.2-htpc8",
+          "date": "2026-12-20T00:39:06Z",
+          "body": "Moonlight 12.2 with the htpc changes (see the README). Install moonlight-htpc.apk on the phone; it sits beside the official Moonlight. Signing certificate SHA256: E9:63:FD:70:5A:81:C8:25:4A:C7:05:DA:AE:E2:4F:ED:E3:E3:58:E3:8C:CE:B2:2D:09:3C:C0:47:60:9F:F2:70",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "moonlight-htpc.apk",
+              "size": 11652689,
+              "url": "https://github.com/jsphgei-dot/moonlight-htpc/releases/download/12.2-htpc8/moonlight-htpc.apk"
+            },
+            {
+              "name": "moonlight-htpc.apk.sha256",
+              "size": 85,
+              "url": "https://github.com/jsphgei-dot/moonlight-htpc/releases/download/12.2-htpc8/moonlight-htpc.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "12.2-htpc7",
+          "name": "Moonlight HTPC 12.2-htpc7",
+          "date": "2026-12-19T19:17:39Z",
+          "body": "Moonlight 12.2 with the htpc changes (see the README). Install moonlight-htpc.apk on the phone; it sits beside the official Moonlight. Signing certificate SHA256: E9:63:FD:70:5A:81:C8:25:4A:C7:05:DA:AE:E2:4F:ED:E3:E3:58:E3:8C:CE:B2:2D:09:3C:C0:47:60:9F:F2:70",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "moonlight-htpc.apk",
+              "size": 11652717,
+              "url": "https://github.com/jsphgei-dot/moonlight-htpc/releases/download/12.2-htpc7/moonlight-htpc.apk"
+            },
+            {
+              "name": "moonlight-htpc.apk.sha256",
+              "size": 85,
+              "url": "https://github.com/jsphgei-dot/moonlight-htpc/releases/download/12.2-htpc7/moonlight-htpc.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "12.2-htpc6",
+          "name": "Moonlight HTPC 12.2-htpc6",
+          "date": "2026-12-19T15:44:05Z",
+          "body": "Moonlight 12.2 with the htpc changes (see the README). Install moonlight-htpc.apk on the phone; it sits beside the official Moonlight. Signing certificate SHA256: E9:63:FD:70:5A:81:C8:25:4A:C7:05:DA:AE:E2:4F:ED:E3:E3:58:E3:8C:CE:B2:2D:09:3C:C0:47:60:9F:F2:70\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "moonlight-htpc.apk",
+              "size": 11148478,
+              "url": "https://github.com/jsphgei-dot/moonlight-htpc/releases/download/12.2-htpc6/moonlight-htpc.apk"
+            },
+            {
+              "name": "moonlight-htpc.apk.sha256",
+              "size": 85,
+              "url": "https://github.com/jsphgei-dot/moonlight-htpc/releases/download/12.2-htpc6/moonlight-htpc.apk.sha256"
+            }
+          ]
+        },
+        {
+          "tag": "12.2-htpc5",
+          "name": "Moonlight HTPC 12.2-htpc5",
+          "date": "2026-12-19T15:43:58Z",
+          "body": "Moonlight 12.2 with the htpc changes (see the README). Install moonlight-htpc.apk on the phone; it sits beside the official Moonlight. Signing certificate SHA256: E9:63:FD:70:5A:81:C8:25:4A:C7:05:DA:AE:E2:4F:ED:E3:E3:58:E3:8C:CE:B2:2D:09:3C:C0:47:60:9F:F2:70\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "moonlight-htpc.apk",
+              "size": 11143658,
+              "url": "https://github.com/jsphgei-dot/moonlight-htpc/releases/download/12.2-htpc5/moonlight-htpc.apk"
+            },
+            {
+              "name": "moonlight-htpc.apk.sha256",
+              "size": 85,
+              "url": "https://github.com/jsphgei-dot/moonlight-htpc/releases/download/12.2-htpc5/moonlight-htpc.apk.sha256"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "12.2-htpc9",
+      "latest_date": "2026-12-20T09:31:07Z",
+      "latest_body": "Moonlight 12.2 with the htpc changes (see the README). Install moonlight-htpc.apk on the phone; it sits beside the official Moonlight. Signing certificate SHA256: E9:63:FD:70:5A:81:C8:25:4A:C7:05:DA:AE:E2:4F:ED:E3:E3:58:E3:8C:CE:B2:2D:09:3C:C0:47:60:9F:F2:70",
+      "channel": "stable",
+      "latest_apk_name": "moonlight-htpc.apk",
+      "latest_apk_url": "https://github.com/jsphgei-dot/moonlight-htpc/releases/download/12.2-htpc9/moonlight-htpc.apk",
+      "latest_apk_size": 11653246,
+      "latest_apk_tag": "12.2-htpc9",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "tool"
+    },
+    {
+      "id": "binamar-voltswf-android-architect",
+      "name": "VoltSWF Android Architect",
+      "name_zh": "VoltSWF（Android Flash 模拟器）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "binamar-voltswf-android-architect",
+      "family_label": "VoltSWF Android Architect",
+      "owner": "binamar",
+      "repo": "binamar/VoltSWF-Android-Architect",
+      "repo_url": "https://github.com/binamar/VoltSWF-Android-Architect",
+      "homepage": "",
+      "description": "Android Flash（SWF）模拟器，基于 Ruffle 核心；仓库为 Web 代码生成工作台，release 提供生成的 app-release.apk。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "web"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "emulation",
+      "stars": 0,
+      "pushed_at": "2026-12-19T13:45:52Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "仓库主体是 Web 生成工作台，APK 为生成产物且文档较少，先标 needs_review。",
+      "releases": [
+        {
+          "tag": "build-7",
+          "name": "build-7",
+          "date": "2026-12-19T13:45:53Z",
+          "body": "**Full Changelog**: https://github.com/binamar/VoltSWF-Android-Architect/commits/build-7",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "app-debug.apk",
+              "size": 41620413,
+              "url": "https://github.com/binamar/VoltSWF-Android-Architect/releases/download/build-7/app-debug.apk"
+            },
+            {
+              "name": "app-release.apk",
+              "size": 24949664,
+              "url": "https://github.com/binamar/VoltSWF-Android-Architect/releases/download/build-7/app-release.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "build-7",
+      "latest_date": "2026-12-19T13:45:53Z",
+      "latest_body": "**Full Changelog**: https://github.com/binamar/VoltSWF-Android-Architect/commits/build-7",
+      "channel": "stable",
+      "latest_apk_name": "app-release.apk",
+      "latest_apk_url": "https://github.com/binamar/VoltSWF-Android-Architect/releases/download/build-7/app-release.apk",
+      "latest_apk_size": 24949664,
+      "latest_apk_tag": "build-7",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "pc"
+    },
+    {
+      "id": "siki0721-galgame-hub",
+      "name": "Galgame Hub",
+      "name_zh": "Galgame Hub（视觉小说聚合启动器）",
+      "category": "视觉小说引擎",
+      "section": "vn-engine",
+      "family": "siki0721-galgame-hub",
+      "family_label": "Galgame Hub",
+      "owner": "Siki0721",
+      "repo": "Siki0721/galgame-hub",
+      "repo_url": "https://github.com/Siki0721/galgame-hub",
+      "homepage": "",
+      "description": "Android 视觉小说聚合启动器，自动解压与识别引擎，内置 KiriKiri 与网页运行时，支持游玩记录与外观定制。",
+      "official": false,
+      "source": "github",
+      "kind": "engine",
+      "runtime": "android-native",
+      "platforms": [
+        "visual-novel"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "engine",
+      "stars": 0,
+      "pushed_at": "2026-12-19T13:34:33Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "name": "Galgame Hub v0.4.0",
+          "date": "2026-12-19T13:34:34Z",
+          "body": "# Galgame Hub v0.4.0\n\nAndroid 上的 Galgame 聚合启动器，首次开源发布。\n\n把压缩包或已经解压好的游戏文件夹交给它：自动解压、识别引擎、匹配模拟器并一键启动。内置 KiriKiri 和网页播放器，支持游玩时长统计与外观定制。\n\n## 功能\n\n- **导入压缩包**：ZIP / 7Z / RAR / TAR / GZ / BZ2 / XZ，支持密码、单卷 RAR5，也可导入 PSP 的 ISO / CSO。\n- **导入已有文件夹**：选择已解压的游戏目录，直接登记原位置，不复制文件；移除记录不会删除原文件夹。\n- **引擎识别**：KiriKiri、ONScripter、Ren'Py、RPG Maker、TyranoBuilder、HTML5、PSP、Windows 游戏。\n- **内置 KiriKiri 运行时**：Kirikiroid2Yuri 1.4.1（debloated），带现代 Android 文件访问崩溃补丁；要求 Android 10+ / ARM ABI，旧系统自动回退外部 Kirikiroid2。\n- **内置网页播放器**：HTML5 / TyranoBuilder 直接运行。\n- **聚合其他模拟器**：ONScripter Plus、JoiPlay、Winlator、ExaGear、PPSSPP 的安装检测与启动指引。\n- **游玩记录**：自动统计累计时长、游玩次数、最近游玩时间，并保存每次会话；底部“记录”页汇总，游戏卡片显示“已玩 X”。\n- **外观定制**：自定义背景、显示名称、自定义图片；5 种桌面图标样式；可创建带任意图片/名称的桌面快捷方式或 1×1 小组件；每个游戏可单独设置图标。\n- **游戏库**：JSON 持久化、文件丢失提示、手动选择启动器、删除/移除记录。\n\n## 安装\n\n1. 下载 `GalgameHub-v0.4.0-release.apk` 并安装（Android 8.0+；内置 KiriKiri 需 Android 10+）。\n2. 首次打开时授予“所有文件访问权限”。\n3. 导入压缩包或文件夹即可。覆盖 v0.1.0–v0.3.1 安装时使用同一签名。\n\n## 已知限制\n\n- 内置 KiriKiri（独立进程）和外部模拟器的游玩时长在回到 Galgame Hub 时结算，离开游戏后的非休眠时间可能被一起计入；内置网页播放器在离开页面时结算。单次会话按 12 小时封顶，不含深度休眠；在应用外直接启动游戏不会被记录。",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "GalgameHub-v0.4.0-release.apk",
+              "size": 41074115,
+              "url": "https://github.com/Siki0721/galgame-hub/releases/download/v0.4.0/GalgameHub-v0.4.0-release.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.4.0",
+      "latest_date": "2026-12-19T13:34:34Z",
+      "latest_body": "# Galgame Hub v0.4.0\n\nAndroid 上的 Galgame 聚合启动器，首次开源发布。\n\n把压缩包或已经解压好的游戏文件夹交给它：自动解压、识别引擎、匹配模拟器并一键启动。内置 KiriKiri 和网页播放器，支持游玩时长统计与外观定制。\n\n## 功能\n\n- **导入压缩包**：ZIP / 7Z / RAR / TAR / GZ / BZ2 / XZ，支持密码、单卷 RAR5，也可导入 PSP 的 ISO / CSO。\n- **导入已有文件夹**：选择已解压的游戏目录，直接登记原位置，不复制文件；移除记录不会删除原文件夹。\n- **引擎识别**：KiriKiri、ONScripter、Ren'Py、RPG Maker、TyranoBuilder、HTML5、PSP、Windows 游戏。\n- **内置 KiriKiri 运行时**：Kirikiroid2Yuri 1.4.1（debloated），带现代 Android 文件访问崩溃补丁；要求 Android 10+ / ARM ABI，旧系统自动回退外部 Kirikiroid2。\n- **内置网页播放器**：HTML5 / TyranoBuilder 直接运行。\n- **聚合其他模拟器**：ONScripter Plus、JoiPlay、Winlator、ExaGear、PPSSPP 的安装检测与启动指引。\n- **游玩记录**：自动统计累计时长、游玩次数、最近游玩时间，并保存每次会话；底部“记录”页汇总，游戏卡片显示“已玩 X”。\n- **外观定制**：自定义背景、显示名称、自定义图片；5 种桌面图标样式；可创建带任意图片/名称的桌面快捷方式或 1×1 小组件；每个游戏可单独设置图标。\n- **游戏库**：JSON 持久化、文件丢失提示、手动选择启动器、删除/移除记录。\n\n## 安装\n\n1. 下载 `GalgameHub-v0.4.0-release.apk` 并安装（Android 8.0+；内置 KiriKiri 需 Android 10+）。\n2. 首次打开时授予“所有文件访问权限”。\n3. 导入压缩包或文件夹即可。覆盖 v0.1.0–v0.3.1 安装时使用同一签名。\n\n## 已知限制\n\n- 内置 KiriKiri（独立进程）和外部模拟器的游玩时长在回到 Galgame Hub 时结算，离开游戏后的非休眠时间可能被一起计入；内置网页播放器在离开页面时结算。单次会话按 12 小时封顶，不含深度休眠；在应用外直接启动游戏不会被记录。",
+      "channel": "stable",
+      "latest_apk_name": "GalgameHub-v0.4.0-release.apk",
+      "latest_apk_url": "https://github.com/Siki0721/galgame-hub/releases/download/v0.4.0/GalgameHub-v0.4.0-release.apk",
+      "latest_apk_size": 41074115,
+      "latest_apk_tag": "v0.4.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "engine"
     }
   ],
-  "count": 969
+  "count": 987
 }
