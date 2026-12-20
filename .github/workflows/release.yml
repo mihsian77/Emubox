@@ -92,6 +92,25 @@ jobs:
           prerelease: false
           make_latest: true
 
+      - name: 同步到自动更新通道（Emubox-releases）
+        # 打 v* tag → 构建 → 主仓 Release → 发布仓 app-latest 资产 + version.json（pre/stable）→ 客户端提示更新。
+        # 依赖 repo secret RELEASES_TOKEN（对 Emubox-releases 有 contents:write 的 PAT）。
+        env:
+          GH_TOKEN: ${{ secrets.RELEASES_TOKEN }}
+        run: |
+          TAG="${{ steps.ver.outputs.name }}"
+          CODE="${{ steps.ver.outputs.code }}"
+          NOTES=".github/update-notes-${TAG}.json"
+          EXTRA=""
+          if [ -f "$NOTES" ]; then EXTRA="--notes-file $NOTES"; fi
+          python3 -m pip install --quiet requests
+          # 1.4 系列最低支持 v1.4.0（10400001）；换 1.5 大版本时改这里
+          python3 scripts/publish_app_release.py \
+            --apk "EmuBox-${TAG}.apk" \
+            --version-code "$CODE" --version-name "$TAG" \
+            --channel pre --channel stable \
+            --min-supported 10400001 $EXTRA
+
       - name: 收掉同版本的预发布条目
         run: |
           # 正式版落地后，v1.4.0-pre 就没有存在意义了：

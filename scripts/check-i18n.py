@@ -51,6 +51,11 @@ HARDCODED_PATTERNS = [
     (r'->\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "when 分支硬编码"),
     (r'\b[A-Z_]+\("([^"]*[\u4e00-\u9fff][^"]*)"\)', "enum 构造器硬编码"),
     (r'(?:diagnostic|subtitle|label|text|note|message)\s*=\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "变量赋值硬编码"),
+    # 12-21 补盲（#35）：函数实参 / when 分支 listOf 首项里的中文。
+    # 此前 QuickPickRow("…", "中文说明")、-> listOf("中文…") 多行块整片漏检，
+    # 指南页 24 条说明在英文模式仍露中文；现清完并把两类加入棘轮。
+    (r'\bQuickPickRow\([^\n]*([\u4e00-\u9fff][^\n]*)', "函数实参硬编码"),
+    (r'->\s*listOf\(\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "分支 listOf 硬编码"),
 ]
 
 

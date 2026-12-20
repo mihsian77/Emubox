@@ -2,13 +2,13 @@
 """发版到独立发布仓 mihsian77/Emubox-releases。
 
 流程：上传 APK 到 app-latest release → 算 sha256/size → 更新 version.json 对应通道。
-只发 pre 构建；正式版 release 待发布安排。
+可一次写多个通道（--channel 可重复），APK 只上传一次；release.yml 打 tag 后自动调用（双通道）。
 
 用法：
     python3 scripts/publish_app_release.py \
-        --apk path/to/EmuBox-1.4.0-pre.apk \
-        --version-code 10400002 --version-name 1.4.1-pre \
-        --channel pre \
+        --apk path/to/EmuBox-1.4.1.apk \
+        --version-code 10401999 --version-name 1.4.1 \
+        --channel pre --channel stable \
         --notes-file notes.json \
         [--min-supported 10400001] [--release-tag app-latest]
 
@@ -48,12 +48,14 @@ def main() -> int:
     ap.add_argument("--apk", required=True)
     ap.add_argument("--version-code", type=int, required=True)
     ap.add_argument("--version-name", required=True)
-    ap.add_argument("--channel", choices=["pre", "stable"], default="pre")
+    ap.add_argument("--channel", choices=["pre", "stable"], action="append", default=None,
+                    help="目标通道，可重复：--channel pre --channel stable")
     ap.add_argument("--notes-file", help="notes 数组 JSON 文件")
     ap.add_argument("--min-supported", type=int, default=None)
     ap.add_argument("--release-tag", default="app-latest")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
+    channels = args.channel or ["pre"]
 
     data = open(args.apk, "rb").read()
     sha = hashlib.sha256(data).hexdigest()
@@ -74,7 +76,7 @@ def main() -> int:
     if "id" not in rel:
         rel = requests.post(f"{API}/releases", headers=H, json={
             "tag_name": args.release_tag,
-            "name": f"EmuBox {args.version_name} ({args.channel})",
+            "name": f"EmuBox {args.version_name} ({'/'.join(channels)})",
             "prerelease": True,
             "draft": False,
             "body": "滚动发布位：App 自动更新的下载源。历史版本见 version.json。",
@@ -102,7 +104,7 @@ def main() -> int:
     raw = requests.get(f"{API}/contents/version.json", headers=H).json()
     ver = json.loads(base64.b64decode(raw["content"]))
     ver.setdefault("schema", 1)
-    ver[args.channel] = {
+    entry = {
         "versionCode": args.version_code,
         "versionName": args.version_name,
         "publishedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -113,16 +115,18 @@ def main() -> int:
         "notes": notes,
         "fullNotes": f"https://github.com/{REPO}/releases/tag/{args.release_tag}",
     }
+    for ch in channels:
+        ver[ch] = entry
     body = json.dumps(ver, ensure_ascii=False, indent=2) + "\n"
     r = requests.put(f"{API}/contents/version.json", headers=H, json={
-        "message": f"version.json: {args.channel} → {args.version_name}",
+        "message": f"version.json: {'+'.join(channels)} → {args.version_name}",
         "content": base64.b64encode(body.encode()).decode(),
         "sha": raw["sha"],
         "branch": "main",
     })
     if r.status_code not in (200, 201):
         sys.exit(f"更新 version.json 失败: {r.status_code} {r.text[:200]}")
-    print("version.json 已更新:", args.channel, "→", args.version_name)
+    print("version.json 已更新:", "+".join(channels), "→", args.version_name)
     return 0
 
 
