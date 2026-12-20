@@ -80,7 +80,7 @@
     <string name="using_managed_catalog">Using EmuBox managed catalog</string>
     <string name="using_custom_catalog">Using custom catalog</string>
     <string name="winlator_config_recs_title">Config Recommendations (Community Heat)</string>
-    <string name="winlator_config_recs_desc">Aggregated from bannerlator-game-configs and Winlator-Mali-Community-Configs; equal-weight upload samples, not a compatibility test</string>
+    <string name="winlator_config_recs_desc">Aggregated from bannerlator-game-configs, bannerhub-game-configs and Winlator-Mali-Community-Configs; equal-weight upload samples, not a compatibility test</string>
     <string name="winlator_official_recs_title">Official Starting Point</string>
     <string name="match_drivers_by_device">Match drivers by device</string>
     <string name="match_drivers_by_device_desc">Only show GPU drivers compatible with this device. Turn off to list all available drivers.</string>
@@ -1309,5 +1309,5 @@ Continuing means you understand the above.</string>
     <string name="winlator_recs_gpu_match">Current GPU: %1$s · matching your model</string>
     <string name="winlator_recs_gpu_fallback">Current GPU: %1$s · no data for this model, showing community top</string>
     <string name="winlator_recs_no_gpu_stats">No per-GPU stats for this device; showing overall top combos</string>
-    <string name="winlator_recs_source_note">Source: bannerlator-game-configs + Winlator-Mali-Community-Configs (auto-aggregated uploads, not a compatibility test)</string>
+    <string name="winlator_recs_source_note">Source: bannerlator-game-configs + bannerhub-game-configs + Winlator-Mali-Community-Configs (auto-aggregated uploads, not a compatibility test)</string>
 </resources>

@@ -350,8 +350,8 @@ fun ComponentGuideScreen(
                 QuickPickGuideCard(adrenoSeries, driverMode, deviceInfo)
             }
 
-            // 配置推荐：整合两个 Winlator 社区配置仓库（bannerlator-game-configs +
-            // Winlator-Mali-Community-Configs），按 GPU 型号的热度排行给出最常用组件组合
+            // 配置推荐：整合三个 Winlator 社区配置仓库（bannerlator-game-configs +
+            // bannerhub-game-configs + Winlator-Mali-Community-Configs），按 GPU 型号的热度排行给出最常用组件组合
             item(key = "guide_config_recs") {
                 WinlatorConfigRecsCard(deviceInfo = deviceInfo)
             }
