@@ -79,7 +79,7 @@
     <string name="using_managed_catalog">使用 EmuBox 托管目录</string>
     <string name="using_custom_catalog">使用自定义目录</string>
     <string name="winlator_config_recs_title">配置推荐（社区热度）</string>
-    <string name="winlator_config_recs_desc">整合 bannerlator-game-configs 与 Winlator-Mali-Community-Configs 社区配置，按上传样本等权计数排行（非兼容性验证）</string>
+    <string name="winlator_config_recs_desc">整合 bannerlator-game-configs、bannerhub-game-configs 与 Winlator-Mali-Community-Configs 社区配置，按上传样本等权计数排行（非兼容性验证）</string>
     <string name="winlator_official_recs_title">入门配置指引</string>
     <string name="match_drivers_by_device">按设备匹配驱动</string>
     <string name="match_drivers_by_device_desc">仅显示与本机 GPU 兼容的驱动。关闭后列出全部可用驱动。</string>
@@ -1308,5 +1308,5 @@
     <string name="winlator_recs_gpu_match">当前 GPU：%1$s · 本机型号配置</string>
     <string name="winlator_recs_gpu_fallback">当前 GPU：%1$s · 暂无该型号数据，显示社区最热</string>
     <string name="winlator_recs_no_gpu_stats">当前 GPU 无独立统计，显示全库最热组合</string>
-    <string name="winlator_recs_source_note">数据来源：bannerlator-game-configs + Winlator-Mali-Community-Configs（社区上传自动聚合，非兼容性验证）</string>
+    <string name="winlator_recs_source_note">数据来源：bannerlator-game-configs + bannerhub-game-configs + Winlator-Mali-Community-Configs（社区上传自动聚合，非兼容性验证）</string>
 </resources>

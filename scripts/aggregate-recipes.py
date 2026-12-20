@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""聚合两个 Winlator 社区配置仓库 → app/src/main/assets/winlator-recipes.json
+"""聚合三个 Winlator 社区配置仓库 → app/src/main/assets/winlator-recipes.json
 
 数据源：
-  - https://github.com/The412Banner/bannerlator-game-configs  (configs/*.json)
-  - https://github.com/GunaCharanTeja/Winlator-Mali-Community-Configs (configs/*.json)
+  - https://github.com/The412Banner/bannerlator-game-configs  (configs/*.json，components 字段)
+  - https://github.com/The412Banner/bannerhub-game-configs    (configs/*.json，settings 里选中的组件)
+  - https://github.com/GunaCharanTeja/Winlator-Mali-Community-Configs (configs/*.json，container 字段)
 
 聚合口径：
   按 GPU 型号归组（Adreno-xxx / Mali-Gxxx），统计组件组合出现频率，
   每组输出 TOP3 组合 + 次数 + 占比，供 App 驱动指南「配置推荐」卡展示。
+  bannerhub-game-configs 大多数配置把版本写在 settings 的 JSON 字符串里
+  （pc_ls_DXVK / pc_ls_VK3k / pc_ls_GPU_DRIVER_ / pc_set_constant_95 等），这里取 displayName。
 
 用法：
-  python3 scripts/aggregate-recipes.py [--clone]   # --clone 时先 git clone 两份仓库
+  python3 scripts/aggregate-recipes.py [--clone]   # --clone 时先 git clone 三份仓库
 """
 import collections
 import datetime
@@ -23,6 +26,7 @@ import tempfile
 from jsonio import save
 
 BANNER_REPO = "https://github.com/The412Banner/bannerlator-game-configs.git"
+HUB_REPO = "https://github.com/The412Banner/bannerhub-game-configs.git"
 MALI_REPO = "https://github.com/GunaCharanTeja/Winlator-Mali-Community-Configs.git"
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                    "app", "src", "main", "assets", "winlator-recipes.json")
@@ -85,6 +89,41 @@ def norm_comp(kind, value):
     return v
 
 
+def _jobj(v):
+    """settings 里的组件选择是 JSON 字符串（如 pc_ls_DXVK），解析成 dict 取 displayName。"""
+    if isinstance(v, str):
+        try:
+            return json.loads(v)
+        except Exception:
+            return {}
+    return v if isinstance(v, dict) else {}
+
+
+def hub_components(d, s):
+    """bannerhub 配置 → [(type, name)]：优先 components 字段，否则取 settings 里的组件选择。"""
+    cs = d.get('components') or []
+    if cs:
+        comps = [('GPU' if c.get('type') == '显卡' else c.get('type', ''), c.get('name', ''))
+                 for c in cs]
+    else:
+        comps = []
+        dx = _jobj(s.get('pc_ls_DXVK')).get('displayName')
+        vk = _jobj(s.get('pc_ls_VK3k')).get('displayName')
+        gd = _jobj(s.get('pc_ls_GPU_DRIVER_')).get('displayName')
+        fex = _jobj(s.get('pc_set_constant_95')).get('displayName')
+        if dx:
+            comps.append(('DXVK', dx))
+        if vk:
+            comps.append(('VKD3D', vk))
+        if gd:
+            comps.append(('GPU', gd))
+        if fex:
+            comps.append(('FEXCore', fex))
+    comps = [(t, norm_comp(t, n)) for t, n in comps
+             if t in ('GPU', 'DXVK', 'VKD3D', 'FEXCore') and n]
+    return comps
+
+
 def walk_json(root):
     for d, _, fs in os.walk(root):
         for f in fs:
@@ -93,21 +132,25 @@ def walk_json(root):
 
 
 def main():
-    banner_dir = mali_dir = None
+    banner_dir = hub_dir = mali_dir = None
     if '--clone' in sys.argv:
         tmp = tempfile.mkdtemp(prefix='cfg-')
         banner_dir = os.path.join(tmp, 'banner')
+        hub_dir = os.path.join(tmp, 'bannerhub')
         mali_dir = os.path.join(tmp, 'mali')
         subprocess.run(['git', 'clone', '--depth', '1', '-q', BANNER_REPO, banner_dir], check=True)
+        subprocess.run(['git', 'clone', '--depth', '1', '-q', HUB_REPO, hub_dir], check=True)
         subprocess.run(['git', 'clone', '--depth', '1', '-q', MALI_REPO, mali_dir], check=True)
     else:
         # 无 --clone 时从 /tmp/cfg 读取（CI 外本地调试用）
         banner_dir = os.path.join('/tmp', 'cfg', 'banner', 'configs')
+        hub_dir = os.path.join('/tmp', 'cfg', 'bannerhub', 'configs')
         mali_dir = os.path.join('/tmp', 'cfg', 'mali', 'configs')
         banner_dir = banner_dir if os.path.isdir(banner_dir) else None
+        hub_dir = hub_dir if os.path.isdir(hub_dir) else None
         mali_dir = mali_dir if os.path.isdir(mali_dir) else None
-        if not banner_dir or not mali_dir:
-            print('ERR: 需要 --clone 或 /tmp/cfg 存在', file=sys.stderr)
+        if not banner_dir or not hub_dir or not mali_dir:
+            print('ERR: 需要 --clone 或 /tmp/cfg 存在（banner/bannerhub/mali）', file=sys.stderr)
             sys.exit(1)
 
     banner_by_gpu = collections.defaultdict(collections.Counter)
@@ -124,6 +167,22 @@ def main():
             banner_cnt[gpu] += 1
             if gpu:
                 banner_by_gpu[gpu][key] += 1
+        except Exception:
+            pass
+
+    hub_by_gpu = collections.defaultdict(collections.Counter)
+    hub_cnt = collections.Counter()
+    hcfg = os.path.join(hub_dir, 'configs') if os.path.isdir(os.path.join(hub_dir, 'configs')) else hub_dir
+    for fp in walk_json(hcfg):
+        try:
+            d = json.load(open(fp))
+            gpu = norm_gpu(d.get('meta', {}).get('soc', ''))
+            comps = hub_components(d, d.get('settings', {}) or {})
+            if not gpu or not comps:
+                continue
+            key = json.dumps(sorted(comps), ensure_ascii=False)
+            hub_cnt[gpu] += 1
+            hub_by_gpu[gpu][key] += 1
         except Exception:
             pass
 
@@ -152,13 +211,26 @@ def main():
         return [{'combo': json.loads(k), 'count': v,
                  'share': round(v / sum(c.values()) * 100, 1)} for k, v in c.most_common(3)]
 
+    # gpu_combos：bannerlator + bannerhub 合并（两份 upload_token 零重叠，按样本等权累加）
+    gpu_by_gpu = collections.defaultdict(collections.Counter)
+    gpu_cnt = collections.Counter()
+    for src_by, src_cnt in ((banner_by_gpu, banner_cnt), (hub_by_gpu, hub_cnt)):
+        for g, c in src_by.items():
+            gpu_by_gpu[g].update(c)
+            gpu_cnt[g] += src_cnt[g]
+
     out = {
-        "version": "1.2.1",
+        "version": "1.3.0",
         "updated_at": datetime.datetime.now().strftime('%Y-%m-%dT00:00:00Z'),
-        "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + Winlator-Mali-Community-Configs，按社区上传样本等权计数，非兼容性验证/成功率；官方层：入门配置指引）",
+        "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + bannerhub-game-configs + Winlator-Mali-Community-Configs，按社区上传样本等权计数，非兼容性验证/成功率；官方层：入门配置指引）",
         "generated": True,
-        "gpu_combos": {g: {'configs': banner_cnt[g], 'top': top3(c)}
-                       for g, c in sorted(banner_by_gpu.items(), key=lambda x: -sum(x[1].values()))},
+        "source_counts": {
+            "bannerlator-game-configs": int(sum(banner_cnt.values())),
+            "bannerhub-game-configs": int(sum(hub_cnt.values())),
+            "Winlator-Mali-Community-Configs": int(sum(mali_cnt.values())),
+        },
+        "gpu_combos": {g: {'configs': gpu_cnt[g], 'top': top3(c)}
+                       for g, c in sorted(gpu_by_gpu.items(), key=lambda x: -sum(x[1].values()))},
         "mali_combos": {g: {'configs': mali_cnt[g], 'top': top3(c)}
                         for g, c in sorted(mali_by_gpu.items(), key=lambda x: -sum(x[1].values()))},
     }
