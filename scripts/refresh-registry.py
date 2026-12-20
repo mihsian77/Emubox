@@ -42,7 +42,7 @@ def extract_owner_repo(url: str):
 
 
 def fetch_repo_meta(owner: str, repo: str, retries: int = 3):
-    # 更新时间优先取最新 release 发布时间（published_at），fallback 仓库推送时间（pushed_at）
+    # 返回 (pushed_at, stars, releases)；releases 列表供按条目 filters 选 latest_tag。
     def api_get(url):
         req = urllib.request.Request(url, headers={
             "Authorization": f"Bearer {TOKEN}",
@@ -53,29 +53,64 @@ def fetch_repo_meta(owner: str, repo: str, retries: int = 3):
             return json.loads(resp.read().decode("utf-8"))
     for attempt in range(retries):
         try:
-            released = ""
-            latest_tag = ""
-            latest_body = ""
+            releases = []
             try:
-                rel = api_get(f"https://api.github.com/repos/{owner}/{repo}/releases/latest")
-                released = rel.get("published_at", "")
-                latest_tag = rel.get("tag_name", "")
-                # 驱动卡片只放一两行说明，500 字符够用；走统一截断避免切在标签中间
-                latest_body = clip_body(rel.get("body"), DRIVER_BODY_LIMIT)
+                rels = api_get(f"https://api.github.com/repos/{owner}/{repo}/releases?per_page=100")
+                if isinstance(rels, list):
+                    releases = [r for r in rels if not r.get("draft")]
             except Exception:
-                released = ""
+                releases = []
             d = api_get(f"https://api.github.com/repos/{owner}/{repo}")
             pushed = d.get("pushed_at", "")
             stars = d.get("stargazers_count")
-            updated = released or pushed
-            if updated and stars is not None:
-                return updated, int(stars), latest_tag, released, latest_body
+            if pushed and stars is not None:
+                return pushed, int(stars), releases
         except Exception as e:
             if attempt < retries - 1:
                 time.sleep(2 * (attempt + 1))
             else:
                 print(f"  失败 {owner}/{repo}: {e}", file=sys.stderr)
     return None
+
+
+def release_search_text(r):
+    parts = [r.get("name") or "", r.get("tag_name") or ""]
+    parts += [a.get("name") or "" for a in r.get("assets", [])]
+    return " ".join(parts).lower()
+
+
+def release_effective_date(r):
+    # 有的仓库 release 原地替换（published_at 不变，asset.updated_at 变）→ 取资产更新时间
+    dates = [a.get("updated_at") for a in r.get("assets", []) if a.get("updated_at")]
+    return max(dates) if dates else (r.get("published_at") or r.get("created_at") or "")
+
+
+def pick_latest(releases, patterns):
+    """按条目 filters 选最新 release：非预发布优先，全为预发布则取最新预发布。"""
+    rels = [r for r in releases if not r.get("draft")]
+    if not rels:
+        return None
+    if patterns:
+        cand = [r for r in rels
+                if any(p.lower() in release_search_text(r) for p in patterns)]
+        if cand:
+            rels = cand
+    nonpre = [r for r in rels if not r.get("prerelease")]
+    pool = nonpre or rels
+    return max(pool, key=lambda r: (release_effective_date(r), r.get("published_at") or ""))
+
+
+def entry_patterns(r):
+    flt = r.get("filters")
+    if isinstance(flt, dict):
+        out = []
+        for v in flt.values():
+            if isinstance(v, list):
+                out += [str(x) for x in v]
+        return out
+    if isinstance(flt, list):
+        return [str(x) for x in flt]
+    return []
 
 
 def iso_to_epoch(iso: str):
@@ -113,7 +148,10 @@ def main():
     for or_ in repos:
         v = fetch_repo_meta(*or_)
         if v:
-            meta[f"{or_[0].lower()}/{or_[1].lower()}"] = v
+            pushed, stars, releases = v
+            meta[f"{or_[0].lower()}/{or_[1].lower()}"] = {
+                "pushed": pushed, "stars": stars, "releases": releases,
+            }
         time.sleep(0.1)
     print(f"拉取成功 {len(meta)}/{len(repos)}")
 
@@ -127,17 +165,27 @@ def main():
 
     # registry
     for r in registry.get("repositories", []):
-        v = meta_for(r.get("api_url", ""))
-        if not v:
+        m = meta_for(r.get("api_url", ""))
+        if not m:
             continue
-        pushed, stars, latest_tag, latest_date, latest_body = v
-        if r.get("updated_at") != pushed:
-            r["updated_at"] = pushed
+        pushed = m["pushed"]
+        stars = m["stars"]
+        rel = pick_latest(m["releases"], entry_patterns(r))
+        if rel:
+            latest_tag = rel.get("tag_name", "")
+            latest_date = rel.get("published_at", "")
+            latest_body = clip_body(rel.get("body"), DRIVER_BODY_LIMIT)
+            updated = latest_date or pushed
+        else:
+            latest_tag = latest_date = latest_body = ""
+            updated = pushed
+        if r.get("updated_at") != updated:
+            r["updated_at"] = updated
             changed = True
         if int(r.get("stars", 0)) != stars:
             r["stars"] = stars
             changed = True
-        # 驱动更新提示：latest release 信息
+        # 驱动更新提示：按条目 filters 匹配后的 latest release（混装仓库不再一律取全仓最新）
         if r.get("latest_tag") != latest_tag:
             r["latest_tag"] = latest_tag
             changed = True
@@ -150,10 +198,11 @@ def main():
 
     # catalog
     for s in catalog.get("turnipSources", []) + catalog.get("qualcommSources", []):
-        v = meta_for(s.get("apiUrl", ""))
-        if not v:
+        m = meta_for(s.get("apiUrl", ""))
+        if not m:
             continue
-        pushed, stars, _, _, _ = v
+        pushed = m["pushed"]
+        stars = m["stars"]
         if s.get("updatedAt") != iso_to_epoch(pushed):
             s["updatedAt"] = iso_to_epoch(pushed)
             changed = True
@@ -161,10 +210,10 @@ def main():
             s["stars"] = stars
             changed = True
     for s in catalog.get("componentSources", []):
-        v = meta_for(s.get("manifestUrl", ""))
-        if not v:
+        m = meta_for(s.get("manifestUrl", ""))
+        if not m:
             continue
-        pushed, _, _, _, _ = v
+        pushed = m["pushed"]
         if s.get("updatedAt") != iso_to_epoch(pushed):
             s["updatedAt"] = iso_to_epoch(pushed)
             changed = True

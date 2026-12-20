@@ -75,6 +75,38 @@ def validate(path):
         expect = f"https://api.github.com/repos/{r.get('owner')}/{r.get('repo')}/releases"
         if r.get("api_url") != expect:
             errors.append(f"{rid}: api_url 与 owner/repo 不匹配：{r.get('api_url')}（应为 {expect}）")
+        # filters 必须是 {分组: [关键词]}；写成数组时 App optJSONObject 拿不到 → 过滤静默失效
+        # （2026-12-21 抓到 mesa-for-android-container 等 4 条写成 ["mali"]，Turnip 混进 Mali 区）
+        if "filters" in r:
+            flt = r.get("filters")
+            if not isinstance(flt, dict):
+                errors.append(f"{rid}: filters 应为对象 {{分组: [关键词]}}，不能是 {type(flt).__name__}")
+            else:
+                for k, v in flt.items():
+                    if not isinstance(v, list) or any(not isinstance(x, str) for x in v):
+                        errors.append(f"{rid}: filters[{k!r}] 应为字符串数组")
+        if "strict_filter" in r and not isinstance(r.get("strict_filter"), bool):
+            errors.append(f"{rid}: strict_filter 应为布尔值")
+        # 厂商与架构不能跨系（mali 配 bifrost/valhall、xclipse 配 rdna、adreno 配 3/6/7/8xx）
+        _vendor = r.get("gpu_vendor")
+        _arch = r.get("gpu_arch") or []
+        _allowed = {
+            "adreno": {"3xx", "6xx", "7xx", "8xx", "generic"},
+            "mali": {"bifrost", "valhall-v9", "valhall-v10", "generic"},
+            "xclipse": {"rdna", "generic"},
+            "any": VALID_GPU_ARCH,
+        }.get(_vendor)
+        if _allowed is not None:
+            bad = [a for a in _arch if a not in _allowed]
+            if bad:
+                errors.append(f"{rid}: gpu_vendor={_vendor} 与 gpu_arch 跨系：{bad}")
+    # 同一批驱动条目 id 不能重复（跨仓同源拆条时用不同 id，如 droiddeck-nonadreno / droiddeck-radv-xclipse）
+    _seen = set()
+    for r in repos:
+        rid = r.get("id")
+        if rid in _seen:
+            errors.append(f"重复 id：{rid}")
+        _seen.add(rid)
     return repos, errors
 
 def main():
