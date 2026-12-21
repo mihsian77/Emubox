@@ -53,6 +53,8 @@ object SettingsManager {
     /** 供 SecretStore（Keystore 加解密）使用；存 applicationContext 不会泄漏 Activity */
     private lateinit var appContext: Context
 
+    fun appContextOrNull(): Context? = if (::appContext.isInitialized) appContext else null
+
     fun init(context: Context) {
         appContext = context.applicationContext
         prefs = appContext.getSharedPreferences(PREFS_SETTINGS, Context.MODE_PRIVATE)

@@ -245,15 +245,15 @@ object DriverRegistryRepository {
                         // 只报命中的型号：整串支持列表从 610 开始，830 机型会把它误读成
                         // "匹配了 610"。命中值 + 支持总数，信息量不减又不误导。
                         val hitModel = if (vendorKey == "mali") maliModel else deviceInfo.gpuModel
-                        reasons.add("精确匹配本机 GPU $hitModel（该源共支持 ${entry.gpuModels.size} 个型号）")
+                        reasons.add(appStr(R.string.reason_exact_gpu_fmt, hitModel ?: "", entry.gpuModels.size))
                     } else if (vendorKey == "xclipse") {
                         // Xclipse 条目存在两种型号口径：GPU 型号（940）与 Exynos SoC 型号
                         // （2200/2400）。设备侧只能读到 GPU 型号，SoC 口径的条目永远
                         // "不命中"——不扣分，只标注口径差异，避免被误判为「非本机型号」。
-                        reasons.add("支持 ${entry.gpuModels.joinToString("/")}（按 SoC 口径登记）")
+                        reasons.add(appStr(R.string.reason_supports_models_fmt, entry.gpuModels.joinToString("/")))
                     } else {
                         score -= 20
-                        reasons.add("支持 ${entry.gpuModels.joinToString("/")}（非本机型号）")
+                        reasons.add(appStr(R.string.reason_supports_other_fmt, entry.gpuModels.joinToString("/")))
                     }
                 }
 
@@ -267,15 +267,15 @@ object DriverRegistryRepository {
                     }
                     if (archMatched) {
                         score += 50
-                        reasons.add("兼容 ${entry.gpuArch.joinToString("/")}")
+                        reasons.add(appStr(R.string.reason_compat_arch_fmt, entry.gpuArch.joinToString("/")))
                     } else {
                         score -= 50
-                        reasons.add("架构 ${entry.gpuArch.joinToString("/")}（非本机系列）")
+                        reasons.add(appStr(R.string.reason_arch_other_fmt, entry.gpuArch.joinToString("/")))
                     }
                 } else if (entry.gpuModels.isEmpty()) {
                     // 通用驱动
                     score += 20
-                    reasons.add("通用兼容")
+                    reasons.add(appStr(R.string.reason_generic_compat))
                 }
 
                 // Mali frontend 必须匹配（架构差异真实不兼容，排除）
@@ -284,7 +284,7 @@ object DriverRegistryRepository {
                         return@mapNotNull null
                     }
                     score += 30
-                    reasons.add("${entry.frontend} 前端")
+                    reasons.add(appStr(R.string.reason_frontend_fmt, entry.frontend))
                 }
 
                 // 成熟度加分（stable 最高）
@@ -294,7 +294,7 @@ object DriverRegistryRepository {
                 // Termux 专用源：不走容器路径，默认不推荐（降权），但不排除
                 if (entry.targetEmulator == "termux") {
                     score -= 50
-                    reasons.add("Termux 专用（非容器路径）")
+                    reasons.add(appStr(R.string.reason_termux_only))
                 }
 
                 // star 加权（每 100 star +1，上限 20）
@@ -451,7 +451,7 @@ object DriverRegistryRepository {
             gpuVendor = "adreno", gpuArch = listOf("6xx", "7xx"), gpuModels = emptyList(),
             driverType = "turnip", frontend = null, targetEmulator = "generic",
             packageFormat = "adpkg", maturity = "stable", stars = 5130,
-            description = "最权威的 Adrenotools 驱动仓库", notes = "",
+            description = appStr(R.string.src_adrenotools_authoritative_desc), notes = "",
             companion = emptyList(), filters = mapOf("default" to listOf("Turnip"))
         ),
         DriverRegistryEntry(
@@ -461,7 +461,7 @@ object DriverRegistryRepository {
             gpuVendor = "adreno", gpuArch = listOf("6xx", "7xx", "8xx"), gpuModels = emptyList(),
             driverType = "turnip", frontend = null, targetEmulator = "generic",
             packageFormat = "adpkg", maturity = "stable", stars = 824,
-            description = "最热门第三方 Turnip 编译", notes = "",
+            description = appStr(R.string.src_turnip_popular_desc), notes = "",
             companion = emptyList(), filters = mapOf("default" to listOf("Turnip"))
         ),
         DriverRegistryEntry(
@@ -471,7 +471,7 @@ object DriverRegistryRepository {
             gpuVendor = "mali", gpuArch = listOf("valhall-v9"), gpuModels = listOf("G57"),
             driverType = "panvk", frontend = "JM", targetEmulator = "winlator",
             packageFormat = "zip", maturity = "beta", stars = 29,
-            description = "Mali-G57 PanVK，DXVK 可用", notes = "",
+            description = appStr(R.string.src_mali_g57_panvk_desc), notes = "",
             companion = listOf("pandxvk"), filters = mapOf("default" to listOf("Panvk"))
         ),
         DriverRegistryEntry(
@@ -482,7 +482,7 @@ object DriverRegistryRepository {
             driverType = "component", componentType = "DXVK",
             frontend = null, targetEmulator = "winlator",
             packageFormat = "wcp", maturity = "beta", stars = 12,
-            description = "PanVK 专用 DXVK，BC→ASTC 纹理转码", notes = "",
+            description = appStr(R.string.src_panvk_dxvk_desc), notes = "",
             companion = emptyList(), filters = mapOf("default" to listOf("wcp"))
         ),
         DriverRegistryEntry(
@@ -493,7 +493,7 @@ object DriverRegistryRepository {
             driverType = "component", componentType = "DXVK",
             frontend = null, targetEmulator = "winlator",
             packageFormat = "wcp", maturity = "beta", stars = 0,
-            description = "PDXVK 2.4.1 GPLASYNC（Mali 纹理转码，Sarek 变体分支）", notes = "",
+            description = appStr(R.string.src_pdxvk_desc), notes = "",
             companion = emptyList(), filters = mapOf("default" to listOf("wcp", "pdvxk", "gplasync"))
         )
     )

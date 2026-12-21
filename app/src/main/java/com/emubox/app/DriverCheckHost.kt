@@ -142,7 +142,7 @@ private suspend fun runCompatRenderTest(
                 DriverExtractor.extract(context, uri, target.id)
             }.getOrNull()
         }.getOrNull()
-        if (so == null) return@withContext CompatRenderResult(false, error = "驱动包解压失败，未找到 .so")
+        if (so == null) return@withContext CompatRenderResult(false, error = appStr(R.string.err_unpack_no_so))
         val dir = (so.parent ?: so.absolutePath).ensureTrailingSlash()
         val name = so.name
         val tmp = File(context.filesDir, "adrenotools_tmp").apply { mkdirs() }.absolutePath.ensureTrailingSlash()
@@ -187,7 +187,7 @@ private suspend fun runCompatRenderTest(
         val r = json.optJSONObject("render")
         if (r == null || !r.optBoolean("success", false)) {
             val msg = r?.optString("errorMessage")?.ifBlank { r.optString("errorCode") }
-                ?: json.optString("errorMessage", "未知错误")
+                ?: json.optString("errorMessage", appStr(R.string.err_unknown))
             val steps = File(context.filesDir, "driver_test_${resultId}.step")
                 .takeIf { it.exists() }?.readLines()?.takeLast(8)?.joinToString(" > ").orEmpty()
             return@withContext CompatRenderResult(
@@ -484,10 +484,10 @@ fun DriverRenderCheckCard(
             bench?.let { b ->
                 Spacer(Modifier.height(2.dp))
                 if (b.success) {
-                    BenchRow("填充带宽", "%.1f GB/s".format(b.fillBandwidthGBs))
-                    BenchRow("拷贝带宽", "%.1f GB/s".format(b.copyBandwidthGBs))
-                    if (b.computeGFLOPS > 0) BenchRow("计算吞吐", "%.1f GFLOPS".format(b.computeGFLOPS))
-                    BenchRow("综合分", "${b.totalScore}")
+                    BenchRow(appStr(R.string.bench_fill_bandwidth), "%.1f GB/s".format(b.fillBandwidthGBs))
+                    BenchRow(appStr(R.string.bench_copy_bandwidth), "%.1f GB/s".format(b.copyBandwidthGBs))
+                    if (b.computeGFLOPS > 0) BenchRow(appStr(R.string.bench_compute_gflops), "%.1f GFLOPS".format(b.computeGFLOPS))
+                    BenchRow(appStr(R.string.bench_total_score), "${b.totalScore}")
                 } else {
                     Text(
                         appString(R.string.drv_bench_unfinished, b.errorMessage ?: b.errorCode ?: appString(R.string.common_unknown)),

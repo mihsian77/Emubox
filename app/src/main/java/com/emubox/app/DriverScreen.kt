@@ -384,7 +384,7 @@ fun DriverScreen(
                     remoteStars = driverSourceStars,
                     expandTrigger = expandTrigger?.takeIf { it.startsWith("panvk:") },
                     title = appString(R.string.drv_panvk_zone),
-                    description = "Mesa Panfrost 开源 Mali 驱动（G57–G720 全系），在 Winlator/Eden 等模拟器中为 Mali 设备提供 Vulkan 支持",
+                    description = appString(R.string.src_panfrost_mali_desc),
                     downloadLabel = appString(R.string.download_panvk)
                 )
             }
@@ -432,7 +432,7 @@ fun DriverScreen(
                     remoteStars = driverSourceStars,
                     expandTrigger = expandTrigger?.takeIf { it.startsWith("xclipse:") },
                     title = appString(R.string.drv_xclipse_zone),
-                    description = "Mesa RADV / WinXclipse 驱动，为三星 Exynos（RDNA Xclipse GPU）在 Winlator 等模拟器提供 Vulkan 支持",
+                    description = appString(R.string.src_winxclipse_desc),
                     downloadLabel = appString(R.string.download_xclipse)
                 )
             }
@@ -460,7 +460,7 @@ fun DriverScreen(
                     remoteStars = driverSourceStars,
                     expandTrigger = expandTrigger?.takeIf { it.startsWith("wrapper:") },
                     title = "Wrapper",
-                    description = "Vulkan/GL 包装层与兼容层（wmali-wrapper、compat-bcn、gamenative、FristOneRR、WinXclipse 等），配合对应驱动使用提升兼容性",
+                    description = appString(R.string.src_wrapper_compat_desc),
                     downloadLabel = appString(R.string.download_wrapper),
                     catalogItems = wrapperItems,
                     onCatalogDownload = { item ->

@@ -110,7 +110,8 @@ object DownloadOrigins {
         val head = subPath.trim().trim('/').substringBefore('/')
         if (head.isNotBlank()) return head
         val ext = fileName.substringAfterLast('.', "").lowercase()
-        return if (ext.isBlank()) "其他文件" else "${ext.uppercase()} 文件"
+        return if (ext.isBlank()) appStrOr(R.string.download_origin_other_file, "Other file")
+        else appStrOr(R.string.download_origin_file_fmt, "${ext.uppercase()} file", ext.uppercase())
     }
 
     private fun fileExtensionKey(fileName: String): String =

@@ -878,7 +878,7 @@ internal fun ifRangeValue(etag: String, lastModified: String): String? {
 // 未提供指纹时跳过校验，保持原有行为，不影响任何旧数据源。
 
 /** 校验失败专用异常：内容本身不对，重试同一份也没有意义，调用方据此跳过自动重试 */
-private class IntegrityMismatchException(val fileName: String) : Exception("文件完整性校验失败：$fileName")
+private class IntegrityMismatchException(val fileName: String) : Exception(appStr(R.string.err_integrity_mismatch_fmt, fileName))
 
 /**
  * 把发布方给的指纹规范化为 64 位小写十六进制。
@@ -1057,7 +1057,7 @@ private suspend fun transferExistingDownload(
                 withContext(Dispatchers.Main) {
                     DownloadsManager.setLastError(key, "续传内容与已下载部分不一致，已清空，下一轮从头下载")
                 }
-                throw IOException("续传内容与已下载部分不一致")
+                throw IOException(appStr(R.string.err_resume_mismatch))
             }
 
             val serverAcceptedResume = verdict == ResumeVerdict.APPEND

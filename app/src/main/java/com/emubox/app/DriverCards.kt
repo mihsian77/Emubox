@@ -210,7 +210,7 @@ private fun DriverRecommendRow(
                     buildString {
                         append(match.matchReason)
                         entry.targetEmulator.takeIf { it.isNotBlank() && it != "generic" }?.let {
-                            append(" · 适配 $it")
+                            append(appStr(R.string.reason_series_adapt_fmt, it))
                         }
                     },
                     style = MaterialTheme.typography.bodySmall,
@@ -1268,7 +1268,8 @@ internal fun DownloadPanelHeader(
 
 @OptIn(ExperimentalMaterial3Api::class)
 // ── 游戏支持能力评估（驱动实测 → 转译游戏分级）────────────────────
-data class GameSupportEval(val title: String, val level: String, val note: String)
+enum class GameEvalLevel { BASIC, MAYBE, NO }
+data class GameSupportEval(val title: String, val level: GameEvalLevel, val note: String)
 
 /** 基于实测驱动类型 + 设备 GPU + 实测扩展列表，评估 Windows(D3D) 与 Switch 游戏转译支持等级。
  *  level: 基本能跑 / 可能能跑（缺条件）/ 跑不了
@@ -1301,38 +1302,38 @@ fun assessGameSupport(
     // 扩展充足：关键集覆盖 >= 70% 且必备 swapchain/maintenance1 齐全
     val rich = coverage >= 0.7f &&
         extensions.contains("VK_KHR_swapchain") && extensions.contains("VK_KHR_maintenance1")
-    val coverageNote = "关键扩展覆盖 ${(coverage * 100).toInt()}%（DXVK 依赖集）"
+    val coverageNote = appStr(R.string.game_eval_coverage_fmt, (coverage * 100).toInt())
     when (driverType) {
         "turnip" -> {
-            out += GameSupportEval("Windows D3D8/9（DXVK）", "基本能跑", "DXVK 转译成熟，社区配置量大；具体版本以驱动源为准")
-            out += if (rich) GameSupportEval("Windows D3D10/11（DXVK）", "基本能跑", "Turnip 扩展齐全，多数 3A 可玩（$coverageNote）")
-                else GameSupportEval("Windows D3D10/11（DXVK）", "可能能跑", "关键扩展覆盖不足（$coverageNote）")
+            out += GameSupportEval(appStr(R.string.game_eval_d3d89), GameEvalLevel.BASIC, appStr(R.string.game_eval_note_d3d89_turnip))
+            out += if (rich) GameSupportEval(appStr(R.string.game_eval_d3d1011), GameEvalLevel.BASIC, appStr(R.string.game_eval_note_d3d1011_rich_fmt, coverageNote))
+                else GameSupportEval(appStr(R.string.game_eval_d3d1011), GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_d3d1011_poor_fmt, coverageNote))
             out += GameSupportEval(
-                "Windows D3D12（VKD3D）", "可能能跑",
-                if (vk13) "Vulkan 1.3 支持，转译问题仍多" else "仅 Vulkan 1.2，黑屏概率更高"
+                appStr(R.string.game_eval_d3d12), GameEvalLevel.MAYBE,
+                if (vk13) appStr(R.string.game_eval_note_vulkan13) else appStr(R.string.game_eval_note_vulkan12)
             )
-            out += if (isAdrenoDevice) GameSupportEval("Switch 游戏（Eden/Citron）", if (vk13 && rich) "基本能跑" else "可能能跑", "Eden 对 Adreno 优化，需完整 Vulkan 特性")
-                else GameSupportEval("Switch 游戏（Eden/Citron）", "可能能跑", "GPU 非 Adreno，兼容性以实测为准")
+            out += if (isAdrenoDevice) GameSupportEval(appStr(R.string.game_eval_switch), if (vk13 && rich) GameEvalLevel.BASIC else GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_switch_adreno_eden))
+                else GameSupportEval(appStr(R.string.game_eval_switch), GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_switch_non_adreno))
         }
         "panvk" -> {
-            out += GameSupportEval("Windows D3D8/9（DXVK）", "可能能跑", "PanVK 在开发中，部分游戏异常")
-            out += GameSupportEval("Windows D3D10/11（DXVK）", "可能能跑", "依赖 PanVK 成熟度，建议社区配置")
-            out += GameSupportEval("Windows D3D12（VKD3D）", "跑不了", "PanVK 缺 D3D12 所需特性，暂不建议")
-            out += if (isMaliDevice) GameSupportEval("Switch 游戏（Eden/Citron）", "可能能跑", "PanVK 对 Mali 逐步支持，黑屏/贴图错误可能")
-                else GameSupportEval("Switch 游戏（Eden/Citron）", "可能能跑", "非 Mali 设备装 PanVK 意义有限")
+            out += GameSupportEval(appStr(R.string.game_eval_d3d89), GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_d3d89_panvk))
+            out += GameSupportEval(appStr(R.string.game_eval_d3d1011), GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_d3d1011_panvk))
+            out += GameSupportEval(appStr(R.string.game_eval_d3d12), GameEvalLevel.NO, appStr(R.string.game_eval_note_d3d12_panvk))
+            out += if (isMaliDevice) GameSupportEval(appStr(R.string.game_eval_switch), GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_switch_mali))
+                else GameSupportEval(appStr(R.string.game_eval_switch), GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_switch_non_mali))
         }
         "radv" -> { // Mesa RADV / 三星 Xclipse 实验性驱动
-            out += GameSupportEval("Windows D3D8/9（DXVK）", "可能能跑", "Xclipse 驱动实验性，DXVK 需实测")
-            out += GameSupportEval("Windows D3D10/11（DXVK）", "可能能跑", "RADV 移植起步阶段，社区配置稀缺")
-            out += GameSupportEval("Windows D3D12（VKD3D）", "跑不了", "实验性驱动暂不建议 D3D12")
-            out += GameSupportEval("Switch 游戏（Eden/Citron）", "可能能跑", "Xclipse 需专用 WinXclipse 分支，兼容性以实测为准")
+            out += GameSupportEval(appStr(R.string.game_eval_d3d89), GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_d3d89_xclipse))
+            out += GameSupportEval(appStr(R.string.game_eval_d3d1011), GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_d3d1011_xclipse))
+            out += GameSupportEval(appStr(R.string.game_eval_d3d12), GameEvalLevel.NO, appStr(R.string.game_eval_note_d3d12_xclipse))
+            out += GameSupportEval(appStr(R.string.game_eval_switch), GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_switch_xclipse))
         }
         else -> { // qualcomm 系统驱动
-            out += GameSupportEval("Windows D3D8/9（DXVK）", "基本能跑", "系统驱动稳定，DXVK 成熟")
-            out += GameSupportEval("Windows D3D10/11（DXVK）", "基本能跑", "高通官方 Vulkan 完整")
-            out += GameSupportEval("Windows D3D12（VKD3D）", "可能能跑", "Vulkan 1.3 支持则 D3D12 可尝试")
-            out += if (isAdrenoDevice) GameSupportEval("Switch 游戏（Eden/Citron）", "基本能跑", "系统驱动 + Eden 优化组合")
-                else GameSupportEval("Switch 游戏（Eden/Citron）", "可能能跑", "视设备 GPU 支持而定")
+            out += GameSupportEval(appStr(R.string.game_eval_d3d89), GameEvalLevel.BASIC, appStr(R.string.game_eval_note_d3d89_sys))
+            out += GameSupportEval(appStr(R.string.game_eval_d3d1011), GameEvalLevel.BASIC, appStr(R.string.game_eval_note_d3d1011_sys))
+            out += GameSupportEval(appStr(R.string.game_eval_d3d12), GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_d3d12_sys))
+            out += if (isAdrenoDevice) GameSupportEval(appStr(R.string.game_eval_switch), GameEvalLevel.BASIC, appStr(R.string.game_eval_note_switch_adreno_sys))
+                else GameSupportEval(appStr(R.string.game_eval_switch), GameEvalLevel.MAYBE, appStr(R.string.game_eval_note_switch_non_adreno_sys))
         }
     }
     return out
@@ -2270,4 +2271,4 @@ internal fun componentBranch(verName: String): String {
 }
 
 /** 组件"主线"分支的显示名 */
-internal const val componentBranchMainlineLabel = "主线"
+internal val componentBranchMainlineLabel: String get() = appStr(R.string.comp_branch_mainline)

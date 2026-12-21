@@ -63,7 +63,7 @@ data class ResolvedSoc(
             !ambiguous || alternates.size < 2 -> name
             // 展锐 ums9230 横跨 T606/T612/T616/T7250，四五个名字全列出来会把卡片撑爆
             alternates.size <= 3 -> alternates.joinToString(" / ")
-            else -> alternates.take(2).joinToString(" / ") + " 等 ${alternates.size} 款"
+            else -> alternates.take(2).joinToString(" / ") + appStr(R.string.list_more_suffix) + " ${alternates.size}"
         }
 
     /** 按界面语言取显示名：英文优先清洗后的 nameEn，不可用回退中文 displayName */

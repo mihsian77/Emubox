@@ -99,17 +99,17 @@ internal fun UsageBlock(profile: SourceProfile?, modifier: Modifier = Modifier) 
             verticalArrangement = Arrangement.spacedBy(6.dp)
         ) {
             if (profile.fit.isNotBlank()) {
-                UsageRow("给谁用", profile.fit, MaterialTheme.colorScheme.onSurface)
+                UsageRow(appString(R.string.device_usage_fit), profile.fit, MaterialTheme.colorScheme.onSurface)
             }
             if (profile.how.isNotEmpty()) {
                 UsageRow(
-                    "怎么装",
+                    appString(R.string.device_usage_install),
                     profile.how.mapIndexed { i, step -> "${i + 1}. $step" }.joinToString("\n"),
                     MaterialTheme.colorScheme.onSurface
                 )
             }
             if (profile.caution.isNotBlank()) {
-                UsageRow("注意", profile.caution, MaterialTheme.colorScheme.tertiary)
+                UsageRow(appString(R.string.device_usage_caution), profile.caution, MaterialTheme.colorScheme.tertiary)
             }
         }
     }
