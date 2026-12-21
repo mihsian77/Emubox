@@ -196,7 +196,7 @@ internal fun DriverDetectionList(
                 if (soFile == null) {
                     val fail = VulkanInfoPayload(
                         success = false, errorCode = "EXTRACT_FAILED",
-                        errorMessage = "驱动包解压失败，未找到 .so", loader = "",
+                        errorMessage = appStr(R.string.err_unpack_no_so), loader = "",
                         instanceExtCount = 0, instanceExtensions = emptyList(),
                         deviceCount = 0, devices = emptyList()
                     )
@@ -302,7 +302,7 @@ internal fun DriverDetectionList(
                 if (soFile == null) {
                     benchmarkResults = benchmarkResults + (id to BenchmarkResult(
                         success = false, errorCode = "EXTRACT_FAILED",
-                        errorMessage = "驱动包解压失败，未找到 .so",
+                        errorMessage = appStr(R.string.err_unpack_no_so),
                         deviceName = "", fillBandwidthGBs = 0.0, copyBandwidthGBs = 0.0,
                         computeGFLOPS = 0.0, computeError = "", cpuIntMIPS = 0.0, cpuFloatMFLOPS = 0.0, cpuThreads = 1,
                         totalScore = 0, bufferSizeMB = 0, fillIterations = 0, copyIterations = 0, timestampPeriodNs = 0.0
@@ -341,7 +341,7 @@ internal fun DriverDetectionList(
                                     } else if (result.has("collect")) {
                                         benchmarkResults = benchmarkResults + (id to BenchmarkResult(
                                             success = false, errorCode = "STAGE_CRASHED",
-                                            errorMessage = "跑分/渲染阶段进程崩溃，采集结果已保留",
+                                            errorMessage = appStr(R.string.err_bench_crash_kept),
                                             deviceName = "", fillBandwidthGBs = 0.0, copyBandwidthGBs = 0.0,
                                             computeGFLOPS = 0.0, computeError = "", cpuIntMIPS = 0.0, cpuFloatMFLOPS = 0.0, cpuThreads = 1,
                                             totalScore = 0, bufferSizeMB = 0, fillIterations = 0, copyIterations = 0, timestampPeriodNs = 0.0
@@ -604,7 +604,7 @@ private fun DriverRowHeader(
                         val payload = VulkanInfoPayload(
                             success = false,
                             errorCode = "VENDOR_SYSTEM_DRIVER",
-                            errorMessage = "厂商系统提取驱动（需 root/系统级安装），无法在 App 内检测，请在模拟器内加载验证",
+                            errorMessage = appStr(R.string.err_vendor_system_untestable),
                             loader = "", instanceExtCount = 0, instanceExtensions = emptyList(),
                             deviceCount = 0,
                             devices = emptyList()
@@ -647,9 +647,9 @@ private fun DriverMetaSection(meta: DriverMetaParser.DriverMeta?) {
         if (meta.minApi.isNotBlank())
             InfoRow(appString(R.string.meta_min_api), meta.minApi)
         if (meta.description.isNotBlank())
-            InfoRow("驱动说明", meta.description)
+            InfoRow(appStr(R.string.driver_info_desc), meta.description)
         InfoRow(
-            "驱动类型",
+            appStr(R.string.drv_type_label),
             when (meta.driverType()) {
                 DriverMetaParser.DriverType.VENDOR_SYSTEM -> appString(R.string.driver_type_desc_vendor_system)
                 DriverMetaParser.DriverType.ADRENOTOOLS_PACKAGE -> appString(R.string.driver_type_desc_adrenotools)
@@ -683,13 +683,13 @@ private fun DriverAdrenoToolsSection(
                 color = MaterialTheme.colorScheme.primary
             )
             Spacer(Modifier.height(4.dp))
-            InfoRow("实例扩展", "${adtCollect.instanceExtCount} 个")
+            InfoRow(appStr(R.string.driver_info_instance_ext), "${adtCollect.instanceExtCount}")
             val dev = adtCollect.devices.firstOrNull()
             if (dev != null) {
-                InfoRow("设备", dev.deviceName)
-                InfoRow("API 版本", dev.apiVersion)
-                InfoRow("驱动版本", dev.driverVersion)
-                InfoRow("设备扩展", "${dev.extensions.size} 个")
+                InfoRow(appStr(R.string.driver_info_device), dev.deviceName)
+                InfoRow(appStr(R.string.driver_info_api), dev.apiVersion)
+                InfoRow(appStr(R.string.driver_info_drv_version), dev.driverVersion)
+                InfoRow(appStr(R.string.driver_info_device_ext), "${dev.extensions.size}")
                 // 关键扩展缺失提示：DXVK/VKD3D 转译依赖的关键扩展逐项对照
                 val extNames = dev.extensions.map { it.name }
                 val missingCritical = CRITICAL_DXVK_EXTS.filter { it !in extNames }
@@ -727,7 +727,7 @@ private fun DriverAdrenoToolsSection(
                         vendorName(sysVendor)
                     )
                 }
-                InfoRow("GPU 兼容", compat)
+                InfoRow(appStr(R.string.driver_info_gpu_compat), compat)
             if (adtBench.success) {
                 Spacer(Modifier.height(6.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -846,15 +846,22 @@ private fun DriverAdrenoToolsSection(
                 evals.forEach { e ->
                     Row(Modifier.padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
                         val color = when (e.level) {
-                            "基本能跑" -> Color(0xFF2E7D32)
-                            "可能能跑" -> Color(0xFFF9A825)
-                            else -> Color(0xFFC62828)
+                            GameEvalLevel.BASIC -> Color(0xFF2E7D32)
+                            GameEvalLevel.MAYBE -> Color(0xFFF9A825)
+                            GameEvalLevel.NO -> Color(0xFFC62828)
                         }
                         Box(Modifier.size(8.dp).clip(CircleShape).background(color))
                         Spacer(Modifier.width(6.dp))
                         Text(e.title, style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         Spacer(Modifier.weight(1f))
-                        Text(e.level, style = MaterialTheme.typography.bodySmall, color = color, fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold)
+                        Text(
+                            when (e.level) {
+                                GameEvalLevel.BASIC -> appString(R.string.game_eval_level_basic)
+                                GameEvalLevel.MAYBE -> appString(R.string.game_eval_level_maybe)
+                                GameEvalLevel.NO -> appString(R.string.game_eval_level_no)
+                            },
+                            style = MaterialTheme.typography.bodySmall, color = color, fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold
+                        )
                     }
                 }
                 Text(
@@ -871,9 +878,9 @@ private fun DriverAdrenoToolsSection(
             val adtErr = adtCollect.errorCode ?: "?"
             Text(
                 if (adtErr == "ADRENOTOOLS_OPEN_FAILED")
-                    "实测不可用：驱动加载失败（多为驱动与当前 GPU 不匹配或系统权限限制）。包信息已展示，可在对应模拟器内加载验证"
+                    appStr(R.string.err_load_unavailable)
                 else
-                    "AdrenoTools 实测失败：$adtErr ${adtCollect.errorMessage ?: ""}",
+                    appStr(R.string.err_adreno_tools_test_failed_fmt, adtErr, adtCollect.errorMessage ?: ""),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
@@ -1029,7 +1036,7 @@ private fun DriverDetectionResultSection(
             val errMsg = when (result.errorCode) {
                 "EXTRACT_FAILED" -> appString(R.string.detection_error_extract)
                 "VENDOR_SYSTEM_DRIVER" -> (result.errorMessage
-                    ?: "厂商系统提取驱动，无法在 App 内检测，请在模拟器内加载验证")
+                    ?: appStr(R.string.err_vendor_system_short))
 
                 "UNKNOWN_PACKAGE" -> (result.errorMessage
                     ?: appString(R.string.unknown_package_hint))
@@ -1176,22 +1183,22 @@ private fun DriverComparePanel(
                         val (cB, bB) = resB
                         val dA = cA.devices.firstOrNull()
                         val dB = cB.devices.firstOrNull()
-                        CompareRow("驱动", shortName(dlA.fileName), shortName(dlB.fileName))
+                        CompareRow(appString(R.string.cmp_col_driver), shortName(dlA.fileName), shortName(dlB.fileName))
                         if (bA.success && bB.success) {
-                            CompareRow("综合跑分", "${bA.totalScore}", "${bB.totalScore}")
-                            CompareRow("填充带宽 GB/s", "%.1f".format(bA.fillBandwidthGBs), "%.1f".format(bB.fillBandwidthGBs))
-                            CompareRow("拷贝带宽 GB/s", "%.1f".format(bA.copyBandwidthGBs), "%.1f".format(bB.copyBandwidthGBs))
+                            CompareRow(appString(R.string.cmp_col_score), "${bA.totalScore}", "${bB.totalScore}")
+                            CompareRow(appString(R.string.cmp_col_fill_bw), "%.1f".format(bA.fillBandwidthGBs), "%.1f".format(bB.fillBandwidthGBs))
+                            CompareRow(appString(R.string.cmp_col_copy_bw), "%.1f".format(bA.copyBandwidthGBs), "%.1f".format(bB.copyBandwidthGBs))
                         } else {
                             CompareRow(
-                                "跑分",
-                                if (bA.success) "OK" else (bA.errorCode ?: "失败"),
-                                if (bB.success) "OK" else (bB.errorCode ?: "失败")
+                                appString(R.string.cmp_col_bench),
+                                if (bA.success) appStr(R.string.compare_status_ok) else (bA.errorCode ?: appStr(R.string.compare_status_failed)),
+                                if (bB.success) appStr(R.string.compare_status_ok) else (bB.errorCode ?: appStr(R.string.compare_status_failed))
                             )
                         }
-                        CompareRow("实例扩展", "${cA.instanceExtCount}", "${cB.instanceExtCount}")
-                        CompareRow("设备扩展", "${dA?.extensions?.size ?: 0}", "${dB?.extensions?.size ?: 0}")
-                        CompareRow("关键扩展覆盖", "${"%.0f".format(criticalExtCoverage(dA?.extensions?.map { it.name } ?: emptyList()) * 100)}%", "${"%.0f".format(criticalExtCoverage(dB?.extensions?.map { it.name } ?: emptyList()) * 100)}%")
-                        CompareRow("API 版本", dA?.apiVersion ?: "—", dB?.apiVersion ?: "—")
+                        CompareRow(appString(R.string.cmp_col_inst_ext), "${cA.instanceExtCount}", "${cB.instanceExtCount}")
+                        CompareRow(appString(R.string.cmp_col_dev_ext), "${dA?.extensions?.size ?: 0}", "${dB?.extensions?.size ?: 0}")
+                        CompareRow(appString(R.string.cmp_col_crit_cov), "${"%.0f".format(criticalExtCoverage(dA?.extensions?.map { it.name } ?: emptyList()) * 100)}%", "${"%.0f".format(criticalExtCoverage(dB?.extensions?.map { it.name } ?: emptyList()) * 100)}%")
+                        CompareRow(appString(R.string.cmp_col_api), dA?.apiVersion ?: "—", dB?.apiVersion ?: "—")
                         CompareRow("GPU", dA?.deviceName ?: "—", dB?.deviceName ?: "—")
                         val scoreA = bA.totalScore
                         val scoreB = bB.totalScore
@@ -1213,14 +1220,14 @@ private fun DriverComparePanel(
                         // ── meta.json 静态对比：实测未跑/失败时也有真实信息可比 ──
                         val metaA = driverMetas[idA]
                         val metaB = driverMetas[idB]
-                        CompareRow("驱动", shortName(dlA.fileName), shortName(dlB.fileName))
+                        CompareRow(appString(R.string.cmp_col_driver), shortName(dlA.fileName), shortName(dlB.fileName))
                         if (metaA != null && metaB != null) {
-                            CompareRow("名称", metaA.name, metaB.name)
-                            CompareRow("包版本", metaA.packageVersion, metaB.packageVersion)
-                            CompareRow("驱动版本", metaA.driverVersion, metaB.driverVersion)
-                            CompareRow("厂商", metaA.vendor, metaB.vendor)
-                            CompareRow("作者", metaA.author, metaB.author)
-                            CompareRow("驱动类型", driverTypeShortLabel(metaA.driverType()), driverTypeShortLabel(metaB.driverType()))
+                            CompareRow(appString(R.string.cmp_col_name), metaA.name, metaB.name)
+                            CompareRow(appString(R.string.cmp_col_pkg_ver), metaA.packageVersion, metaB.packageVersion)
+                            CompareRow(appString(R.string.cmp_col_drv_ver), metaA.driverVersion, metaB.driverVersion)
+                            CompareRow(appString(R.string.cmp_col_vendor), metaA.vendor, metaB.vendor)
+                            CompareRow(appString(R.string.cmp_col_author), metaA.author, metaB.author)
+                            CompareRow(appString(R.string.drv_type_label), driverTypeShortLabel(metaA.driverType()), driverTypeShortLabel(metaB.driverType()))
                         } else {
                             Text(
                                 appString(R.string.det_meta_pending),
@@ -1327,16 +1334,16 @@ private fun vendorName(vendorId: Int?): String {
 }
 
 /** Vulkan 关键特性（Vulkan 1.2/1.3 高价值项）中文说明。普通档+root 档共用。 */
-internal val VULKAN_KEY_FEATURES: List<Pair<String, String>> = listOf(
-    "dynamicRendering" to "动态渲染（现代管线首选，DXVK 9+/Zink 依赖）",
-    "timelineSemaphore" to "时间线信号量（VKD3D-Proton 常用）",
-    "descriptorIndexing" to "描述符索引（现代渲染必需）",
-    "synchronization2" to "同步2 API（新驱动首选同步方式）",
-    "bufferDeviceAddress" to "缓冲设备地址（VKD3D/光追相关）",
-    "shaderFloat16" to "FP16 着色器（DXVK 性能优化项）",
-    "pipelineCreationCacheControl" to "管线缓存控制（重复构建提速）",
-    "inlineUniformBlock" to "内联统一块（UBO 访问加速）"
-)
+internal val VULKAN_KEY_FEATURES: List<Pair<String, String>> by lazy { listOf(
+    "dynamicRendering" to appStr(R.string.ext_dynamic_rendering),
+    "timelineSemaphore" to appStr(R.string.ext_timeline_semaphore),
+    "descriptorIndexing" to appStr(R.string.ext_descriptor_indexing),
+    "synchronization2" to appStr(R.string.ext_synchronization2),
+    "bufferDeviceAddress" to appStr(R.string.ext_buffer_device_address),
+    "shaderFloat16" to appStr(R.string.ext_shader_float16),
+    "pipelineCreationCacheControl" to appStr(R.string.ext_pipeline_cache_control),
+    "inlineUniformBlock" to appStr(R.string.ext_inline_uniform_block)
+) }
 
 /** 关键特性徽章行：✓ 高亮 / ✗ 灰显，右侧附用途说明。 */
 @Composable
@@ -1391,17 +1398,17 @@ internal fun VulkanKeyExtensionRow(name: String, present: Boolean, hint: String)
 }
 
 /** 关键扩展用途说明（DXVK/VKD3D 视角）。 */
-internal val VULKAN_KEY_EXT_HINTS = mapOf(
-    "VK_KHR_swapchain" to "交换链：窗口呈现核心",
-    "VK_KHR_maintenance1" to "命令缓冲维护（基础兼容）",
-    "VK_KHR_maintenance2" to "维护2（几何着色器点大小等）",
-    "VK_KHR_maintenance3" to "维护3（描述符集上限）",
-    "VK_KHR_timeline_semaphore" to "时间线信号量（VKD3D 依赖）",
-    "VK_KHR_dynamic_rendering" to "动态渲染（DXVK 9+ 依赖）",
-    "VK_EXT_memory_budget" to "内存预算（进程内存管理）",
-    "VK_KHR_descriptor_indexing" to "描述符索引（现代绑定）",
-    "VK_KHR_16bit_storage" to "16 位存储（着色器优化）"
-)
+internal val VULKAN_KEY_EXT_HINTS: Map<String, String> by lazy { mapOf(
+    "VK_KHR_swapchain" to appStr(R.string.ext_swapchain),
+    "VK_KHR_maintenance1" to appStr(R.string.ext_maintenance1),
+    "VK_KHR_maintenance2" to appStr(R.string.ext_maintenance2),
+    "VK_KHR_maintenance3" to appStr(R.string.ext_maintenance3),
+    "VK_KHR_timeline_semaphore" to appStr(R.string.ext_timeline_sem_khr),
+    "VK_KHR_dynamic_rendering" to appStr(R.string.ext_dynamic_rendering_khr),
+    "VK_EXT_memory_budget" to appStr(R.string.ext_memory_budget),
+    "VK_KHR_descriptor_indexing" to appStr(R.string.ext_descriptor_indexing_khr),
+    "VK_KHR_16bit_storage" to appStr(R.string.ext_16bit_storage)
+) }
 
 @Composable
 internal fun VulkanDetailCard(
@@ -1495,26 +1502,35 @@ internal fun driverChangeKinds(body: String): List<String> {
     val b = body.lowercase()
     val out = mutableListOf<String>()
     if (listOf("support", "add ", "added", "new device", "enable", "introduce").any { b.contains(it) }) {
-        out += "新增支持"
+        out += "added"
     }
     if (listOf("fix", "fixed", "bug", "crash", "hang", "regression").any { b.contains(it) }) {
-        out += "修复"
+        out += "fixed"
     }
     if (listOf("performance", "faster", "speed", "optimi", "latency", "fps").any { b.contains(it) }) {
-        out += "性能"
+        out += "perf"
     }
     if (listOf("breaking", "drop", "removed", "deprecat").any { b.contains(it) }) {
-        out += "破坏性"
+        out += "breaking"
     }
     return out.take(3)
 }
 
 /** 变更类型徽章配色：绿=新增 / 蓝=修复 / 橙=性能 / 红=破坏性 */
 private fun driverKindColor(kind: String): Color = when (kind) {
-    "新增支持" -> Color(0xFF2E7D32)
-    "修复" -> Color(0xFF1565C0)
-    "性能" -> Color(0xFFEF6C00)
+    "added" -> Color(0xFF2E7D32)
+    "fixed" -> Color(0xFF1565C0)
+    "perf" -> Color(0xFFEF6C00)
     else -> Color(0xFFC62828)
+}
+
+/** 变更类型显示名（稳定键 → 当前语言文案） */
+internal fun driverKindLabel(kind: String): String = when (kind) {
+    "added" -> appStr(R.string.chg_added)
+    "fixed" -> appStr(R.string.chg_fixed)
+    "perf" -> appStr(R.string.chg_perf)
+    "breaking" -> appStr(R.string.chg_breaking)
+    else -> kind
 }
 
 /** 驱动更新动态卡：全源最新 release 汇总（折叠，默认展示最近 6 条） */
@@ -1654,7 +1670,7 @@ internal fun DriverNewsCard(
                                                 .padding(horizontal = 4.dp, vertical = 1.dp)
                                         ) {
                                             Text(
-                                                k,
+                                                driverKindLabel(k),
                                                 style = MaterialTheme.typography.labelSmall,
                                                 color = driverKindColor(k)
                                             )
@@ -1808,8 +1824,8 @@ private fun DriverCompareDialog(
                     DriverCompareCandidate(
                         sourceId = s.id, name = s.name, type = "Turnip",
                         description = s.description, experimental = s.experimental,
-                        supportedSeries = s.supportedSeries.joinToString("、").ifBlank { "Adreno 全系" },
-                        targetRuntime = s.targetEmulator.ifBlank { "通用" }, stars = ""
+                        supportedSeries = s.supportedSeries.joinToString(appStr(R.string.list_joiner)).ifBlank { appStr(R.string.series_all_adreno) },
+                        targetRuntime = s.targetEmulator.ifBlank { appStr(R.string.runtime_generic) }, stars = ""
                     )
                 )
             }
@@ -1818,8 +1834,8 @@ private fun DriverCompareDialog(
                     DriverCompareCandidate(
                         sourceId = s.id, name = s.name, type = "PanVK",
                         description = s.description, experimental = s.experimental,
-                        supportedSeries = s.supportedSeries.joinToString("、").ifBlank { "Mali 全系" },
-                        targetRuntime = s.targetEmulator.ifBlank { "通用 (Mali)" }, stars = ""
+                        supportedSeries = s.supportedSeries.joinToString(appStr(R.string.list_joiner)).ifBlank { appStr(R.string.series_all_mali) },
+                        targetRuntime = s.targetEmulator.ifBlank { appStr(R.string.runtime_generic_mali) }, stars = ""
                     )
                 )
             }
@@ -1829,7 +1845,7 @@ private fun DriverCompareDialog(
                         sourceId = s.id, name = s.name, type = "Qualcomm",
                         description = s.description, experimental = s.experimental,
                         supportedSeries = s.filters.joinToString("、").ifBlank { "高通全系" },
-                        targetRuntime = "系统级 / root", stars = if (s.stars > 0) "$s.stars ⭐" else ""
+                        targetRuntime = appStr(R.string.runtime_system_root), stars = if (s.stars > 0) "$s.stars ⭐" else ""
                     )
                 )
             }

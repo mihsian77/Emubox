@@ -60,6 +60,22 @@ fun appString(@StringRes id: Int, vararg args: Any): String =
         if (args.isEmpty()) res.getString(id) else res.getString(id, *args)
     }
 
+/**
+ * 非 Composable 场景取串（数据构造 / 异常消息 / 纯函数）。
+ * 跟 SettingsManager 里存的应用语言走，不跟系统 locale 走。
+ */
+/** 无 Context 时用 fallback（纯 JVM 单测 / 极早期调用）；有 Context 走当前语言。 */
+fun appStrOr(@StringRes id: Int, fallback: String, vararg args: Any): String {
+    val s = appStr(id, *args)
+    return s.ifBlank { fallback }
+}
+
+fun appStr(@StringRes id: Int, vararg args: Any): String {
+    val ctx = SettingsManager.appContextOrNull()
+        ?: return ""
+    return appStringFor(ctx, SettingsManager.getAppLanguage(), id, *args)
+}
+
 fun appStringFor(
     context: Context,
     language: AppLanguage,

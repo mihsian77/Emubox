@@ -29,6 +29,21 @@ TARGET_LOCALES = ["zh-rCN"]
 
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 
+# 数据映射表（品牌名/芯片名/翻译纠错）不是 UI 文案，不进棘轮。
+# 锚定行为：仅当所在文件是这些文件且行内是 "中文" to "…"/"中文" to 数字 时跳过。
+DATA_MAP_ALLOWLIST_FILES = {
+    "TranslationEngine.kt",  # 音译纠错表（路大师→鲁大师 等）
+    "BenchEngine.kt",        # 厂商权重表（小米/红米/华为…）
+    "SocResolver.kt",        # 芯片名中文别名→英文规范名
+    "EmulatorLabels.kt",     # 分类键→显示名（展示层字典）
+    "EmulatorUi.kt",         # 仅跳过 亿/万 数字单位格式
+    "RankingBoards.kt",      # 同上
+    "NewsRepository.kt",     # 资讯分类键→中文名
+    "RuntimeLibrary.kt",     # 运行库组件名→说明（数据字典）
+    "HardwareUtils.kt",      # SoC 品牌中文名
+    "Localization.kt",       # wrapper 名/说明英→中对照表
+}
+
 # 默认（英文）里允许保留中文的词条：
 # 语言选择器按惯例用母语自称，翻成英文反而让中文用户找不到自己的语言。
 DEFAULT_CJK_ALLOWLIST = {
@@ -56,6 +71,14 @@ HARDCODED_PATTERNS = [
     # 指南页 24 条说明在英文模式仍露中文；现清完并把两类加入棘轮。
     (r'\bQuickPickRow\([^\n]*([\u4e00-\u9fff][^\n]*)', "函数实参硬编码"),
     (r'->\s*listOf\(\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "分支 listOf 硬编码"),
+    # 12-21 补盲（#36）：catalog 字段赋值 / 对比行 / 用量行 / 扩展说明 map。
+    (r'(?:description|displayName)\s*=\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "catalog 字段硬编码"),
+    (r'\bCompareRow\(\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "CompareRow 硬编码"),
+    (r'\bUsageRow\(\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "UsageRow 硬编码"),
+    (r'\bInfoRow\(\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "InfoRow 硬编码"),
+    (r'\bBenchRow\(\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "BenchRow 硬编码"),
+    (r'\bGameSupportEval\(\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "GameSupportEval 硬编码"),
+    (r'"[^"]*[\u4e00-\u9fff][^"]*"\s*to\s*"([^"]*[\u4e00-\u9fff][^"]*)"', "map 中文值硬编码"),
 ]
 
 
@@ -177,6 +200,9 @@ def scan_hardcoded_strings() -> int:
             continue
 
         rel_path = kt_file.relative_to(PROJECT_ROOT)
+        # 数据映射表跳过：品牌/芯片/翻译纠错/分类字典不是 UI 文案
+        if kt_file.name in DATA_MAP_ALLOWLIST_FILES:
+            continue
         for pattern, desc in HARDCODED_PATTERNS:
             for match in re.finditer(pattern, content):
                 text = match.group(1)

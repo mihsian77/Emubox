@@ -318,9 +318,9 @@ private fun EmulatorSectionHeader(
 internal fun EmulatorInsightsCard(insights: EmulatorInsights) {
     val fmt = { v: Long ->
         when {
-            v >= 1_000_000_000 -> String.format("%.1f亿", v / 1_000_000_000.0)
-            v >= 10_000_000 -> String.format("%.0f万", v / 1_000_000.0)
-            v >= 1_000_000 -> String.format("%.1f万", v / 1_000_000.0)
+            v >= 1_000_000_000 -> appStr(R.string.num_yi_fmt, v / 1_000_000_000.0)
+            v >= 10_000_000 -> appStr(R.string.num_wan_fmt0, v / 1_000_000.0)
+            v >= 1_000_000 -> appStr(R.string.num_wan_fmt1, v / 1_000_000.0)
             v >= 1000 -> String.format("%.1fk", v / 1000.0)
             else -> "$v"
         }
@@ -671,14 +671,14 @@ internal fun EmulatorRecipesCard(recipes: List<EmulatorRecipe>) {
 internal fun heroReasonText(entry: EmulatorEntry, total: Int): String {
     val parts = ArrayList<String>(4)
     // 总数在同一屏的「共 N 个模拟器」里已经说过，这里只报名次，不再复述那个 N。
-    if (total > 1) parts += "热度第 1"
+    if (total > 1) parts += appStr(R.string.emu_tag_rank1)
     val days = daysSinceIso(entry.pushedAt)
     when {
-        days == 0L -> parts += "今天有提交"
-        days in 1L..45L -> parts += "${days} 天前更新"
+        days == 0L -> parts += appStr(R.string.emu_tag_today_commit)
+        days in 1L..45L -> parts += appStr(R.string.emu_tag_days_ago_fmt, days)
     }
-    if (entry.latestApkUrl.isNotBlank()) parts += "有 Android 直装包"
-    if (entry.official) parts += "官方项目"
+    if (entry.latestApkUrl.isNotBlank()) parts += appStr(R.string.emu_tag_android_apk)
+    if (entry.official) parts += appStr(R.string.emu_tag_official)
     if (parts.size <= 1 && entry.stars > 0) parts += "★${entry.stars}"
     return parts.take(3).joinToString(" · ")
 }
@@ -1492,9 +1492,9 @@ internal fun EmulatorListRow(
                 Spacer(Modifier.height(2.dp))
                 Text(
                     softBreakLong(buildString {
-                        append(entry.latestTag.ifBlank { "暂无版本" })
+                        append(entry.latestTag.ifBlank { appStr(R.string.emu_no_version) })
                         if (entry.latestDate.isNotBlank()) append(" · ${entry.latestDate.take(10)}")
-                        append(" · 下载 ${emulatorDownloadCount(entry.downloads)}")
+                        append(appStr(R.string.emu_download_count_fmt, emulatorDownloadCount(entry.downloads)))
                     }),
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,

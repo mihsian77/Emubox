@@ -21,7 +21,7 @@ import java.util.*
 /** 主表分数（纯数字）→ 万位展示；非数字原样返回 */
 private fun socScoreText(raw: String): String {
     val v = raw.toLongOrNull() ?: return raw
-    return if (v >= 10_000) String.format("%.1f万", v / 10_000.0) else raw
+    return if (v >= 10_000) appStr(R.string.num_wan_fmt1, v / 10_000.0) else raw
 }
 
 /** 制程写法转中文：TSMC N3E → 台积电 3nm，TSMC N12 → 台积电 12nm，Samsung 4LPP+ → 三星 4nm。 */
@@ -243,17 +243,17 @@ internal fun SocKnowledgeCard(
                     // 不标出来会被当成手机芯片看。
                     val metaLine = remember(resolved) {
                         if (resolved == null) "" else buildList {
-                            if (resolved.year.isNotBlank()) add("${resolved.year} 年发布")
+                            if (resolved.year.isNotBlank()) add(appStr(R.string.soc_year_fmt, resolved.year))
                             when (resolved.tier) {
-                                "flagship" -> add("旗舰")
-                                "sub-flagship" -> add("次旗舰")
-                                "mid" -> add("中端")
-                                "low" -> add("入门")
+                                "flagship" -> add(appStr(R.string.soc_tier_flagship))
+                                "sub-flagship" -> add(appStr(R.string.soc_tier_subflagship))
+                                "mid" -> add(appStr(R.string.soc_tier_mid))
+                                "low" -> add(appStr(R.string.soc_tier_low))
                             }
                             val embedded = resolved.codes.any { c ->
                                 c.startsWith("QCS", true) || c.startsWith("QCM", true)
                             } || resolved.id.startsWith("qcs", true) || resolved.id.startsWith("qcm", true)
-                            if (embedded) add("嵌入式 / 车机版")
+                            if (embedded) add(appStr(R.string.soc_embedded_auto))
                         }.joinToString(" · ")
                     }
                     if (metaLine.isNotBlank()) {
@@ -281,7 +281,7 @@ internal fun SocKnowledgeCard(
 private fun compactDevices(devices: String, max: Int = 3): String {
     val parts = devices.split('、', '，', ',', '/').map { it.trim() }.filter { it.isNotBlank() }
     if (parts.isEmpty()) return devices
-    return if (parts.size <= max) parts.joinToString("、") else parts.take(max).joinToString("、") + " 等"
+    return if (parts.size <= max) parts.joinToString(appStr(R.string.list_joiner)) else parts.take(max).joinToString(appStr(R.string.list_joiner)) + appStr(R.string.list_more_suffix)
 }
 
 /** SoC 跑分引擎：等效 PC / 模拟器体验预估 / 升级建议 / 世代演进 / 同芯机型。

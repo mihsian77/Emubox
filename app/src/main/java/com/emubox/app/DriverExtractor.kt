@@ -131,7 +131,7 @@ object DriverExtractor {
                     while (entry != null) {
                         // 条目数上限：总字节数拦截拦不住"百万个 0 字节条目"的包
                         if (++entryCount > MAX_ENTRIES) {
-                            throw IOException("驱动包条目数超限（>$MAX_ENTRIES），已中止")
+                            throw IOException(appStr(R.string.err_driver_extract_too_many_entries, MAX_ENTRIES))
                         }
                         val entryPath = entry.name
                         val name = entryPath.substringAfterLast('/')
@@ -273,7 +273,7 @@ object DriverExtractor {
             if (read <= 0) break
             total += read
             if (total > hardLimit) {
-                throw java.io.IOException("meta.json 异常：超过 $hardLimit 字节")
+                throw java.io.IOException(appStr(R.string.err_driver_meta_too_large, hardLimit))
             }
             if (out.size() < limit) {
                 out.write(buffer, 0, minOf(limit - out.size(), read))
@@ -296,7 +296,7 @@ object DriverExtractor {
             if (read <= 0) break
             total += read
             if (total > MAX_TOTAL_BYTES) {
-                throw java.io.IOException("驱动包解压内容超过 ${MAX_TOTAL_BYTES / 1024 / 1024}MB 上限，已中止")
+                throw java.io.IOException(appStr(R.string.err_driver_extract_too_large, MAX_TOTAL_BYTES / 1024 / 1024))
             }
             output.write(buffer, 0, read)
         }

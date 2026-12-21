@@ -62,18 +62,18 @@ data class ProxyNode(
 object Accelerator {
 
     /** 内置加速节点列表（fallback，远程拉取失败时使用） */
-    val BUILTIN_NODES = listOf(
-        ProxyNode("gh-proxy-org", "gh-proxy 官方", "gh-proxy.org"),
-        ProxyNode("gh-proxy-com", "gh-proxy 旧域", "gh-proxy.com"),
+    val BUILTIN_NODES: List<ProxyNode> by lazy { listOf(
+        ProxyNode("gh-proxy-org", appStr(R.string.accel_node_gh_proxy_org), "gh-proxy.org"),
+        ProxyNode("gh-proxy-com", appStr(R.string.accel_node_gh_proxy_com), "gh-proxy.com"),
         // ghfast 实测不支持 API 流量（返回 Invalid input）→ 排除 API，仅文件类
         ProxyNode(
-            "ghfast", "ghfast 多线", "ghfast.top",
+            "ghfast", appStr(R.string.accel_node_ghfast), "ghfast.top",
             trafficKinds = setOf(TrafficKind.RELEASE_ASSET, TrafficKind.RAW_FILE)
         ),
-        ProxyNode("gh-con-sh", "con.sh 公益", "gh.con.sh"),
-        ProxyNode("gh-idayer", "idayer 公益", "gh.idayer.com"),
-        ProxyNode("gh-proxy-net", "gh-proxy 镜像", "gh-proxy.net")
-    )
+        ProxyNode("gh-con-sh", appStr(R.string.accel_node_gh_con_sh), "gh.con.sh"),
+        ProxyNode("gh-idayer", appStr(R.string.accel_node_idayer), "gh.idayer.com"),
+        ProxyNode("gh-proxy-net", appStr(R.string.accel_node_gh_proxy_net), "gh-proxy.net")
+    ) }
 
     /** MirrorHub 来源信息（用于 UI 显示和日志声明） */
     const val MIRRORHUB_SOURCE = "MirrorHub"
@@ -204,7 +204,7 @@ object Accelerator {
     }
 
     /** 不加速（直连 GitHub），作为最后 fallback */
-    val DIRECT_NODE = ProxyNode("direct", "不加速（直连）", "github.com")
+    val DIRECT_NODE: ProxyNode by lazy { ProxyNode("direct", appStr(R.string.accel_node_direct), "github.com") }
 
     /** 所有可选节点 = 直连 + 内置节点 + jsdelivr */
     val ALL_NODES: List<ProxyNode>

@@ -32,19 +32,19 @@ object RuntimeLibraryRepository {
         val category: RuntimeCategory
     )
 
-    private val officialEntries: List<OfficialEntry> = listOf(
+    private val officialEntries: List<OfficialEntry> by lazy { listOf(
         OfficialEntry(
             name = "dotnet10",
-            displayName = ".NET 10.0 桌面运行库",
-            description = ".NET 10 桌面运行时（LTS），微软官方直链，aka.ms 始终指向最新补丁版",
+            displayName = appStr(R.string.rt_dotnet10_name),
+            description = appStr(R.string.src_dotnet10_desc),
             provider = "Microsoft",
             url = "https://aka.ms/dotnet/10.0/dotnet-runtime-win-x64.zip",
             category = RuntimeCategory.DOTNET
         ),
         OfficialEntry(
             name = "dotnet9",
-            displayName = ".NET 9.0 桌面运行库",
-            description = ".NET 9 桌面运行时（旧版），游戏声明只支持 9.x 时装这个",
+            displayName = appStr(R.string.rt_dotnet9_name),
+            description = appStr(R.string.src_dotnet9_desc),
             provider = "Microsoft",
             url = "https://aka.ms/dotnet/9.0/dotnet-runtime-win-x64.zip",
             category = RuntimeCategory.DOTNET
@@ -52,23 +52,23 @@ object RuntimeLibraryRepository {
         OfficialEntry(
             name = "mono-11.3.0",
             displayName = "Wine Mono 11.3.0",
-            description = "Wine 11.x 配套的 .NET 兼容层，社区清单只到 10.4.1，这里补官方直链",
+            description = appStr(R.string.src_wine_dotnet_desc),
             provider = "WineHQ",
             url = "https://dl.winehq.org/wine/wine-mono/11.3.0/wine-mono-11.3.0-x86.msi",
             category = RuntimeCategory.DOTNET
         ),
         OfficialEntry(
             name = "vcredist2026",
-            displayName = "VC++ 2026 运行库 (x64)",
-            description = "Visual C++ 2015-2026 Redistributable x64，微软官方直链（aka.ms/vc14 最新）",
+            displayName = appStr(R.string.rt_vcredist_x64_name),
+            description = appStr(R.string.src_vcredist_x64_desc),
             provider = "Microsoft",
             url = "https://aka.ms/vc14/vc_redist.x64.exe",
             category = RuntimeCategory.VC_RUNTIME
         ),
         OfficialEntry(
             name = "vcredist2026_x86",
-            displayName = "VC++ 2026 运行库 (x86)",
-            description = "Visual C++ 2015-2026 Redistributable x86，微软官方直链（aka.ms/vc14 最新）",
+            displayName = appStr(R.string.rt_vcredist_x86_name),
+            description = appStr(R.string.src_vcredist_x86_desc),
             provider = "Microsoft",
             url = "https://aka.ms/vc14/vc_redist.x86.exe",
             category = RuntimeCategory.VC_RUNTIME
@@ -76,20 +76,20 @@ object RuntimeLibraryRepository {
         OfficialEntry(
             name = "dotnet481",
             displayName = ".NET Framework 4.8.1",
-            description = ".NET Framework 4.8.1（含 x86/x64），微软官方直链",
+            description = appStr(R.string.src_netfx481_desc),
             provider = "Microsoft",
             url = "https://download.microsoft.com/download/8/1/8/81877d8b-a9b2-4153-9ad2-63a6441d11dd/NDP481-DevPack-ENU.exe",
             category = RuntimeCategory.DOTNET
         ),
         OfficialEntry(
             name = "wmv9vcm",
-            displayName = "WMV9 解码器 (wmv9vcm)",
-            description = "Windows Media Video 9 VCM 解码器，解决游戏过场动画/媒体 WMV 无法播放问题，微软官方直链",
+            displayName = appStr(R.string.rt_wmv9_name),
+            description = appStr(R.string.src_wmv9_vcm_desc),
             provider = "Microsoft",
             url = "https://download.microsoft.com/download/2/8/D/28DA9C3E-6DA2-456F-BD33-1F937EB6E0FF/WindowsServer2003-WindowsMedia-KB2845142-x86-ENU.exe",
             category = RuntimeCategory.CODEC
         )
-    )
+    ) }
 
     /** URL 替换表：社区清单里的死链/第三方 CDN → 官方可达直链（替换后保持 status=ready） */
     private val urlReplacements: Map<String, String> = mapOf(

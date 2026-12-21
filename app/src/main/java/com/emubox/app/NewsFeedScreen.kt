@@ -314,7 +314,7 @@ private fun newsDayLabel(dayStartMs: Long): String {
     return when (days) {
         0 -> appString(R.string.news_day_today)
         1 -> appString(R.string.news_day_yesterday)
-        else -> SimpleDateFormat("M月d日", Locale.getDefault()).format(Date(dayStartMs))
+        else -> SimpleDateFormat(appString(R.string.news_date_fmt), Locale.getDefault()).format(Date(dayStartMs))
     }
 }
 

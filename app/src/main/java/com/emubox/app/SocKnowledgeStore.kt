@@ -62,7 +62,8 @@ object SocKnowledgeStore {
         val v = raw.toLongOrNull() ?: return ""
         if (v <= 0) return ""
         val wan = v / 10000.0
-        return if (wan >= 100) "约 ${wan.toInt()} 万" else "约 ${"%.1f".format(wan)} 万"
+        return if (wan >= 100) appStr(R.string.soc_wan_int_fmt, wan.toInt())
+        else appStr(R.string.soc_wan_dec_fmt, "%.1f".format(wan))
     }
 
     private fun gpuArchOf(gpu: String): String {

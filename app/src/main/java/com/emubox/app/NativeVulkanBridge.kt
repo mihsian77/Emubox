@@ -435,7 +435,7 @@ data class BenchmarkResult(
                 BenchmarkResult(
                     success = false,
                     errorCode = "JSON_PARSE_ERROR",
-                    errorMessage = if (snippet.isBlank()) "native 返回为空" else "解析失败: $snippet",
+                    errorMessage = if (snippet.isBlank()) appStr(R.string.err_native_empty) else appStr(R.string.err_native_parse_fmt, snippet),
                     deviceName = "",
                     fillBandwidthGBs = 0.0,
                     copyBandwidthGBs = 0.0,
