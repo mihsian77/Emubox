@@ -5,12 +5,12 @@
  "generated": true,
  "source_counts": {
   "bannerlator-game-configs": 2956,
-  "bannerhub-game-configs": 14659,
-  "Winlator-Mali-Community-Configs": 744
+  "bannerhub-game-configs": 14671,
+  "Winlator-Mali-Community-Configs": 745
  },
  "gpu_combos": {
   "Mali-G57": {
-   "configs": 2908,
+   "configs": 2909,
    "top": [
     {
      "combo": [
@@ -65,7 +65,7 @@
    ]
   },
   "Mali-G52": {
-   "configs": 1415,
+   "configs": 1416,
    "top": [
     {
      "combo": [
@@ -120,7 +120,7 @@
    ]
   },
   "Adreno-830": {
-   "configs": 1384,
+   "configs": 1385,
    "top": [
     {
      "combo": [
@@ -246,7 +246,7 @@
    ]
   },
   "Mali-G615": {
-   "configs": 1102,
+   "configs": 1106,
    "top": [
     {
      "combo": [
@@ -282,7 +282,7 @@
       ]
      ],
      "count": 121,
-     "share": 11.0
+     "share": 10.9
     },
     {
      "combo": [
@@ -305,7 +305,7 @@
    ]
   },
   "Adreno-825": {
-   "configs": 901,
+   "configs": 902,
    "top": [
     {
      "combo": [
@@ -372,7 +372,7 @@
    ]
   },
   "Adreno-610": {
-   "configs": 863,
+   "configs": 865,
    "top": [
     {
      "combo": [
@@ -394,7 +394,7 @@
       ]
      ],
      "count": 130,
-     "share": 15.1
+     "share": 15.0
     },
     {
      "combo": [
@@ -1042,7 +1042,7 @@
    ]
   },
   "Adreno-810": {
-   "configs": 223,
+   "configs": 224,
    "top": [
     {
      "combo": [
@@ -1064,7 +1064,7 @@
       ]
      ],
      "count": 28,
-     "share": 12.6
+     "share": 12.5
     },
     {
      "combo": [
@@ -1085,8 +1085,8 @@
        "2.12"
       ]
      ],
-     "count": 14,
-     "share": 6.3
+     "count": 15,
+     "share": 6.7
     },
     {
      "combo": [
@@ -1483,7 +1483,7 @@
    ]
   },
   "Adreno-720": {
-   "configs": 140,
+   "configs": 141,
    "top": [
     {
      "combo": [
@@ -1505,7 +1505,7 @@
       ]
      ],
      "count": 12,
-     "share": 8.6
+     "share": 8.5
     },
     {
      "combo": [
@@ -4079,7 +4079,7 @@
    ]
   },
   "Mali-G57": {
-   "configs": 193,
+   "configs": 194,
    "top": [
     {
      "combo": [
@@ -4104,8 +4104,8 @@
        "proton-10-arm64ec"
       ]
      ],
-     "count": 59,
-     "share": 30.6
+     "count": 60,
+     "share": 30.9
     },
     {
      "combo": [
@@ -4157,7 +4157,7 @@
       ]
      ],
      "count": 15,
-     "share": 7.8
+     "share": 7.7
     }
    ]
   },
