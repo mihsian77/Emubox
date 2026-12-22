@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T22:08:11Z",
+ "generated_at": "2026-12-22T01:10:48Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -5170,6 +5170,17 @@
    ]
   },
   {
+   "id": "6c5a695e-f345-4a4f-b57a-5da04bb164da",
+   "modelName": "Pixel 4 XL",
+   "brandName": "Google",
+   "socName": "Snapdragon 855",
+   "listingsCount": 1,
+   "keys": [
+    "pixel4xl",
+    "googlepixel4xl"
+   ]
+  },
+  {
    "id": "619786bd-7bc4-4c9e-babb-e5ccda0918b4",
    "modelName": "Pixel 4a",
    "brandName": "Google",
@@ -7257,17 +7268,6 @@
    "keys": [
     "pixel3axl",
     "googlepixel3axl"
-   ]
-  },
-  {
-   "id": "6c5a695e-f345-4a4f-b57a-5da04bb164da",
-   "modelName": "Pixel 4 XL",
-   "brandName": "Google",
-   "socName": "Snapdragon 855",
-   "listingsCount": 0,
-   "keys": [
-    "pixel4xl",
-    "googlepixel4xl"
    ]
   },
   {
@@ -9753,7 +9753,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 1935,
+   "listings": 1936,
    "description": "Citron - Nintendo Homebrew Emulator 🍋 Welcome to Citron, a cutting-edge Nintendo Homebrew emulator designed to deliver an optimized experience for playing your favorite games and exploring new ones. Citron is a high-performance and easy-to-use emulator, tailored for enthusiasts a"
   },
   {
