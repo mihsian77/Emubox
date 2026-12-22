@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T01:10:48Z",
+ "generated_at": "2026-12-22T23:45:34Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -191,7 +191,7 @@
    "modelName": "Thor Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 1655,
+   "listingsCount": 1657,
    "keys": [
     "thormax",
     "aynthormax"
@@ -235,7 +235,7 @@
    "modelName": "Pocket 5",
    "brandName": "Retroid",
    "socName": "Snapdragon 865",
-   "listingsCount": 1200,
+   "listingsCount": 1201,
    "keys": [
     "pocket5",
     "retroidpocket5"
@@ -246,7 +246,7 @@
    "modelName": "Thor Pro",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 630,
+   "listingsCount": 634,
    "keys": [
     "thorpro",
     "aynthorpro"
@@ -312,7 +312,7 @@
    "modelName": "Odin 3 Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Elite",
-   "listingsCount": 231,
+   "listingsCount": 232,
    "keys": [
     "odin3max",
     "aynodin3max"
@@ -400,7 +400,7 @@
    "modelName": "Poco X7 Pro",
    "brandName": "Xiaomi",
    "socName": "Dimensity 8400 Ultra",
-   "listingsCount": 147,
+   "listingsCount": 148,
    "keys": [
     "pocox7pro",
     "xiaomipocox7pro"
@@ -697,7 +697,7 @@
    "modelName": "Galaxy A15 5G",
    "brandName": "Samsung",
    "socName": "Dimensity 6100+",
-   "listingsCount": 54,
+   "listingsCount": 55,
    "keys": [
     "galaxya155g",
     "samsunggalaxya155g"
@@ -770,6 +770,17 @@
    ]
   },
   {
+   "id": "a7dbaf98-1fab-4b02-880b-c6f305669d9f",
+   "modelName": "Galaxy A05s",
+   "brandName": "Samsung",
+   "socName": "Snapdragon 680",
+   "listingsCount": 45,
+   "keys": [
+    "galaxya05s",
+    "samsunggalaxya05s"
+   ]
+  },
+  {
    "id": "c9e31b03-de28-4316-bf39-8315bf988cce",
    "modelName": "Galaxy S26 Ultra",
    "brandName": "Samsung",
@@ -792,17 +803,6 @@
    ]
   },
   {
-   "id": "a7dbaf98-1fab-4b02-880b-c6f305669d9f",
-   "modelName": "Galaxy A05s",
-   "brandName": "Samsung",
-   "socName": "Snapdragon 680",
-   "listingsCount": 43,
-   "keys": [
-    "galaxya05s",
-    "samsunggalaxya05s"
-   ]
-  },
-  {
    "id": "a5381eb0-ae46-4377-8dab-de7f98d8312d",
    "modelName": "Legion Y700 Gen 4",
    "brandName": "Lenovo",
@@ -814,6 +814,17 @@
    ]
   },
   {
+   "id": "eebddaf5-705c-4e54-9c86-30545a9a6921",
+   "modelName": "15",
+   "brandName": "OnePlus",
+   "socName": "Snapdragon 8 Elite Gen 5",
+   "listingsCount": 42,
+   "keys": [
+    "15",
+    "oneplus15"
+   ]
+  },
+  {
    "id": "64348911-cdaa-48b0-af94-9691a0765a02",
    "modelName": "Redmi Note 13 Pro",
    "brandName": "Xiaomi",
@@ -822,17 +833,6 @@
    "keys": [
     "redminote13pro",
     "xiaomiredminote13pro"
-   ]
-  },
-  {
-   "id": "eebddaf5-705c-4e54-9c86-30545a9a6921",
-   "modelName": "15",
-   "brandName": "OnePlus",
-   "socName": "Snapdragon 8 Elite Gen 5",
-   "listingsCount": 41,
-   "keys": [
-    "15",
-    "oneplus15"
    ]
   },
   {
@@ -869,6 +869,17 @@
    ]
   },
   {
+   "id": "b126ecd3-db3a-4d9e-b38e-b4beac749b73",
+   "modelName": "Galaxy A32 4G",
+   "brandName": "Samsung",
+   "socName": "Helio G80",
+   "listingsCount": 39,
+   "keys": [
+    "galaxya324g",
+    "samsunggalaxya324g"
+   ]
+  },
+  {
    "id": "a1955a74-82d2-41d9-91b9-b6e47f7de16d",
    "modelName": "12",
    "brandName": "OnePlus",
@@ -902,17 +913,6 @@
    ]
   },
   {
-   "id": "b126ecd3-db3a-4d9e-b38e-b4beac749b73",
-   "modelName": "Galaxy A32 4G",
-   "brandName": "Samsung",
-   "socName": "Helio G80",
-   "listingsCount": 36,
-   "keys": [
-    "galaxya324g",
-    "samsunggalaxya324g"
-   ]
-  },
-  {
    "id": "0bf77430-ed36-4562-bee2-69aa3c7f374a",
    "modelName": "Galaxy Z Fold6",
    "brandName": "Samsung",
@@ -939,7 +939,7 @@
    "modelName": "E13",
    "brandName": "Motorola",
    "socName": "Tiger T606",
-   "listingsCount": 34,
+   "listingsCount": 35,
    "keys": [
     "e13",
     "motorolae13"
@@ -2310,6 +2310,17 @@
    ]
   },
   {
+   "id": "7c09c3e4-e51f-464b-b717-21da3de3c0f9",
+   "modelName": "Galaxy S10",
+   "brandName": "Samsung",
+   "socName": "Snapdragon 855",
+   "listingsCount": 9,
+   "keys": [
+    "galaxys10",
+    "samsunggalaxys10"
+   ]
+  },
+  {
    "id": "74ef8d0f-b496-47e7-b080-f263dc0b2c4b",
    "modelName": "Galaxy Tab S9 FE+",
    "brandName": "Samsung",
@@ -2362,6 +2373,17 @@
    "keys": [
     "pixeltablet",
     "googlepixeltablet"
+   ]
+  },
+  {
+   "id": "e5ce2a8a-0210-4386-ad67-63c09de5d2f9",
+   "modelName": "200 Pro",
+   "brandName": "Honor",
+   "socName": "Snapdragon 8s Gen 3",
+   "listingsCount": 8,
+   "keys": [
+    "200pro",
+    "honor200pro"
    ]
   },
   {
@@ -2593,17 +2615,6 @@
    "keys": [
     "iphone13",
     "appleiphone13"
-   ]
-  },
-  {
-   "id": "e5ce2a8a-0210-4386-ad67-63c09de5d2f9",
-   "modelName": "200 Pro",
-   "brandName": "Honor",
-   "socName": "Snapdragon 8s Gen 3",
-   "listingsCount": 7,
-   "keys": [
-    "200pro",
-    "honor200pro"
    ]
   },
   {
@@ -2934,17 +2945,6 @@
    "keys": [
     "galaxynote9",
     "samsunggalaxynote9"
-   ]
-  },
-  {
-   "id": "7c09c3e4-e51f-464b-b717-21da3de3c0f9",
-   "modelName": "Galaxy S10",
-   "brandName": "Samsung",
-   "socName": "Snapdragon 855",
-   "listingsCount": 6,
-   "keys": [
-    "galaxys10",
-    "samsunggalaxys10"
    ]
   },
   {
@@ -3454,6 +3454,17 @@
    ]
   },
   {
+   "id": "df238efc-3732-4633-ad97-3f20d692dcaf",
+   "modelName": "Magic 8 Pro",
+   "brandName": "Honor",
+   "socName": "Snapdragon 8 Elite",
+   "listingsCount": 4,
+   "keys": [
+    "magic8pro",
+    "honormagic8pro"
+   ]
+  },
+  {
    "id": "ec4b35f2-6612-4be6-8363-636122956fec",
    "modelName": "Mate 10",
    "brandName": "Huawei",
@@ -3726,6 +3737,17 @@
    "keys": [
     "pocof8pro",
     "xiaomipocof8pro"
+   ]
+  },
+  {
+   "id": "dcb352c9-f4ae-4afd-a48f-cb83943527e6",
+   "modelName": "Redmi 14C",
+   "brandName": "Xiaomi",
+   "socName": "Helio G81 Ultra",
+   "listingsCount": 4,
+   "keys": [
+    "redmi14c",
+    "xiaomiredmi14c"
    ]
   },
   {
@@ -4180,17 +4202,6 @@
    ]
   },
   {
-   "id": "dcb352c9-f4ae-4afd-a48f-cb83943527e6",
-   "modelName": "Redmi 14C",
-   "brandName": "Xiaomi",
-   "socName": "Helio G81 Ultra",
-   "listingsCount": 3,
-   "keys": [
-    "redmi14c",
-    "xiaomiredmi14c"
-   ]
-  },
-  {
    "id": "8a181229-70a6-4035-a006-f39f3492014b",
    "modelName": "3D One",
    "brandName": "ABXYLUTE",
@@ -4375,17 +4386,6 @@
    "keys": [
     "magic6",
     "honormagic6"
-   ]
-  },
-  {
-   "id": "df238efc-3732-4633-ad97-3f20d692dcaf",
-   "modelName": "Magic 8 Pro",
-   "brandName": "Honor",
-   "socName": "Snapdragon 8 Elite",
-   "listingsCount": 2,
-   "keys": [
-    "magic8pro",
-    "honormagic8pro"
    ]
   },
   {
@@ -4961,6 +4961,17 @@
    ]
   },
   {
+   "id": "5f7d9bb4-5d0f-48b7-8320-d59081f30158",
+   "modelName": "Redmi 15 5G",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 6s Gen 3",
+   "listingsCount": 2,
+   "keys": [
+    "redmi155g",
+    "xiaomiredmi155g"
+   ]
+  },
+  {
    "id": "c41d98cc-9a14-4fa9-9cc3-b334c7eed29e",
    "modelName": "Redmi Note 12 Pro 5G (8GB)",
    "brandName": "Xiaomi",
@@ -4980,6 +4991,17 @@
    "keys": [
     "redminote14pro",
     "xiaomiredminote14pro"
+   ]
+  },
+  {
+   "id": "7d401cef-7949-4b01-a671-b5758bb02c04",
+   "modelName": "Redmi Pad 2 Pro",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 7s Gen 4",
+   "listingsCount": 2,
+   "keys": [
+    "redmipad2pro",
+    "xiaomiredmipad2pro"
    ]
   },
   {
@@ -5299,6 +5321,17 @@
    "keys": [
     "note405g",
     "infinixnote405g"
+   ]
+  },
+  {
+   "id": "7f7523f1-3e1d-4609-bd8c-fa7bcbf06dd6",
+   "modelName": "Note 60 Pro",
+   "brandName": "Infinix",
+   "socName": "Snapdragon 7s Gen 4",
+   "listingsCount": 1,
+   "keys": [
+    "note60pro",
+    "infinixnote60pro"
    ]
   },
   {
@@ -5654,6 +5687,28 @@
    ]
   },
   {
+   "id": "d6c94066-8e5e-4229-926e-c5347d06d04c",
+   "modelName": "A26 5G",
+   "brandName": "Samsung",
+   "socName": "Exynos 1280",
+   "listingsCount": 1,
+   "keys": [
+    "a265g",
+    "samsunga265g"
+   ]
+  },
+  {
+   "id": "cd0a2fa1-c884-48b9-8607-adf58682271e",
+   "modelName": "A57",
+   "brandName": "Samsung",
+   "socName": "Exynos 1680",
+   "listingsCount": 1,
+   "keys": [
+    "a57",
+    "samsunga57"
+   ]
+  },
+  {
    "id": "624d5622-9546-425e-b7db-092bfdf73a53",
    "modelName": "Galaxy S10+ (Exynos)",
    "brandName": "Samsung",
@@ -5786,6 +5841,17 @@
    ]
   },
   {
+   "id": "a7ad66cb-8614-4c4f-bade-9cff6007cdac",
+   "modelName": "P80",
+   "brandName": "TCL",
+   "socName": "Dimensity 7300 Elite",
+   "listingsCount": 1,
+   "keys": [
+    "p80",
+    "tclp80"
+   ]
+  },
+  {
    "id": "646d2a2e-abdd-4552-a770-86a0571fa58b",
    "modelName": "T2 5G",
    "brandName": "Vivo",
@@ -5896,6 +5962,17 @@
    ]
   },
   {
+   "id": "1c83cce9-34cb-4067-b20c-9de0253e77c1",
+   "modelName": "13T Pro",
+   "brandName": "Xiaomi",
+   "socName": "Dimensity 9200+",
+   "listingsCount": 1,
+   "keys": [
+    "13tpro",
+    "xiaomi13tpro"
+   ]
+  },
+  {
    "id": "a9d28a7a-9f66-4096-89b9-a1730c8e13ea",
    "modelName": "15 Pro",
    "brandName": "Xiaomi",
@@ -5973,17 +6050,6 @@
    ]
   },
   {
-   "id": "5f7d9bb4-5d0f-48b7-8320-d59081f30158",
-   "modelName": "Redmi 15 5G",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 6s Gen 3",
-   "listingsCount": 1,
-   "keys": [
-    "redmi155g",
-    "xiaomiredmi155g"
-   ]
-  },
-  {
    "id": "d9ee5356-45ef-44b8-adc8-cde378863c8e",
    "modelName": "Redmi K20",
    "brandName": "Xiaomi",
@@ -6058,17 +6124,6 @@
    "keys": [
     "redminote6pro",
     "xiaomiredminote6pro"
-   ]
-  },
-  {
-   "id": "7d401cef-7949-4b01-a671-b5758bb02c04",
-   "modelName": "Redmi Pad 2 Pro",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 7s Gen 4",
-   "listingsCount": 1,
-   "keys": [
-    "redmipad2pro",
-    "xiaomiredmipad2pro"
    ]
   },
   {
@@ -7656,17 +7711,6 @@
    ]
   },
   {
-   "id": "7f7523f1-3e1d-4609-bd8c-fa7bcbf06dd6",
-   "modelName": "Note 60 Pro",
-   "brandName": "Infinix",
-   "socName": "Snapdragon 7s Gen 4",
-   "listingsCount": 0,
-   "keys": [
-    "note60pro",
-    "infinixnote60pro"
-   ]
-  },
-  {
    "id": "21fdab8f-57bc-420d-9df5-cc112fdccfa9",
    "modelName": "XPAD 30 Pro",
    "brandName": "Infinix",
@@ -8723,28 +8767,6 @@
    ]
   },
   {
-   "id": "d6c94066-8e5e-4229-926e-c5347d06d04c",
-   "modelName": "A26 5G",
-   "brandName": "Samsung",
-   "socName": "Exynos 1280",
-   "listingsCount": 0,
-   "keys": [
-    "a265g",
-    "samsunga265g"
-   ]
-  },
-  {
-   "id": "cd0a2fa1-c884-48b9-8607-adf58682271e",
-   "modelName": "A57",
-   "brandName": "Samsung",
-   "socName": "Exynos 1680",
-   "listingsCount": 0,
-   "keys": [
-    "a57",
-    "samsunga57"
-   ]
-  },
-  {
    "id": "008d1e11-c23c-46f6-a2a7-e4ff01c334c9",
    "modelName": "Galaxy J3 (2016)",
    "brandName": "Samsung",
@@ -9097,17 +9119,6 @@
    ]
   },
   {
-   "id": "a7ad66cb-8614-4c4f-bade-9cff6007cdac",
-   "modelName": "P80",
-   "brandName": "TCL",
-   "socName": "Dimensity 7300 Elite",
-   "listingsCount": 0,
-   "keys": [
-    "p80",
-    "tclp80"
-   ]
-  },
-  {
    "id": "74e3067c-f652-438f-bedf-45ea32b9fbc5",
    "modelName": "P80 Pro",
    "brandName": "TCL",
@@ -9416,17 +9427,6 @@
    ]
   },
   {
-   "id": "1c83cce9-34cb-4067-b20c-9de0253e77c1",
-   "modelName": "13T Pro",
-   "brandName": "Xiaomi",
-   "socName": "Dimensity 9200+",
-   "listingsCount": 0,
-   "keys": [
-    "13tpro",
-    "xiaomi13tpro"
-   ]
-  },
-  {
    "id": "908a5966-510e-41ab-85cd-147baa71c980",
    "modelName": "14 Pro",
    "brandName": "Xiaomi",
@@ -9714,7 +9714,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6381,
+   "listings": 6392,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9727,7 +9727,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3441,
+   "listings": 3446,
    "description": ""
   },
   {
@@ -9740,7 +9740,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2054,
+   "listings": 2058,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -9779,7 +9779,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 719,
+   "listings": 720,
    "description": ""
   },
   {
@@ -9819,7 +9819,7 @@
    "systems": [
     "nintendo_3ds"
    ],
-   "listings": 266,
+   "listings": 267,
    "description": "Azahar is an open-source 3DS emulator project based on Citra. It was created from the merging of PabloMK7's Citra fork and the Lime3DS project, both of which emerged shortly after Citra was taken down. The goal of this project is to be the de-facto platform for future development"
   },
   {
@@ -9832,7 +9832,7 @@
    "systems": [
     "sony_playstation_portable"
    ],
-   "listings": 259,
+   "listings": 260,
    "description": ""
   },
   {
@@ -9845,7 +9845,7 @@
    "systems": [
     "nintendo_wii_u"
    ],
-   "listings": 230,
+   "listings": 232,
    "description": ""
   },
   {
@@ -9858,7 +9858,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 210,
+   "listings": 213,
    "description": ""
   },
   {
@@ -9884,7 +9884,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 163,
+   "listings": 164,
    "description": ""
   },
   {
@@ -9976,7 +9976,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 75,
+   "listings": 76,
    "description": ""
   },
   {
@@ -10273,6 +10273,20 @@
    "description": ""
   },
   {
+   "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
+   "name": "NX",
+   "logo": "nx.webp",
+   "repositoryUrl": "https://github.com/seedds/nxnative",
+   "officialUrl": "https://github.com/seedds/nxnative",
+   "androidRepoUrl": "https://github.com/seedds/nxnative",
+   "systems": [
+    "nintendo_switch_2",
+    "nintendo_switch"
+   ],
+   "listings": 2,
+   "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
+  },
+  {
    "id": "4450e29f-86d4-4604-a9fd-2f12b6c357f2",
    "name": "Pluvia",
    "logo": "pluvia.png",
@@ -10310,20 +10324,6 @@
    ],
    "listings": 1,
    "description": ""
-  },
-  {
-   "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
-   "name": "NX",
-   "logo": "nx.webp",
-   "repositoryUrl": "https://github.com/seedds/nxnative",
-   "officialUrl": "https://github.com/seedds/nxnative",
-   "androidRepoUrl": "https://github.com/seedds/nxnative",
-   "systems": [
-    "nintendo_switch_2",
-    "nintendo_switch"
-   ],
-   "listings": 1,
-   "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
   },
   {
    "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
@@ -10378,19 +10378,6 @@
    "description": ""
   },
   {
-   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
-   "name": "touchHLE",
-   "logo": "touchhle.webp",
-   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
-   "officialUrl": "https://github.com/touchHLE/touchHLE",
-   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
-   "systems": [
-    "apple_ios"
-   ],
-   "listings": 0,
-   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
-  },
-  {
    "id": "d50f4cbd-baaf-47a0-a1e4-b1bf93e0edcf",
    "name": "XenDroid",
    "logo": "xendroid.webp",
@@ -10402,6 +10389,19 @@
    ],
    "listings": 0,
    "description": ""
+  },
+  {
+   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
+   "name": "touchHLE",
+   "logo": "touchhle.webp",
+   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
+   "officialUrl": "https://github.com/touchHLE/touchHLE",
+   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
+   "systems": [
+    "apple_ios"
+   ],
+   "listings": 0,
+   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
   }
  ]
 }
