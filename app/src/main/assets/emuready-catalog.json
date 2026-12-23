@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T23:45:34Z",
+ "generated_at": "2026-12-23T23:40:52Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -191,7 +191,7 @@
    "modelName": "Thor Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 1657,
+   "listingsCount": 1658,
    "keys": [
     "thormax",
     "aynthormax"
@@ -246,7 +246,7 @@
    "modelName": "Thor Pro",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 634,
+   "listingsCount": 755,
    "keys": [
     "thorpro",
     "aynthorpro"
@@ -433,7 +433,7 @@
    "modelName": "Odin 2",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 122,
+   "listingsCount": 123,
    "keys": [
     "odin2",
     "aynodin2"
@@ -9714,7 +9714,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6392,
+   "listings": 6397,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9740,7 +9740,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2058,
+   "listings": 2149,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -9941,6 +9941,19 @@
    "description": ""
   },
   {
+   "id": "435a39f7-72d1-4e98-b633-f0fe25280fcc",
+   "name": "DroidDeck",
+   "logo": "droiddeck.webp",
+   "repositoryUrl": "https://github.com/Droid-Deck/DroidDeck",
+   "officialUrl": "https://github.com/Droid-Deck/DroidDeck",
+   "androidRepoUrl": "https://github.com/Droid-Deck/DroidDeck",
+   "systems": [
+    "microsoft_windows"
+   ],
+   "listings": 88,
+   "description": ""
+  },
+  {
    "id": "9de1f422-5722-4d7b-b1d6-2d1686ddb448",
    "name": "Yuzu",
    "logo": "yuzu.png",
@@ -9964,19 +9977,6 @@
     "nintendo_3ds"
    ],
    "listings": 79,
-   "description": ""
-  },
-  {
-   "id": "435a39f7-72d1-4e98-b633-f0fe25280fcc",
-   "name": "DroidDeck",
-   "logo": "droiddeck.webp",
-   "repositoryUrl": "https://github.com/Droid-Deck/DroidDeck",
-   "officialUrl": "https://github.com/Droid-Deck/DroidDeck",
-   "androidRepoUrl": "https://github.com/Droid-Deck/DroidDeck",
-   "systems": [
-    "microsoft_windows"
-   ],
-   "listings": 76,
    "description": ""
   },
   {
@@ -10112,6 +10112,20 @@
    ],
    "listings": 17,
    "description": ""
+  },
+  {
+   "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
+   "name": "NX",
+   "logo": "nx.webp",
+   "repositoryUrl": "https://github.com/seedds/nxnative",
+   "officialUrl": "https://github.com/seedds/nxnative",
+   "androidRepoUrl": "https://github.com/seedds/nxnative",
+   "systems": [
+    "nintendo_switch_2",
+    "nintendo_switch"
+   ],
+   "listings": 17,
+   "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
   },
   {
    "id": "ec1ba56d-2da2-4d0f-8503-df3bdfe8176f",
@@ -10273,20 +10287,6 @@
    "description": ""
   },
   {
-   "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
-   "name": "NX",
-   "logo": "nx.webp",
-   "repositoryUrl": "https://github.com/seedds/nxnative",
-   "officialUrl": "https://github.com/seedds/nxnative",
-   "androidRepoUrl": "https://github.com/seedds/nxnative",
-   "systems": [
-    "nintendo_switch_2",
-    "nintendo_switch"
-   ],
-   "listings": 2,
-   "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
-  },
-  {
    "id": "4450e29f-86d4-4604-a9fd-2f12b6c357f2",
    "name": "Pluvia",
    "logo": "pluvia.png",
@@ -10365,6 +10365,19 @@
    "description": ""
   },
   {
+   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
+   "name": "touchHLE",
+   "logo": "touchhle.webp",
+   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
+   "officialUrl": "https://github.com/touchHLE/touchHLE",
+   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
+   "systems": [
+    "apple_ios"
+   ],
+   "listings": 0,
+   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
+  },
+  {
    "id": "39103252-c5db-42c3-a72b-93bb86361034",
    "name": "UTM",
    "logo": "utm.png",
@@ -10389,19 +10402,6 @@
    ],
    "listings": 0,
    "description": ""
-  },
-  {
-   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
-   "name": "touchHLE",
-   "logo": "touchhle.webp",
-   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
-   "officialUrl": "https://github.com/touchHLE/touchHLE",
-   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
-   "systems": [
-    "apple_ios"
-   ],
-   "listings": 0,
-   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
   }
  ]
 }
