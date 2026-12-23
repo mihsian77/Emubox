@@ -51,7 +51,13 @@ DEAD_SOURCES = {"yuzu-official", "citron-emulator",
                 "quor-a-seltran-emulator", "rupeex-rupeex",
                 # 2026-12-19：12-18 刷新标了 eendor/battle-realms-recomp（dead_auto）。
                 # 按 repo 全名实测 GitHub API 404，确认删库或转私有，同步清单。
-                "eendor-battle-realms-recomp"}
+                "eendor-battle-realms-recomp",
+                # 2026-12-21：12-22 刷新标了七条（dead_auto）。按 repo 全名实测
+                # GitHub API 均 404，确认删库或转私有，同步清单。
+                "zwaetschge-mewgenics-android", "zwaetschge-hatintime-android",
+                "amphora-build-amphora", "zwaetschge-resident-evil-2-android",
+                "zwaetschge-watch-dogs-android", "zwaetschge-schedule-1-android",
+                "jonathanzair9-tenshi-launcher"}
 # 注：2026-12-12 曾把法律 A 档 5 条（game-data-pack）登进本清单做下架，
 # 12-12 晚经用户裁决反悔恢复（不上架平台，策展卫生前提不成立，库完整性优先）。
 # 清单只登记「仓库确实打不开」的条目——法律处置如需做，应走 status/dead_reason
