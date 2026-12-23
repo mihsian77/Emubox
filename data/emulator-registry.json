@@ -1,6 +1,6 @@
 {
   "version": "1.3.1",
-  "updated_at": "2026-12-22T23:45:29Z",
+  "updated_at": "2026-12-23T05:22:11Z",
   "emulators": [
     {
       "id": "1nsec-naruto-the-broken-bond-android-port",
@@ -16802,7 +16802,7 @@
       "downloads_lifetime": 106162,
       "note": "桌面端模拟器；未发现官方 Android 安装包。",
       "latest_apk_tag": "v1.4.6",
-      "download_kind": "desktop-build",
+      "download_kind": "github-release",
       "android_ready_source": "unknown",
       "subcategory": "microsoft",
       "name_zh": "初代 Xbox 模拟器"
@@ -177292,7 +177292,1583 @@
       "platform_families": [],
       "subcategory": "engine",
       "summary": "一个 Android 上的 Galgame 聚合启动器：导入压缩包后自动解压、识别游戏引擎，并优先用内置运行时直接启动；已经解压好的游戏目录也可以直接登记。"
+    },
+    {
+      "id": "hm-dev3-gamz",
+      "name": "GameZ",
+      "name_zh": "GameZ（安卓帧生成与性能套件）",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "hm-dev3-gamz",
+      "family_label": "GameZ",
+      "owner": "HM-dev3",
+      "repo": "HM-dev3/Gamz",
+      "repo_url": "https://github.com/HM-dev3/Gamz",
+      "homepage": "",
+      "description": "免 root 的安卓帧生成与游戏性能套件，Vulkan/GLES 实时插帧、锐化与性能监控，以悬浮层运行。",
+      "official": false,
+      "source": "github",
+      "kind": "tool",
+      "runtime": "android-native",
+      "platforms": [
+        "android"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": null,
+      "stars": 112,
+      "pushed_at": "2026-12-22T22:29:05Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "闭源免费测试版，需每日在线签到验证，通过无线调试/Shizuku 激活外部叠加层。",
+      "releases": [
+        {
+          "tag": "v1.0.0-beta.40",
+          "name": "GameZ v1.0.0-beta.40",
+          "date": "2026-12-22T22:17:53Z",
+          "body": "## GameZ v1.0.0-beta.40 (Open Beta)\n\n**Mandatory 24-Hour Update:** Older beta builds (`v1.0.0-beta.39` and earlier) have **24 hours** to update to **v1.0.0-beta.40**. After the 24-hour deadline, older versions stop working until updated.\n\n### Verification\n- **File:** `GameZ-v1.0.0-beta.40.apk`\n- **SHA-256:** `8b75892000936ab1a933b0e0d34ad6253de22cf95d166b6887c627dd7b95f71f`\n- **Cert SHA-256:** `5b1b33741cf3338ed8687f59b61a915624ae9a196ec50b5f9477ebfed2c6e1b3`\n- **Requirements:** Android 10+ (`arm64-v8a`), zero root required.\n\n### What's New in v1.0.0-beta.40\n\n#### Pure Monochrome Obsidian Black & White UI\n- Complete visual redesign across the app and in-game overlay: **pure monochrome Obsidian Black & White Liquid Glass UI** with zero burgundy accents, Aperture Boot Splash, multiplier-reactive 3D hero, monochrome Deep Booster reactors, streamlined Edge Beacon, and upgraded 4-scene Field Guide.\n- **Once-per-launch advisory:** The `2×` / `3×` / cooler notice now appears at most once per fresh app open instead of re-opening on every setting change.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "GameZ-v1.0.0-beta.40.apk",
+              "size": 6268325,
+              "url": "https://github.com/HM-dev3/Gamz/releases/download/v1.0.0-beta.40/GameZ-v1.0.0-beta.40.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0-beta.39",
+          "name": "GameZ v1.0.0-beta.39 (Open Beta)",
+          "date": "2026-12-21T21:56:22Z",
+          "body": "## GameZ v1.0.0-beta.39 (Open Beta)\n\nMajor stability, anti-flicker, and Vulkan 1.1+KHR regression fix release covering Xiaomi 14T Pro (144 Hz HyperOS 3), Redmi Note 14 series, OnePlus Nord 3 (Mali-G710), and cross-device efficiency.\n\n> Earlier beta builds have 24 hours to update to **v1.0.0-beta.39** before they lock until updated.\n\n### What's Fixed\n- **Vulkan 1.1+KHR upper-mid Mali regression fix:** Preserved benchmarked compatibility markers at runtime, enabled upper-mid Vulkan 1.1+KHR runtime fallback, upgraded the compatibility benchmark to a 7-sample median, and bumped the automatic hardware probe schema (`v12`) — fixing the beta.37/38 drop from 120 FPS to 90–98 FPS on OnePlus Nord 3 (Dimensity 9000 / Mali-G710 MC10) and similar devices.\n- **144 Hz / HyperOS anti-jitter & refresh harmonization:** Harmonized fallback refresh-rate keys when 144 Hz panels settle near 120 Hz (preventing conflicting `min=144` vs `peak/miui=120` states), classified `Mali-G720-Immortalis` GPUs as flagship (Xiaomi 14T Pro / Dimensity 9300+), stabilized fractional cadence drift and immediate-present handling on 144 Hz / LTPO displays, and reset warmup cleanly after static-frame sleep and scene cuts.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "GameZ-v1.0.0-beta.39.apk",
+              "size": 6272997,
+              "url": "https://github.com/HM-dev3/Gamz/releases/download/v1.0.0-beta.39/GameZ-v1.0.0-beta.39.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 91,
+              "url": "https://github.com/HM-dev3/Gamz/releases/download/v1.0.0-beta.39/SHA256SUMS.txt"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.0.0-beta.40",
+      "latest_date": "2026-12-22T22:17:53Z",
+      "latest_body": "## GameZ v1.0.0-beta.40 (Open Beta)\n\n**Mandatory 24-Hour Update:** Older beta builds (`v1.0.0-beta.39` and earlier) have **24 hours** to update to **v1.0.0-beta.40**. After the 24-hour deadline, older versions stop working until updated.\n\n### Verification\n- **File:** `GameZ-v1.0.0-beta.40.apk`\n- **SHA-256:** `8b75892000936ab1a933b0e0d34ad6253de22cf95d166b6887c627dd7b95f71f`\n- **Cert SHA-256:** `5b1b33741cf3338ed8687f59b61a915624ae9a196ec50b5f9477ebfed2c6e1b3`\n- **Requirements:** Android 10+ (`arm64-v8a`), zero root required.\n\n### What's New in v1.0.0-beta.40\n\n#### Pure Monochrome Obsidian Black & White UI\n- Complete visual redesign across the app and in-game overlay: **pure monochrome Obsidian Black & White Liquid Glass UI** with zero burgundy accents, Aperture Boot Splash, multiplier-reactive 3D hero, monochrome Deep Booster reactors, streamlined Edge Beacon, and upgraded 4-scene Field Guide.\n- **Once-per-launch advisory:** The `2×` / `3×` / cooler notice now appears at most once per fresh app open instead of re-opening on every setting change.",
+      "channel": "stable",
+      "latest_apk_name": "GameZ-v1.0.0-beta.40.apk",
+      "latest_apk_url": "https://github.com/HM-dev3/Gamz/releases/download/v1.0.0-beta.40/GameZ-v1.0.0-beta.40.apk",
+      "latest_apk_size": 6268325,
+      "latest_apk_tag": "v1.0.0-beta.40",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "tool"
+    },
+    {
+      "id": "dr3amyberry-callofrecomp",
+      "name": "CallofRecomp",
+      "name_zh": "《使命召唤》1.5 安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "dr3amyberry-callofrecomp",
+      "family_label": "CallofRecomp",
+      "owner": "Dr3amyBerry",
+      "repo": "Dr3amyBerry/callofrecomp",
+      "repo_url": "https://github.com/Dr3amyBerry/callofrecomp",
+      "homepage": "",
+      "description": "经典《使命召唤》PC 1.5 版静态重编译到安卓 ARM64，含触屏控制与宽屏，需自备正版 PC 游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 34,
+      "pushed_at": "2026-12-23T03:29:21Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "需自备 PC 游戏文件（BYO）。",
+      "releases": [
+        {
+          "tag": "v0.2.7",
+          "name": "CallofRecomp 0.2.7 — Mandos, ajustes y más rendimiento",
+          "date": "2026-12-22T16:30:34Z",
+          "body": "# CallofRecomp 0.2.7\n\n[![Apoyar en Ko-fi / Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Apoyar%20%2F%20Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/yosoydreamy)\n\nAPK para teléfonos Android ARM64 (Android 8+). Hace falta una copia propia de Call of Duty 1.5; la APK no incluye archivos del juego. Se instala encima de la 0.2.5/0.2.6 sin perder datos.\n\n## Novedades\n\n- **Soporte para mandos** (Xbox, PS4, GameSir y compatibles):\n  - Stick izquierdo para moverse, derecho para mirar, RT dispara y LT apunta.\n  - En los menús, la cruceta y el stick izquierdo navegan, A confirma y B vuelve.\n  - Botones reasignables, sensibilidad e inversión de ejes.\n- **Tuerca de ajustes ⚙** dentro del juego (arriba a la derecha): controles táctiles, editar su distribución, contador de FPS y opciones del mando.\n- **Contador de FPS** opcional.\n- **Registro:** ver, guardar o compartir el log desde el lanzador para reportar errores.\n- **Lanzador rediseñado** e **icono nuevo**.\n- **Más rendimiento:** casi todo el código del juego usa ahora el traductor nuevo, verificado función por función.\n\n  En un TECNO CK6n (Helio G85), misma calidad gráfica:",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "callofrecomp-arm64.apk",
+              "size": 44926543,
+              "url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.7/callofrecomp-arm64.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 89,
+              "url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.7/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.6",
+          "name": "CallofRecomp 0.2.6 — Mucho más rápido / Much faster",
+          "date": "2026-12-21T11:29:09Z",
+          "body": "# CallofRecomp 0.2.6\n\n[![Apoyar en Ko-fi / Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Apoyar%20%2F%20Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/yosoydreamy)\n\nAPK para teléfonos Android ARM64 (Android 8+). Hace falta una copia propia de Call of Duty 1.5; la APK no incluye archivos del juego.\n\nSe instala encima de la 0.2.5 sin perder datos. Si vienes de la 0.2.4, desinstálala antes: la firma cambió en la 0.2.5.\n\n## Novedades\n\n- **Bastante más rápido.** En un TECNO CK6n (Helio G85), con la misma calidad gráfica:\n\n  | Escena | 0.2.5 | 0.2.6 |\n  | --- | ---: | ---: |\n  | Entrenamiento, zona pesada | ~40 FPS | ~51 FPS |\n  | Stalingrado, cruce del Volga | ~18 FPS | ~36 FPS |\n\n- Nueva traducción de la coma flotante x87 y de las funciones más usadas del motor.\n- Botón «Apoyar en Ko-fi» en la pantalla de inicio (donación voluntaria, no desbloquea nada).\n\nWSA (x86_64) no cambia: sigue con la [0.2.4](https://github.com/Dr3amyBerry/callofrecomp/releases/tag/v0.2.4).\n\n---",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "callofrecomp-arm64.apk",
+              "size": 43684668,
+              "url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.6/callofrecomp-arm64.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 89,
+              "url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.6/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.5",
+          "name": "CallofRecomp 0.2.5 — Más FPS en teléfonos",
+          "date": "2026-12-21T02:19:41Z",
+          "body": "# CallofRecomp 0.2.5\n\nAPK para teléfonos Android ARM64 (Android 8+). Hace falta una copia propia de Call of Duty 1.5; la APK no incluye archivos del juego.\n\n> **Firma nueva.** No se instala encima de la 0.2.4: desinstala la 0.2.4 antes. Se borran los datos de la app, así que tendrás que volver a importar el `.codpack`.\n\n## Novedades\n\n- **Más FPS en teléfonos.** En un TECNO CK6n (Helio G85):\n  - entrenamiento: unos 21 → 47 FPS;\n  - zona pesada del entrenamiento: unos 11 → 40 FPS.\n\n  Misma calidad gráfica.\n- **AIM** ahora apunta con la mira.\n- Interfaz en inglés si el teléfono no está en español.\n- Arreglado un cierre al guardar partida.\n\nWSA (x86_64) no cambia: sigue con la [0.2.4](https://github.com/Dr3amyBerry/callofrecomp/releases/tag/v0.2.4).\n\n---\n\n**English:** ARM64 phone APK. About 2× the FPS of 0.2.4 on a Helio G85 phone, at the same graphics quality. Also adds working AIM (ADS), an English UI and a fix for a crash when saving. **New signing key:** uninstall 0.2.4 first. This deletes the app's data, so import the `.codpack` again afterwards. WSA stays on 0.2.4.\n\n`SHA256SUMS.txt` lists the APK hash.\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "callofrecomp-arm64.apk",
+              "size": 51082044,
+              "url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.5/callofrecomp-arm64.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 89,
+              "url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.5/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.4",
+          "name": "v0.2.4 — Mejoras acumulativas y recursos simplificados",
+          "date": "2026-10-15T19:19:55Z",
+          "body": "# CallofRecomp 0.2.4\n\nPublicado desde `f493638`. [CI 38792819349 aprobada](https://github.com/Dr3amyBerry/callofrecomp/actions/runs/38792819349).\n\nDos APK: teléfonos ARM64 y WSA x86_64. Requieren Android 8 o posterior y una\ncopia compatible propia de Call of Duty 1.5; no incluyen recursos comerciales.\nVersionCode 6. Instalar encima conserva los datos; no hace falta desinstalar.\n\n## WSA x86_64\n\n- Conjunto acumulativo de optimizaciones de CPU y región x87 nativa binary80.\n- Enlace local de R/MEM/U/PC: menos indirecciones, sin cambiar las instrucciones\n  guest ni diferir escrituras.\n- Ruta nativa y límite 120 activos por defecto, sin depender de los archivos\n  privados usados durante las pruebas. Se respetan los overrides del perfil.\n- Diagnósticos CPU/GL desactivados.\n\nLas pruebas anteriores del mismo conjunto en entrenamiento/Alta dieron\n68,0–68,3 FPS del motor y 14,64–14,71 ms CPU/frame en las dos B.\n**No son 120 FPS sostenidos ni una garantía para otras escenas.** El panel WSA\nprobado funciona a 75 Hz. [Método y límites](https://github.com/Dr3amyBerry/callofrecomp/blob/v0.2.4/docs/performance/wsa/WSA_POSTOPT_APPLICATION_2026-10-15.md).\n\n## Teléfonos ARM64",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "callofrecomp-arm64.apk",
+              "size": 50238268,
+              "url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.4/callofrecomp-arm64.apk"
+            },
+            {
+              "name": "callofrecomp-x86_64.apk",
+              "size": 63333171,
+              "url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.4/callofrecomp-x86_64.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 181,
+              "url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.4/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.3",
+          "name": "v0.2.3 — Optimización de CPU en Android",
+          "date": "2026-10-13T16:27:55Z",
+          "body": "## Menos trabajo de CPU y APK ARM64 más pequeño\n\n- El código recompilado aprovecha la separación entre registros y RAM para reducir accesos redundantes.\n- El análisis de flags omite cálculos sobrescritos antes de usarse, conservando ramas, bucles y el estado visible al salir del bloque.\n- División y resto con signo usan operaciones nativas para operandos de hasta 64 bits, con tratamiento explícito del desbordamiento MIN/-1.\n- La reserva de memoria agrupa páginas consecutivas nuevas en una llamada al sistema.\n- La capa gráfica omite normalizaciones de índices que no cambian sus valores en los caminos donde se aplican.\n- Se corrigió el sesgo del muestreo de CPU. El diagnóstico está desactivado en los APK normales.\n- Conserva pantalla completa horizontal y el límite de 60 FPS.\n\nVersión Android **0.2.3**, código **5**. El APK ARM64 ocupa aproximadamente **50,2 MB**. Las 19 pruebas automatizadas y el CI del código pasaron. Los benchmarks aislados mejoraron, pero **no certifican los FPS del juego**: la zona del alambrado del entrenamiento y la campaña completa siguen pendientes de comprobación por el usuario.\n\n### Descargas",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "callofrecomp-arm64.apk",
+              "size": 50217788,
+              "url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.3/callofrecomp-arm64.apk"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 90,
+              "url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.3/SHA256SUMS.txt"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.2.7",
+      "latest_date": "2026-12-22T16:30:34Z",
+      "latest_body": "# CallofRecomp 0.2.7\n\n[![Apoyar en Ko-fi / Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Apoyar%20%2F%20Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/yosoydreamy)\n\nAPK para teléfonos Android ARM64 (Android 8+). Hace falta una copia propia de Call of Duty 1.5; la APK no incluye archivos del juego. Se instala encima de la 0.2.5/0.2.6 sin perder datos.\n\n## Novedades\n\n- **Soporte para mandos** (Xbox, PS4, GameSir y compatibles):\n  - Stick izquierdo para moverse, derecho para mirar, RT dispara y LT apunta.\n  - En los menús, la cruceta y el stick izquierdo navegan, A confirma y B vuelve.\n  - Botones reasignables, sensibilidad e inversión de ejes.\n- **Tuerca de ajustes ⚙** dentro del juego (arriba a la derecha): controles táctiles, editar su distribución, contador de FPS y opciones del mando.\n- **Contador de FPS** opcional.\n- **Registro:** ver, guardar o compartir el log desde el lanzador para reportar errores.\n- **Lanzador rediseñado** e **icono nuevo**.\n- **Más rendimiento:** casi todo el código del juego usa ahora el traductor nuevo, verificado función por función.\n\n  En un TECNO CK6n (Helio G85), misma calidad gráfica:",
+      "channel": "stable",
+      "latest_apk_name": "callofrecomp-arm64.apk",
+      "latest_apk_url": "https://github.com/Dr3amyBerry/callofrecomp/releases/download/v0.2.7/callofrecomp-arm64.apk",
+      "latest_apk_size": 44926543,
+      "latest_apk_tag": "v0.2.7",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "pc"
+    },
+    {
+      "id": "dariusatuffjr-openwse2",
+      "name": "WSE2 Android",
+      "name_zh": "《骑马与砍杀：战团》WSE2 安卓移植",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "dariusatuffjr-openwse2",
+      "family_label": "WSE2 Android",
+      "owner": "dariusaTUFFjr",
+      "repo": "dariusaTUFFjr/openwse2",
+      "repo_url": "https://github.com/dariusaTUFFjr/openwse2",
+      "homepage": "",
+      "description": "《骑马与砍杀：战团》WSE2 64 位版 AOT 重编译安卓移植，Vulkan 渲染与触屏/手柄支持，需自备游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 7,
+      "pushed_at": "2026-12-22T17:11:03Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "需自备 Warband WSE2 游戏文件（BYO）。",
+      "releases": [
+        {
+          "tag": "v0.1.18",
+          "name": "WSE2 Android 0.1.18",
+          "date": "2026-12-21T12:28:19Z",
+          "body": "## What's New in v0.1.18\n\n- **All secondary-menu virtual buttons exposed for renaming (#16):**\n  - Added **Orders** and **Cheats** tabs to the Controls Editor (`orders_up`, `orders_choose`, `orders_down`, `orders_back`, `cheat_menu`, `cheat_heal`, `cheat_heal_horse`, `cheat_ko_one`, `cheat_ko_all`, `cheat_slowmo`, `cheat_ai_ctrl`, `cheat_teleport`, `cheat_reveal_map`, `cheat_gold`, `cheat_party_xp`, `cheat_console_*`, `soft_keyboard`).\n  - Added missing optional Battle buttons (`next_shield`, `orders_more`, `chat`, `mod_menu`).\n  - Added a 1-tap horizontal button strip below the preview canvas so hidden or closely spaced buttons are always easy to select.\n- **Full Unicode / any-language button names (#16):** Hardened JSON Unicode decoding (`\\uXXXX`, UTF-16 surrogate pairs, dropping invalid lone surrogates/control characters) so Chinese, Cyrillic, Arabic, Japanese, Korean, accented Latin, and emoji round-trip cleanly.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WSE2-Android-v0.1.18.apk",
+              "size": 26241882,
+              "url": "https://github.com/dariusaTUFFjr/openwse2/releases/download/v0.1.18/WSE2-Android-v0.1.18.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.17",
+          "name": "WSE2 Android 0.1.17",
+          "date": "2026-12-21T11:10:57Z",
+          "body": "## What's New in v0.1.17\n\n- **Unicode / Chinese custom virtual button labels (#16):** Custom touch buttons with non-ASCII names (Chinese, Russian, etc.) now render properly instead of showing blank boxes.\n- **Controller campaign map panning (#6):** Hold **LB / L1** and move the **Left Stick** to pan the campaign map freely without moving the cursor (remappable under Controls).",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WSE2-Android-v0.1.17.apk",
+              "size": 26234314,
+              "url": "https://github.com/dariusaTUFFjr/openwse2/releases/download/v0.1.17/WSE2-Android-v0.1.17.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.16",
+          "name": "WSE2 Android 0.1.16",
+          "date": "2026-12-20T17:05:11Z",
+          "body": "## What's Fixed\n\n- **3D battlefield stereo audio (#14):** Fixed reversed/mirrored left-right positional sound in battle by honoring FMOD's right-handed 3D coordinate flag.\n- **Spectator / deathcam swipe & freeform window resize (#12):**\n  - Fixed spectator/deathcam camera swipe freezing after dragging right (for example in Prophesy of Pendor 3.9.5).\n  - Fixed camera/touch controls locking up after switching from freeform/floating window back to fullscreen.\n- **Use / Dismount button & combat camera (#13):**\n  - Removed unintended camera pitch when tapping the Use button.\n  - Kept the Use button visible while mounted so dismount/interact stays reachable.\n  - Cleared queued camera deltas when returning to battle from menus so the camera doesn't jump.\n- **Game language sync (Russian / non-English):** Synced the launcher's selected game language to `language.txt` so non-English localizations load properly on startup.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WSE2-Android-v0.1.16.apk",
+              "size": 26227870,
+              "url": "https://github.com/dariusaTUFFjr/openwse2/releases/download/v0.1.16/WSE2-Android-v0.1.16.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.15",
+          "name": "WSE2 Android 0.1.15",
+          "date": "2026-12-20T11:09:57Z",
+          "body": "## What's Changed\n\n### Controls & Camera Fixes\n- **Fixed camera dropping sharply when using the Use button to talk to NPCs (#13):** The Use button now prioritizes interaction (`F`) over easy-dismount when an interactable NPC or object is in range, showing the hand icon and sending a plain `F` without pitching the camera down. Dismounting on horseback with no interactable in range keeps the existing dismount icon and pitch behavior.\n- **Smoothed battle look & spectator / death camera behavior (#12):** Re-centers the virtual cursor when hiding it for battle mode, skips redundant `WM_MOUSEMOVE` events during hidden-cursor look so WndProc isn't double-fed alongside DirectInput deltas, and prevents cursor jumps from parked menu coordinates or extreme relative mouse deltas.\n\n### Crash Diagnostics\n- **Added safe `rdi` memory dump on signal 11 crashes (#11):** Safely reads bytes around the guest `rdi` pointer on signal 11 crashes (via `process_vm_readv` on Linux/Android) and logs them to `wse2_report.txt` to help diagnose crashes inside formatted logging calls.\n\n## Install / Upgrade",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WSE2-Android-v0.1.15.apk",
+              "size": 26189258,
+              "url": "https://github.com/dariusaTUFFjr/openwse2/releases/download/v0.1.15/WSE2-Android-v0.1.15.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.14",
+          "name": "WSE2 Android 0.1.14",
+          "date": "2026-12-19T19:43:33Z",
+          "body": "## What's Changed\n\n### Mouse & Camera Fixes\n- **Fixed double mouse cursor in menus (#9):** Hides Android's system pointer while the game is active and draws the app's software cursor arrow in mouse mode menus so you only see one pointer.\n- **Improved spectator / death camera rotation (#12):** Relative mouse look (captured Bluetooth mouse and touch-look) now also updates the cursor position and sends `WM_MOUSEMOVE`, helping scripted free-roam death cameras like *Prophesy of Pendor 3.9.5* rotate properly after death.\n\n### Crash Diagnostics & Stability\n- **Fixed uninitialized `InitOnceExecuteOnce` context & expanded crash logs (#10, #11):** Zero-initializes the `InitOnceExecuteOnce` output context before running the callback, and adds guest register (GPR) dumps to `wse2_report.txt` on signal 11 crashes to make future crash reports much easier to diagnose.\n\n## Install / Upgrade\n- Download **`WSE2-Android-v0.1.14.apk`** below and install over your existing WSE2 Android install (your saves, settings, and existing translation cache are preserved — no re-translation needed).\n- **Android 10+ / ARM64** required. You still need your own PC copy of *Mount & Blade: Warband*.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "WSE2-Android-v0.1.14.apk",
+              "size": 26189814,
+              "url": "https://github.com/dariusaTUFFjr/openwse2/releases/download/v0.1.14/WSE2-Android-v0.1.14.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.1.18",
+      "latest_date": "2026-12-21T12:28:19Z",
+      "latest_body": "## What's New in v0.1.18\n\n- **All secondary-menu virtual buttons exposed for renaming (#16):**\n  - Added **Orders** and **Cheats** tabs to the Controls Editor (`orders_up`, `orders_choose`, `orders_down`, `orders_back`, `cheat_menu`, `cheat_heal`, `cheat_heal_horse`, `cheat_ko_one`, `cheat_ko_all`, `cheat_slowmo`, `cheat_ai_ctrl`, `cheat_teleport`, `cheat_reveal_map`, `cheat_gold`, `cheat_party_xp`, `cheat_console_*`, `soft_keyboard`).\n  - Added missing optional Battle buttons (`next_shield`, `orders_more`, `chat`, `mod_menu`).\n  - Added a 1-tap horizontal button strip below the preview canvas so hidden or closely spaced buttons are always easy to select.\n- **Full Unicode / any-language button names (#16):** Hardened JSON Unicode decoding (`\\uXXXX`, UTF-16 surrogate pairs, dropping invalid lone surrogates/control characters) so Chinese, Cyrillic, Arabic, Japanese, Korean, accented Latin, and emoji round-trip cleanly.",
+      "channel": "stable",
+      "latest_apk_name": "WSE2-Android-v0.1.18.apk",
+      "latest_apk_url": "https://github.com/dariusaTUFFjr/openwse2/releases/download/v0.1.18/WSE2-Android-v0.1.18.apk",
+      "latest_apk_size": 26241882,
+      "latest_apk_tag": "v0.1.18",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "pc"
+    },
+    {
+      "id": "deemo385-ppsspp-lsfg-android",
+      "name": "PPSSPP LSFG",
+      "name_zh": "PPSSPP LSFG（内置插帧分支）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "deemo385-ppsspp-lsfg-android",
+      "family_label": "PPSSPP LSFG",
+      "owner": "Deemo385",
+      "repo": "Deemo385/PPSSPP-LSFG-Android",
+      "repo_url": "https://github.com/Deemo385/PPSSPP-LSFG-Android",
+      "homepage": "",
+      "description": "基于 PPSSPP 2.0.1 的安卓增强分支，Vulkan 后端集成 LSFG 3.1 插帧，需自备 Lossless.dll 与 PSP 游戏。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "psp"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "stars": 6,
+      "pushed_at": "2026-12-20T10:52:08Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "需自备 Lossless.dll 与游戏镜像（BYO）。",
+      "releases": [
+        {
+          "tag": "android-lsfg-1.0.0",
+          "name": "PPSSPP LSFG 1.0.0 · Android ARM64",
+          "date": "2026-12-20T10:02:42Z",
+          "body": "[下载 Android ARM64 安装包](https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/PPSSPP-LSFG-1.0.0-Android-arm64.apk) · [对应源码](https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/PPSSPP-LSFG-1.0.0-source.zip) · [校验值](https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/SHA256SUMS.txt)\n\n基于 PPSSPP 2.0.1 的非官方分支。为 Android 掌机加入 Vulkan 下的 LSFG 3.1 插帧，支持自动、2×、3×、4× 和性能保护。独立安装，可与原版共用 PSP 存档目录，图像和按键设置各自保存。\n\n**安装**　下载本页附件 `PPSSPP-LSFG-1.0.0-Android-arm64.apk`。正式 APK 的签名证书 SHA-256 为 `19bf89ef0bc78ea23adf1e109c1461bfac1578893f7f414daf300d491918f9a1`。附件文件的 SHA-256 见 `SHA256SUMS.txt`。\n\n**启用**　在「游戏设置 → 图像设置」选择 Vulkan，开启垂直同步，关闭低延迟显示，勾选「开启插帧」。需另行提供合法取得且获准使用的 LSFG 3.1 兼容 Lossless.dll。推荐从 2×、性能模式、FP16、光流分辨率 50% 开始。\n\n**已知限制**　高倍插帧可能出现拖影和变形。Q-7790 掌机在普通模式下可能有帧率波动，个别实测中高性能模式有所改善。60→120 需要系统允许 120 Hz 显示。\n\n**对应源码**　标签为 `android-lsfg-1.0.0`，提交为 `0ea545702307936abc1c0b30cf6c5b6666358d88`。即本页面中的 `PPSSPP-LSFG-1.0.0-source.zip` 和 `BUILD-ANDROID-LSFG.md`。该 ZIP 包含 Android 构建所用子模块。GitHub 自动生成的 Source code 附件缺少这些子模块的内容。",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "BUILD-ANDROID-LSFG.md",
+              "size": 2081,
+              "url": "https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/BUILD-ANDROID-LSFG.md"
+            },
+            {
+              "name": "GPL-3.0.md",
+              "size": 35568,
+              "url": "https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/GPL-3.0.md"
+            },
+            {
+              "name": "LICENSE.TXT",
+              "size": 20110,
+              "url": "https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/LICENSE.TXT"
+            },
+            {
+              "name": "NOTICE-LSFG.md",
+              "size": 3281,
+              "url": "https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/NOTICE-LSFG.md"
+            },
+            {
+              "name": "PPSSPP-LSFG-1.0.0-Android-arm64.apk",
+              "size": 25688681,
+              "url": "https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/PPSSPP-LSFG-1.0.0-Android-arm64.apk"
+            },
+            {
+              "name": "PPSSPP-LSFG-1.0.0-source.zip",
+              "size": 140324159,
+              "url": "https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/PPSSPP-LSFG-1.0.0-source.zip"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 618,
+              "url": "https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/SHA256SUMS.txt"
+            },
+            {
+              "name": "Third-party-notices.zip",
+              "size": 143669,
+              "url": "https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/Third-party-notices.zip"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "android-lsfg-1.0.0",
+      "latest_date": "2026-12-20T10:02:42Z",
+      "latest_body": "[下载 Android ARM64 安装包](https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/PPSSPP-LSFG-1.0.0-Android-arm64.apk) · [对应源码](https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/PPSSPP-LSFG-1.0.0-source.zip) · [校验值](https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/SHA256SUMS.txt)\n\n基于 PPSSPP 2.0.1 的非官方分支。为 Android 掌机加入 Vulkan 下的 LSFG 3.1 插帧，支持自动、2×、3×、4× 和性能保护。独立安装，可与原版共用 PSP 存档目录，图像和按键设置各自保存。\n\n**安装**　下载本页附件 `PPSSPP-LSFG-1.0.0-Android-arm64.apk`。正式 APK 的签名证书 SHA-256 为 `19bf89ef0bc78ea23adf1e109c1461bfac1578893f7f414daf300d491918f9a1`。附件文件的 SHA-256 见 `SHA256SUMS.txt`。\n\n**启用**　在「游戏设置 → 图像设置」选择 Vulkan，开启垂直同步，关闭低延迟显示，勾选「开启插帧」。需另行提供合法取得且获准使用的 LSFG 3.1 兼容 Lossless.dll。推荐从 2×、性能模式、FP16、光流分辨率 50% 开始。\n\n**已知限制**　高倍插帧可能出现拖影和变形。Q-7790 掌机在普通模式下可能有帧率波动，个别实测中高性能模式有所改善。60→120 需要系统允许 120 Hz 显示。\n\n**对应源码**　标签为 `android-lsfg-1.0.0`，提交为 `0ea545702307936abc1c0b30cf6c5b6666358d88`。即本页面中的 `PPSSPP-LSFG-1.0.0-source.zip` 和 `BUILD-ANDROID-LSFG.md`。该 ZIP 包含 Android 构建所用子模块。GitHub 自动生成的 Source code 附件缺少这些子模块的内容。",
+      "channel": "stable",
+      "latest_apk_name": "PPSSPP-LSFG-1.0.0-Android-arm64.apk",
+      "latest_apk_url": "https://github.com/Deemo385/PPSSPP-LSFG-Android/releases/download/android-lsfg-1.0.0/PPSSPP-LSFG-1.0.0-Android-arm64.apk",
+      "latest_apk_size": 25688681,
+      "latest_apk_tag": "android-lsfg-1.0.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "sony"
+      ],
+      "subcategory": "sony"
+    },
+    {
+      "id": "batuhantrkgl-ghostty-termux-patches",
+      "name": "Ghostty for Android",
+      "name_zh": "Ghostty 终端（Termux 叠加版）",
+      "category": "终端与 Linux 环境",
+      "section": "terminal-env",
+      "family": "batuhantrkgl-ghostty-termux-patches",
+      "family_label": "Ghostty for Android",
+      "owner": "batuhantrkgl",
+      "repo": "batuhantrkgl/ghostty-termux-patches",
+      "repo_url": "https://github.com/batuhantrkgl/ghostty-termux-patches",
+      "homepage": "",
+      "description": "基于 termux-app 叠加 libghostty-vt 引擎的安卓终端模拟器，支持 Kitty 图形协议与主题。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "terminal"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": null,
+      "stars": 3,
+      "pushed_at": "2026-12-21T21:41:07Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.5.3",
+          "name": "Ghostty for Android v0.5.3",
+          "date": "2026-12-21T21:41:08Z",
+          "body": "Automated Buildkite release for `v0.5.3`. Verify downloads with `SHA256SUMS.txt`.\n\n**Full Changelog**: https://github.com/batuhantrkgl/ghostty-termux-patches/compare/v0.5.2...v0.5.3",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 223,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.3/SHA256SUMS.txt"
+            },
+            {
+              "name": "termux-app_apt-android-7-release_arm64-v8a.apk",
+              "size": 34575239,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.3/termux-app_apt-android-7-release_arm64-v8a.apk"
+            },
+            {
+              "name": "termux-app_apt-android-7-release_x86_64.apk",
+              "size": 34528025,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.3/termux-app_apt-android-7-release_x86_64.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.5.2",
+          "name": "Ghostty for Android v0.5.2",
+          "date": "2026-12-21T21:24:55Z",
+          "body": "Compatibility release fixing Bun/`opencode` (`libc.so` `syscall()` bypass) and `termux-exec.postinst` (`TERMUX__PREFIX`).\n\n### What's Fixed\n- **Generic `syscall()` interception in `libghostty-compat.so`:** Bun/Zig (and Rust/Go runtimes) call `libc.so`'s generic `syscall(SYS_statx, (uint32_t)AT_FDCWD, ...)` directly, bypassing `stat`/`fstatat`/`statx` wrappers (causing `opencode` to hit `EACCES` on `chunk-rmkdqaer.js` and `files/.git`). Added `EXPORT long syscall(long number, ...)` backed by an inline `direct_syscall()` helper (`svc #0` on arm64/arm, `syscall` on x86_64) to avoid bionic `emutls`/`dlsym` startup recursion. Covers `SYS_statx`, `SYS_openat`, `SYS_newfstatat`, `SYS_fstatat64`, `SYS_faccessat{,2}`, `SYS_readlinkat`, `SYS_mkdirat`, `SYS_unlinkat`, `SYS_renameat{,2}`, `SYS_symlinkat`, `SYS_linkat`, `SYS_fchmodat{,2}`, `SYS_fchownat`, `SYS_utimensat`, `SYS_mknodat`, `SYS_futimesat`, `SYS_execve`, `SYS_execveat`, and legacy non-`*at` path syscalls.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 223,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.2/SHA256SUMS.txt"
+            },
+            {
+              "name": "termux-app_apt-android-7-release_arm64-v8a.apk",
+              "size": 34575887,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.2/termux-app_apt-android-7-release_arm64-v8a.apk"
+            },
+            {
+              "name": "termux-app_apt-android-7-release_x86_64.apk",
+              "size": 34528641,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.2/termux-app_apt-android-7-release_x86_64.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.5.1",
+          "name": "Ghostty for Android v0.5.1",
+          "date": "2026-12-21T20:55:47Z",
+          "body": "Bugfix release for `v0.5.0` fixing `termux-setup-storage` (`am.apk` calling-package `SecurityException`), GNU `coreutils` `mkdir -p` relative path traversal, and `bin/login` overwriting `LD_PRELOAD`.\n\n### What's Fixed\n- **`bin/am` shim now routes through `termux-am-socket`:** Stock `libexec/termux-am/am.apk` hardcodes `callingPackage=\"com.termux\"` inside `classes.dex`, which Android rejects with `SecurityException: getIntentSender() ... is not allowed to send as package com.termux`. The updated shim POSIX single-quotes rewritten arguments and executes `termux-am-socket` while keeping `LD_PRELOAD` intact so `TermuxAmSocketServer` runs commands directly under `com.batuhantrkgl.ghostty`'s real UID & package name. Automatically updates `bin/am` on launch without wiping `$PREFIX`.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 223,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.1/SHA256SUMS.txt"
+            },
+            {
+              "name": "termux-app_apt-android-7-release_arm64-v8a.apk",
+              "size": 34574395,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.1/termux-app_apt-android-7-release_arm64-v8a.apk"
+            },
+            {
+              "name": "termux-app_apt-android-7-release_x86_64.apk",
+              "size": 34527013,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.1/termux-app_apt-android-7-release_x86_64.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.5.0",
+          "name": "Ghostty for Android v0.5.0",
+          "date": "2026-12-21T20:32:19Z",
+          "body": "Universal Termux compatibility layer for side-by-side `com.batuhantrkgl.ghostty` installs — zero server required.\n\n### What's New\n- **`libghostty-compat.so` (`LD_PRELOAD` path-translation shim):**\n  - Transparently redirects `/data/data/com.termux/...` and `/data/user/0/com.termux/...` (including `files/apps/com.termux` for `termux-am-socket`) across bionic libc file, stat, symlink, temp-file, `AF_UNIX`, `dlopen`, and `exec`/`posix_spawn` symbols.\n  - Rewrites `#!` shebangs dynamically (handles unpatched scripts and >127-byte interpreter paths).\n  - Strips `libghostty-compat.so` and Termux `LD_LIBRARY_PATH` on `/system/`, `/apex/`, `/vendor/`, `su`, foreign ELF `EI_CLASS`, and non-bionic `PT_INTERP` execs.\n  - 16KB page-aligned, `DT_NEEDED` limited to `libc.so` and `libdl.so`, zero strong post-API-24 undefined symbols.\n- **`bin/am` IPC shim:** Automatically rewrites `com.termux` package/component/action/extra targets for built-in commands (`termux-setup-storage`, `termux-wake-lock`, `termux-wake-unlock`, `termux-reload-settings`, `termux-open`) without affecting plugins like `com.termux.api`.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 223,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.0/SHA256SUMS.txt"
+            },
+            {
+              "name": "termux-app_apt-android-7-release_arm64-v8a.apk",
+              "size": 34573123,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.0/termux-app_apt-android-7-release_arm64-v8a.apk"
+            },
+            {
+              "name": "termux-app_apt-android-7-release_x86_64.apk",
+              "size": 34525173,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.0/termux-app_apt-android-7-release_x86_64.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.4.4",
+          "name": "Ghostty for Android v0.4.4",
+          "date": "2026-12-20T17:24:47Z",
+          "body": "Signed, side-by-side release for **Ghostty for Android** (`com.batuhantrkgl.ghostty`), built and **auto-published** by Buildkite Build #33 (`8249f7f`).\n\n### Fixes\n- **Fixed `tmux: no suitable socket path` & XDG runtime directory:**\n  - Creates a dedicated private **`$PREFIX/var/run`** (`0700`) directory on bootstrap and launch (kept cleanly separate from `$PREFIX/tmp`).\n  - Exports `TMUX_TMPDIR=$PREFIX/var/run` and `XDG_RUNTIME_DIR=$PREFIX/var/run` in `TermuxShellEnvironment.applyCloneEnvironment()`.\n\n### Automated Verification (Build #33 — 100% Green)\n- **`tools/test_dpkg_ghostty.sh`:** **13/13** end-to-end C tests passed on CI.\n- **`:app`, `:terminal-emulator`, `:terminal-view`:** all JVM unit tests passed (including `GhosttyClonePathTest` verifying `TMUX_TMPDIR` & `XDG_RUNTIME_DIR`).\n\n### Downloads\n- `termux-app_apt-android-7-release_arm64-v8a.apk` — Most Android phones & tablets (`32.9 MiB`)\n- `termux-app_apt-android-7-release_x86_64.apk` — Emulators / x86_64 devices (`32.9 MiB`)\n- `SHA256SUMS.txt` — Verify with `sha256sum -c SHA256SUMS.txt`",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 223,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.4.4/SHA256SUMS.txt"
+            },
+            {
+              "name": "termux-app_apt-android-7-release_arm64-v8a.apk",
+              "size": 34543147,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.4.4/termux-app_apt-android-7-release_arm64-v8a.apk"
+            },
+            {
+              "name": "termux-app_apt-android-7-release_x86_64.apk",
+              "size": 34495504,
+              "url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.4.4/termux-app_apt-android-7-release_x86_64.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.5.3",
+      "latest_date": "2026-12-21T21:41:08Z",
+      "latest_body": "Automated Buildkite release for `v0.5.3`. Verify downloads with `SHA256SUMS.txt`.\n\n**Full Changelog**: https://github.com/batuhantrkgl/ghostty-termux-patches/compare/v0.5.2...v0.5.3",
+      "channel": "stable",
+      "latest_apk_name": "termux-app_apt-android-7-release_arm64-v8a.apk",
+      "latest_apk_url": "https://github.com/batuhantrkgl/ghostty-termux-patches/releases/download/v0.5.3/termux-app_apt-android-7-release_arm64-v8a.apk",
+      "latest_apk_size": 34575239,
+      "latest_apk_tag": "v0.5.3",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "terminal-app"
+    },
+    {
+      "id": "jacksonlin-labs-appos",
+      "name": "AppOS",
+      "name_zh": "AppOS（安卓内运行安卓系统镜像）",
+      "category": "终端与 Linux 环境",
+      "section": "terminal-env",
+      "family": "jacksonlin-labs-appos",
+      "family_label": "AppOS",
+      "owner": "jacksonlin-labs",
+      "repo": "jacksonlin-labs/AppOS",
+      "repo_url": "https://github.com/jacksonlin-labs/AppOS",
+      "homepage": "",
+      "description": "在普通安卓 App 内以用户态内核运行未修改的官方 Android 系统镜像，无需 root 与虚拟机管理程序。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "android"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "virtualization",
+      "stars": 0,
+      "pushed_at": "2026-12-20T02:52:20Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "实验性非商用项目，需 Android 14+ arm64 与官方系统镜像（BYO）。",
+      "releases": [
+        {
+          "tag": "0.3.0",
+          "name": "AppOS 0.3.0",
+          "date": "2026-12-20T01:55:54Z",
+          "body": "First public release of AppOS — run unmodified official Android system images inside an ordinary Android app, without root. 首个公开版本：在普通 Android App 里运行未修改的官方 Android 系统镜像，无需 root。\n\n### Highlights\n\n- **Image library home screen**: Google's official arm64 images (Android 5 – 17) with *Verified / Adapting / Unverified* status, downloaded from `dl.google.com` (resumable, checksum-verified) or imported from an official ZIP you already have. One license consent per Android SDK License version.\n- **Multiple Android versions** side by side, each with its own data; on-device unpacking that never leaves a half-installed system.\n- **Boot progress** in four stages with the console log one tap away; stall and crash dialogs with *Export diagnostics* and *Help adapt*.\n- **Daily use**: multi-touch, audio, auto-rotation, two-way clipboard, `/sdcard`, file import/export, battery, background running, keep-awake; install APKs from the floating panel; optional developer mode.\n- **Opt-in, isolated networking**: the guest never holds a host network socket; outbound traffic goes through a relay behind a gate that is off by default.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "appos-0.3.0-release.apk",
+              "size": 4759446,
+              "url": "https://github.com/jacksonlin-labs/AppOS/releases/download/0.3.0/appos-0.3.0-release.apk"
+            },
+            {
+              "name": "appos-0.3.0-release.apk.sha256",
+              "size": 90,
+              "url": "https://github.com/jacksonlin-labs/AppOS/releases/download/0.3.0/appos-0.3.0-release.apk.sha256"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "0.3.0",
+      "latest_date": "2026-12-20T01:55:54Z",
+      "latest_body": "First public release of AppOS — run unmodified official Android system images inside an ordinary Android app, without root. 首个公开版本：在普通 Android App 里运行未修改的官方 Android 系统镜像，无需 root。\n\n### Highlights\n\n- **Image library home screen**: Google's official arm64 images (Android 5 – 17) with *Verified / Adapting / Unverified* status, downloaded from `dl.google.com` (resumable, checksum-verified) or imported from an official ZIP you already have. One license consent per Android SDK License version.\n- **Multiple Android versions** side by side, each with its own data; on-device unpacking that never leaves a half-installed system.\n- **Boot progress** in four stages with the console log one tap away; stall and crash dialogs with *Export diagnostics* and *Help adapt*.\n- **Daily use**: multi-touch, audio, auto-rotation, two-way clipboard, `/sdcard`, file import/export, battery, background running, keep-awake; install APKs from the floating panel; optional developer mode.\n- **Opt-in, isolated networking**: the guest never holds a host network socket; outbound traffic goes through a relay behind a gate that is off by default.",
+      "channel": "stable",
+      "latest_apk_name": "appos-0.3.0-release.apk",
+      "latest_apk_url": "https://github.com/jacksonlin-labs/AppOS/releases/download/0.3.0/appos-0.3.0-release.apk",
+      "latest_apk_size": 4759446,
+      "latest_apk_tag": "0.3.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "terminal-app"
+    },
+    {
+      "id": "shadow-master31-voltpixel",
+      "name": "VoltPixel",
+      "name_zh": "VoltPixel（GBA 模拟器）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "shadow-master31-voltpixel",
+      "family_label": "VoltPixel",
+      "owner": "shadow-master31",
+      "repo": "shadow-master31/voltpixel",
+      "repo_url": "https://github.com/shadow-master31/voltpixel",
+      "homepage": "",
+      "description": "用 Kotlin 从零编写的安卓 Game Boy Advance 模拟器，横屏游戏库与多点触控/蓝牙手柄支持。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "gba"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "stars": 0,
+      "pushed_at": "2026-12-20T17:00:41Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.1",
+          "name": "Beta Test",
+          "date": "2026-12-20T17:00:41Z",
+          "body": "Early alpha. The ARM and Thumb CPU and the bitmap display modes 3, 4 and 5 work. Tiled backgrounds, sprites, timers, DMA and audio are not done yet, so most commercial games won't display properly.\nNo ROMs or BIOS are included. You supply your own game dumps. For the BIOS, use the open-source Cult-of-GBA one.\n\n**Full Changelog**: https://github.com/shadow-master31/voltpixel/commits/v0.1",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "app-debug.apk",
+              "size": 8859595,
+              "url": "https://github.com/shadow-master31/voltpixel/releases/download/v0.1/app-debug.apk"
+            },
+            {
+              "name": "app-release.apk",
+              "size": 6594867,
+              "url": "https://github.com/shadow-master31/voltpixel/releases/download/v0.1/app-release.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.1",
+      "latest_date": "2026-12-20T17:00:41Z",
+      "latest_body": "Early alpha. The ARM and Thumb CPU and the bitmap display modes 3, 4 and 5 work. Tiled backgrounds, sprites, timers, DMA and audio are not done yet, so most commercial games won't display properly.\nNo ROMs or BIOS are included. You supply your own game dumps. For the BIOS, use the open-source Cult-of-GBA one.\n\n**Full Changelog**: https://github.com/shadow-master31/voltpixel/commits/v0.1",
+      "channel": "stable",
+      "latest_apk_name": "app-release.apk",
+      "latest_apk_url": "https://github.com/shadow-master31/voltpixel/releases/download/v0.1/app-release.apk",
+      "latest_apk_size": 6594867,
+      "latest_apk_tag": "v0.1",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ],
+      "subcategory": "nintendo"
+    },
+    {
+      "id": "retro-reing-np2-kai-re",
+      "name": "NP2 KAI | Re",
+      "name_zh": "NP2 KAI | Re（PC-98 模拟器）",
+      "category": "主机模拟",
+      "section": "console-emulation",
+      "family": "retro-reing-np2-kai-re",
+      "family_label": "NP2 KAI | Re",
+      "owner": "Retro-reing",
+      "repo": "Retro-reing/NP2-KAI-Re",
+      "repo_url": "https://github.com/Retro-reing/NP2-KAI-Re",
+      "homepage": "",
+      "description": "面向双屏设备的安卓 PC-9801 / PC-9821 模拟器，基于 Neko Project II kai，需自备 BIOS。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "pc-98"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "emulation",
+      "stars": 0,
+      "pushed_at": "2026-12-20T09:08:35Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "需自备实机 BIOS（BYO）。",
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "name": "NP2 KAI | Re v1.0.0",
+          "date": "2026-12-20T09:08:35Z",
+          "body": "# NP2 KAI | Re v1.0.0\n\nInitial public release of **NP2 KAI | Re**, a modernized PC-9801 / PC-9821 emulator for Android optimized for dual-screen handhelds and foldable devices.\n\n## Highlights\n- **Clean Permissive Audio & Core (No GPL / No FMGen):** Completely excludes GPL-licensed sources (including `rsemaphore.c`) and FMGen. Audio emulation uses only permissively licensed BSD-3-Clause cores (NP2 standard OPNGEN / PSG / Rhythm / ADPCM and `sound/mamebsd` / ymfm).\n- **Dual-Screen Optimization:** Dual-screen UI layout, screen swap, lower-screen clock & battery indicator, Japanese/English UI switching, 400-line scanline / OpenGL ES 3.0 shaders, Fast-Forward / SKIP controls, per-ROM state save/load, and USERDISK creation.\n- **Custom Japanese Font:** Includes a modified 16×16 bitmap font based on BIZ UDGothic (SIL OFL 1.1) merged with PC-98 box-drawing characters.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "NP2-KAI-Re-v1.0.0.apk",
+              "size": 12227634,
+              "url": "https://github.com/Retro-reing/NP2-KAI-Re/releases/download/v1.0.0/NP2-KAI-Re-v1.0.0.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.0.0",
+      "latest_date": "2026-12-20T09:08:35Z",
+      "latest_body": "# NP2 KAI | Re v1.0.0\n\nInitial public release of **NP2 KAI | Re**, a modernized PC-9801 / PC-9821 emulator for Android optimized for dual-screen handhelds and foldable devices.\n\n## Highlights\n- **Clean Permissive Audio & Core (No GPL / No FMGen):** Completely excludes GPL-licensed sources (including `rsemaphore.c`) and FMGen. Audio emulation uses only permissively licensed BSD-3-Clause cores (NP2 standard OPNGEN / PSG / Rhythm / ADPCM and `sound/mamebsd` / ymfm).\n- **Dual-Screen Optimization:** Dual-screen UI layout, screen swap, lower-screen clock & battery indicator, Japanese/English UI switching, 400-line scanline / OpenGL ES 3.0 shaders, Fast-Forward / SKIP controls, per-ROM state save/load, and USERDISK creation.\n- **Custom Japanese Font:** Includes a modified 16×16 bitmap font based on BIZ UDGothic (SIL OFL 1.1) merged with PC-98 box-drawing characters.",
+      "channel": "stable",
+      "latest_apk_name": "NP2-KAI-Re-v1.0.0.apk",
+      "latest_apk_url": "https://github.com/Retro-reing/NP2-KAI-Re/releases/download/v1.0.0/NP2-KAI-Re-v1.0.0.apk",
+      "latest_apk_size": 12227634,
+      "latest_apk_tag": "v1.0.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "retro-computer"
+      ],
+      "subcategory": "retro-computer"
+    },
+    {
+      "id": "smlghtr-termos-android",
+      "name": "TermOS",
+      "name_zh": "TermOS（终端模拟器与启动器）",
+      "category": "终端与 Linux 环境",
+      "section": "terminal-env",
+      "family": "smlghtr-termos-android",
+      "family_label": "TermOS",
+      "owner": "smlghtr",
+      "repo": "smlghtr/termos-android",
+      "repo_url": "https://github.com/smlghtr/termos-android",
+      "homepage": "",
+      "description": "约 137KB 的轻量安卓终端模拟器兼桌面启动器，原生 PTY 与自研 VT 引擎，无 AndroidX/Compose。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "android-native",
+      "platforms": [
+        "terminal"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": null,
+      "stars": 0,
+      "pushed_at": "2026-12-20T02:49:38Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "",
+      "releases": [
+        {
+          "tag": "v0.2.0",
+          "name": "TermOS v0.2.0",
+          "date": "2026-12-20T02:49:40Z",
+          "body": "**TermOS v0.2.0** — launcher UI + keyboard overhaul, straight from device feedback.\n\n### New\n\n**Dashboard page (page 0)** — built-in widgets you can toggle (clock/date, battery, free RAM, `>_` shell), pinned app shortcuts, and `apps ▸` / `terminal ›` / `settings` buttons.\n\n**ASCII app pages (page 2+)** — every installed app drawn as a blocky 3×5 block-glyph tile with its label, 16 per page. Swipe ↔ between dashboard → terminal → app pages. Long-press a tile: Pin to home / Launch / App info.\n\n**Keyboard rewritten** — lowercase by default, one-shot SHIFT (tap twice = caps lock), single-shot CTRL/ALT, long-press alternates, wide space bar, haptic feedback, theme-aware colours, cleaner 5-row layout.\n\n**Device keyboard (IME) mode** — Settings → Keyboard → *Device keyboard / IME* drops the built-in keyboard and lets your normal keyboard type into the shell (autocorrect off).\n\n**8 themes** — TermOS, Dracula, Nord, Gruvbox, Solarized Dark, Matrix, AMOLED Black, Paper (light). Applies to terminal, keyboard, chrome and tiles live.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TermOS-0.2.0-debug.apk",
+              "size": 1036067,
+              "url": "https://github.com/smlghtr/termos-android/releases/download/v0.2.0/TermOS-0.2.0-debug.apk"
+            },
+            {
+              "name": "TermOS-0.2.0-release.apk",
+              "size": 136892,
+              "url": "https://github.com/smlghtr/termos-android/releases/download/v0.2.0/TermOS-0.2.0-release.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.0",
+          "name": "TermOS v0.1.0",
+          "date": "2026-12-20T02:19:58Z",
+          "body": "**TermOS v0.1.0** — first public build.\n\nA ~120 KB Android terminal emulator that also works as a home-screen launcher.\n\n### What's inside\n- **Native PTY**: `/dev/ptmx` + `fork`/`setsid`/`TIOCSCTTY` in a ~10 KB `libtermos_pty.so`, running `/system/bin/sh` with `HOME`/`PREFIX`/`PATH`/`TERM` wired to app-private dirs. No root, no Termux bootstrap.\n- **Own VT engine**: cursor/erase/insert/delete, scroll regions, alt screen, SGR 16/256/truecolor, bold/italic/underline/strike/inverse, UTF-8 + wide chars, 600-line scrollback, OSC titles, DSR/DA replies.\n- **Canvas renderer**: style-batched `drawText`, no allocation in `onDraw`, drag to scroll history.\n- **Docked hacker keyboard**: long-press alternates, single-shot `CTRL`/`ALT`, `SHIFT` lock, layout from `keyboard.conf`.\n- **App launching**: `!spot` / `app spot` from the prompt, ☰ / APPS app drawer with fuzzy search.\n- **Launcher role**: `CATEGORY_HOME`, `singleTask`, shell survives rotation/recreation.\n- **Safety net**: crash-loop safe mode panel, 5 taps on the clock → Android home-app picker, `adb uninstall` always works.\n\n### Install\n```bash\nadb install -r TermOS-0.1.0-release.apk\n```",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TermOS-0.1.0-debug.apk",
+              "size": 969706,
+              "url": "https://github.com/smlghtr/termos-android/releases/download/v0.1.0/TermOS-0.1.0-debug.apk"
+            },
+            {
+              "name": "TermOS-0.1.0-release.apk",
+              "size": 120508,
+              "url": "https://github.com/smlghtr/termos-android/releases/download/v0.1.0/TermOS-0.1.0-release.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.2.0",
+      "latest_date": "2026-12-20T02:49:40Z",
+      "latest_body": "**TermOS v0.2.0** — launcher UI + keyboard overhaul, straight from device feedback.\n\n### New\n\n**Dashboard page (page 0)** — built-in widgets you can toggle (clock/date, battery, free RAM, `>_` shell), pinned app shortcuts, and `apps ▸` / `terminal ›` / `settings` buttons.\n\n**ASCII app pages (page 2+)** — every installed app drawn as a blocky 3×5 block-glyph tile with its label, 16 per page. Swipe ↔ between dashboard → terminal → app pages. Long-press a tile: Pin to home / Launch / App info.\n\n**Keyboard rewritten** — lowercase by default, one-shot SHIFT (tap twice = caps lock), single-shot CTRL/ALT, long-press alternates, wide space bar, haptic feedback, theme-aware colours, cleaner 5-row layout.\n\n**Device keyboard (IME) mode** — Settings → Keyboard → *Device keyboard / IME* drops the built-in keyboard and lets your normal keyboard type into the shell (autocorrect off).\n\n**8 themes** — TermOS, Dracula, Nord, Gruvbox, Solarized Dark, Matrix, AMOLED Black, Paper (light). Applies to terminal, keyboard, chrome and tiles live.",
+      "channel": "stable",
+      "latest_apk_name": "TermOS-0.2.0-release.apk",
+      "latest_apk_url": "https://github.com/smlghtr/termos-android/releases/download/v0.2.0/TermOS-0.2.0-release.apk",
+      "latest_apk_size": 136892,
+      "latest_apk_tag": "v0.2.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [],
+      "subcategory": "terminal-app"
+    },
+    {
+      "id": "luhaouyu-silenthill2-port",
+      "name": "SilentHill2-Port",
+      "name_zh": "《寂静岭 2：Restless Dreams》安卓移植",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "luhaouyu-silenthill2-port",
+      "family_label": "SilentHill2-Port",
+      "owner": "luhaouyu",
+      "repo": "luhaouyu/SilentHill2-Port",
+      "repo_url": "https://github.com/luhaouyu/SilentHill2-Port",
+      "homepage": "",
+      "description": "《寂静岭 2：Restless Dreams》（Xbox）静态重编译到安卓 ARM64，Vulkan 渲染，需自备美版 Xbox ISO。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "xbox"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 0,
+      "pushed_at": "2026-12-21T19:05:19Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "需自备 Xbox 游戏 ISO（BYO）；开发早期源码未公开。",
+      "releases": [
+        {
+          "tag": "v1.0.3-early",
+          "name": "Silent Hill 2 Android v1.0.3-early",
+          "date": "2026-12-21T19:05:20Z",
+          "body": "Native Android ARM64 build of Silent Hill 2: Restless Dreams (USA).\n\nVersion: 1.0.3-early\nInstall: place `Silent Hill 2 - Restless Dreams.iso` in `/storage/emulated/0/SilentHill2/` and grant All files access.\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SilentHill2-1.0.3-early.apk",
+              "size": 19539985,
+              "url": "https://github.com/luhaouyu/SilentHill2-Port/releases/download/v1.0.3-early/SilentHill2-1.0.3-early.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.2-early",
+          "name": "Silent Hill 2 Android v1.0.2-early",
+          "date": "2026-12-21T18:52:04Z",
+          "body": "Native Android ARM64 build of Silent Hill 2: Restless Dreams (USA).\n\nVersion: 1.0.2-early\nInstall: place `Silent Hill 2 - Restless Dreams.iso` in `/storage/emulated/0/SilentHill2/` and grant All files access.\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SilentHill2-1.0.2-early.apk",
+              "size": 19540889,
+              "url": "https://github.com/luhaouyu/SilentHill2-Port/releases/download/v1.0.2-early/SilentHill2-1.0.2-early.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.1-early",
+          "name": "Silent Hill 2 Android v1.0.1-early",
+          "date": "2026-12-21T18:43:28Z",
+          "body": "Native Android ARM64 build of Silent Hill 2: Restless Dreams (USA).\n\nVersion: 1.0.1-early\nInstall: place `Silent Hill 2 - Restless Dreams.iso` in `/storage/emulated/0/SilentHill2/` and grant All files access.\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SilentHill2-1.0.1-early.apk",
+              "size": 19540073,
+              "url": "https://github.com/luhaouyu/SilentHill2-Port/releases/download/v1.0.1-early/SilentHill2-1.0.1-early.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0-early",
+          "name": "Silent Hill 2 Android v1.0.0-early",
+          "date": "2026-12-21T18:30:26Z",
+          "body": "Native Android ARM64 early release of Silent Hill 2: Restless Dreams (USA).\n\n### Highlights\n- Free Over-The-Shoulder (TPP) camera enabled by default (switchable to Classic Fixed in Settings)\n- Fixed indoor/apartment/mannequin flashlight freeze\n- Smooth door/room transitions, tight-room wall collision guard, constant TPP FOV, and custom FOV slider\n- 60 / 90 FPS support + building-transition optimizations for Mali & Adreno GPUs\n\n### Install\n1. Install `SilentHill2-1.0.0-early.apk`.\n2. Place your legally dumped `Silent Hill 2 - Restless Dreams.iso` in `/storage/emulated/0/SilentHill2/`.\n3. Grant **All files access** permission when prompted.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "SilentHill2-1.0.0-early.apk",
+              "size": 19540021,
+              "url": "https://github.com/luhaouyu/SilentHill2-Port/releases/download/v1.0.0-early/SilentHill2-1.0.0-early.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v1.0.3-early",
+      "latest_date": "2026-12-21T19:05:20Z",
+      "latest_body": "Native Android ARM64 build of Silent Hill 2: Restless Dreams (USA).\n\nVersion: 1.0.3-early\nInstall: place `Silent Hill 2 - Restless Dreams.iso` in `/storage/emulated/0/SilentHill2/` and grant All files access.\n",
+      "channel": "stable",
+      "latest_apk_name": "SilentHill2-1.0.3-early.apk",
+      "latest_apk_url": "https://github.com/luhaouyu/SilentHill2-Port/releases/download/v1.0.3-early/SilentHill2-1.0.3-early.apk",
+      "latest_apk_size": 19539985,
+      "latest_apk_tag": "v1.0.3-early",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "microsoft"
+      ],
+      "subcategory": "microsoft"
+    },
+    {
+      "id": "mihsian77-wine-proton-builder",
+      "name": "wine-proton-builder",
+      "name_zh": "Wine/Proton 容器包构建仓",
+      "category": "前端与工具",
+      "section": "frontend-tool",
+      "family": "mihsian77-wine-proton-builder",
+      "family_label": "wine-proton-builder",
+      "owner": "mihsian77",
+      "repo": "mihsian77/wine-proton-builder",
+      "repo_url": "https://github.com/mihsian77/wine-proton-builder",
+      "homepage": "",
+      "description": "面向 Winlator 系容器的 Wine/Proton 自动构建仓，产出 wcp/whp 容器包与 contents.json 在线清单，双架构与全语言 NLS。",
+      "official": false,
+      "source": "github",
+      "kind": "tool",
+      "runtime": "winlator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": null,
+      "stars": 0,
+      "pushed_at": "2026-12-19T14:00:45Z",
+      "distribution": null,
+      "android_ready": true,
+      "note": "wcp/whp 是 Winlator 自封装容器，需在兼容容器内导入；随仓发布 contents.json 清单。",
+      "releases": [
+        {
+          "tag": "proton-11.0-3-20261209",
+          "name": "Proton 11.0-3 (bionic)",
+          "date": "2026-12-09T07:20:21Z",
+          "body": "## Proton 11.0-3（bionic）\n\n### 构建信息\n\n- 版本：`proton_11.0-3`\n- 架构：x86_64 + arm64ec（PE 侧 llvm-mingw 20250920）\n- 目标环境：Android bionic，SDK 28，16KB 页对齐\n- 上游提交：[`a6ff158`](https://github.com/GameNative/proton-wine/commit/a6ff158)（GameNative/proton-wine，ref `proton-11.0-3-20261208`）\n- 构建时间：2026-12-09T07:20:11Z\n\n### 构建特性\n\n- ✅ 用户态 ntsync（ntsync-android v0.2.0，内核 /dev/ntsync 优先、无则自动回退）\n- ✅ fsync / esync（Valve Proton 补丁集）\n- ✅ ARM64EC + x86_64 双架构（arm64ec 变体含 xtajit64 与 aarch64 unix 库）\n- ✅ 16KB 页对齐（Android 15+ 兼容）\n- ✅ gstreamer / vulkan / pulse / alsa 音视频链路\n- ⚠️ winedmo 已编入，动态依赖 FFmpeg 8.x ABI（libavcodec.so.62 / libavformat.so.62 / libavutil.so.60）：容器内没有这组 soname 时该组件不加载，视频解码走 winegstreamer，其余功能不受影响\n\n### 文件信息\n\n- `proton-11.0-3-x86_64.wcp` — GameNative 系容器（profile type=Proton，zstd 外层）\n- `proton-wine-11.0-3-x86_64.wcp.xz` — CMOD / Ludashi 系容器（profile type=Wine，xz 外层）\n- `proton-11.0-3-arm64ec.wcp` — GameNative 系容器（profile type=Proton，zstd 外层）\n- `proton-wine-11.0-3-arm64ec.wcp.xz` — CMOD / Ludashi 系容器（profile type=Wine，xz 外层）\n- `SHA256SUMS.txt` — 校验和\n\n### 安装\n\n- GameNative 容器：导入 `proton-11.0-3-<arch>.wcp`\n- CMOD / Ludashi 系：导入 `proton-wine-11.0-3-<arch>.wcp.xz`",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "proton-11.0-3-arm64ec.wcp",
+              "size": 102506669,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-20261209/proton-11.0-3-arm64ec.wcp"
+            },
+            {
+              "name": "proton-11.0-3-x86_64.wcp",
+              "size": 67527250,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-20261209/proton-11.0-3-x86_64.wcp"
+            },
+            {
+              "name": "proton-wine-11.0-3-arm64ec.wcp.xz",
+              "size": 93409280,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-20261209/proton-wine-11.0-3-arm64ec.wcp.xz"
+            },
+            {
+              "name": "proton-wine-11.0-3-x86_64.wcp.xz",
+              "size": 62557168,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-20261209/proton-wine-11.0-3-x86_64.wcp.xz"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 382,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-20261209/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "proton-11.0-3-auto-20261207",
+          "name": "Proton 11.0-3 (bionic)",
+          "date": "2026-12-07T18:15:09Z",
+          "body": "## Proton 11.0-3（bionic）\n\n### 构建信息\n\n- 版本：`proton_11.0-3`（构建自 tag `proton-11.0-3-20261203`）\n- 架构：x86_64 + arm64ec（PE 侧 llvm-mingw 20250920）\n- 目标环境：Android bionic，SDK 28，16KB 页对齐\n- 上游提交：[`4e69a3f`](https://github.com/GameNative/proton-wine/commit/4e69a3f)（GameNative/proton-wine，tag `proton-11.0-3-20261203`）\n- 构建时间：2026-12-07T18:14:59Z\n\n### 构建特性\n\n- ✅ 用户态 ntsync（ntsync-android v0.2.0，内核 /dev/ntsync 优先、无则自动回退）\n- ✅ fsync / esync（Valve Proton 补丁集）\n- ✅ ARM64EC + x86_64 双架构（arm64ec 变体含 xtajit64 与 aarch64 unix 库）\n- ✅ 16KB 页对齐（Android 15+ 兼容）\n- ✅ gstreamer / vulkan / pulse / alsa 音视频链路\n- ⚠️ winedmo 解码依赖宿主 ffmpeg（soname 62），宿主只有 ffmpeg 7.x 时该组件不可用，其余功能不受影响\n\n### 文件信息\n\n- `proton-11.0-3-x86_64.wcp` — GameNative 系容器（profile type=Proton，zstd 外层）\n- `proton-wine-11.0-3-x86_64.wcp.xz` — CMOD / Ludashi 系容器（profile type=Wine，xz 外层）\n- `proton-11.0-3-arm64ec.wcp` — GameNative 系容器（profile type=Proton，zstd 外层）\n- `proton-wine-11.0-3-arm64ec.wcp.xz` — CMOD / Ludashi 系容器（profile type=Wine，xz 外层）\n- `SHA256SUMS.txt` — 校验和\n\n### 安装\n\n- GameNative 容器：导入 `proton-11.0-3-<arch>.wcp`\n- CMOD / Ludashi 系：导入 `proton-wine-11.0-3-<arch>.wcp.xz`\n- arm64ec 变体给无 FEX/box64 的容器用；有 FEX 的容器两种都可\n\n前缀取自上游 prefixPack，已带禁用更新标记，导入即用。\n\n",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "proton-11.0-3-arm64ec.wcp",
+              "size": 102822130,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-auto-20261207/proton-11.0-3-arm64ec.wcp"
+            },
+            {
+              "name": "proton-11.0-3-x86_64.wcp",
+              "size": 67182718,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-auto-20261207/proton-11.0-3-x86_64.wcp"
+            },
+            {
+              "name": "proton-wine-11.0-3-arm64ec.wcp.xz",
+              "size": 93660592,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-auto-20261207/proton-wine-11.0-3-arm64ec.wcp.xz"
+            },
+            {
+              "name": "proton-wine-11.0-3-x86_64.wcp.xz",
+              "size": 62130284,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-auto-20261207/proton-wine-11.0-3-x86_64.wcp.xz"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 382,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-auto-20261207/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "proton-11.0-3-auto-20261130",
+          "name": "Proton 11.0-3 (bionic)",
+          "date": "2026-11-30T02:44:59Z",
+          "body": "## Proton 11.0-3（bionic）\n\n### 构建信息\n\n- 版本：`proton_11.0-3`\n- 架构：x86_64 + arm64ec（PE 侧 llvm-mingw 20250920）\n- 目标环境：Android bionic，SDK 28，16KB 页对齐\n- 上游提交：[`db338ed2`](https://github.com/GameNative/proton-wine/commit/db338ed2)（GameNative/proton-wine，ref `proton_11.0-3`）\n- 构建时间：2026-11-30T02:44:53Z\n\n### 构建特性\n\n- ✅ 用户态 ntsync（ntsync-android v0.2.0，内核 /dev/ntsync 优先、无则自动回退）\n- ✅ fsync / esync（Valve Proton 补丁集）\n- ✅ ARM64EC + x86_64 双架构（arm64ec 变体含 xtajit64 与 aarch64 unix 库）\n- ✅ 16KB 页对齐（Android 15+ 兼容）\n- ✅ gstreamer / vulkan / pulse / alsa 音视频链路\n- ⚠️ winedmo 解码依赖宿主 ffmpeg（soname 62），宿主只有 ffmpeg 7.x 时该组件不可用，其余功能不受影响\n\n### 文件信息\n\n- `proton-11.0-3-x86_64.wcp` — GameNative 系容器（profile type=Proton，zstd 外层）\n- `proton-wine-11.0-3-x86_64.wcp.xz` — CMOD / Ludashi 系容器（profile type=Wine，xz 外层）\n- `proton-11.0-3-arm64ec.wcp` — GameNative 系容器（profile type=Proton，zstd 外层）\n- `proton-wine-11.0-3-arm64ec.wcp.xz` — CMOD / Ludashi 系容器（profile type=Wine，xz 外层）\n- `SHA256SUMS.txt` — 校验和\n\n### 安装\n\n- GameNative 容器：导入 `proton-11.0-3-<arch>.wcp`\n- CMOD / Ludashi 系：导入 `proton-wine-11.0-3-<arch>.wcp.xz`\n- arm64ec 变体给无 FEX/box64 的容器用；有 FEX 的容器两种都可\n\n前缀取自上游 prefixPack，已带禁用更新标记，导入即用。\n",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "proton-11.0-3-arm64ec.wcp",
+              "size": 102486410,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-auto-20261130/proton-11.0-3-arm64ec.wcp"
+            },
+            {
+              "name": "proton-11.0-3-x86_64.wcp",
+              "size": 67527406,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-auto-20261130/proton-11.0-3-x86_64.wcp"
+            },
+            {
+              "name": "proton-wine-11.0-3-arm64ec.wcp.xz",
+              "size": 93407132,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-auto-20261130/proton-wine-11.0-3-arm64ec.wcp.xz"
+            },
+            {
+              "name": "proton-wine-11.0-3-x86_64.wcp.xz",
+              "size": 62553444,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-auto-20261130/proton-wine-11.0-3-x86_64.wcp.xz"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 382,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-3-auto-20261130/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "proton-11.0-2-auto-20261126",
+          "name": "Proton 11.0-2 (bionic)",
+          "date": "2026-11-26T01:39:45Z",
+          "body": "## Proton 11.0-2（bionic）\n\n### 上游来源\n\n- 源码：[GameNative/proton-wine](https://github.com/GameNative/proton-wine)，ref `proton_11.0-2`，commit `63a4433`\n- Wine 基底：[ValveSoftware/wine](https://github.com/ValveSoftware/wine/tree/proton_11.0)，分支 `proton_11.0`\n- 前缀：[GameNative/bionic-prefix-files](https://github.com/GameNative/bionic-prefix-files)（prefixPack，含 disable 更新标记）\n\n### 构建\n\n- 目标环境：Android bionic，SDK 28，x86_64 / arm64ec，16KB 页对齐\n- 依赖环境：Termux 前缀提供 bionic 兼容库；PE 侧 llvm-mingw 20250920\n- 运行组件：ntsync 内核驱动优先，用户态 ntsync 回退（ntsync-android v0.2.0）\n- 构建时间：2026-11-26T01:39:38Z\n\n### 资产\n\n- `proton-11.0-2-x86_64,arm64ec.wcp` — GameNative（profile type=Proton）\n- `proton-wine-11.0-2-x86_64,arm64ec.wcp.xz` — CMOD / Ludashi（profile type=Wine）\n\n包内 prefix 使用上游 prefixPack，首启即可新建容器。\n",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "proton-11.0-2-arm64ec.wcp",
+              "size": 100004095,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-2-auto-20261126/proton-11.0-2-arm64ec.wcp"
+            },
+            {
+              "name": "proton-11.0-2-x86_64.wcp",
+              "size": 64795756,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-2-auto-20261126/proton-11.0-2-x86_64.wcp"
+            },
+            {
+              "name": "proton-wine-11.0-2-arm64ec.wcp.xz",
+              "size": 90818676,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-2-auto-20261126/proton-wine-11.0-2-arm64ec.wcp.xz"
+            },
+            {
+              "name": "proton-wine-11.0-2-x86_64.wcp.xz",
+              "size": 59865092,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-2-auto-20261126/proton-wine-11.0-2-x86_64.wcp.xz"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 382,
+              "url": "https://github.com/mihsian77/wine-proton-builder/releases/download/proton-11.0-2-auto-20261126/SHA256SUMS.txt"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "proton-11.0-3-20261209",
+      "latest_date": "2026-12-09T07:20:21Z",
+      "latest_body": "## Proton 11.0-3（bionic）\n\n### 构建信息\n\n- 版本：`proton_11.0-3`\n- 架构：x86_64 + arm64ec（PE 侧 llvm-mingw 20250920）\n- 目标环境：Android bionic，SDK 28，16KB 页对齐\n- 上游提交：[`a6ff158`](https://github.com/GameNative/proton-wine/commit/a6ff158)（GameNative/proton-wine，ref `proton-11.0-3-20261208`）\n- 构建时间：2026-12-09T07:20:11Z\n\n### 构建特性\n\n- ✅ 用户态 ntsync（ntsync-android v0.2.0，内核 /dev/ntsync 优先、无则自动回退）\n- ✅ fsync / esync（Valve Proton 补丁集）\n- ✅ ARM64EC + x86_64 双架构（arm64ec 变体含 xtajit64 与 aarch64 unix 库）\n- ✅ 16KB 页对齐（Android 15+ 兼容）\n- ✅ gstreamer / vulkan / pulse / alsa 音视频链路\n- ⚠️ winedmo 已编入，动态依赖 FFmpeg 8.x ABI（libavcodec.so.62 / libavformat.so.62 / libavutil.so.60）：容器内没有这组 soname 时该组件不加载，视频解码走 winegstreamer，其余功能不受影响\n\n### 文件信息\n\n- `proton-11.0-3-x86_64.wcp` — GameNative 系容器（profile type=Proton，zstd 外层）\n- `proton-wine-11.0-3-x86_64.wcp.xz` — CMOD / Ludashi 系容器（profile type=Wine，xz 外层）\n- `proton-11.0-3-arm64ec.wcp` — GameNative 系容器（profile type=Proton，zstd 外层）\n- `proton-wine-11.0-3-arm64ec.wcp.xz` — CMOD / Ludashi 系容器（profile type=Wine，xz 外层）\n- `SHA256SUMS.txt` — 校验和\n\n### 安装\n\n- GameNative 容器：导入 `proton-11.0-3-<arch>.wcp`\n- CMOD / Ludashi 系：导入 `proton-wine-11.0-3-<arch>.wcp.xz`",
+      "channel": "stable",
+      "latest_apk_name": "",
+      "latest_apk_url": "",
+      "latest_apk_tag": "",
+      "download_kind": "source-only",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "tool"
+    },
+    {
+      "id": "caos-obliquo-tboi-recomp",
+      "name": "TBOI Recomp",
+      "name_zh": "《以撒的结合：Repentance+》安卓重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "caos-obliquo-tboi-recomp",
+      "family_label": "TBOI Recomp",
+      "owner": "caos-obliquo",
+      "repo": "caos-obliquo/tboi-recomp",
+      "repo_url": "https://github.com/caos-obliquo/tboi-recomp",
+      "homepage": "",
+      "description": "《以撒的结合：Repentance+》（Steam）静态重编译到安卓 ARM64，EGL/GLES3 渲染，需自备 Steam 游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": false,
+      "method": "recomp",
+      "stars": 2,
+      "pushed_at": "2026-12-22T19:27:00Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "需自备 Steam 游戏文件（BYO）。",
+      "releases": [
+        {
+          "tag": "v0.4.0-phase5-preview",
+          "name": "v0.4.0 Phase 5 preview (SteamTls JNI cache fix)",
+          "date": "2026-12-22T19:27:07Z",
+          "body": "# v0.4.0 Phase 5 preview\n\nPre-beta preview APK built before on-device verification. Install over the existing app; the game payload and saves stay in app-internal storage (do not Clear Data).\n\n## What is in this preview\n\n- Task 5.1: bounded read-only `[touch-diag]` diagnostics in `readGameState` and `android_in_run_now` (state-change / max 1 line per 500 ms, capped at 64 lines per process), using only verified 1.9.7.20.J514 offsets.\n- Task 5.14: SteamTls / NativeBridge JNI class and method-ID caching on Java threads (`NativeBridge.steamJniWarmup()` called from `IsaacActivity.onCreate`, `JNI_OnLoad` prewarm) so the native Steam sync worker uses cache-only lookups and never calls `FindClass` on a non-Java thread. Fixes the Steam Cloud pull error `cannot reach Steam: SteamTls class not found` despite a valid token; worker paths fail closed if the cache is absent.\n- Phase 5 remains in progress: reference-parity audit, verified gated fields/screen enum, CLOUD top-screen hide, pad removal, Android back, mods-toggle auto-relaunch, QR Steam sign-in + token import, achievements viewer, backup checksum/retention and real Android CI/release workflow are still being worked.\n\n## APK",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "tboi-recomp-debug.apk",
+              "size": 56595528,
+              "url": "https://github.com/caos-obliquo/tboi-recomp/releases/download/v0.4.0-phase5-preview/tboi-recomp-debug.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.0-touch-hud-preview",
+          "name": "v0.3.0 touch HUD preview (PR #21)",
+          "date": "2026-12-21T00:25:57Z",
+          "body": "Preview APK for the browsing-style touch HUD (issue #17 / PR #21).\n\n- Floating left/right sticks, no permanent stick circles\n- Bottom-centre item bar + tappable HUD regions (minimap, pause, active item, trinket, pocket)\n- Direct menu taps/swipes and BACK corner\n- Existing pad buttons, R/CTL and physical gamepad paths retained\n\nAPK: tboi-recomp-debug.apk (56,464,456 bytes)\nSHA-256: 800147d430996027331cd40c067cd62c87ef294812f79dc547d7bf7a94ac37ff\nCommit: 71d0be6 (PR #21)\n\nInstall over the existing app; game payload/saves stay in internal storage. This is a pre-release built before on-device verification and refreshed screenshots.",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "tboi-recomp-debug.apk",
+              "size": 56464456,
+              "url": "https://github.com/caos-obliquo/tboi-recomp/releases/download/v0.3.0-touch-hud-preview/tboi-recomp-debug.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "v0.2.0 — public release (R/CTL buttons + new README)",
+          "date": "2026-12-20T18:15:11Z",
+          "body": "# TBOI Recomp v0.2.0 — public community release\n\nUnofficial Android arm64 static-recompilation of **The Binding of Isaac: Repentance+ 1.9.7.20.J514**.\n\n## What's new\n- **R** on-screen button — reset / restart the current run.\n- **CTL** on-screen button — `Ctrl` for dropping trinkets/cards and Tainted swap mechanics.\n- Public repository with a detailed browsing-style README: banner, release/stars/forks/last-commit badges, animated gameplay preview, screenshots, control tables, install/build/Steam Cloud guides, star history, credits and legal disclaimer.\n- `NOTICE.md` legal/attribution notice (unofficial fan project, no game data bundled, require your own Steam copy).\n- Local paths/serials sanitized from tracked docs; scripts now use `$HOME` / `Path.home()` defaults.\n- New `scripts/make_readme_media.py` for regenerating banner and gameplay preview.\n\n## APK\n- File: `tboi-recomp-debug.apk`\n- Size: 56,448,072 bytes\n- SHA-256: `a4a6e6dcba7f271fe550f0bc67ed8cb922e0278f54c5670dbe9c3868d160f2a9`\n- Debug-signed. Android 11+ (minSdk 30), arm64-v8a. Tested on Android 17.\n\n## Install",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "tboi-recomp-debug.apk",
+              "size": 56448072,
+              "url": "https://github.com/caos-obliquo/tboi-recomp/releases/download/v0.2.0/tboi-recomp-debug.apk"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.0",
+          "name": "v0.1.0 — TBOI Recomp Android (1.9.7.20.J514)",
+          "date": "2026-12-20T16:25:43Z",
+          "body": "First playable Android arm64 build of The Binding of Isaac: Repentance+ 1.9.7.20.J514 (pinpoint recompilation, no emulation).\n\n## Highlights\n- Android platform layer: ANativeWindow + EGL/GLES3 (960x540 FBO letterbox), touch + physical gamepad input into the XInput packet, OpenAL Soft 1.24.3 (OpenSL), JNI entry with logcat pipe, internal storage game-root detection.\n- Gradle-free APK build (NDK clang API 34, javac + d8 + aapt2 + zipalign 16 KB pages + debug apksigner).\n- Steam Cloud sync code compiled for Android (real-token pull/push still pending, issue #9).\n- Port credit `RECOMP BY CAOS-OBLIQUO` on the title screen and main menu in the game's own Team Meat font.\n- App/repo icon: exact Tainted Lost sprite from the reference screenshot with the resized emo hair silhouette and TBOI RECOMP band.\n\n## APK\n- Asset: `tboi-recomp-debug.apk` (53.8 MB, debug-signed, arm64-v8a)\n- sha256: `e795047ad283336a2e8b7b3af2f4449ded6ed3bf78f536a4bc9ce0d3dd50ceb8`\n- Package: `org.tboi.recomp` / `.IsaacActivity`\n\nFull changelog: CHANGELOG.md. Verification matrix and current open items: README.md and PLAN.md.\n",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "tboi-recomp-debug.apk",
+              "size": 56448072,
+              "url": "https://github.com/caos-obliquo/tboi-recomp/releases/download/v0.1.0/tboi-recomp-debug.apk"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.4.0-phase5-preview",
+      "latest_date": "2026-12-22T19:27:07Z",
+      "latest_body": "# v0.4.0 Phase 5 preview\n\nPre-beta preview APK built before on-device verification. Install over the existing app; the game payload and saves stay in app-internal storage (do not Clear Data).\n\n## What is in this preview\n\n- Task 5.1: bounded read-only `[touch-diag]` diagnostics in `readGameState` and `android_in_run_now` (state-change / max 1 line per 500 ms, capped at 64 lines per process), using only verified 1.9.7.20.J514 offsets.\n- Task 5.14: SteamTls / NativeBridge JNI class and method-ID caching on Java threads (`NativeBridge.steamJniWarmup()` called from `IsaacActivity.onCreate`, `JNI_OnLoad` prewarm) so the native Steam sync worker uses cache-only lookups and never calls `FindClass` on a non-Java thread. Fixes the Steam Cloud pull error `cannot reach Steam: SteamTls class not found` despite a valid token; worker paths fail closed if the cache is absent.\n- Phase 5 remains in progress: reference-parity audit, verified gated fields/screen enum, CLOUD top-screen hide, pad removal, Android back, mods-toggle auto-relaunch, QR Steam sign-in + token import, achievements viewer, backup checksum/retention and real Android CI/release workflow are still being worked.\n\n## APK",
+      "channel": "prerelease",
+      "latest_apk_name": "tboi-recomp-debug.apk",
+      "latest_apk_url": "https://github.com/caos-obliquo/tboi-recomp/releases/download/v0.4.0-phase5-preview/tboi-recomp-debug.apk",
+      "latest_apk_size": 56595528,
+      "latest_apk_tag": "v0.4.0-phase5-preview",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "pc"
+    },
+    {
+      "id": "thebabyhippo303-sagas-bk-bk2-recomp-rebuilt-on-the-new-dev-stack-to-feed-the-other-ports-made-with-it",
+      "name": "SAGAS-BK-BK2-RECOMP",
+      "name_zh": "《龙珠 Z：Sagas / Budokai 1·2》重编译",
+      "category": "原生移植",
+      "section": "native-port",
+      "family": "thebabyhippo303-sagas-bk-bk2-recomp-rebuilt-on-the-new-dev-stack-to-feed-the-other-ports-made-with-it",
+      "family_label": "SAGAS-BK-BK2-RECOMP",
+      "owner": "thebabyhippo303",
+      "repo": "thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
+      "repo_url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
+      "homepage": "",
+      "description": "任天堂 GameCube《龙珠 Z：Sagas / Budokai / Budokai 2》在新开发栈上的静态重编译，三端构建含安卓 sbk.apk。",
+      "official": false,
+      "source": "github",
+      "kind": "port",
+      "runtime": "android-native",
+      "platforms": [
+        "gamecube"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "recomp",
+      "stars": 0,
+      "pushed_at": "2026-12-21T02:39:43Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "仍在从 TNRP 向公开工具链迁移，release 含 sbk.apk 143.9MB，需自备游戏。",
+      "releases": [
+        {
+          "tag": "v0.2.0",
+          "name": "SBK v0.2.0",
+          "date": "2026-12-21T00:30:01Z",
+          "body": "Early release of the Dragon Ball Z GameCube trilogy (Dragon Ball Z: Sagas [GZEE70], Budokai [GD7E70], and Budokai 2 [GZ3E70]) rebuilt on the new public GPL-3.0 dev stack across Linux, Windows, and Android. We are still working out a few final bugs like shader precompilation dropping fps ~10%, but not bad for recreating 3 of our ports in about 2 days.\n\n### Downloads (Bring Your Own Legal USA Disc)\n\n**Linux x86-64:** `sbk-linux-x86_64.run` (standalone all-in-one executable; run `chmod +x sbk-linux-x86_64.run && ./sbk-linux-x86_64.run`)\n**Windows x64:** `sbk-windows-x86_64.exe` (standalone all-in-one self-extracting executable; no Python or compiler required)\n**Android arm64:** `sbk.apk` (standalone all-in-one APK; in-place update v4)\n**Checksums:** `SHA256SUMS`\n\n### What is included\n\nShared clean-room host pinned to Kami-No-Shinden `1cdc198` and Eye of Providence `v0.1.10` Vulkan renderer.\n383-row pre-baked shader pipeline seed and pre-boot loading screen to eliminate shader stutter.\nLive game speed selector (including 0% uncapped mode), 30/60 FPS HUD telemetry, and HD texture pack import/switching.\nRedesigned GameCube touch controls on Android.",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "sbk-linux-x86_64.run",
+              "size": 174109646,
+              "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-/releases/download/v0.2.0/sbk-linux-x86_64.run"
+            },
+            {
+              "name": "sbk-windows-x86_64.exe",
+              "size": 110744980,
+              "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-/releases/download/v0.2.0/sbk-windows-x86_64.exe"
+            },
+            {
+              "name": "sbk.apk",
+              "size": 150848775,
+              "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-/releases/download/v0.2.0/sbk.apk"
+            },
+            {
+              "name": "SHA256SUMS",
+              "size": 250,
+              "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-/releases/download/v0.2.0/SHA256SUMS"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.2.0",
+      "latest_date": "2026-12-21T00:30:01Z",
+      "latest_body": "Early release of the Dragon Ball Z GameCube trilogy (Dragon Ball Z: Sagas [GZEE70], Budokai [GD7E70], and Budokai 2 [GZ3E70]) rebuilt on the new public GPL-3.0 dev stack across Linux, Windows, and Android. We are still working out a few final bugs like shader precompilation dropping fps ~10%, but not bad for recreating 3 of our ports in about 2 days.\n\n### Downloads (Bring Your Own Legal USA Disc)\n\n**Linux x86-64:** `sbk-linux-x86_64.run` (standalone all-in-one executable; run `chmod +x sbk-linux-x86_64.run && ./sbk-linux-x86_64.run`)\n**Windows x64:** `sbk-windows-x86_64.exe` (standalone all-in-one self-extracting executable; no Python or compiler required)\n**Android arm64:** `sbk.apk` (standalone all-in-one APK; in-place update v4)\n**Checksums:** `SHA256SUMS`\n\n### What is included\n\nShared clean-room host pinned to Kami-No-Shinden `1cdc198` and Eye of Providence `v0.1.10` Vulkan renderer.\n383-row pre-baked shader pipeline seed and pre-boot loading screen to eliminate shader stutter.\nLive game speed selector (including 0% uncapped mode), 30/60 FPS HUD telemetry, and HD texture pack import/switching.\nRedesigned GameCube touch controls on Android.",
+      "channel": "stable",
+      "latest_apk_name": "sbk.apk",
+      "latest_apk_url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-/releases/download/v0.2.0/sbk.apk",
+      "latest_apk_size": 150848775,
+      "latest_apk_tag": "v0.2.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "nintendo"
+      ],
+      "subcategory": "nintendo"
+    },
+    {
+      "id": "librecityiv-librecityiv",
+      "name": "LibreCity IV",
+      "name_zh": "LibreCity IV（GTA IV Winlator 启动器）",
+      "category": "Windows 兼容层",
+      "section": "windows-compat",
+      "family": "librecityiv-librecityiv",
+      "family_label": "LibreCity IV",
+      "owner": "LibreCityIV",
+      "repo": "LibreCityIV/LibreCityIV",
+      "repo_url": "https://github.com/LibreCityIV/LibreCityIV",
+      "homepage": "",
+      "description": "基于 Winlator 的《GTA IV》安卓启动与配置工具，自动准备游戏目录与兼容补丁，需自备 Windows 正版游戏文件。",
+      "official": false,
+      "source": "github",
+      "kind": "emulator",
+      "runtime": "winlator",
+      "platforms": [
+        "windows-pc"
+      ],
+      "hosts": [
+        "android"
+      ],
+      "status": "active",
+      "needs_review": true,
+      "method": "translation",
+      "stars": 3,
+      "pushed_at": "2026-12-20T03:14:13Z",
+      "distribution": "release-apk",
+      "android_ready": true,
+      "note": "代码由 OpenAI Codex 生成；安装器自动配置 FusionFix 等兼容 mod，需自备 GTA IV。",
+      "releases": [
+        {
+          "tag": "v0.5.0",
+          "name": "LibreCity IV · Install and play on Android",
+          "date": "2026-12-20T02:42:36Z",
+          "body": "Choose your GTA IV folder and tap **Prepare**. If prompted, tap **Install emulator** and confirm in Android. Finish the first setup, then tap **Play**.\n\nOnly have `setup.exe`? Choose **I only have the installer**. Some installers require a Windows PC.\n\nOn a computer, scan the QR code for the Android app and copy the game folder to your phone.\n\n[Инструкция на русском](https://github.com/LibreCityIV/LibreCityIV/blob/main/docs/start.md) · [Mod screenshots](https://github.com/LibreCityIV/LibreCityIV#nexus-mods)",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "LibreCityIV-Android-arm64.apk",
+              "size": 8745612,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.5.0/LibreCityIV-Android-arm64.apk"
+            },
+            {
+              "name": "LibreCityIV-Linux-x64.tar.gz",
+              "size": 3762769,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.5.0/LibreCityIV-Linux-x64.tar.gz"
+            },
+            {
+              "name": "LibreCityIV-macOS.zip",
+              "size": 8216667,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.5.0/LibreCityIV-macOS.zip"
+            },
+            {
+              "name": "LibreCityIV-Windows-x64.zip",
+              "size": 3854858,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.5.0/LibreCityIV-Windows-x64.zip"
+            },
+            {
+              "name": "SHA256SUMS",
+              "size": 373,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.5.0/SHA256SUMS"
+            }
+          ]
+        },
+        {
+          "tag": "v0.4.0",
+          "name": "LibreCity IV · Device profiles and mod manager",
+          "date": "2026-12-20T02:19:46Z",
+          "body": "Choose the folder with `GTAIV.exe`. Android detects your device. On a computer, search for your phone or tablet, then press **Prepare**.\n\nReopen LibreCity IV to switch mods, tune graphics or edit mod settings. Your setup travels with the game folder. After a transfer, select the prepared folder once on the new device.\n\n[Mod screenshots](https://github.com/LibreCityIV/LibreCityIV#nexus-mods) · [Инструкция на русском](https://github.com/LibreCityIV/LibreCityIV/blob/main/docs/start.md)",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "LibreCityIV-Android-arm64.apk",
+              "size": 8729228,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.4.0/LibreCityIV-Android-arm64.apk"
+            },
+            {
+              "name": "LibreCityIV-Linux-x64.tar.gz",
+              "size": 3756299,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.4.0/LibreCityIV-Linux-x64.tar.gz"
+            },
+            {
+              "name": "LibreCityIV-macOS.zip",
+              "size": 8204755,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.4.0/LibreCityIV-macOS.zip"
+            },
+            {
+              "name": "LibreCityIV-Windows-x64.zip",
+              "size": 3848493,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.4.0/LibreCityIV-Windows-x64.zip"
+            },
+            {
+              "name": "SHA256SUMS",
+              "size": 373,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.4.0/SHA256SUMS"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.1",
+          "name": "LibreCity IV · GTA IV on Android",
+          "date": "2026-12-20T01:53:25Z",
+          "body": "Choose the download for your device. Open LibreCity IV, select the folder with `GTAIV.exe` and press **Prepare**.\n\nAll mods are visible on the setup screen. Click a name under **Nexus Mods** to download it, then use **Choose** to select the archive.\n\n[Mod screenshots](https://github.com/LibreCityIV/LibreCityIV#nexus-mods) · [Инструкция на русском](https://github.com/LibreCityIV/LibreCityIV/blob/main/docs/start.md)",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "LibreCityIV-Android-arm64.apk",
+              "size": 9134732,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.3.1/LibreCityIV-Android-arm64.apk"
+            },
+            {
+              "name": "LibreCityIV-Linux-x64.tar.gz",
+              "size": 3983647,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.3.1/LibreCityIV-Linux-x64.tar.gz"
+            },
+            {
+              "name": "LibreCityIV-macOS.zip",
+              "size": 8661303,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.3.1/LibreCityIV-macOS.zip"
+            },
+            {
+              "name": "LibreCityIV-Windows-x64.zip",
+              "size": 4088825,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.3.1/LibreCityIV-Windows-x64.zip"
+            },
+            {
+              "name": "SHA256SUMS",
+              "size": 373,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.3.1/SHA256SUMS"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.0",
+          "name": "LibreCity IV 0.3.0 · Optional Nexus mods",
+          "date": "2026-12-20T01:47:05Z",
+          "body": "Open LibreCity IV, choose your Windows game folder and press **Prepare**. Use the resulting folder in Winlator on Android.\n\n- Automatic downloads now include Console Anims, Console Peds, FusionRainDroplets and Various Fixes 2.5. The full setup downloads up to 2.64 GB. Skip Various Fixes under **Advanced settings** to reduce that to 356 MB.\n- **Optional Nexus mods** opens each author’s Files page. Download a ZIP, 7z or RAR and select it next to the mod. You can skip every archive. Eight entries require exact file matches.\n- Existing files can be reviewed before installation. Keep a backup.\n\nTested with sample game folders and an Android emulator. Gameplay and all current Nexus archive variants still need testing.\n\n[Mod list](https://github.com/LibreCityIV/LibreCityIV#mods) · [Инструкция на русском](https://github.com/LibreCityIV/LibreCityIV/blob/main/docs/start.md)",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "LibreCityIV-Android-arm64.apk",
+              "size": 9134732,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.3.0/LibreCityIV-Android-arm64.apk"
+            },
+            {
+              "name": "LibreCityIV-Linux-x64.tar.gz",
+              "size": 3984380,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.3.0/LibreCityIV-Linux-x64.tar.gz"
+            },
+            {
+              "name": "LibreCityIV-macOS.zip",
+              "size": 8662408,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.3.0/LibreCityIV-macOS.zip"
+            },
+            {
+              "name": "LibreCityIV-Windows-x64.zip",
+              "size": 4089835,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.3.0/LibreCityIV-Windows-x64.zip"
+            },
+            {
+              "name": "SHA256SUMS",
+              "size": 373,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.3.0/SHA256SUMS"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "LibreCity IV 0.2.0 · GTA IV on Android",
+          "date": "2026-12-20T00:55:52Z",
+          "body": "Choose the file for the device you’ll use to prepare GTA IV. Install the Android APK or unpack the desktop archive. Open LibreCity IV, select the folder with `GTAIV.exe` and press **Prepare**.\n\nUse your own Windows copy of GTA IV and [Winlator](https://github.com/StevenMXZ/Winlator-Ludashi/releases) on Android. Automatic mod setup supports 1.0.7.0, 1.0.8.0 and Complete Edition 1.2.0.x. Other versions get graphics settings only.\n\nThis preview has been tested on sample folders. Keep a backup of your game. [Инструкция на русском](https://github.com/LibreCityIV/LibreCityIV/blob/main/docs/start.md)",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "LibreCityIV-Android-arm64.apk",
+              "size": 8766092,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.2.0/LibreCityIV-Android-arm64.apk"
+            },
+            {
+              "name": "LibreCityIV-Linux-x64.tar.gz",
+              "size": 3841315,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.2.0/LibreCityIV-Linux-x64.tar.gz"
+            },
+            {
+              "name": "LibreCityIV-macOS.zip",
+              "size": 8382709,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.2.0/LibreCityIV-macOS.zip"
+            },
+            {
+              "name": "LibreCityIV-Windows-x64.zip",
+              "size": 3946546,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.2.0/LibreCityIV-Windows-x64.zip"
+            },
+            {
+              "name": "SHA256SUMS",
+              "size": 373,
+              "url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.2.0/SHA256SUMS"
+            }
+          ]
+        }
+      ],
+      "latest_tag": "v0.5.0",
+      "latest_date": "2026-12-20T02:42:36Z",
+      "latest_body": "Choose your GTA IV folder and tap **Prepare**. If prompted, tap **Install emulator** and confirm in Android. Finish the first setup, then tap **Play**.\n\nOnly have `setup.exe`? Choose **I only have the installer**. Some installers require a Windows PC.\n\nOn a computer, scan the QR code for the Android app and copy the game folder to your phone.\n\n[Инструкция на русском](https://github.com/LibreCityIV/LibreCityIV/blob/main/docs/start.md) · [Mod screenshots](https://github.com/LibreCityIV/LibreCityIV#nexus-mods)",
+      "channel": "prerelease",
+      "latest_apk_name": "LibreCityIV-Android-arm64.apk",
+      "latest_apk_url": "https://github.com/LibreCityIV/LibreCityIV/releases/download/v0.5.0/LibreCityIV-Android-arm64.apk",
+      "latest_apk_size": 8745612,
+      "latest_apk_tag": "v0.5.0",
+      "download_kind": "github-release",
+      "android_ready_source": "release",
+      "platform_families": [
+        "pc"
+      ],
+      "subcategory": "winlator"
     }
   ],
-  "count": 987
+  "count": 1001
 }
