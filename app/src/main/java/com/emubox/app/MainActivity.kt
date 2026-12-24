@@ -218,10 +218,9 @@ class MainActivity : ComponentActivity() {
         DownloadsManager.init(applicationContext)
         SettingsManager.init(applicationContext)
 
-        // 自动授权读取本地文件（用户要求"真正自动授权"，非进入下载区才弹）：
-        // Android 11+ 每次启动检查——未授予文件管理权限且未用 SAF 指定目录时，
-        // 自动跳系统授权页；授权一次后 App 永久直读 Download/EmuBox 目录，
-        // 下载、扫描、删除全部走 File 直读，根治 MediaStore 索引扫不出/删除无效。
+        // 自动授权读取本地文件：Android 11+ 每次启动检查权限，未授权且未用
+        // SAF 指定目录时自动跳系统授权页；授权一次后 App 可直接读取 Download/EmuBox，
+        // 下载、扫描、删除均走 File 直读，避免 MediaStore 索引遗漏或删除无效。
         // 已通过 SAF 指定目录（folderUri 非空）时跳过：SAF 授权已覆盖直读。
         val appVersion = initStartupTasks()
 

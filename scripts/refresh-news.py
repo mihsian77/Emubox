@@ -151,7 +151,7 @@ def fetch_ithome_api(max_pages: int = 12) -> list:
     return items
 
 # 模拟器区补全：官方 JSON 接口只返回最新 25 条（翻页/多次抓取全无效），且当前
-# 不含软件/Linux/游戏栏目；模拟器新作区用栏目页数据补全（用户确认，只补模拟器区）。
+# 不含软件/Linux/游戏栏目；模拟器新作区用栏目页数据补全。
 # 2026-11-02 全站栏目清点（移动版 27 tab 实测 19 个栏目页可抓）后重筛：
 # - 移除 auto（智能汽车）：栏目内容全是智车/新车资讯，与模拟器/驱动项目无关；
 # - 新增 android（安卓）、harmonyos（鸿蒙）：安卓系统层动态与模拟器强相关，
@@ -897,7 +897,7 @@ def main():
             # 合规转载口径：详情页底部展示来源署名；链接原文保留在 url 字段
             it["source"] = "IT之家"
     # 官方 release 条目优先保留（180 天窗口内），避免被 300 条上限
-    # 与高频资讯条目挤掉（用户反馈组件/运行库资讯时常为空）
+    # 与高频资讯条目挤掉（组件/运行库资讯容易为空）
     official_items = [it for it in merged if it.get("type")]
     other_items = [it for it in merged if not it.get("type")]
     merged = (official_items + other_items)[:300]

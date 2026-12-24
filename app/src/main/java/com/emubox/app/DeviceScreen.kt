@@ -780,9 +780,6 @@ internal fun CompatRow(
 /**
  * GPU 性能跑分卡片：触发 native Vulkan 带宽基准，展示总分 + fill/copy 带宽。
  *
- * 修改原因：用户要求实测跑分，对比不同驱动在当前设备上的性能差异。
- * 影响范围：设备 Tab 新增卡片，不影响其他页面。
- * 回滚方法：删除本函数及 DeviceScreen 中 benchmark 相关 item/状态即可。
  */
 
 

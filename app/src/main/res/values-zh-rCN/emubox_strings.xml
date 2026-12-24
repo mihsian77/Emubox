@@ -1064,7 +1064,7 @@
     <string name="common_fail">fail</string>
     <string name="common_tie">持平</string>
     <string name="det_winner_prefix">综合跑分更高：%1$s</string>
-    <!-- 发布前终审 i18n 补欠（D-80）：界面语言类硬编码收口 -->
+    <!-- 产物类型 -->
     <string name="artifact_kind_android">安卓</string>
     <string name="artifact_kind_desktop">桌面端</string>
     <string name="artifact_kind_console">主机</string>

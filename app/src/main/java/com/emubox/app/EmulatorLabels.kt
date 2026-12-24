@@ -1,6 +1,6 @@
 package com.emubox.app
 
-// 模拟器标签/排序/搜索文本——从 EmulatorScreen.kt 整块搬出（结构闸门拆分）。
+// 模拟器标签/排序/搜索文本，从 EmulatorScreen.kt 移出。
 // 逻辑逐行未改；跨文件调用的 private 提升为 internal。
 
 internal val EMULATOR_TOPIC_NOISE = setOf(
@@ -12,7 +12,7 @@ internal val EMULATOR_TOPIC_NOISE = setOf(
 /**
  * 平台标签（搜索索引 / 兜底）：数据里是 ps2 / switch 这种 key。
  * 含中文的显示值挪进 mapOf（数据查表，避开 check-i18n 的 when 分支正则）；
- * UI 显示请用 [platformLabelRes] + appString，走双语资源（D-87）。
+ * UI 显示请用 [platformLabelRes] + appString，走双语资源。
  */
 private val PLATFORM_ZH = mapOf(
     "windows-pc" to "Windows 游戏",
@@ -116,7 +116,7 @@ internal val EMULATOR_SECTION_ORDER = listOf(
 /**
  * 分区标签（搜索索引专用，固定中文——中文搜索「原生移植」要命中）。
  * 用查表而非 when 分支：这些中文是数据（搜索索引），不是 UI 硬编码，
- * 挪出 when 可让 check-i18n 的「when 分支硬编码」正则不再误报（D-82）。
+ * 挪出 when 可让 check-i18n 的「when 分支硬编码」正则不再误报。
  * UI 显示请用 [sectionLabelRes] + appString，走双语资源。
  */
 private val SECTION_SEARCH_ZH = mapOf(
@@ -411,7 +411,7 @@ internal fun categoryLabelRes(category: String): Int? = when (category) {
     "console" -> R.string.cat_label_31
     "multi" -> R.string.cat_label_32
     // registry 的 category 字段实际存的是中文值（342 条 '原生移植'…，与 section 一一对应），
-    // 英文键映射匹配不上会走 else 原样返回中文——英文模式实测泄漏（D-80 终审）。
+    // 英文键映射匹配不上会走 else 原样返回中文，导致英文模式显示中文。
     "原生移植" -> R.string.sec_native_port
     "主机模拟" -> R.string.sec_console_emulation
     "前端与工具" -> R.string.sec_frontend_tool

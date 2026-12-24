@@ -1062,9 +1062,7 @@ Java_com_emubox_app_NativeVulkanBridge_collectVulkanInfo(JNIEnv* env, jobject /*
 
 // ═══════════════════════════════════════════════════════════════════════════
 // GPU 基准测试引擎：fill bandwidth + copy bandwidth，timestamp query 精确计时
-// 修改原因：用户要求实测跑分，对比不同驱动在当前设备上的性能差异。
-// 影响范围：新增 JNI 入口 benchmarkVulkan，不改动现有采集逻辑。
-// 回滚方法：删除本段代码及 Kotlin 侧 benchmark 调用即可。
+// 对外暴露 benchmarkVulkan 入口，用于比较不同驱动的性能。
 // ═══════════════════════════════════════════════════════════════════════════
 
 // ── 计算基准 shader（SPIR-V 1.0，本地构造并逐指令校验）────────────────────
@@ -1927,10 +1925,7 @@ Java_com_emubox_app_NativeVulkanBridge_benchmarkVulkan(JNIEnv* env, jobject /* t
 // 必需）加载自定义 turnip/panvk 驱动，枚举实例/设备扩展、设备属性并跑分。
 // 裸 dlopen 在普通 App 进程会因符号解析/namespace 限制失败，本路径与模拟器
 // 环境一致，兼容面最广。驱动崩溃仍只死 fork 子进程。
-// 修改原因：用户要求集成 adrenotools 实测驱动性能/设备兼容/支持扩展数。
-// 影响范围：新增两个 JNI 入口（collectDriverAdrenotools / benchmarkDriverAdrenotools），
-//           不改动现有 dlopen 采集与系统跑分路径。
-// 回滚方法：删除本段代码与 Kotlin 侧两个 external 声明即可。
+// 对外暴露 collectDriverAdrenotools / benchmarkDriverAdrenotools 两个入口。
 // ═══════════════════════════════════════════════════════════════════════════
 
 // ── 系统 Vulkan 预热（vktest/PPSSPP 同款前提）─────────────────────────────
@@ -2210,9 +2205,7 @@ static std::string collectDriverAdrenotoolsJson(const char* driverDir, const cha
 // 相比 adrenotools_open_libvulkan（linker namespace 直载），loader 路径与
 // mesa turnip/panvk 的符号解析/初始化行为完全同构，兼容面更广——这正是
 // vktest 能跑通而裸 dlopen 在部分设备失败的原因。
-// 修改原因：用户要求驱动检测达到 vktest 同水平（真正加载 + 本地渲染验证）。
-// 影响范围：新增 loader 路径，adrenotools 路径保留为 fallback。
-// 回滚方法：删除本段及 JNI 双路径包装即可。
+// 新增 loader 路径，adrenotools 路径保留为 fallback。
 // ═══════════════════════════════════════════════════════════════════════════
 static std::string loadDriverViaLoader(const char* driverDir, const char* driverName,
                                        const char* tmpDir,

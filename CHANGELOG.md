@@ -1,6 +1,6 @@
 # Changelog
 
-版本规则：正式版 `x.y.0`（y = 功能批次，定稿发布）；预发布**不编号**——每个功能批次只对应一条 `vx.y.0-pre` 的 Release，CI 每次构建移动 tag、覆盖 APK、刷新本文件对应段落的正文。本文件每个正式版一节，记录该批全部改动；预发布阶段持续往这一节里追加。
+版本规则：正式版 `x.y.0`（y = 功能版本号，定稿发布）；预发布**不编号**——每个功能版本只对应一条 `vx.y.0-pre` 的 Release，CI 每次构建移动 tag、覆盖 APK、刷新本文件对应段落的正文。本文件每个正式版一节，记录该版本全部改动；预发布阶段持续往这一节里追加。
 
 ## [1.4.1] - 2026-12-21
 
@@ -14,13 +14,13 @@
 - 驱动注册表 `latest_tag` 改为按条目 filters 匹配选取（含原地重建按资产更新时间、非预发布优先），并过滤 amd64/x86_64-only 构建；`mesa-for-android-container` 的 latest 从 `panvk-…-r1-amd64` 回到 arm64 的 `panvk-…-r1`
 - 混装驱动仓库拆条并加严过滤：`droiddeck-nonadreno` 保留为 Mali PanVK（strict PanVK），新增 `droiddeck-radv-xclipse`（xclipse/rdna/radv，latest `radv-xclipse-1.9.0-test`）；`mesa-for-android-container` filters 由数组改为对象并 strict 收 panvk；驱动注册表 134 → 135 条
 - 配置聚合清理跨厂商键（`mali_combos` 只留 Mali 键，剔除 12 个 Adreno/Xclipse/PowerVR 残留键）与版本别名（FEXCore/DXVK/VKD3D/Box64/Turnip 写法归一，保留 unix/PPA/gplasync 等构建变体）；口径文案改为「社区上传等权样本、非兼容性验证/成功率」，界面改「样本占比 / uploads share」
-- 英文界面：内容说明类硬编码 185 处清零（D-87）+ 指南页 24 条（#35）+ if/else 硬编码 20 处（#36 部分），新增双语词条 18×2；芯片名英文化（SocResolver.socEnglishName：骁龙→Snapdragon、天玑→Dimensity 等 18 条）。驱动实测页与芯片页仍留约 100+ 条次级文案待译
-- 12-20 补收 18 条模拟器补一句话摘要（README 16 + About 2），摘要空白 27 → 9（官网无仓条目）
+- 英文界面：内容说明类硬编码 185 处清零，同时处理指南页 24 条、if/else 硬编码 20 处（部分），新增双语词条 18×2；芯片名英文化（SocResolver.socEnglishName：骁龙→Snapdragon、天玑→Dimensity 等 18 条）。驱动实测页与芯片页仍留约 100+ 条次级文案待译
+- 12-20 为 18 条模拟器补充一句话摘要（README 16 条 + About 2 条），摘要空白由 27 条降至 9 条（官网无仓条目）
 
 ### Fixed
 - 索引分片指针：无 detail 字段的条目（rupeex）不再指向不存在的分片，`build_index` 写 `detail_shard=-1`
 - 校验加固：`validate-registry` 拦 filters 非对象、strict_filter 非布尔、厂商/架构跨系、重复 id；`aggregate-recipes` 断言 `mali_combos` 不得混非 Mali 键
-- 外部审计修复（D-86）：8 条驱动源 repo 去 owner 前缀、panvk-jm-kirin 补 /releases 与厂商归一、maturity/gpu_arch 词表归一、删重复条 zfitness-driverscope-web、summary 补 625 条、norm_gpu 厂商前缀必填
+- 外部审计修复：8 条驱动源 repo 去 owner 前缀、panvk-jm-kirin 补 /releases 与厂商归一、maturity/gpu_arch 词表归一、删重复条 zfitness-driverscope-web、补齐 625 条摘要、norm_gpu 厂商前缀必填
 
 ## [1.4.0] - 2026-12-14
 
@@ -73,7 +73,7 @@
 - 驱动注册表补到 61 个源：Amaral Adreno Tools、AnkaTurnip、DroidDeck 官方驱动集、MaliSX2、MaxQ 驱动合集、PanVK Kirin 990、PS5 Vulkan（RADV）、Turnip Duo（Adreno 722）、Turnip Enhanced（超级 Turnip）。九条仓库均已核实存在，并同步重新生成 `source-profiles.json` 的适用机型与安装步骤
 
 ### Fixed
-- 英文模式界面语言泄漏清欠：分区/类别标签、详情弹窗提示、ArtifactKind 标签、下载诊断红条等约 200 处此前硬编码中文、切英文仍原样上屏，全部改走双语资源（英文界面不再漏中文），并加硬编码棘轮闸门防回潮
+- 英文模式界面语言泄漏清欠：分区/类别标签、详情弹窗提示、ArtifactKind 标签、下载诊断红条等约 200 处此前硬编码中文、切英文仍原样上屏，全部改走双语资源（英文界面不再漏中文），并加入硬编码检查，防止回退
 - EmuReady 兼容卡只显示两个类别：本机报告仅 2 个平台时把同芯片社区聚合的 15 条整体盖掉，且整卡错标「本机实测」；现在本机优先、同芯片报告补缺合并展示（实测 2 行 → 9 平台），逐行标设备级/芯片级来源，混合来源挂「本机实测 + 同芯片参考」徽章
 - 详情页空发布区假文案：有直链但非 GitHub release 渠道的条目（Gitea / 官网 CDN / nightly.link / 仓库内直链）下面接一句「暂无发布版本，可在仓库查看」自相矛盾，改为「版本列表未收录此发布渠道，安装包可直接下载」；abyssme 清除过期注记（红字「暂无预编译安装包」与下载按钮并存的假提示）
 - 详情页「发布文件」卡与版本卡数字口径统一：头部「共 N 个」改数最新 release 里的可下载资产，与下方版本卡同一过滤器。此前头部用注册表归类数（openMSX 只认出 1 个源码包）、版本卡按文件数出 5 个，同一弹窗两个数字
@@ -86,7 +86,7 @@
 - 同一系列两套写法：`曦力 G99` 与 `Helio G96` 并排出现，统一为 Helio，旧写法保留在别名里不影响识别
 - 深色模式弱文字发虚：`onSurfaceFaint/Fainter` 提到 4.5:1 以上，散落的 `alpha=0.4~0.8` 文字统一收敛；亮色背景压到 `#E9ECF3`，纯白卡片不再和背景糊成一片
 - 下载「一点就自动暂停、必须再点一次」：下载协程原来跑在 `rememberCoroutineScope()`，切分区/列表项回收/Activity 重建都会取消它，取消在传输层等价于暂停。改为全局作用域
-- 驱动声明弹窗按钮「点不动、只能重启」：弹窗开关读的是 SharedPreferences，写盘不触发重组，条件恒为真。改为可观察状态，点「稍后」只关本次、不替用户确认
+- 驱动声明弹窗按钮「点不动、只能重启」：弹窗开关读的是 SharedPreferences，写盘不触发重组，条件恒为真。改为可观察状态，点「稍后」仅关闭本次弹窗，不改变用户选择
 - 运行库资讯恒为空：数据管道只产出 `emulator/device/component/driver/tech` 五类，页面却按 `category == "runtime"` 严格比对。改为按 type 从 component 里拆出 DXVK/VKD3D/Mono/Gecko
 - 等效 PC 配置严重失真（8 Gen 2 被算成 RTX 2060 SUPER，实际差 8~10 倍）：手机 GPU 分与桌面 GPU 分不是同一张榜，数值却同量级。删除分数最近邻，改按 FP32/带宽做物理量对照
 - 模拟器体验预估凭空判定（8 Gen 2 跑 Winlator 被判「不建议」）：自造安兔兔阈值改为 EmuReady 社区实测分，没有报告就不给结论
