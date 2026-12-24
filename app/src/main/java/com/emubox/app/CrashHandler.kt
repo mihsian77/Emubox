@@ -8,7 +8,7 @@ import java.util.Date
 import java.util.Locale
 
 /**
- * 崩溃兜底（D-80 三小件之一）：未捕获异常落盘一份 crash-时间戳.log，
+ * 崩溃兜底：未捕获异常落盘一份 crash-时间戳.log，
  * 用户拿文件就能报障；反馈表单的「附带最近日志」读的就是这里。
  *
  * 之前无人接 uncaughtException，闪退后用户手里没有任何证据。
@@ -55,7 +55,7 @@ object CrashHandler {
 }
 
 /**
- * 反馈表单「附带最近日志」的数据源（D-80 三小件之一）：
+ * 反馈表单「附带最近日志」的数据源：
  * 取 logs 目录下最新的 .log（崩溃记录或驱动实测导出），截断后随反馈带走。
  */
 object LogCollector {

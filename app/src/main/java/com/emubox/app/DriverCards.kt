@@ -933,8 +933,7 @@ internal fun SourcePickerCard(
                         verticalArrangement = Arrangement.spacedBy(10.dp),
                         contentPadding = PaddingValues(bottom = 16.dp)
                     ) {
-                        // 分组头用 GridItemSpan 跨满两列：此前 header 只占一格，
-                        // 导致后续卡片左右列错位（用户反馈的"排列问题"根因）。
+                        // 分组头用 GridItemSpan 跨满两列，避免后续卡片左右列错位。
                         flatItems.forEach { item ->
                             if (item is String) {
                                 val cat = item.removePrefix("__header__")

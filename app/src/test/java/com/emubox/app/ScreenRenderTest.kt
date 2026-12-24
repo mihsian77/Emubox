@@ -626,9 +626,7 @@ class ScreenRenderTest {
 
     /**
      * 详情页状态胶囊 + 「需 Winlator 运行」提示：
-     * 卡片/列表行已做（D-70），详情弹窗是用户决定下不下的最后一站，
-     * 这里缺位等于把坑留到安装后。夹具刻意同时打上 stale 与 port/desktop，
-     * 两条提示一次验完。
+     * 夹具同时打上 stale 与 port/desktop，覆盖两条提示。
      */
     @Test
     fun renderDetailStatusWinlator() {
