@@ -5,8 +5,7 @@ project("emubox_vulkan")
 # 用途：在普通 App 进程内以 linker namespace 绕过方式加载自定义 Vulkan 驱动
 #      （turnip/panvk），并 hook dlsym/GPU 映射，使驱动加载与 Winlator/GameHub/Eden
 #      同一套加载路径，解决裸 dlopen 的符号解析失败与 namespace 限制。
-# 影响范围：新增 adrenotools 静态库 + 4 个 hook .so（打进 APK nativeLibraryDir）。
-# 回滚方法：删除本段 CMake 目标并移除 adrenotools/ 目录，还原原有 dlopen 采集。
+# 以静态库接入，生成 4 个 hook 共享库并打包进 APK 的 nativeLibraryDir。
 add_subdirectory(adrenotools)
 
 add_library(vulkan_collector SHARED
@@ -23,7 +22,6 @@ target_include_directories(vulkan_collector PRIVATE adrenotools/include)
 # 加载直接失败（驱动实测/收集表现为闪退）。本仓未固定 ndkVersion，显式加
 # 链接参数保证对齐，不依赖 NDK 默认值。
 # 依据：https://developer.android.com/guide/practices/page-sizes
-# 回滚：删除本段即可，无其他副作用。
 foreach(_ebx_target hook_impl main_hook file_redirect_hook gsl_alloc_hook vulkan_collector)
     target_link_options(${_ebx_target} PRIVATE
         -Wl,-z,max-page-size=16384

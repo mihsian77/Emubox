@@ -58,10 +58,8 @@ DEAD_SOURCES = {"yuzu-official", "citron-emulator",
                 "amphora-build-amphora", "zwaetschge-resident-evil-2-android",
                 "zwaetschge-watch-dogs-android", "zwaetschge-schedule-1-android",
                 "jonathanzair9-tenshi-launcher"}
-# 注：2026-12-12 曾把法律 A 档 5 条（game-data-pack）登进本清单做下架，
-# 12-12 晚经用户裁决反悔恢复（不上架平台，策展卫生前提不成立，库完整性优先）。
-# 清单只登记「仓库确实打不开」的条目——法律处置如需做，应走 status/dead_reason
-# 字段，不混入本清单（本清单是存活事实快照，不是法律判决）。
+# 注：本清单只登记「仓库确实打不开」的条目；法律处置如需做，应走
+# status/dead_reason 字段，不混入本清单（本清单是存活事实快照，不是法律判决）。
 # 注意：这份清单是「已确认下架」的快照，不是判死规则。
 # afeimod-linbox 曾在这里，但 11-16 还在发新版（GitHub 当日 404 属于误判），
 # 已移出：清单只记「现在确实打不开」的，判死仍交给刷新脚本每日复核。

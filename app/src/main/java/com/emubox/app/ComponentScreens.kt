@@ -462,9 +462,7 @@ fun ComponentSection(
                     }
 
                     // 组件版本双列网格：按分支分组（主线 / Sarek / GPLAsync / ARM64EC）
-                    // 修改原因：原版把 sarek/gplasync 等分支混在 DXVK 大类里，用户无法区分构建来源。
-                    // 影响范围：组件区块展开后的版本区，不影响下载逻辑。
-                    // 回滚方法：删除 componentBranch 与分组循环，恢复原双列逻辑。
+                    // 按构建分支分组展示，便于区分主线、Sarek、GPLAsync 与 ARM64EC。
                     val branchGroups = components.groupBy { componentBranch(it.verName) }
                     val branchOrder = listOf(
                         componentBranchMainlineLabel,

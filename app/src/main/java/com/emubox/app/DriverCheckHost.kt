@@ -264,9 +264,9 @@ fun DriverRenderCheckCard(
 
     fun start() {
         val target = selected
-        // 类型门禁（12-13 真机反馈后改分流）：仅厂商系统驱动挡（App 内无 root 环境测不了）；
-        // adrenotools/Mesa 包（Turnip/PanVK）不再挡死——走注入兼容实测（独立进程，
-        // fill+copy 渲染链），此前整类驱动在本卡「无法使用」是真机实测暴露的最大缺口。
+        // 类型门禁：仅厂商系统驱动直接拦截（App 内无 root 环境测不了）；
+        // adrenotools/Mesa 包（Turnip/PanVK）走注入兼容实测（独立进程，
+        // fill+copy 渲染链）。
         if (target != null && verdictOf(target) == DriverDirectLoadGate.Verdict.BLOCKED_VENDOR_SYSTEM) {
             state = DriverCheckState.Failed(String.format(gateBlocked, target.label, gateVendor))
             return

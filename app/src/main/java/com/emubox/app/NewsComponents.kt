@@ -32,7 +32,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
 
-// 资讯卡片/详情弹窗/分页——从 EmulatorScreen.kt 整块搬出（结构闸门拆分）。
+// 资讯卡片/详情弹窗/分页，从 EmulatorScreen.kt 移出。
 
 internal fun openNewsLink(context: Context, url: String) {
     runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }

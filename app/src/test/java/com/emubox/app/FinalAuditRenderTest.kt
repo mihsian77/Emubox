@@ -24,11 +24,8 @@ import org.robolectric.annotation.GraphicsMode
 import java.io.File
 
 /**
- * 发布前终审补缺渲染（D-80 终审批）：
- * 既有 4 个渲染文件全走 CHINESE，英文模式在 JVM 渲染层零覆盖——
- * 冒烟第 15 条「切英文后浏览首页/驱动/下载无中文泄漏」无图可验。
- * 另补空版本区三分支（8fde01b 修的假文案，必须有图证明三种情形都对）
- * 与空下载库边界态。
+ * 补充渲染测试：覆盖英文模式首页、驱动、下载页的中文泄漏检查，
+ * 以及空版本区三分支与空下载库边界态。
  */
 @RunWith(AndroidJUnit4::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
@@ -307,7 +304,7 @@ class FinalAuditRenderTest {
         save("empty-downloads.png")
     }
 
-    // ── 反馈表单：日志三小件新增「附带最近日志」开关（D-83）────────
+    // ── 反馈表单：新增「附带最近日志」开关 ────────
 
     /**
      * 英文模式反馈表单——两个开关都在，新词条 feedback_logs_attach 不得泄漏中文。
