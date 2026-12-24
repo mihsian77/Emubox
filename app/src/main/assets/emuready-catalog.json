@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T23:40:52Z",
+ "generated_at": "2026-12-24T23:28:30Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -312,7 +312,7 @@
    "modelName": "Odin 3 Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Elite",
-   "listingsCount": 232,
+   "listingsCount": 233,
    "keys": [
     "odin3max",
     "aynodin3max"
@@ -444,7 +444,7 @@
    "modelName": "Galaxy S24 Ultra (SD)",
    "brandName": "Samsung",
    "socName": "Snapdragon 8 Gen 3",
-   "listingsCount": 110,
+   "listingsCount": 111,
    "keys": [
     "galaxys24ultra",
     "samsunggalaxys24ultra"
@@ -1529,6 +1529,17 @@
    ]
   },
   {
+   "id": "fc42b86c-9455-4eb9-92c3-b009bb838a64",
+   "modelName": "Pocket Nova",
+   "brandName": "Retroid",
+   "socName": "Dragonwing QCS8550",
+   "listingsCount": 16,
+   "keys": [
+    "pocketnova",
+    "retroidpocketnova"
+   ]
+  },
+  {
    "id": "894a884c-a3af-4c1c-8838-7e8da28ecc7d",
    "modelName": "Galaxy A04",
    "brandName": "Samsung",
@@ -1625,17 +1636,6 @@
    "keys": [
     "motog51",
     "motorolamotog51"
-   ]
-  },
-  {
-   "id": "fc42b86c-9455-4eb9-92c3-b009bb838a64",
-   "modelName": "Pocket Nova",
-   "brandName": "Retroid",
-   "socName": "Dragonwing QCS8550",
-   "listingsCount": 15,
-   "keys": [
-    "pocketnova",
-    "retroidpocketnova"
    ]
   },
   {
@@ -9727,7 +9727,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3446,
+   "listings": 3447,
    "description": ""
   },
   {
@@ -9740,7 +9740,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 2149,
+   "listings": 2150,
    "description": "**Free, open-source PC gaming via Steam, on Android.** Play your favorite PC games directly on your Android device. Just log in to Steam, install your game, and start playing, with full cloud save support."
   },
   {
@@ -10339,6 +10339,19 @@
    "description": ""
   },
   {
+   "id": "d50f4cbd-baaf-47a0-a1e4-b1bf93e0edcf",
+   "name": "XenDroid",
+   "logo": "xendroid.webp",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox_360"
+   ],
+   "listings": 1,
+   "description": ""
+  },
+  {
    "id": "28ec9d2a-3a33-4741-a6a6-124faac202ed",
    "name": "XBSX2",
    "logo": "xbsx2.png",
@@ -10365,19 +10378,6 @@
    "description": ""
   },
   {
-   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
-   "name": "touchHLE",
-   "logo": "touchhle.webp",
-   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
-   "officialUrl": "https://github.com/touchHLE/touchHLE",
-   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
-   "systems": [
-    "apple_ios"
-   ],
-   "listings": 0,
-   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
-  },
-  {
    "id": "39103252-c5db-42c3-a72b-93bb86361034",
    "name": "UTM",
    "logo": "utm.png",
@@ -10391,17 +10391,17 @@
    "description": ""
   },
   {
-   "id": "d50f4cbd-baaf-47a0-a1e4-b1bf93e0edcf",
-   "name": "XenDroid",
-   "logo": "xendroid.webp",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
+   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
+   "name": "touchHLE",
+   "logo": "touchhle.webp",
+   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
+   "officialUrl": "https://github.com/touchHLE/touchHLE",
+   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
    "systems": [
-    "microsoft_xbox_360"
+    "apple_ios"
    ],
    "listings": 0,
-   "description": ""
+   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
   }
  ]
 }
