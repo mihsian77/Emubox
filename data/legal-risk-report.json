@@ -1,5 +1,5 @@
 {
-  "scanned": 1001,
+  "scanned": 1046,
   "tier_a": [
     {
       "id": "cherepavel-nfsu1-android",
@@ -136,6 +136,14 @@
       "needs_review": false,
       "byo_disclaimer": false,
       "hint": "RecompDeck 重编译作品聚合安卓版。"
+    },
+    {
+      "id": "peepums-de-dqv-recomp",
+      "class": "reverse-engineered",
+      "repo": "peepums-de/dqv-recomp",
+      "needs_review": true,
+      "byo_disclaimer": true,
+      "hint": "《勇者斗恶龙 V：天空的新娘》DS 版基于匹配反编译重建的安卓原生重编译，含宽屏与即时存档等选项；需自备 ROM。"
     }
   ],
   "tier_b": [
@@ -474,6 +482,20 @@
       "source": "github",
       "status": "active",
       "family": "messy-mess90-emusync"
+    },
+    {
+      "id": "slushiimusic-azahar-thor-framegen",
+      "repo": "slushiimusic/Azahar-Thor-Framegen",
+      "source": "github",
+      "status": "active",
+      "family": "slushiimusic-azahar-thor-framegen"
+    },
+    {
+      "id": "atlonxp-edenex",
+      "repo": "atlonxp/edenex",
+      "source": "github",
+      "status": "active",
+      "family": "atlonxp-edenex"
     }
   ],
   "tier_c": [

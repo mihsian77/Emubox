@@ -50,6 +50,8 @@ EXTRA_OTHER = {
     "afeimod-linbox-winemu", "horizonemuteam-horizon-emu",
     # 12-13 收录：Galgame/足球经理启动器，正则无关键词
     "anderwer-torii", "zaoo-star-csm25-mobile",
+    # 12-22 收录：安卓原生 x86 JIT/HLE 跑 D3D8 Windows 游戏，不走 Wine/容器
+    "deivid22srk-mdg-emu",
 }
 
 # 名字里不带 winlator 字样、但确实是 Winlator 分支的条目。
