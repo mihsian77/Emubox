@@ -1,9 +1,8 @@
 name: 拉取自研渲染内核
 description: 从私有仓 mihsian77/emubox-drivercheck 的 aar-latest release 取 drivercheck.aar 放到 app/libs/
 
-# 这段逻辑原来在 ci.yml 的两个 job 和 release.yml 里各抄了一遍（共 3 份，加上新的
-# prerelease.yml 就是 4 份）。改一处忘记改其余，就会出现「CI 能编、发布编不过」这种
-# 只在下 tag 时才炸的故障，所以收成一个 action。
+# ci.yml 的多个 job 与 release.yml 共用同一份拉取逻辑，收成一个 composite action；
+# 改一处即可同时作用于 CI 与发布，避免「CI 能编、发布编不过」。
 
 inputs:
   token:

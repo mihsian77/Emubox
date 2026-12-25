@@ -5,11 +5,11 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
-// 版本号由 CI 注入，本地构建走默认值。
+// 版本号由 CI / 发布流程注入，本地构建走默认值。
 // 规则：versionCode = 主*10_000_000 + 次*100_000 + 修订*1_000 + 末段，
-// 末段 1–899 留给预发布（取 CI run number），999 专给正式版，
-// 保证「1.4.0 正式版 > 1.4.0 的任一预发布 > 1.3.0」，同段内预发布递增、可覆盖安装。
-// 预发布版本号形如 x.y.z-pre，构建序号只进 versionName，不进 tag 名。
+// 末段 1–900 留给 CI 开发构建（取 CI run number），999 专给正式版，
+// 保证「1.4.0 正式版 > 1.4.0 的任一开发构建 > 1.3.0」，同段内递增、可覆盖安装。
+// 开发构建的 versionName 形如 x.y.z-pre.N，构建序号只进 versionName。
 // 界面截图开关：默认关，本地需要看 UI 时 -PemuboxScreenshots=true
 val screenshotEnabled = (project.findProperty("emuboxScreenshots") as String?)?.toBoolean() ?: false
 

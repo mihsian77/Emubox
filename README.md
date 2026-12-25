@@ -52,18 +52,14 @@ EmuBox 脱胎于 [Rodrig02005/EmuHub-APP](https://github.com/Rodrig02005/EmuHub-
 
 **要求**：Android 9.0（API 28）及以上，**arm64-v8a（64 位）**。安装包只打 64 位架构，32 位机型（armeabi-v7a）没有对应版本，装了会报「应用与设备不兼容」。
 
-想拿最新构建（可能未正式发布）时，直接下 Releases 列表里那条「EmuBox x.y.0（预发布）」——只在维护者打 tag 时更新，不是每次提交都换包。
+想拿更新通道里的当前版本（含比正式发布更新的预发布），去 [Emubox-releases](https://github.com/mihsian77/Emubox-releases/releases/tag/app-latest) 的 `app-latest` 下载；还没进更新通道的开发构建只在 Actions 的 `emubox-apks` 产物里，不对外发 Release。
 
 ## 版本
 
-版本分正式版与预发布：
+- **正式版** — `x.y.z`（如 `1.4.1`），打 `vX.Y.Z` tag 发布，主仓 Releases 带 Latest 徽标；发布流程同时把 APK 和 `version.json` 同步到 `Emubox-releases` 的更新通道（pre / stable 两个通道）。
+- **开发构建** — push 到 main 后由 `ci.yml` 编译的 Debug / Release APK，只挂在 Actions 的 `emubox-apks` 产物里，版本号形如 `1.4.2-pre.625`（末段是 CI 构建序号）；本地构建的默认版本号形如 `1.4.2-pre`。
 
-- **正式版** — `x.y.0`（如 1.3.0），`y` 代表功能版本号，每个功能版本定稿发布；带 Latest 徽标。
-- **预发布** — 固定 `vx.y.0-pre`（如 `v1.4.0-pre`），每个功能版本只有这一条。只在维护者推 tag 时重建、覆盖同名 APK、刷新日志正文，不新增条目；正式版发布后这条预发布自动删掉。
-
-所以 Releases 列表里正式版随功能版本累积，预发布始终只有当前这一条。
-
-App 里的版本号形如 `1.4.0-pre.312`（末段是 CI 构建序号，不进 tag）；正式版安装包版本号必定大于同功能版本任一预发布，可直接覆盖安装。想确认装的是哪一版，看「设置 → 关于」。
+App 内更新读 `Emubox-releases` 根目录的 `version.json`（默认 pre 通道，可在设置里切），冷启动时隔一段时间检查一次，versionCode 高于当前安装包才提示更新。想确认自己装的是哪一版，看「设置 → 关于」。
 
 ## 构建
 
@@ -89,15 +85,17 @@ python3 scripts/check-i18n.py
 
 ## CI
 
-push / PR 到 main 时，`ci.yml` 依次跑 i18n 校验、文案规范、长字段行数检查、代码结构检查、Android Lint、单元测试，再编译 Debug / Release，校验 APK 资源完整性；产物只挂在 Actions 的 `emubox-apks` 里，**不发 Release**。对外发布是显式动作：推 `vx.y.0-pre` 触发 `prerelease.yml` 出预发布，推 `v*`（不含 `pre` / `rc`）触发 `release.yml` 出正式版。
+push / PR 到 main 时，`ci.yml` 依次跑 i18n 校验、文案规范、长字段行数检查、代码结构检查、Android Lint、单元测试，再编译 Debug / Release，校验 APK 资源完整性；产物只挂在 Actions 的 `emubox-apks` 里，**不发 Release**。对外发布是显式动作：推 `vX.Y.Z` tag（不含 `pre` / `rc`）触发 `release.yml`，构建签名 APK、发主仓 Release，并把 APK 与 `version.json` 同步到 `Emubox-releases` 更新通道。
 
-发预发布：
+## 发布正式版
+
+先更新 `CHANGELOG.md`、`.github/release-notes.md`、`.github/update-notes-<TAG>.json`，再推 tag：
 
 ```bash
-git tag -f v1.4.0-pre && git push -f origin refs/tags/v1.4.0-pre
+git tag v1.4.1 && git push origin v1.4.1
 ```
 
-tag 名字不变（每个功能版本一条 release），强制推送才让内容指向最新提交；普通推送同一个提交不产生事件，也就不会重复发布。以前是每次 push main 都换包，正在下载的人会拼出坏文件。强制推送仅限重发同一预发布 tag；正式版 tag 不使用 `-f`。
+正式版 tag 不使用 `-f`；重打已有版本请升版本号另发一版。
 
 ## 项目结构
 

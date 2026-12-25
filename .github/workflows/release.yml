@@ -11,13 +11,13 @@ jobs:
   release:
     name: 构建并发布 Release
     runs-on: ubuntu-latest
-    # 只处理正式版 tag（v1.4.0 这类）。预发布由 prerelease.yml 处理固定的 v1.4.0-pre，
-    # 这里若也响应 pre tag，每打一次就多一条 release，列表就会堆成一串。
+    # 只处理正式版 tag（v1.4.0 这类）；带 pre / rc 的 tag 跳过，
+    # 避免预构建 tag 在主仓 Releases 里多出一条。
     if: ${{ !contains(github.ref_name, 'pre') && !contains(github.ref_name, 'rc') }}
     steps:
       - uses: actions/checkout@v4
 
-      # 与 CI 同一个 action：正式版和预发布必须拉同一份 drivercheck.aar，
+      # 与 CI 同一个 action：CI 与发布流程必须拉同一份 drivercheck.aar，
       # 否则会出现「CI 绿、发布包行为不同」。
       - uses: ./.github/actions/fetch-drivercheck
         with:
