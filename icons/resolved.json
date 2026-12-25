@@ -1003,5 +1003,1909 @@
  "noxiousgit-nitrokart3d-recomp": {
   "url": "icons/noxiousgit-nitrokart3d-recomp.png",
   "via": "apk"
+ },
+ "2ship2harkinian-2ship2harkinian": {
+  "url": "icons/2ship2harkinian-2ship2harkinian.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "a2redweb-nx2android-native-port": {
+  "url": "icons/a2redweb-nx2android-native-port.png",
+  "via": "avatar",
+  "batch": "2e2f49c",
+  "note": "作者头像"
+ },
+ "afeimod-gamehtml": {
+  "url": "icons/afeimod-gamehtml.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "afrowebster-1nsane-android-port": {
+  "url": "icons/afrowebster-1nsane-android-port.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "aimessoft-sakiengine": {
+  "url": "icons/aimessoft-sakiengine.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "andrerh-hangover": {
+  "url": "icons/andrerh-hangover.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "anka-windows": {
+  "url": "icons/anka-windows.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "anyps5-arm": {
+  "url": "icons/anyps5-arm.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "anyps5-porting-tool": {
+  "url": "icons/anyps5-porting-tool.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "anyps5-studio": {
+  "url": "icons/anyps5-studio.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "ar37-rs-winlator_mali": {
+  "url": "icons/ar37-rs-winlator_mali.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "ares": {
+  "url": "icons/ares.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "arignir-hades": {
+  "url": "icons/arignir-hades.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "ashmerra-wehavephones": {
+  "url": "icons/ashmerra-wehavephones.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "aureliob-banjorecomp-android": {
+  "url": "icons/aureliob-banjorecomp-android.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "avavo-winxclipse": {
+  "url": "icons/avavo-winxclipse.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "ax360e-android": {
+  "url": "icons/ax360e-android.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "balddogarcade-balddog-android-app": {
+  "url": "icons/balddogarcade-balddog-android-app.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "bang-ijall-mostwanted-android": {
+  "url": "icons/bang-ijall-mostwanted-android.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "banjorecomp-banjorecomp": {
+  "url": "icons/banjorecomp-banjorecomp.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "belmantegu-3dworldrecomp": {
+  "url": "icons/belmantegu-3dworldrecomp.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "blueminder-supermodel-dojo": {
+  "url": "icons/blueminder-supermodel-dojo.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "botchan-21-coffin-android": {
+  "url": "icons/botchan-21-coffin-android.png",
+  "via": "avatar",
+  "batch": "2e2f49c",
+  "note": "作者头像"
+ },
+ "brandon04gonzalez-p5r-android": {
+  "url": "icons/brandon04gonzalez-p5r-android.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "celeste667-winlator-neo": {
+  "url": "icons/celeste667-winlator-neo.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "cemu": {
+  "url": "icons/cemu.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "cemu-plus": {
+  "url": "icons/cemu-plus.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "ch1ppyone-shuffle-recomp": {
+  "url": "icons/ch1ppyone-shuffle-recomp.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "chdboy": {
+  "url": "icons/chdboy.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "cherepavel-nfsu1-android": {
+  "url": "icons/cherepavel-nfsu1-android.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "chizuui-carbon-android": {
+  "url": "icons/chizuui-carbon-android.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "ciddwd-overlay-translator": {
+  "url": "icons/ciddwd-overlay-translator.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "citra-mirror": {
+  "url": "icons/citra-mirror.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "citron-ci": {
+  "url": "icons/citron-ci.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "cod3-recomp": {
+  "url": "icons/cod3-recomp.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "codecsrayo-engine-virtualized": {
+  "url": "icons/codecsrayo-engine-virtualized.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "codepdbh-asphalt5-revived": {
+  "url": "icons/codepdbh-asphalt5-revived.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "codepdbh-nfs-carbon-360-android-recomp": {
+  "url": "icons/codepdbh-nfs-carbon-360-android-recomp.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "codepdbh-nfsmwpc-recompiled": {
+  "url": "icons/codepdbh-nfsmwpc-recompiled.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "colinpitrat-caprice32": {
+  "url": "icons/colinpitrat-caprice32.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "contatg-def-jam-android-native-port": {
+  "url": "icons/contatg-def-jam-android-native-port.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "copperlinehq-copperline": {
+  "url": "icons/copperlinehq-copperline.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "crazyriddler-xbased": {
+  "url": "icons/crazyriddler-xbased.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "dborth-dosbox-wii": {
+  "url": "icons/dborth-dosbox-wii.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "dborth-fceugx": {
+  "url": "icons/dborth-fceugx.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "dborth-snes9xgx": {
+  "url": "icons/dborth-snes9xgx.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "dborth-vbagx": {
+  "url": "icons/dborth-vbagx.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "de0ver-winlator-dev": {
+  "url": "icons/de0ver-winlator-dev.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "deivid22srk-savagewindrecomp-android": {
+  "url": "icons/deivid22srk-savagewindrecomp-android.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "deli5150-pocketpal": {
+  "url": "icons/deli5150-pocketpal.png",
+  "via": "avatar",
+  "batch": "2e2f49c",
+  "note": "作者头像"
+ },
+ "derflacco-moonlight-android": {
+  "url": "icons/derflacco-moonlight-android.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "dfdx047-dragonblast": {
+  "url": "icons/dfdx047-dragonblast.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "dfdx047-xenolith": {
+  "url": "icons/dfdx047-xenolith.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "dfdx047-zandatsu": {
+  "url": "icons/dfdx047-zandatsu.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "dguillot-gh-spirit-tracks-recomp": {
+  "url": "icons/dguillot-gh-spirit-tracks-recomp.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "dima-xd-armbat": {
+  "url": "icons/dima-xd-armbat.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "dingooemu-android": {
+  "url": "icons/dingooemu-android.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "dirkwhoffmann-vamiga": {
+  "url": "icons/dirkwhoffmann-vamiga.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "dirkwhoffmann-virtualc64": {
+  "url": "icons/dirkwhoffmann-virtualc64.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "dirtbagxon-model3emu-code-sinden": {
+  "url": "icons/dirtbagxon-model3emu-code-sinden.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "djihads80-eglantine": {
+  "url": "icons/djihads80-eglantine.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "dmanlfc-sm2-emu": {
+  "url": "icons/dmanlfc-sm2-emu.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "dolphin": {
+  "url": "icons/dolphin.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "dolphinxr": {
+  "url": "icons/dolphinxr.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "dosbox-pure": {
+  "url": "icons/dosbox-pure.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "dosbox-staging": {
+  "url": "icons/dosbox-staging.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "dosbox-x": {
+  "url": "icons/dosbox-x.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "drhelius-gearboy": {
+  "url": "icons/drhelius-gearboy.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "drhelius-gearcoleco": {
+  "url": "icons/drhelius-gearcoleco.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "drhelius-geargrafx": {
+  "url": "icons/drhelius-geargrafx.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "drhelius-gearlynx": {
+  "url": "icons/drhelius-gearlynx.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "drhelius-gearsystem": {
+  "url": "icons/drhelius-gearsystem.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "droid-deck-droiddeck": {
+  "url": "icons/droid-deck-droiddeck.png",
+  "via": "ranking-site",
+  "batch": "6ac9b57",
+  "note": "the412banner 徽标站图标下载转存"
+ },
+ "droiddeck-mali": {
+  "url": "icons/droiddeck-mali.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "duckstation": {
+  "url": "icons/duckstation.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "eclairsandcake-cremux": {
+  "url": "icons/eclairsandcake-cremux.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "eddygamedev-bioshock1-native-recomp": {
+  "url": "icons/eddygamedev-bioshock1-native-recomp.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "eden-ci-nightly": {
+  "url": "icons/eden-ci-nightly.png",
+  "via": "repo",
+  "batch": "6ac9b57",
+  "note": "复用 Eden 项目图标（dist/eden.icon）"
+ },
+ "eden-emulator-releases": {
+  "url": "icons/eden-emulator-releases.png",
+  "via": "repo",
+  "batch": "6ac9b57",
+  "note": "复用 Eden 项目图标（dist/eden.icon）"
+ },
+ "eden-nx2-takoroka": {
+  "url": "icons/eden-nx2-takoroka.png",
+  "via": "site",
+  "batch": "2e2f49c",
+  "note": "官网 favicon"
+ },
+ "eden-nx2-zuan": {
+  "url": "icons/eden-nx2-zuan.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "eden-sx2a-moceure": {
+  "url": "icons/eden-sx2a-moceure.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "eighttails-pc6001vx": {
+  "url": "icons/eighttails-pc6001vx.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "emufive": {
+  "url": "icons/emufive.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "emulicious": {
+  "url": "icons/emulicious.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "emuze": {
+  "url": "icons/emuze.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "epsxe": {
+  "url": "icons/epsxe.png",
+  "via": "store",
+  "batch": "6ac9b57",
+  "note": "官方商店图标"
+ },
+ "eryski-cosmou": {
+  "url": "icons/eryski-cosmou.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "es-de-frontend": {
+  "url": "icons/es-de-frontend.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "evegood99-hbwinlator": {
+  "url": "icons/evegood99-hbwinlator.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "ewing002-tristan-port": {
+  "url": "icons/ewing002-tristan-port.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "fbneo": {
+  "url": "icons/fbneo.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "fceux": {
+  "url": "icons/fceux.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "felipeprado0-spartanport": {
+  "url": "icons/felipeprado0-spartanport.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "fex-emu-fex": {
+  "url": "icons/fex-emu-fex.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "finalrom-tool": {
+  "url": "icons/finalrom-tool.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "fivepocket": {
+  "url": "icons/fivepocket.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "flycast-dojo": {
+  "url": "icons/flycast-dojo.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "fpse": {
+  "url": "icons/fpse.png",
+  "via": "store",
+  "batch": "6ac9b57",
+  "note": "官方商店图标"
+ },
+ "frantriems-vkrt-nes-remaster": {
+  "url": "icons/frantriems-vkrt-nes-remaster.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "freej2me": {
+  "url": "icons/freej2me.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "frontmage-wowbox": {
+  "url": "icons/frontmage-wowbox.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "fs-uae": {
+  "url": "icons/fs-uae.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "fuse": {
+  "url": "icons/fuse.png",
+  "via": "site",
+  "batch": "2e2f49c",
+  "note": "官网 favicon"
+ },
+ "fzn0x-fastemu": {
+  "url": "icons/fzn0x-fastemu.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "gabrick75-fh2-recompiled": {
+  "url": "icons/gabrick75-fh2-recompiled.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "game-format-converter": {
+  "url": "icons/game-format-converter.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "genx": {
+  "url": "icons/genx.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "genymobile-scrcpy": {
+  "url": "icons/genymobile-scrcpy.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "grumpycoders-pcsx-redux": {
+  "url": "icons/grumpycoders-pcsx-redux.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "gta-v-port": {
+  "url": "icons/gta-v-port.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "habib256-pom2": {
+  "url": "icons/habib256-pom2.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "handylynx": {
+  "url": "icons/handylynx.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "harbourmasters-ghostship": {
+  "url": "icons/harbourmasters-ghostship.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "harbourmasters-shipwright": {
+  "url": "icons/harbourmasters-shipwright.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "harbourmasters-spaghettikart": {
+  "url": "icons/harbourmasters-spaghettikart.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "hardsilinder-fabledroid": {
+  "url": "icons/hardsilinder-fabledroid.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "has207-xenia-edge": {
+  "url": "icons/has207-xenia-edge.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "hokkaido": {
+  "url": "icons/hokkaido.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "hostei33-winlator-cn": {
+  "url": "icons/hostei33-winlator-cn.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "huevoman77-switch-one": {
+  "url": "icons/huevoman77-switch-one.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "hyperhle-reborn": {
+  "url": "icons/hyperhle-reborn.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "ideck": {
+  "url": "icons/ideck.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "igawa6-dusklight-android": {
+  "url": "icons/igawa6-dusklight-android.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "igloo-garage-model-3-vulkan": {
+  "url": "icons/igloo-garage-model-3-vulkan.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "imrburn-wwe12-pc": {
+  "url": "icons/imrburn-wwe12-pc.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "istark-ps5pcem": {
+  "url": "icons/istark-ps5pcem.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "ivanizag-izapple2": {
+  "url": "icons/ivanizag-izapple2.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "izpsx": {
+  "url": "icons/izpsx.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "izzy2lost-spaghettikart-android": {
+  "url": "icons/izzy2lost-spaghettikart-android.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "james2doyle-borderlands-2-android-recomp": {
+  "url": "icons/james2doyle-borderlands-2-android-recomp.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "javiideveloper-eden-nx2-android": {
+  "url": "icons/javiideveloper-eden-nx2-android.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "jay-day-rmg-k": {
+  "url": "icons/jay-day-rmg-k.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "jaycore-mobox-patched": {
+  "url": "icons/jaycore-mobox-patched.png",
+  "via": "ranking-site",
+  "batch": "6ac9b57",
+  "note": "the412banner 徽标站图标下载转存"
+ },
+ "jberclaz-turbostage": {
+  "url": "icons/jberclaz-turbostage.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "jdewitz-hakux-advanced": {
+  "url": "icons/jdewitz-hakux-advanced.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "joegec-joycon2android": {
+  "url": "icons/joegec-joycon2android.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "joolace-t5-jool---black-ops-recomp": {
+  "url": "icons/joolace-t5-jool---black-ops-recomp.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "keklick1337-rps5e": {
+  "url": "icons/keklick1337-rps5e.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "kenji-nx-android-releases": {
+  "url": "icons/kenji-nx-android-releases.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "khmelonmix": {
+  "url": "icons/khmelonmix.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "khorne-hub-4u-native": {
+  "url": "icons/khorne-hub-4u-native.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "kiwi360": {
+  "url": "icons/kiwi360.png",
+  "via": "site",
+  "batch": "2e2f49c",
+  "note": "官网 favicon"
+ },
+ "kreitinnsoftware-micewine-application": {
+  "url": "icons/kreitinnsoftware-micewine-application.png",
+  "path": "logo.png",
+  "via": "repo",
+  "batch": "6ac9b57",
+  "note": "仓库内 logo.png（400px）"
+ },
+ "kronos": {
+  "url": "icons/kronos.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "kvse-dsr-native": {
+  "url": "icons/kvse-dsr-native.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "kytyps5-android": {
+  "url": "icons/kytyps5-android.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "kytyps5-kytyps5": {
+  "url": "icons/kytyps5-kytyps5.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "lambholl-galgame-savedata-sync": {
+  "url": "icons/lambholl-galgame-savedata-sync.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "laureladastra-mcdub3-nx": {
+  "url": "icons/laureladastra-mcdub3-nx.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "lichii-enhanced": {
+  "url": "icons/lichii-enhanced.png",
+  "via": "avatar",
+  "batch": "2e2f49c",
+  "note": "作者头像"
+ },
+ "liji32-sameboy": {
+  "url": "icons/liji32-sameboy.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "lime3ds-3ds": {
+  "url": "icons/lime3ds-3ds.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "linkzenic-2ship2harkinian-android": {
+  "url": "icons/linkzenic-2ship2harkinian-android.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "linkzenic-shipwright-ports": {
+  "url": "icons/linkzenic-shipwright-ports.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "linkzenic-zelda64recomp-android": {
+  "url": "icons/linkzenic-zelda64recomp-android.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "lnpandy-nx2apple": {
+  "url": "icons/lnpandy-nx2apple.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "m1lt0n3r2431-007-project-russia": {
+  "url": "icons/m1lt0n3r2431-007-project-russia.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "m5devs-openrom": {
+  "url": "icons/m5devs-openrom.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "m64plusfz": {
+  "url": "icons/m64plusfz.png",
+  "via": "avatar",
+  "batch": "73ab7e6",
+  "note": "补作者头像"
+ },
+ "malibridge": {
+  "url": "icons/malibridge.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "mamcjr-botwrecompandroid": {
+  "url": "icons/mamcjr-botwrecompandroid.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "mamcjr-totkdroid": {
+  "url": "icons/mamcjr-totkdroid.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "mame2003plus": {
+  "url": "icons/mame2003plus.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "marcocastignoli-wow-mobile": {
+  "url": "icons/marcocastignoli-wow-mobile.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "mastergear": {
+  "url": "icons/mastergear.png",
+  "via": "site",
+  "batch": "2e2f49c",
+  "note": "官网 favicon"
+ },
+ "mattias800-prosper": {
+  "url": "icons/mattias800-prosper.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "maxi000q-consolefivepro": {
+  "url": "icons/maxi000q-consolefivepro.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "mchughalex-skate3recomp": {
+  "url": "icons/mchughalex-skate3recomp.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "md.emu-sms": {
+  "url": "icons/md.emu-sms.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "mdrehanmehndi-kcd": {
+  "url": "icons/mdrehanmehndi-kcd.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "mednafen": {
+  "url": "icons/mednafen.png",
+  "path": "newlogo.png",
+  "via": "site",
+  "batch": "68364bc",
+  "note": "官网 /newlogo.png 实抓，696×204 方图化"
+ },
+ "meefik-linuxdeploy": {
+  "url": "icons/meefik-linuxdeploy.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "melange-brew": {
+  "url": "icons/melange-brew.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "meller2-pgr4-android": {
+  "url": "icons/meller2-pgr4-android.png",
+  "via": "avatar",
+  "batch": "2e2f49c",
+  "note": "作者头像"
+ },
+ "melocafe": {
+  "url": "icons/melocafe.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "melonds": {
+  "url": "icons/melonds.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "melonra": {
+  "url": "icons/melonra.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "melonx-ios": {
+  "url": "icons/melonx-ios.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "mentalfoundry-pokket": {
+  "url": "icons/mentalfoundry-pokket.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "mesen2": {
+  "url": "icons/mesen2.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "metalsyntax-deltadroid": {
+  "url": "icons/metalsyntax-deltadroid.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "mgba": {
+  "url": "icons/mgba.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "michaelisomer-cyber-winlator-neuralscale": {
+  "url": "icons/michaelisomer-cyber-winlator-neuralscale.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "mikesemicolond-roguesquadron64recomp": {
+  "url": "icons/mikesemicolond-roguesquadron64recomp.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "mina-android-droiddeck": {
+  "url": "icons/mina-android-droiddeck.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "mircowuffwuff-sharpdroid": {
+  "url": "icons/mircowuffwuff-sharpdroid.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "moceure-banananative": {
+  "url": "icons/moceure-banananative.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "monty786-dev-winlator-wine-look-changer-win4wine-android-": {
+  "url": "icons/monty786-dev-winlator-wine-look-changer-win4wine-android-.png",
+  "via": "avatar",
+  "batch": "2e2f49c",
+  "note": "作者头像"
+ },
+ "moonlight-stream-moonlight-android": {
+  "url": "icons/moonlight-stream-moonlight-android.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "moreorlesssoftware-moonlight-android": {
+  "url": "icons/moreorlesssoftware-moonlight-android.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "moze30-winlator-glibc": {
+  "url": "icons/moze30-winlator-glibc.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "mrzgamingv20-cyber-ezbox": {
+  "url": "icons/mrzgamingv20-cyber-ezbox.png",
+  "via": "avatar",
+  "batch": "2e2f49c",
+  "note": "作者头像"
+ },
+ "myoldboy": {
+  "url": "icons/myoldboy.png",
+  "via": "store",
+  "batch": "6ac9b57",
+  "note": "官方商店图标"
+ },
+ "n3xox1-nxemu": {
+  "url": "icons/n3xox1-nxemu.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "nc2000": {
+  "url": "icons/nc2000.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "neost": {
+  "url": "icons/neost.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "netherstriker-x1-box-apk-1.1.4-compiled-via-izzy2lost-source-code": {
+  "url": "icons/netherstriker-x1-box-apk-1.1.4-compiled-via-izzy2lost-source-code.png",
+  "via": "ranking-site",
+  "batch": "6ac9b57",
+  "note": "the412banner 徽标站图标下载转存"
+ },
+ "nexium-switch1": {
+  "url": "icons/nexium-switch1.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "nextendonetwork-ryujinx-nextendo": {
+  "url": "icons/nextendonetwork-ryujinx-nextendo.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "nixxou-zaxnes": {
+  "url": "icons/nixxou-zaxnes.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "np2kai": {
+  "url": "icons/np2kai.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "nyushu": {
+  "url": "icons/nyushu.png",
+  "via": "site",
+  "batch": "2e2f49c",
+  "note": "官网 favicon"
+ },
+ "openmsx": {
+  "url": "icons/openmsx.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "orangefox86-hollycast": {
+  "url": "icons/orangefox86-hollycast.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "p2000t-m2000": {
+  "url": "icons/p2000t-m2000.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "palazos-winlatorcmod": {
+  "url": "icons/palazos-winlatorcmod.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "panda3ds-3ds": {
+  "url": "icons/panda3ds-3ds.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "par274-sharpemu": {
+  "url": "icons/par274-sharpemu.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "pateeerq-freedomuniterecomp": {
+  "url": "icons/pateeerq-freedomuniterecomp.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "pcsx2": {
+  "url": "icons/pcsx2.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "pcsx2-mymcpp": {
+  "url": "icons/pcsx2-mymcpp.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "picklehik3-termux-launcher": {
+  "url": "icons/picklehik3-termux-launcher.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "playden-ps5": {
+  "url": "icons/playden-ps5.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "pocket-doja": {
+  "url": "icons/pocket-doja.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "pocket2droid-android": {
+  "url": "icons/pocket2droid-android.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "popzol-heavenfall-recomp-android": {
+  "url": "icons/popzol-heavenfall-recomp-android.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "potatorecomp-underground-2": {
+  "url": "icons/potatorecomp-underground-2.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "ppsspp": {
+  "url": "icons/ppsspp.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "producdevity-gamehub": {
+  "url": "icons/producdevity-gamehub.png",
+  "via": "site",
+  "batch": "2e2f49c",
+  "note": "官网 favicon"
+ },
+ "project64-project64": {
+  "url": "icons/project64-project64.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "prospero-eden-encore": {
+  "url": "icons/prospero-eden-encore.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "prosperoeden-ps5": {
+  "url": "icons/prosperoeden-ps5.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "psx2-izzy2lost": {
+  "url": "icons/psx2-izzy2lost.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "qiin2333-moonlight-vplus": {
+  "url": "icons/qiin2333-moonlight-vplus.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "rainchus-dk64-rekongpiled": {
+  "url": "icons/rainchus-dk64-rekongpiled.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "ranggacasper-shaolinmonks-android": {
+  "url": "icons/ranggacasper-shaolinmonks-android.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "raport-redalert": {
+  "url": "icons/raport-redalert.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "rdevz-ph-fps-meter-android": {
+  "url": "icons/rdevz-ph-fps-meter-android.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "recomp-launcher": {
+  "url": "icons/recomp-launcher.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "redream-dc": {
+  "url": "icons/redream-dc.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "reikatari-storm-3ds": {
+  "url": "icons/reikatari-storm-3ds.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "renelima-nativeayn": {
+  "url": "icons/renelima-nativeayn.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "retroarch": {
+  "url": "icons/retroarch.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "retrogameworld-forgotten-sands": {
+  "url": "icons/retrogameworld-forgotten-sands.png",
+  "via": "avatar",
+  "batch": "2e2f49c",
+  "note": "作者头像"
+ },
+ "rodrig02005-emuhub-app": {
+  "url": "icons/rodrig02005-emuhub-app.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "rommapp-romm": {
+  "url": "icons/rommapp-romm.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "romsieve": {
+  "url": "icons/romsieve.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "rosalie241-rmg": {
+  "url": "icons/rosalie241-rmg.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "rpcs3": {
+  "url": "icons/rpcs3.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "ruzu-emu": {
+  "url": "icons/ruzu-emu.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "ryubing-canary": {
+  "url": "icons/ryubing-canary.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "ryubing-emulator": {
+  "url": "icons/ryubing-emulator.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "ryudeck-steamdeck": {
+  "url": "icons/ryudeck-steamdeck.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "ryujinx-benji-sc": {
+  "url": "icons/ryujinx-benji-sc.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "ryujinx-canary-ademola": {
+  "url": "icons/ryujinx-canary-ademola.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "ryujinx-official": {
+  "url": "icons/ryujinx-official.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "santiquiroz-gears-of-war-2-pc-port": {
+  "url": "icons/santiquiroz-gears-of-war-2-pc-port.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "scepsx": {
+  "url": "icons/scepsx.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "scummvm": {
+  "url": "icons/scummvm.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "shadps4-emu-shadnet": {
+  "url": "icons/shadps4-emu-shadnet.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "shadps4-emu-shadps4": {
+  "url": "icons/shadps4-emu-shadps4.png",
+  "via": "repo",
+  "batch": "6ac9b57",
+  "note": "仓库内图标（src/dist 512px）"
+ },
+ "shadps4-qtlauncher": {
+  "url": "icons/shadps4-qtlauncher.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "shanytc-snes9x": {
+  "url": "icons/shanytc-snes9x.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "shirai91-nx2android": {
+  "url": "icons/shirai91-nx2android.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "skyline-official": {
+  "url": "icons/skyline-official.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "skynetemu": {
+  "url": "icons/skynetemu.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "smarkyie-nsp-box": {
+  "url": "icons/smarkyie-nsp-box.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "snes9x-z": {
+  "url": "icons/snes9x-z.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "snes9xexplus": {
+  "url": "icons/snes9xexplus.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "sonofskywalker3-khdays-358-android": {
+  "url": "icons/sonofskywalker3-khdays-358-android.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "squalle0nhart-winlator_ludashi_plus": {
+  "url": "icons/squalle0nhart-winlator_ludashi_plus.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "srrodry-zephyr-mobile": {
+  "url": "icons/srrodry-zephyr-mobile.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "ssimco-cemu": {
+  "url": "icons/ssimco-cemu.png",
+  "via": "ranking-site",
+  "batch": "6ac9b57",
+  "note": "the412banner 徽标站图标下载转存"
+ },
+ "stella": {
+  "url": "icons/stella.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "strato-emulator": {
+  "url": "icons/strato-emulator.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "supermedo-bloodborne-pc": {
+  "url": "icons/supermedo-bloodborne-pc.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "supermodel3": {
+  "url": "icons/supermodel3.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "swap2-native": {
+  "url": "icons/swap2-native.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "tasvideos-bizhawk": {
+  "url": "icons/tasvideos-bizhawk.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "teknoparrot": {
+  "url": "icons/teknoparrot.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "termux-proot-distro": {
+  "url": "icons/termux-proot-distro.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "termux-x11": {
+  "url": "icons/termux-x11.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "teton-dev-somniel": {
+  "url": "icons/teton-dev-somniel.png",
+  "via": "legacy",
+  "batch": "1e91c21",
+  "note": "批量优化批次记录为仓库图标或 APK 提取，单张来源未留档"
+ },
+ "the412banner-star-compose": {
+  "url": "icons/the412banner-star-compose.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "tixul-ngpcraft-emulator": {
+  "url": "icons/tixul-ngpcraft-emulator.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "tlou-android": {
+  "url": "icons/tlou-android.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "torzu-emulator": {
+  "url": "icons/torzu-emulator.png",
+  "via": "avatar",
+  "batch": "73ab7e6",
+  "note": "补作者头像"
+ },
+ "touchhle": {
+  "url": "icons/touchhle.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "tovarichtch-odin": {
+  "url": "icons/tovarichtch-odin.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "triplej160-winlator-ludashi-plus": {
+  "url": "icons/triplej160-winlator-ludashi-plus.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "uncharted-android": {
+  "url": "icons/uncharted-android.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "vanfug-0107-vsrgta2": {
+  "url": "icons/vanfug-0107-vsrgta2.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "vba-m": {
+  "url": "icons/vba-m.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "vice": {
+  "url": "icons/vice.png",
+  "via": "site",
+  "batch": "2e2f49c",
+  "note": "官网 favicon"
+ },
+ "virtualjaguar": {
+  "url": "icons/virtualjaguar.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "vita3k-plus": {
+  "url": "icons/vita3k-plus.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "waterdish-2ship2harkinian-android": {
+  "url": "icons/waterdish-2ship2harkinian-android.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "waterdish-shipwright-android": {
+  "url": "icons/waterdish-shipwright-android.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "winlator-cn": {
+  "url": "icons/winlator-cn.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "winlatormaliplus": {
+  "url": "icons/winlatormaliplus.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "winlite": {
+  "url": "icons/winlite.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "wwe2k14-recomp": {
+  "url": "icons/wwe2k14-recomp.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "x-og-mobile": {
+  "url": "icons/x-og-mobile.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "xemu": {
+  "url": "icons/xemu.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "xemu-modern-gui": {
+  "url": "icons/xemu-modern-gui.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "xenia-canary-xenia-canary": {
+  "url": "icons/xenia-canary-xenia-canary.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "xenia-project-xenia": {
+  "url": "icons/xenia-project-xenia.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "xhyn-v": {
+  "url": "icons/xhyn-v.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "xinputbridge": {
+  "url": "icons/xinputbridge.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "yaba-sanshiro-2-pro": {
+  "url": "icons/yaba-sanshiro-2-pro.png",
+  "via": "legacy",
+  "batch": "08f15c5",
+  "note": "批量补全批次记录为 APK、作者头像与官网 touch-icon 混合，单张来源未留档"
+ },
+ "yifengling0-vintagepomelopro": {
+  "url": "icons/yifengling0-vintagepomelopro.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "ymir-emu-ymir": {
+  "url": "icons/ymir-emu-ymir.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "yorudev-ryland-wowforeverywhere": {
+  "url": "icons/yorudev-ryland-wowforeverywhere.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "yurnayt-yurnlator": {
+  "url": "icons/yurnayt-yurnlator.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "yuutatsubasa-free-riders-recompiled": {
+  "url": "icons/yuutatsubasa-free-riders-recompiled.png",
+  "via": "avatar",
+  "batch": "54903c5",
+  "note": "批量收录时统一取作者头像"
+ },
+ "yuzu-citrus": {
+  "url": "icons/yuzu-citrus.png",
+  "via": "repo",
+  "batch": "6ac9b57",
+  "note": "复用 Citron 项目图标（dist/citron.svg），后续补白底"
+ },
+ "zelda64recomp-zelda64recomp": {
+  "url": "icons/zelda64recomp-zelda64recomp.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "zenith-panplay": {
+  "url": "icons/zenith-panplay.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "zenith-panprobe": {
+  "url": "icons/zenith-panprobe.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "zeraps5": {
+  "url": "icons/zeraps5.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "zinexda-sonic-the-fighters-recomp": {
+  "url": "icons/zinexda-sonic-the-fighters-recomp.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "zorkats-g-diffuser": {
+  "url": "icons/zorkats-g-diffuser.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "zortos293-lichii": {
+  "url": "icons/zortos293-lichii.png",
+  "via": "avatar",
+  "batch": "08f15c5",
+  "note": "与本地作者头像图像比对一致"
+ },
+ "zwaetschge-hatintime-android": {
+  "url": "icons/zwaetschge-hatintime-android.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "zwaetschge-mewgenics-android": {
+  "url": "icons/zwaetschge-mewgenics-android.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "zwaetschge-resident-evil-2-android": {
+  "url": "icons/zwaetschge-resident-evil-2-android.png",
+  "via": "repo",
+  "batch": "8e2ab1a",
+  "note": "fetch_icons --probe 批量探测，未记录具体路径"
  }
 }
