@@ -658,7 +658,9 @@
  },
  "n1v0k-d2android-releases": {
   "url": "icons/n1v0k-d2android-releases.png",
-  "via": "apk"
+  "via": "repo",
+  "path": "source/winlator/app/src/main/res/drawable-xxxhdpi/d2_launcher_fg.webp",
+  "note": "仓库自适应图标背景+前景层合成 432px；原 APK 提取 128px 撤下"
  },
  "desm0nt-doom-port": {
   "url": "icons/desm0nt-doom-port.png",
@@ -690,7 +692,9 @@
  },
  "mildrain479-pokepark-2-wiicompiled": {
   "url": "icons/mildrain479-pokepark-2-wiicompiled.png",
-  "via": "apk"
+  "via": "repo",
+  "path": "recomp/android/res/drawable/ic_launcher_foreground.xml",
+  "note": "仓库自适应图标矢量层（前景+背景）合成 512px；原 APK 提取 100px 撤下"
  },
  "lazaer-yzy-ff13-lr-recomp": {
   "url": "icons/lazaer-yzy-ff13-lr-recomp.png",
@@ -998,7 +1002,9 @@
  },
  "mango77x-mhforever": {
   "url": "icons/mango77x-mhforever.png",
-  "via": "apk"
+  "via": "repo",
+  "path": "assets/branding/icon-512.png",
+  "note": "仓库品牌图标 512px；原 APK 提取 128px 撤下"
  },
  "noxiousgit-nitrokart3d-recomp": {
   "url": "icons/noxiousgit-nitrokart3d-recomp.png",
@@ -1139,8 +1145,7 @@
  "botchan-21-coffin-android": {
   "url": "icons/botchan-21-coffin-android.png",
   "via": "avatar",
-  "batch": "2e2f49c",
-  "note": "作者头像"
+  "note": "GitHub 作者头像 460px"
  },
  "brandon04gonzalez-p5r-android": {
   "url": "icons/brandon04gonzalez-p5r-android.png",
@@ -1909,7 +1914,7 @@
   "url": "icons/lichii-enhanced.png",
   "via": "avatar",
   "batch": "2e2f49c",
-  "note": "作者头像"
+  "note": "作者头像 GitHub 账号已 404，保留 128px 头像兜底"
  },
  "liji32-sameboy": {
   "url": "icons/liji32-sameboy.png",
@@ -1997,9 +2002,8 @@
  },
  "mastergear": {
   "url": "icons/mastergear.png",
-  "via": "site",
-  "batch": "2e2f49c",
-  "note": "官网 favicon"
+  "via": "play",
+  "note": "Play 商店展示图标 512px（经第三方页面转存）；原官网 favicon 仅 32px"
  },
  "mattias800-prosper": {
   "url": "icons/mattias800-prosper.png",
@@ -2323,8 +2327,8 @@
  "producdevity-gamehub": {
   "url": "icons/producdevity-gamehub.png",
   "via": "site",
-  "batch": "2e2f49c",
-  "note": "官网 favicon"
+  "path": "gamehub-app-icon.svg",
+  "note": "官网 app icon SVG（1024）转 512px PNG"
  },
  "project64-project64": {
   "url": "icons/project64-project64.png",
@@ -2413,8 +2417,7 @@
  "retrogameworld-forgotten-sands": {
   "url": "icons/retrogameworld-forgotten-sands.png",
   "via": "avatar",
-  "batch": "2e2f49c",
-  "note": "作者头像"
+  "note": "GitHub 作者头像 460px"
  },
  "rodrig02005-emuhub-app": {
   "url": "icons/rodrig02005-emuhub-app.png",
@@ -2712,9 +2715,9 @@
  },
  "vice": {
   "url": "icons/vice.png",
-  "via": "site",
-  "batch": "2e2f49c",
-  "note": "官网 favicon"
+  "via": "repo",
+  "path": "vice/data/common/icon_sources/VICE-256/256-_0004_C64.png",
+  "note": "VICE-Team/svn-mirror 仓库内 256px 图标；原官网 favicon 仅 32px"
  },
  "virtualjaguar": {
   "url": "icons/virtualjaguar.png",
@@ -2907,5 +2910,299 @@
   "via": "repo",
   "batch": "8e2ab1a",
   "note": "fetch_icons --probe 批量探测，未记录具体路径"
+ },
+ "aedurappa-cemubones": {
+  "url": "icons/aedurappa-cemubones.png",
+  "via": "apk",
+  "path": "res/5c.webp",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "aidencantcode-aemu": {
+  "url": "icons/aidencantcode-aemu.png",
+  "via": "apk",
+  "path": "res/5c.webp",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "aidencantcode-wwhd-android-definitive-edition": {
+  "url": "icons/aidencantcode-wwhd-android-definitive-edition.png",
+  "via": "apk",
+  "path": "res/yl.webp",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "andrlshk-bpr_nx2android": {
+  "url": "icons/andrlshk-bpr_nx2android.png",
+  "via": "apk",
+  "path": "res/drawable-nodpi-v4/icon.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "atlonxp-edenex": {
+  "url": "icons/atlonxp-edenex.png",
+  "via": "apk",
+  "path": "res/3K.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "audrey-cn-omarchy-android": {
+  "url": "icons/audrey-cn-omarchy-android.png",
+  "via": "apk",
+  "path": "res/-s.webp",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "baldfrog231-spore-mali": {
+  "url": "icons/baldfrog231-spore-mali.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher_fg.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "barusatu002-bit-tag-force-3-android": {
+  "url": "icons/barusatu002-bit-tag-force-3-android.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "batuhantrkgl-ghostty-termux-patches": {
+  "url": "icons/batuhantrkgl-ghostty-termux-patches.png",
+  "via": "apk",
+  "path": "res/Wn.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "bettercallshiv-alphalemuroid": {
+  "url": "icons/bettercallshiv-alphalemuroid.png",
+  "via": "apk",
+  "path": "res/i4.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "btr-rj-hdremixenhanced": {
+  "url": "icons/btr-rj-hdremixenhanced.png",
+  "via": "apk",
+  "path": "res/drawable-nodpi-v4/hdremix_icon.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "caos-obliquo-tboi-recomp": {
+  "url": "icons/caos-obliquo-tboi-recomp.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "chakeyy-p5r-android": {
+  "url": "icons/chakeyy-p5r-android.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher_layer.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "chosen-man-driver-driver": {
+  "url": "icons/chosen-man-driver-driver.png",
+  "via": "apk",
+  "path": "res/zv.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "cm586x-re1-remake-recomp-android": {
+  "url": "icons/cm586x-re1-remake-recomp-android.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "damisoft-ch-nes-emulator-android": {
+  "url": "icons/damisoft-ch-nes-emulator-android.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "deemo385-ppsspp-lsfg-android": {
+  "url": "icons/deemo385-ppsspp-lsfg-android.png",
+  "via": "apk",
+  "path": "gold/ic_launcher-playstore.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "devi24416g-del-winlator-cmod-by-devi": {
+  "url": "icons/devi24416g-del-winlator-cmod-by-devi.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "eendor-mystery-pi-android": {
+  "url": "icons/eendor-mystery-pi-android.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "eendor-purble-place-android-recomp": {
+  "url": "icons/eendor-purble-place-android-recomp.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "erickmendes22-uncharted-android": {
+  "url": "icons/erickmendes22-uncharted-android.png",
+  "via": "apk",
+  "path": "res/drawable-nodpi-v4/uncharted_icon_approved.webp",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "hcc35980-ai-fastfusion-recomp": {
+  "url": "icons/hcc35980-ai-fastfusion-recomp.png",
+  "via": "apk",
+  "path": "res/as.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "hm-dev3-gamz": {
+  "url": "icons/hm-dev3-gamz.png",
+  "via": "apk",
+  "path": "res/as.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "j8rody-prototype-android-cn-enhancements": {
+  "url": "icons/j8rody-prototype-android-cn-enhancements.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher_fg.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "jayroh764-jaistation-one": {
+  "url": "icons/jayroh764-jaistation-one.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "kenny-pr-emu-native": {
+  "url": "icons/kenny-pr-emu-native.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "kero990-montezuma-recomp": {
+  "url": "icons/kero990-montezuma-recomp.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "kestrellab-kestrel-android": {
+  "url": "icons/kestrellab-kestrel-android.png",
+  "via": "apk",
+  "path": "res/jZ.webp",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "kiridor123-fatal-project": {
+  "url": "icons/kiridor123-fatal-project.png",
+  "via": "apk",
+  "path": "res/o-.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "masgzy-winlator-zh": {
+  "url": "icons/masgzy-winlator-zh.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "messy-mess90-emusync": {
+  "url": "icons/messy-mess90-emusync.png",
+  "via": "apk",
+  "path": "res/Lf.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "moattic-dutyfree2000": {
+  "url": "icons/moattic-dutyfree2000.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "moattic-monkeywars": {
+  "url": "icons/moattic-monkeywars.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "mokomis-open-grimdawn-android": {
+  "url": "icons/mokomis-open-grimdawn-android.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "moonskulleu-marvel-ultimate-alliance-android": {
+  "url": "icons/moonskulleu-marvel-ultimate-alliance-android.png",
+  "via": "apk",
+  "path": "assets/resources/icons/AppIconLarge.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "nznmc-galaether": {
+  "url": "icons/nznmc-galaether.png",
+  "via": "apk",
+  "path": "res/eT.webp",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "peepums-de-dqv-recomp": {
+  "url": "icons/peepums-de-dqv-recomp.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "plazascristofher-panlith-launcher": {
+  "url": "icons/plazascristofher-panlith-launcher.png",
+  "via": "apk",
+  "path": "res/9c.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "popeyep1ay-dead-island-riptide-recompiled": {
+  "url": "icons/popeyep1ay-dead-island-riptide-recompiled.png",
+  "via": "apk",
+  "path": "assets/app_icon.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "rages4calm-breathoffiresnesrecomp": {
+  "url": "icons/rages4calm-breathoffiresnesrecomp.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/icon_foreground.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "rarevogel-graffiti": {
+  "url": "icons/rarevogel-graffiti.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "rayluansilva-ufc3-recomp": {
+  "url": "icons/rayluansilva-ufc3-recomp.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "robertjuniu-mhr-android": {
+  "url": "icons/robertjuniu-mhr-android.png",
+  "via": "apk",
+  "path": "res/drawable-nodpi-v4/icon_bg.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "sidihakim744-bot-recompdeck-mobile": {
+  "url": "icons/sidihakim744-bot-recompdeck-mobile.png",
+  "via": "apk",
+  "path": "res/as.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "spikiryze-nethersx2-turnipenchanted": {
+  "url": "icons/spikiryze-nethersx2-turnipenchanted.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "thebabyhippo303-sagas-bk-bk2-recomp-rebuilt-on-the-new-dev-stack-to-feed-the-other-ports-made-with-it": {
+  "url": "icons/thebabyhippo303-sagas-bk-bk2-recomp-rebuilt-on-the-new-dev-stack-to-feed-the-other-ports-made-with-it.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/icon.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "winlator842-winlator-": {
+  "url": "icons/winlator842-winlator-.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "wuyouxiaokang-wuyou-winlator": {
+  "url": "icons/wuyouxiaokang-wuyou-winlator.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
+ },
+ "lobanokivan11-bannerhub-nano-offline-unite": {
+  "url": "icons/lobanokivan11-bannerhub-nano-offline-unite.png",
+  "via": "apk",
+  "path": "res/mipmap-xxxhdpi/ic_launcher.png",
+  "note": "从发布包提取，人工复核通过"
  }
 }
