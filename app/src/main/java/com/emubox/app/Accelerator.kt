@@ -184,9 +184,13 @@ object Accelerator {
      * Ed25519 分离签名验证。data 为清单原始字节，sigB64 为 base64 签名。
      * 任何异常一律按验证失败处理（fail-closed）。
      */
-    internal fun verifyNodesSignature(data: ByteArray, sigB64: String): Boolean {
+    internal fun verifyNodesSignature(data: ByteArray, sigB64: String): Boolean =
+        verifyEd25519Signature(data, sigB64, MIRRORHUB_ED25519_PUBKEY_B64)
+
+    /** 通用 Ed25519 分离签名验证，供不同数据域使用各自的公钥。 */
+    internal fun verifyEd25519Signature(data: ByteArray, sigB64: String, pubKeyB64: String): Boolean {
         return try {
-            val pubRaw = java.util.Base64.getDecoder().decode(MIRRORHUB_ED25519_PUBKEY_B64)
+            val pubRaw = java.util.Base64.getDecoder().decode(pubKeyB64)
             val sig = java.util.Base64.getDecoder().decode(sigB64.trim())
             val spec = net.i2p.crypto.eddsa.spec.EdDSANamedCurveTable.getByName("Ed25519")
             val pubKey = net.i2p.crypto.eddsa.EdDSAPublicKey(

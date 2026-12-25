@@ -11,7 +11,7 @@ import android.widget.Toast
 /**
  * 反馈 / 提交收录通道。
  *
- * 走 GitHub Issue 预填 URL（零后端），并强制提供「复制反馈内容」兜底——
+ * 优先走匿名中继（FeedbackRelay）；复制、系统分享与 GitHub Issue 预填页作为兜底——
  * 国内安卓玩家大多没有 GitHub 账号，复制后发 B 站/群也一样能到。
  * 绝不把 GitHub token 打进 APK（反编译即泄露仓库写权限）。
  */
@@ -90,5 +90,23 @@ object FeedbackManager {
 
     fun toastCopied(context: Context) {
         Toast.makeText(context, appStringFor(context, SettingsManager.getAppLanguage(), R.string.feedback_copied), Toast.LENGTH_LONG).show()
+    }
+
+    fun toastSubmitted(context: Context) {
+        Toast.makeText(context, appStringFor(context, SettingsManager.getAppLanguage(), R.string.feedback_submitted), Toast.LENGTH_LONG).show()
+    }
+
+    /** 调起系统分享面板；失败时返回 false，由调用方走复制兜底。 */
+    fun shareText(context: Context, title: String, body: String): Boolean = try {
+        val send = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_SUBJECT, title)
+            putExtra(Intent.EXTRA_TEXT, "$title\n\n$body")
+        }
+        val chooser = Intent.createChooser(send, title).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        context.startActivity(chooser)
+        true
+    } catch (_: Exception) {
+        false
     }
 }
