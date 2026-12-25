@@ -368,7 +368,7 @@ private fun NewsDetailDialog(item: NewsItem, onDismiss: () -> Unit) {
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     if (item.commentCount > 0) {
-                        // 评论折叠区位（上游评论接口不开放，先显计数——审查口径：上游硬性限制）
+                        // 评论折叠区位（上游评论接口不开放，只展示计数）
                         Text(
                             appString(R.string.emu_comments) + " " + item.commentCount,
                             style = MaterialTheme.typography.labelSmall,

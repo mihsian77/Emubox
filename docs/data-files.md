@@ -38,12 +38,12 @@ CI 的 `index-check` 会在 registry 改了但索引没重建时直接失败。
 | --- | --- | --- |
 | `schema-audit.json` | `migrate_schema.py` | 分类体系证据 |
 
-两者都是核对用的中间结果，跑完看完即可，已在 `.gitignore` 里排除。
+这些文件是核对用的中间结果，跑完看完即可，已在 `.gitignore` 里排除。
 
 ## 已删除
 
 - `accelerator-nodes.json`：与 `Accelerator.BUILTIN_NODES` 硬编码内容重复，代码是权威来源
-- `icons/resolved.json`：取图流水线的中间产物，`icons/*.png` 本身才是交付物
+- `icons/resolved.json`：取图流水线的中间产物，`icons/*.png` 本身才是最终产物
 
 ## 字段命名约定
 

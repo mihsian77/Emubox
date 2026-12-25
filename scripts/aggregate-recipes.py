@@ -37,7 +37,7 @@ def norm_gpu(s):
 
     旧正则 `(Adreno\\s*TM\\s*)?\\s*(\\d{3,4})|Mali[- ]?(G\\d{2,3})` 不要求 Adreno 前缀，
     任何 3~4 位数字都会被归成 Adreno：Xclipse 940→Adreno-940、PowerVR GE8320→Adreno-8320、
-    Maleoon 910→Adreno-910、MT6833GP/SM8250 这类 SoC 名也被算进 Adreno 组（12-19 审计抓到）。
+    Maleoon 910→Adreno-910、MT6833GP/SM8250 这类 SoC 名也被算进 Adreno 组。
     现在每个厂商都要求自己的字样，SoC 名（无 GPU 关键字）返回 None 不入组。
     """
     if not s:

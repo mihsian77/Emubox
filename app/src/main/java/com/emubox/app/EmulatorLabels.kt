@@ -55,7 +55,7 @@ internal fun emulatorPlatformLabel(platform: String): String = PLATFORM_ZH[platf
     "xbox360" -> "Xbox 360"
     "dos" -> "DOS"
     "ios" -> "iOS"
-    // 以下为 2026-11-12 补齐：数据里在用、但此前落到 else 直接显示 key 的平台
+    // 数据里在用、但不在主列表里的平台
     "atari-st" -> "Atari ST"
     "atari-2600" -> "Atari 2600"
     "atari-jaguar" -> "Atari Jaguar"
