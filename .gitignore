@@ -44,6 +44,8 @@ schema-audit.json
 download-source-audit.json
 缺口清单.md
 缺口清单.csv
+项目库缺口总表.md
+项目库缺口总表.html
 .cache/
 
 # 闭源驱动实测内核：由私有仓 emubox-drivercheck 的 CI 构建，

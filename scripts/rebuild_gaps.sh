@@ -21,11 +21,13 @@ python3 scripts/gen_gap_md.py
 
 echo "[6/6] csv"
 python3 scripts/gen_gap_report.py
+OUT_DIR="${1:-${TMPDIR:-/tmp}/emubox-gaps}"
 DATE=$(date +%Y%m%d)
-mkdir -p /workspace/项目库缺口
-mv 缺口清单.csv "/workspace/项目库缺口/项目库缺口清单-${DATE}.csv"
-mv 缺口清单.md  "/workspace/项目库缺口/项目库缺口清单-${DATE}.md"
-mv 项目库缺口总表.html "/workspace/项目库缺口/项目库缺口总表-${DATE}.html" 2>/dev/null || true
+mkdir -p "$OUT_DIR"
+mv 缺口清单.csv "$OUT_DIR/项目库缺口清单-${DATE}.csv"
+mv 缺口清单.md  "$OUT_DIR/项目库缺口清单-${DATE}.md"
+mv 项目库缺口总表.md "$OUT_DIR/项目库缺口总表-${DATE}.md"
+mv 项目库缺口总表.html "$OUT_DIR/项目库缺口总表-${DATE}.html"
 
-echo "done: /workspace/项目库缺口/"
-# 产物一律搬到 /workspace，仓库根目录不留任何中间文件
+echo "done: $OUT_DIR"
+# 产物默认挪到临时目录（可用第一个参数指定别的目录），仓库根目录不留中间文件

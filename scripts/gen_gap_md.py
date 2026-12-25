@@ -95,5 +95,5 @@ for c, title, _p in G:
         gaps = "/".join(dict.fromkeys(r["gaps"]))
         out.append(f"| {i} | {r['name']} | {pl} | {r['cat']} | {fact(r)} | {gaps} |")
 
-open("/workspace/项目库缺口总表.md", "w", encoding="utf-8").write("\n".join(out) + "\n")
+open("项目库缺口总表.md", "w", encoding="utf-8").write("\n".join(out) + "\n")
 print("ok", len(rows), {c: len(v) for c, v in by.items()})

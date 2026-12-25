@@ -50,7 +50,7 @@ def is_closed(r):
 
 GROUPS = [
     ("A", "确实查不到任何一手来源", "#c0392b",
-     "仓库、官网、商店三条路都试过，全部落空。这类条目点进去没有可用链接，需要你决定去留。",
+     "仓库、官网、商店三条路都试过，全部落空。这类条目点进去没有可用链接，需要人工确认去留。",
      lambda r: is_no_source(r) and not is_closed(r)),
     ("B", "仓库地址失效（404）", "#d35400",
      "登记的仓库地址请求返回 404，可能是改名、删库或转私有。需要重新溯源或改址。",
@@ -62,7 +62,7 @@ GROUPS = [
      "Release 存在，资产只有 zip / AppImage / 桌面包。多数不是错误——不少项目本来就只发桌面版。",
      lambda r: has(r, "no_apk_anywhere_in_releases")),
     ("E", "版本记录过期", "#2874a6",
-     "库里记的版本号落后上游。纯数据刷新问题，脚本可自动修，不需要你逐条看。",
+     "库里记的版本号落后上游。纯数据刷新问题，脚本可自动修，无需逐条人工核对。",
      lambda r: has(r, "tag_stale", "tag_missing")),
     ("F", "仓库已归档（停更）", "#5d6d7e",
      "上游已 archive 或明确停止开发。不是错误，需要在库里标「停更」并留最后可用版本。",
@@ -260,7 +260,7 @@ footer{{color:var(--mute);font-size:11.5px;padding:0 34px 36px;line-height:1.6}}
     <div class="kpi"><b>{TOTAL}</b><span>库内条目</span></div>
     <div class="kpi"><b>{TOTAL - len(ROWS)}</b><span>四项齐全</span></div>
     <div class="kpi"><b>{len(ROWS)}</b><span>有缺口</span></div>
-    <div class="kpi hi"><b>{n_need}</b><span>需你拍板</span></div>
+    <div class="kpi hi"><b>{n_need}</b><span>需人工确认</span></div>
     <div class="kpi"><b>{len(by_group['H'])}</b><span>闭源非缺口</span></div>
     <div class="kpi"><b>{len(by_group['E'])}</b><span>可自动修</span></div>
   </div>
@@ -268,13 +268,13 @@ footer{{color:var(--mute);font-size:11.5px;padding:0 34px 36px;line-height:1.6}}
 </header>
 <main>
 <div class="note">
-  <b>怎么读这张表：</b>只有 <b>A</b>（查不到任何来源）和 <b>B</b>（仓库 404）两组合计 {n_need} 条是真的需要你决定去留；<b>C / D</b> 里大部分是项目本来就只发桌面版或只走 CI，属于「库里字段没表达清楚」而不是「项目有问题」；<b>E</b> 是纯数据刷新，可一次性脚本修完；<b>H</b> 是闭源项目的正常形态，只需要把 Play / 官网链接填对。
+  <b>怎么读这张表：</b>只有 <b>A</b>（查不到任何来源）和 <b>B</b>（仓库 404）两组合计 {n_need} 条需要人工确认去留；<b>C / D</b> 里大部分是项目本来就只发桌面版或只走 CI，属于「库里字段没表达清楚」而不是「项目有问题」；<b>E</b> 是纯数据刷新，可一次性脚本修完；<b>H</b> 是闭源项目的正常形态，只需要把 Play / 官网链接填对。
 </div>
 {''.join(sections)}
 <div class="appx" id="appx">
-<h2><span class="dot" style="background:#8e44ad"></span>附录 · 我查过但没收录的候选<em>5 条</em></h2>
-<p class="gd">下面这些是这轮实际探测到、但此前没进库的仓库。按你「不要私自过滤」的要求，全部摆出来，收不收由你定。</p>
-<table><thead><tr><th style="width:26%">仓库</th><th style="width:12%">平台</th><th style="width:46%">已核实的事实</th><th style="width:16%">你的决定</th></tr></thead><tbody>
+<h2><span class="dot" style="background:#8e44ad"></span>附录 · 查过但未收录的候选<em>5 条</em></h2>
+<p class="gd">下面这些是实际探测到、但未进库的仓库，全部列出不做过滤，收录与否由人工确认。</p>
+<table><thead><tr><th style="width:26%">仓库</th><th style="width:12%">平台</th><th style="width:46%">已核实的事实</th><th style="width:16%">结论</th></tr></thead><tbody>
 <tr><td class="nm"><b>ES-DE Frontend</b><div class="sub">前端 / 启动器</div></td><td class="pl"><span class="plat">多平台</span><span class="plat">Android</span></td>
 <td class="ev"><code>gitlab.com/es-de/emulationstation-de</code> ｜ GitLab ★251 ｜ 2026-11-01 仍活跃 ｜ 有 Android 构建 ｜ 主流安卓前端，库里目前没有</td>
 <td class="dc"><label><input type="checkbox"> 收录</label><label><input type="checkbox"> 不收录</label></td></tr>
@@ -295,7 +295,7 @@ footer{{color:var(--mute);font-size:11.5px;padding:0 34px 36px;line-height:1.6}}
 <footer>生成 {datetime.now().strftime('%Y-%m-%d %H:%M')} ｜ 数据：audit-report.json（逐条 HTTP 实测）｜ 不含任何登录态、Cookie、网盘链接或社区用户数据</footer>
 </body></html>"""
 
-out = "/workspace/项目库缺口总表.html"
+out = "项目库缺口总表.html"
 open(out, "w", encoding="utf-8").write(doc)
 print("wrote", out, len(doc))
 print({c: len(by_group[c]) for c, *_ in GROUPS})
