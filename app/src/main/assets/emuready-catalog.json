@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T23:28:30Z",
+ "generated_at": "2026-12-25T23:25:44Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -785,7 +785,7 @@
    "modelName": "Galaxy S26 Ultra",
    "brandName": "Samsung",
    "socName": "Snapdragon 8 Elite Gen 5",
-   "listingsCount": 44,
+   "listingsCount": 45,
    "keys": [
     "galaxys26ultra",
     "samsunggalaxys26ultra"
@@ -1507,6 +1507,17 @@
    ]
   },
   {
+   "id": "724ef024-89be-4079-a35f-3c03d4c04c60",
+   "modelName": "Pixel 9",
+   "brandName": "Google",
+   "socName": "Tensor G4",
+   "listingsCount": 16,
+   "keys": [
+    "pixel9",
+    "googlepixel9"
+   ]
+  },
+  {
    "id": "3e4ad77a-f9c3-424a-b8d6-7fc1122708dc",
    "modelName": "400",
    "brandName": "Honor",
@@ -1603,17 +1614,6 @@
    "keys": [
     "iphone13promax",
     "appleiphone13promax"
-   ]
-  },
-  {
-   "id": "724ef024-89be-4079-a35f-3c03d4c04c60",
-   "modelName": "Pixel 9",
-   "brandName": "Google",
-   "socName": "Tensor G4",
-   "listingsCount": 15,
-   "keys": [
-    "pixel9",
-    "googlepixel9"
    ]
   },
   {
@@ -3586,6 +3586,17 @@
    ]
   },
   {
+   "id": "be92b4fa-bdee-457c-a718-14627094694a",
+   "modelName": "Galaxy A12",
+   "brandName": "Samsung",
+   "socName": "Helio P35",
+   "listingsCount": 4,
+   "keys": [
+    "galaxya12",
+    "samsunggalaxya12"
+   ]
+  },
+  {
    "id": "f07b78f8-c7c4-4203-ad56-19bcdb1ea292",
    "modelName": "Galaxy S20",
    "brandName": "Samsung",
@@ -3938,6 +3949,17 @@
    ]
   },
   {
+   "id": "ea1924d5-9ea9-4689-a6e5-ef60342e9422",
+   "modelName": "Find X9 Pro",
+   "brandName": "Oppo",
+   "socName": "Dimensity 9500",
+   "listingsCount": 3,
+   "keys": [
+    "findx9pro",
+    "oppofindx9pro"
+   ]
+  },
+  {
    "id": "13a8a02e-1a6f-494b-8c8d-7964f7ed348d",
    "modelName": "Reno11",
    "brandName": "Oppo",
@@ -4034,17 +4056,6 @@
    "keys": [
     "galaxya10",
     "samsunggalaxya10"
-   ]
-  },
-  {
-   "id": "be92b4fa-bdee-457c-a718-14627094694a",
-   "modelName": "Galaxy A12",
-   "brandName": "Samsung",
-   "socName": "Helio P35",
-   "listingsCount": 3,
-   "keys": [
-    "galaxya12",
-    "samsunggalaxya12"
    ]
   },
   {
@@ -4565,17 +4576,6 @@
    ]
   },
   {
-   "id": "ea1924d5-9ea9-4689-a6e5-ef60342e9422",
-   "modelName": "Find X9 Pro",
-   "brandName": "Oppo",
-   "socName": "Dimensity 9500",
-   "listingsCount": 2,
-   "keys": [
-    "findx9pro",
-    "oppofindx9pro"
-   ]
-  },
-  {
    "id": "945682bf-85eb-4682-a000-07de074b923b",
    "modelName": "Reno10",
    "brandName": "Oppo",
@@ -4683,6 +4683,17 @@
    "keys": [
     "pocketduo",
     "retroidpocketduo"
+   ]
+  },
+  {
+   "id": "d6c94066-8e5e-4229-926e-c5347d06d04c",
+   "modelName": "A26 5G",
+   "brandName": "Samsung",
+   "socName": "Exynos 1280",
+   "listingsCount": 2,
+   "keys": [
+    "a265g",
+    "samsunga265g"
    ]
   },
   {
@@ -5002,6 +5013,17 @@
    "keys": [
     "redmipad2pro",
     "xiaomiredmipad2pro"
+   ]
+  },
+  {
+   "id": "2c5d718b-c16c-45cc-b3f2-35ede0543651",
+   "modelName": "One Pro",
+   "brandName": "ABXYLUTE",
+   "socName": "Genio 510",
+   "listingsCount": 1,
+   "keys": [
+    "onepro",
+    "abxyluteonepro"
    ]
   },
   {
@@ -5687,17 +5709,6 @@
    ]
   },
   {
-   "id": "d6c94066-8e5e-4229-926e-c5347d06d04c",
-   "modelName": "A26 5G",
-   "brandName": "Samsung",
-   "socName": "Exynos 1280",
-   "listingsCount": 1,
-   "keys": [
-    "a265g",
-    "samsunga265g"
-   ]
-  },
-  {
    "id": "cd0a2fa1-c884-48b9-8607-adf58682271e",
    "modelName": "A57",
    "brandName": "Samsung",
@@ -6135,17 +6146,6 @@
    "keys": [
     "redmiturbo4",
     "xiaomiredmiturbo4"
-   ]
-  },
-  {
-   "id": "2c5d718b-c16c-45cc-b3f2-35ede0543651",
-   "modelName": "One Pro",
-   "brandName": "ABXYLUTE",
-   "socName": "Genio 510",
-   "listingsCount": 0,
-   "keys": [
-    "onepro",
-    "abxyluteonepro"
    ]
   },
   {
@@ -9714,7 +9714,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6397,
+   "listings": 6400,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9727,7 +9727,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3447,
+   "listings": 3448,
    "description": ""
   },
   {
@@ -9766,7 +9766,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 1864,
+   "listings": 1865,
    "description": ""
   },
   {
@@ -10002,7 +10002,7 @@
    "systems": [
     "sony_playstation_2"
    ],
-   "listings": 46,
+   "listings": 47,
    "description": "ARMSX2 is a new open source emulator for the PS2, it is based on the PCSX2 emulator and aims to be the next step in PS2 emulation on Android, as well as cross platform support for iOS and other ARM Platforms."
   },
   {
