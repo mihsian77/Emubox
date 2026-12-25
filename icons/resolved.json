@@ -79,11 +79,6 @@
   "path": "app/src/main/ic_launcher-playstore.png",
   "via": "repo"
  },
- "fcharan-winlatormali": {
-  "url": "icons/fcharan-winlatormali.png",
-  "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-  "via": "repo"
- },
  "gunacharanteja-winlatormali": {
   "url": "icons/gunacharanteja-winlatormali.png",
   "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -96,11 +91,6 @@
  },
  "the412banner-bannerlator": {
   "url": "icons/the412banner-bannerlator.png",
-  "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-  "via": "repo"
- },
- "jacojayy-star": {
-  "url": "icons/jacojayy-star.png",
   "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
   "via": "repo"
  },
@@ -521,10 +511,6 @@
   "url": "icons/samsixx6-brew2droid.png",
   "via": "apk"
  },
- "winlatorbrasil-exiled-kingdoms-multiplayer": {
-  "url": "icons/winlatorbrasil-exiled-kingdoms-multiplayer.png",
-  "via": "apk"
- },
  "hitode-project-hitode": {
   "url": "icons/hitode-project-hitode.png",
   "via": "apk"
@@ -770,10 +756,6 @@
   "url": "icons/droidtop-droidtop.png",
   "via": "apk"
  },
- "darckrovert-projectjaina-imito": {
-  "url": "icons/darckrovert-projectjaina-imito.png",
-  "via": "apk"
- },
  "alexvorxx-winlator": {
   "url": "icons/alexvorxx-winlator.png",
   "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -796,5 +778,230 @@
   "url": "icons/nik2703-winlator-enhanced-input-controls.png",
   "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
   "via": "repo"
+ },
+ "myboy": {
+  "url": "icons/myboy.png",
+  "path": "google-play-store",
+  "via": "play"
+ },
+ "pizzaboy": {
+  "url": "icons/pizzaboy.png",
+  "path": "google-play-store",
+  "via": "play"
+ },
+ "myps2-ps2": {
+  "url": "icons/myps2-ps2.png",
+  "path": "google-play-store-240-upscaled",
+  "via": "play"
+ },
+ "dfdx047-minishcaphd2d": {
+  "url": "icons/dfdx047-minishcaphd2d.png",
+  "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+  "via": "repo"
+ },
+ "hhfyugct7-wd2-lite": {
+  "url": "icons/hhfyugct7-wd2-lite.png",
+  "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+  "via": "repo"
+ },
+ "pwnedbygary-mupen64plus-ae-turnip": {
+  "url": "icons/pwnedbygary-mupen64plus-ae-turnip.png",
+  "via": "repo"
+ },
+ "ttom795-fallout_android": {
+  "url": "icons/ttom795-fallout_android.png",
+  "via": "repo"
+ },
+ "notquite28-gravity-rush-recomp": {
+  "url": "icons/notquite28-gravity-rush-recomp.png",
+  "via": "repo"
+ },
+ "s7oth-new-marais-recomp-android": {
+  "url": "icons/s7oth-new-marais-recomp-android.png",
+  "via": "repo"
+ },
+ "dmillerzx-banjorecomp-android": {
+  "url": "icons/dmillerzx-banjorecomp-android.png",
+  "via": "repo"
+ },
+ "printffriendo-skyrecomp-android": {
+  "url": "icons/printffriendo-skyrecomp-android.png",
+  "via": "repo"
+ },
+ "mistermat2-ewj3d-recomp": {
+  "url": "icons/mistermat2-ewj3d-recomp.png",
+  "via": "repo"
+ },
+ "xyraport-suryaplay": {
+  "url": "icons/xyraport-suryaplay.png",
+  "via": "repo"
+ },
+ "en-nagakiro-winlator-prism": {
+  "url": "icons/en-nagakiro-winlator-prism.png",
+  "via": "repo"
+ },
+ "anderwer-torii": {
+  "url": "icons/anderwer-torii.png",
+  "via": "repo"
+ },
+ "riyadmondol2006-termux-app-re": {
+  "url": "icons/riyadmondol2006-termux-app-re.png",
+  "via": "repo"
+ },
+ "pauloubirajara-asuras-wrath-recomp": {
+  "url": "icons/pauloubirajara-asuras-wrath-recomp.png",
+  "via": "repo"
+ },
+ "santolege-thousandarmsandroid": {
+  "url": "icons/santolege-thousandarmsandroid.png",
+  "via": "repo"
+ },
+ "moralesrenzo31-dot-dantesinferno-android": {
+  "url": "icons/moralesrenzo31-dot-dantesinferno-android.png",
+  "via": "repo"
+ },
+ "skoghostz-cherry-native": {
+  "url": "icons/skoghostz-cherry-native.png",
+  "via": "repo"
+ },
+ "tarikfnaf13-omniplay-mobile": {
+  "url": "icons/tarikfnaf13-omniplay-mobile.png",
+  "via": "repo"
+ },
+ "oneplus5elite-winscaler": {
+  "url": "icons/oneplus5elite-winscaler.png",
+  "via": "repo"
+ },
+ "mikezhao0217-droid-winlator-cn": {
+  "url": "icons/mikezhao0217-droid-winlator-cn.png",
+  "via": "repo"
+ },
+ "matteo0984-easylauncher-android": {
+  "url": "icons/matteo0984-easylauncher-android.png",
+  "via": "repo"
+ },
+ "rinto02-rise-of-the-tomb-raider-android-aot": {
+  "url": "icons/rinto02-rise-of-the-tomb-raider-android-aot.png",
+  "via": "repo"
+ },
+ "081944-hardcorpsurport": {
+  "url": "icons/081944-hardcorpsurport.png",
+  "via": "repo"
+ },
+ "ald3b4r4n-zomb1": {
+  "url": "icons/ald3b4r4n-zomb1.png",
+  "via": "repo"
+ },
+ "gunacharanteja-orion": {
+  "url": "icons/gunacharanteja-orion.png",
+  "via": "repo"
+ },
+ "pravar37-yakuza-0-android-wrapper": {
+  "url": "icons/pravar37-yakuza-0-android-wrapper.png",
+  "via": "repo"
+ },
+ "succubussix-winlator-bionic-glibc": {
+  "url": "icons/succubussix-winlator-bionic-glibc.png",
+  "via": "repo"
+ },
+ "mihsian77-emubox": {
+  "url": "icons/mihsian77-emubox.png",
+  "via": "repo"
+ },
+ "emucnmod-winlator-cn": {
+  "url": "icons/emucnmod-winlator-cn.png",
+  "via": "repo"
+ },
+ "aloyshf-retrodroid": {
+  "url": "icons/aloyshf-retrodroid.png",
+  "via": "repo"
+ },
+ "customgpter-torusretrotv": {
+  "url": "icons/customgpter-torusretrotv.png",
+  "via": "repo"
+ },
+ "jsphgei-dot-moonlight-htpc": {
+  "url": "icons/jsphgei-dot-moonlight-htpc.png",
+  "via": "repo"
+ },
+ "retro-reing-np2-kai-re": {
+  "url": "icons/retro-reing-np2-kai-re.png",
+  "via": "repo"
+ },
+ "furkan00487-modern-termux-advanced": {
+  "url": "icons/furkan00487-modern-termux-advanced.png",
+  "via": "repo"
+ },
+ "drmarte-67-winlatormali": {
+  "url": "icons/drmarte-67-winlatormali.png",
+  "via": "repo"
+ },
+ "deivid22srk-mdg-emu": {
+  "url": "icons/deivid22srk-mdg-emu.png",
+  "via": "repo"
+ },
+ "rayiflashtxhaker200-dev-ray-winlator-ide-cpp": {
+  "url": "icons/rayiflashtxhaker200-dev-ray-winlator-ide-cpp.png",
+  "via": "repo"
+ },
+ "advancedappcreator-winlator-app": {
+  "url": "icons/advancedappcreator-winlator-app.png",
+  "via": "repo"
+ },
+ "oouhzj-y-emulator": {
+  "url": "icons/oouhzj-y-emulator.png",
+  "via": "repo"
+ },
+ "palazos-winlator-tuning-5-releases": {
+  "url": "icons/palazos-winlator-tuning-5-releases.png",
+  "via": "repo"
+ },
+ "tux-and-wine-winfusion": {
+  "url": "icons/tux-and-wine-winfusion.png",
+  "via": "repo"
+ },
+ "the412banner-driverlab": {
+  "url": "icons/the412banner-driverlab.png",
+  "via": "repo"
+ },
+ "tiann-idroid": {
+  "url": "icons/tiann-idroid.png",
+  "via": "apk"
+ },
+ "k1raqu-machlator": {
+  "url": "icons/k1raqu-machlator.png",
+  "via": "apk"
+ },
+ "vinterus-outlast-re": {
+  "url": "icons/vinterus-outlast-re.png",
+  "via": "apk"
+ },
+ "vinterus-flatout2-re": {
+  "url": "icons/vinterus-flatout2-re.png",
+  "via": "apk"
+ },
+ "aidencantcode-switchunative": {
+  "url": "icons/aidencantcode-switchunative.png",
+  "via": "apk"
+ },
+ "nazatric-re-port": {
+  "url": "icons/nazatric-re-port.png",
+  "via": "apk"
+ },
+ "codxbre-wow-mobile-bannerhub": {
+  "url": "icons/codxbre-wow-mobile-bannerhub.png",
+  "via": "apk"
+ },
+ "zaoo-star-csm25-mobile": {
+  "url": "icons/zaoo-star-csm25-mobile.png",
+  "via": "apk"
+ },
+ "mango77x-mhforever": {
+  "url": "icons/mango77x-mhforever.png",
+  "via": "apk"
+ },
+ "noxiousgit-nitrokart3d-recomp": {
+  "url": "icons/noxiousgit-nitrokart3d-recomp.png",
+  "via": "apk"
  }
 }

@@ -552,7 +552,7 @@
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
       "download_url": "",
       "note": "仓库已删除或转为私有（GitHub 404）",
-      "logo_url": "icons/a2redweb-nx2android-native-port.png"
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/a2redweb-nx2android-native-port.png"
     },
     {
       "id": "abdellahduere-art-psx-nova",
@@ -16960,7 +16960,7 @@
       "downloads_lifetime": 73,
       "downloads_total": 73,
       "subcategory": "pc",
-      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/darckrovert-projectjaina-imito.png"
+      "logo_url": ""
     },
     {
       "id": "daryan044-tessera-linux",
@@ -34257,7 +34257,7 @@
       "android_ready_source": "unknown",
       "subcategory": "retro-computer",
       "name_zh": "Fuse 模拟器",
-      "logo_url": "icons/fuse.png",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/fuse.png",
       "summary": "开源 ZX Spectrum 系列模拟器，覆盖 48K / 128K / +3 等机型，跨平台桌面实现。"
     },
     {
@@ -47884,7 +47884,7 @@
         "source": 0,
         "total": 8
       },
-      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/lfdevs-anland-termux.png",
+      "logo_url": "",
       "logo_source": "avatar",
       "summary": "Use Anland in Termux, including Termux native and PRoot/Chroot/LXC containers.",
       "android_ready": true,
@@ -47906,7 +47906,7 @@
       "homepage": "",
       "description": "Lichii 的增强版，内置超分与 mod 管理器。",
       "summary": "Lichii 的增强版，内置超分与 mod 管理器。",
-      "logo_url": "icons/lichii-enhanced.png",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/lichii-enhanced.png",
       "official": false,
       "source": "github",
       "kind": "emulator",
@@ -51459,7 +51459,7 @@
       "homepage": "https://fms.komkon.org/MG/",
       "description": "Sega 8 位机模拟器，覆盖 Master System、Game Gear、SG-1000 等。",
       "summary": "Sega 8 位机模拟器，覆盖 Master System、Game Gear、SG-1000 与 ColecoVision。",
-      "logo_url": "icons/mastergear.png",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/mastergear.png",
       "official": true,
       "source": "official-web",
       "kind": "emulator",
@@ -52894,7 +52894,7 @@
       "android_ready_source": "unknown",
       "subcategory": "arcade-handheld",
       "name_zh": "多平台高精度模拟器",
-      "logo_url": "",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/mednafen.png",
       "summary": "多平台高精度模拟器，覆盖 PC Engine、Virtual Boy、WonderSwan、Saturn、PS1、NES、SNES、GB/GBA 等，以准确度著称。"
     },
     {
@@ -53375,7 +53375,7 @@
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
       "download_url": "",
       "note": "仓库已删除或转为私有（GitHub 404）",
-      "logo_url": "icons/meller2-pgr4-android.png"
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/meller2-pgr4-android.png"
     },
     {
       "id": "melocafe",
@@ -57020,7 +57020,7 @@
       "repo_url": "https://play.google.com/store/apps/details?id=com.fastemulator.gba",
       "homepage": "https://play.google.com/store/apps/details?id=com.fastemulator.gba",
       "description": "Game Boy Advance 模拟器，闭源商业版。",
-      "logo_url": "",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/myboy.png",
       "official": false,
       "source": "official-play",
       "kind": "emulator",
@@ -57148,7 +57148,7 @@
       "repo_url": "https://play.google.com/store/apps/details?id=kr.co.iefriends.myps2",
       "homepage": "https://play.google.com/store/apps/details?id=kr.co.iefriends.myps2",
       "description": "PlayStation 2 模拟器，闭源，仅经 Google Play 分发。",
-      "logo_url": "",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/myps2-ps2.png",
       "official": true,
       "source": "official-play",
       "kind": "emulator",
@@ -59208,7 +59208,7 @@
       ],
       "android_ready_source": "manual",
       "subcategory": "nintendo",
-      "logo_url": "icons/nyushu.png"
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/nyushu.png"
     },
     {
       "id": "odrannnn-metroidprime2port",
@@ -63602,7 +63602,7 @@
       "repo_url": "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygba",
       "homepage": "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygba",
       "description": "Game Boy Advance 模拟器，闭源商业版。",
-      "logo_url": "",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/pizzaboy.png",
       "official": false,
       "source": "official-play",
       "kind": "emulator",
@@ -65163,7 +65163,7 @@
       "repo_url": "https://gamehub.xiaoji.com/zh-cn",
       "homepage": "https://gamehub.xiaoji.com/zh-cn",
       "description": "Android 上的 Windows 游戏启动器，闭源，仅经官网分发。",
-      "logo_url": "icons/producdevity-gamehub.png",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/producdevity-gamehub.png",
       "official": true,
       "source": "official-web",
       "kind": "emulator",
@@ -82339,7 +82339,7 @@
         "source": 0,
         "total": 1
       },
-      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/the412banner-banners-component-injector.png",
+      "logo_url": "",
       "logo_source": "avatar",
       "summary": "An external component manager for GameHub (Lite) and its variants — no root required.",
       "android_ready": true,
@@ -86214,7 +86214,7 @@
       "android_ready_source": "unknown",
       "subcategory": "retro-computer",
       "name_zh": "Commodore 64",
-      "logo_url": "icons/vice.png",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/vice.png",
       "summary": "Commodore 家用电脑模拟器，覆盖 C64、C128、VIC-20、Plus/4 与 PET。"
     },
     {
@@ -101803,7 +101803,7 @@
         "total": 1
       },
       "requires_original": true,
-      "logo_url": "icons/retrogameworld-forgotten-sands.png",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/retrogameworld-forgotten-sands.png",
       "license": "GPL-3.0",
       "download_kind": "github-release",
       "android_ready": true,
@@ -102131,7 +102131,7 @@
         "total": 1
       },
       "requires_original": true,
-      "logo_url": "icons/kiwi360.png",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/kiwi360.png",
       "license": "",
       "android_ready": true,
       "android_ready_source": "release",
@@ -110820,7 +110820,7 @@
       "download_url": "",
       "note": "",
       "subcategory": "pc",
-      "logo_url": "icons/botchan-21-coffin-android.png"
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/botchan-21-coffin-android.png"
     },
     {
       "id": "remixer-dec-mnbtool",
@@ -111218,7 +111218,7 @@
       "download_url": "",
       "note": "仓库已删除或转为私有（GitHub 404）",
       "subcategory": "linux-env",
-      "logo_url": "icons/mrzgamingv20-cyber-ezbox.png"
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/mrzgamingv20-cyber-ezbox.png"
     },
     {
       "id": "fzn0x-fastemu",
@@ -116571,7 +116571,7 @@
       "download_url": "",
       "note": "仓库已删除或转为私有（GitHub 404）",
       "subcategory": "multi",
-      "logo_url": "icons/deli5150-pocketpal.png"
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/deli5150-pocketpal.png"
     },
     {
       "id": "getfoxed224-rgf-setup",
@@ -141387,7 +141387,7 @@
       "dead_auto": true,
       "dead_reason": "仓库已删除或转为私有（GitHub 404）",
       "download_url": "",
-      "logo_url": "icons/monty786-dev-winlator-wine-look-changer-win4wine-android-.png"
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/monty786-dev-winlator-wine-look-changer-win4wine-android-.png"
     },
     {
       "id": "mrbaazzman-asphalt7-native",
@@ -149091,7 +149091,7 @@
       "platform_families": [
         "nintendo"
       ],
-      "logo_url": "icons/eden-nx2-takoroka.png",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/eden-nx2-takoroka.png",
       "latest_apk_tag": "",
       "download_kind": "gitea-release",
       "android_ready_source": "release",
@@ -150195,7 +150195,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 1810,
       "downloads_lifetime": 1810,
-      "summary": "A modernized, high-performance fork of Mupen64Plus-AE featuring custom Turnip GPU Driver integration , an overhauled Cyberpunk & Frosted Glass UI Engine , multi-pass Neon Light-Pip…"
+      "summary": "A modernized, high-performance fork of Mupen64Plus-AE featuring custom Turnip GPU Driver integration , an overhauled Cyberpunk & Frosted Glass UI Engine , multi-pass Neon Light-Pip…",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/pwnedbygary-mupen64plus-ae-turnip.png"
     },
     {
       "id": "link-248-asterwake",
@@ -150515,7 +150516,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 436842,
       "downloads_lifetime": 436842,
-      "summary": "Run unmodified iOS natively on Android, inside an ordinary app. No flashing. No root. No CPU emulation."
+      "summary": "Run unmodified iOS natively on Android, inside an ordinary app. No flashing. No root. No CPU emulation.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/tiann-idroid.png"
     },
     {
       "id": "alpersamur3-asoft-ios-android",
@@ -150894,7 +150896,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 1812,
       "downloads_lifetime": 1812,
-      "summary": "Runs native macOS games built for Apple silicon (arm64) on Android phones with Snapdragon chips, with no CPU emulation, no Wine and no virtual machine."
+      "summary": "Runs native macOS games built for Apple silicon (arm64) on Android phones with Snapdragon chips, with no CPU emulation, no Wine and no virtual machine.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/k1raqu-machlator.png"
     },
     {
       "id": "ttom795-fallout_android",
@@ -151017,7 +151020,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 5121,
       "downloads_lifetime": 5121,
-      "summary": "An unofficial \"native\" Android port of the PC versions of *Fallout: New Vegas* and *Fallout 3*."
+      "summary": "An unofficial \"native\" Android port of the PC versions of *Fallout: New Vegas* and *Fallout 3*.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/ttom795-fallout_android.png"
     },
     {
       "id": "erickmendes22-uncharted-android",
@@ -151614,7 +151618,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 1329,
       "downloads_lifetime": 1329,
-      "summary": "An unofficial Android port of Outlast (2013, Red Barrels). The Windows game (OLGame.exe, Unreal Engine 3) is statically recompiled from x86 to C and runs natively on arm64, with a…"
+      "summary": "An unofficial Android port of Outlast (2013, Red Barrels). The Windows game (OLGame.exe, Unreal Engine 3) is statically recompiled from x86 to C and runs natively on arm64, with a…",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/vinterus-outlast-re.png"
     },
     {
       "id": "zwaetschge-watch-dogs-android",
@@ -152100,7 +152105,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 1863,
       "downloads_lifetime": 1863,
-      "summary": "A native Android port of the PS Vita classic, with experimental macOS and Windows builds. Android: 30/60 fps · widescreen · higher resolution · gyro · gamepad &amp; touch"
+      "summary": "A native Android port of the PS Vita classic, with experimental macOS and Windows builds. Android: 30/60 fps · widescreen · higher resolution · gyro · gamepad &amp; touch",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/notquite28-gravity-rush-recomp.png"
     },
     {
       "id": "vinterus-flatout2-re",
@@ -152222,7 +152228,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 185,
       "downloads_lifetime": 185,
-      "summary": "A port of FlatOut 2 (2006, GOG build) to Android. The game's x86 code (`FlatOut2.exe`) is recompiled to C with the shared recompiler in `third_party/recompkit`, and a native host r…"
+      "summary": "A port of FlatOut 2 (2006, GOG build) to Android. The game's x86 code (`FlatOut2.exe`) is recompiled to C with the shared recompiler in `third_party/recompkit`, and a native host r…",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/vinterus-flatout2-re.png"
     },
     {
       "id": "s7oth-new-marais-recomp-android",
@@ -152288,7 +152295,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 428,
       "downloads_lifetime": 428,
-      "summary": "Unofficial, open-source ARM64 / Vulkan static recompilation engine for Android."
+      "summary": "Unofficial, open-source ARM64 / Vulkan static recompilation engine for Android.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/s7oth-new-marais-recomp-android.png"
     },
     {
       "id": "dmillerzx-banjorecomp-android",
@@ -152435,7 +152443,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 185,
       "downloads_lifetime": 185,
-      "summary": "Banjo: Recompiled is a project that uses N64: Recompiled to statically recompile Banjo-Kazooie into a native port with many new features, enhancements, and extensive mod support."
+      "summary": "Banjo: Recompiled is a project that uses N64: Recompiled to statically recompile Banjo-Kazooie into a native port with many new features, enhancements, and extensive mod support.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/dmillerzx-banjorecomp-android.png"
     },
     {
       "id": "printffriendo-skyrecomp-android",
@@ -152501,7 +152510,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 138,
       "downloads_lifetime": 138,
-      "summary": "Port nativo ARM64 + Vulkan para Android baseado em recompilação estática e runtime em C/Vulkan."
+      "summary": "Port nativo ARM64 + Vulkan para Android baseado em recompilação estática e runtime em C/Vulkan.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/printffriendo-skyrecomp-android.png"
     },
     {
       "id": "haha2345-dw8-recomp",
@@ -152652,7 +152662,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 15,
       "downloads_lifetime": 15,
-      "summary": "Static recompilation of Earthworm Jim 3D (Nintendo 64, USA rev 0) into a native program, built with The first target is Android (arm64)."
+      "summary": "Static recompilation of Earthworm Jim 3D (Nintendo 64, USA rev 0) into a native program, built with The first target is Android (arm64).",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/mistermat2-ewj3d-recomp.png"
     },
     {
       "id": "ekosaputro14-dnfduel-android",
@@ -153117,7 +153128,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 8393,
       "downloads_lifetime": 8393,
-      "summary": "Your Switch games on Android, natively: as fast as your device can run them, and the newest games first."
+      "summary": "Your Switch games on Android, natively: as fast as your device can run them, and the newest games first.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/aidencantcode-switchunative.png"
     },
     {
       "id": "dawoodtogoo2020-code-kirby-return-to-dreamland-android",
@@ -153531,7 +153543,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 591,
       "downloads_lifetime": 591,
-      "summary": "SuryaPlay is an Android game launcher and native port host. It is a modified fork of Banana Native and nxnative, created to bring supported games to Android with a phone-first inte…"
+      "summary": "SuryaPlay is an Android game launcher and native port host. It is a modified fork of Banana Native and nxnative, created to bring supported games to Android with a phone-first inte…",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/xyraport-suryaplay.png"
     },
     {
       "id": "nazatric-re-port",
@@ -165466,7 +165479,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 21369,
       "downloads_lifetime": 21369,
-      "summary": "A little home for a big world of Android game ports."
+      "summary": "A little home for a big world of Android game ports.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/nazatric-re-port.png"
     },
     {
       "id": "en-nagakiro-winlator-prism",
@@ -165618,7 +165632,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 569,
       "downloads_lifetime": 569,
-      "summary": "基于 Winlator-Ludashi 5.0 构建的独立开源 Android Windows 兼容层中文发行版（GPL-3.0）"
+      "summary": "基于 Winlator-Ludashi 5.0 构建的独立开源 Android Windows 兼容层中文发行版（GPL-3.0）",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/en-nagakiro-winlator-prism.png"
     },
     {
       "id": "en-nagakiro-blueglasshd",
@@ -165851,7 +165866,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 116,
       "downloads_lifetime": 116,
-      "summary": "An unofficial BannerHub v3.8.1 (Normal) build for playing World of Warcraft 3.3.5a (Warmane / Icecrown) on Android. It adds two things over stock BannerHub:"
+      "summary": "An unofficial BannerHub v3.8.1 (Normal) build for playing World of Warcraft 3.3.5a (Warmane / Icecrown) on Android. It adds two things over stock BannerHub:",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/codxbre-wow-mobile-bannerhub.png"
     },
     {
       "id": "anderwer-torii",
@@ -165973,7 +165989,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 93,
       "downloads_lifetime": 93,
-      "summary": "选一个游戏文件夹导入，点封面进游戏。容器、Wine、Box64、图形驱动，一个都不用碰。"
+      "summary": "选一个游戏文件夹导入，点封面进游戏。容器、Wine、Box64、图形驱动，一个都不用碰。",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/anderwer-torii.png"
     },
     {
       "id": "zaoo-star-csm25-mobile",
@@ -166044,7 +166061,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 211,
       "downloads_lifetime": 211,
-      "summary": "Neoficiální Android appka, která na telefonu spustí originální Czech Soccer Manager 27 nebo CSM 25.2. Na úvodní obrazovce si vybereš verzi; obě můžou být nainstalované vedle sebe."
+      "summary": "Neoficiální Android appka, která na telefonu spustí originální Czech Soccer Manager 27 nebo CSM 25.2. Na úvodní obrazovce si vybereš verzi; obě můžou být nainstalované vedle sebe.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/zaoo-star-csm25-mobile.png"
     },
     {
       "id": "bettercallshiv-alphalemuroid",
@@ -167135,7 +167153,8 @@
       "downloads_basis": "lifetime",
       "downloads_total": 1088,
       "downloads_lifetime": 1088,
-      "summary": "A fork of the Termux terminal emulator and Linux environment for Android that installs next to the official app."
+      "summary": "A fork of the Termux terminal emulator and Linux environment for Android that installs next to the official app.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/riyadmondol2006-termux-app-re.png"
     },
     {
       "id": "pauloubirajara-asuras-wrath-recomp",
@@ -167624,7 +167643,8 @@
         }
       ],
       "latest_body": "> [!WARNING]\n> ## Making it available while fixing some minor issues, feedback is appreciated\n> Also, might need to rebuild shaders\n\n> [!NOTE]\n> ### Edit 1: Apparently load times are absurdly long in windows build, looking into it\n\n> [!WARNING]\n> **Build the shader cache before playing.** Without it, the game only shows a **black screen**.\n>\n> Either:\n> - **Build it:** in the launcher, **Game data > Shaders > Build**. About 10 minutes on a PC, only once.\n> - **Or download it:** get `mantra_shaders.mshc` from this release's **Assets** and **Import** it on **Game data > Shaders** (or drop it on the launcher window). The same file works on Windows, Linux and Android.\n\n> [!WARNING]\n> Also noticed that this repo managed to reach apkvision / other .apk websites, just be aware that they can sometimes bundle something else besides the recomp, so you are on your own if anything happens\n>\n> when in doubt, always check the official github releases:\n> https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/latest\n\n---\n\n**Full Changelog**: https://github.com/PauloUbirajara/asuras-wrath-recomp/compare/v0.4.11...v0.5.0b\n\n---\n\n## Improvements\n\n### General",
-      "summary": "PC port of Asura's Wrath (`default.xex`, Title ID `43430817`) via Xbox 360 static PowerPC recompilation to C++23, rendered by the in-repo Vulkan renderer `mantra`."
+      "summary": "PC port of Asura's Wrath (`default.xex`, Title ID `43430817`) via Xbox 360 static PowerPC recompilation to C++23, rendered by the in-repo Vulkan renderer `mantra`.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/pauloubirajara-asuras-wrath-recomp.png"
     },
     {
       "id": "mango77x-mhforever",
@@ -167795,7 +167815,8 @@
         }
       ],
       "latest_body": "## New\n\n- **Advanced controls** in every game: bind what the hunter does instead of a button (Settings, Controls, Edit controls).\n  - Hunting, weapons, items, camera, village and menus each have a tab, and **every weapon** has its own bindings: \"Reload\"\n    of the Gunlance can have its own key, and you can set it up without having a Gunlance equipped.\n  - Several bindings per action, with keys, mouse buttons, the wheel or controller buttons: up to four together, by\n    pressing, holding, double tap, or on and off.\n  - They go on top of the simple bindings, so nothing changes until you bind an action. The \"Keyboard and mouse\" layout\n    fills them in for you.\n  - **On Android** the page is about touch or about a controller: an action can have a button of its own on the screen,\n    shown only while it can be used.\n- **MH: Portable 3rd HD Ver.** (`NPJB40001`), from its PSP image (`.iso`), in Japanese and with the English fan patch, on\n  Windows, Linux and Android. It has the options of the PSP version, online play and RetroAchievements, and the camera on\n  the right stick. It keeps its own saves; Import saves copies a save from the PSP version, or the other way round.",
-      "summary": "Classic Monster Hunter games on PC and Android: unofficial native ports through static recompilation."
+      "summary": "Classic Monster Hunter games on PC and Android: unofficial native ports through static recompilation.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/mango77x-mhforever.png"
     },
     {
       "id": "retrowave64-re3-recomp",
@@ -168317,7 +168338,8 @@
         }
       ],
       "latest_body": "## What's New in v1.2.0\n\n### RetroAchievements Live Sync & Offline Trophy Migration\n- **Live RetroAchievements integration (Game #11372 — *Thousand Arms*, PlayStation)** directly inside the Launcher's **Trophies** tab:\n  - Sign in with your RetroAchievements username & password (only the session token is stored locally; password is never saved).\n  - Supports **Hardcore** and **Softcore** modes, live Rich Presence, cloud unlock merge, and instant unlock submission via \ncheevos/11.6.0 protocol.\n- **Automatic Offline Trophy Migration**:\n  - Achievements earned previously in offline mode (saves/trophies.json and legacy saves/*.trophies.json files) are automatically detected and migrated to your RetroAchievements account upon sign-in (and via the manual **Migrate Offline Trophies** button), so existing players keep all earned progress.\n- **Native Android HTTPS Bridge**:\n  - Added INTERNET and ACCESS_NETWORK_STATE permissions and a thread-safe HttpURLConnection JNI bridge (MainActivity.httpPostForm -> \tapc_android_http_post) for TLS communication with \netroachievements.org.\n  - Deferred \tapc_ra_init() into SDL_main() for clean initialization on Android \u0007rm64-v8a.",
-      "summary": "Native Android ( arm64-v8a ) static recompilation port of the PlayStation 1 classic Thousand Arms (Atlus / Red Entertainment, 1998) Enhanced with OpenGL ES 3.0 PGXP rendering, Touc…"
+      "summary": "Native Android ( arm64-v8a ) static recompilation port of the PlayStation 1 classic Thousand Arms (Atlus / Red Entertainment, 1998) Enhanced with OpenGL ES 3.0 PGXP rendering, Touc…",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/santolege-thousandarmsandroid.png"
     },
     {
       "id": "moralesrenzo31-dot-dantesinferno-android",
@@ -168394,7 +168416,8 @@
         }
       ],
       "latest_body": "## Dante's Inferno — Native Android ARM64 Port (`v1.0.28`)\n\n> **⚠️ IMPORTANT / IMPORTANTE / ВАЖНО**\n> This release contains **ONLY the Android Launcher & native runtime APK** (`dantes_inferno_arm64.apk`, 16 KB page-aligned for Android 15).\n> **No copyrighted game files are included** — you must provide your own legal Xbox 360 backup (`.iso` or extracted folder with `default.xex`) separately.\n\n---\n\n### 🇺🇸 English\n- **Adreno TBDR GPU Performance (`VkCmdBatcher` v2 + HW GPU Timestamps):**\n  - Coalesces split `VkRenderPass` chains across mid-pass compute bindings and resident texture uploads (`LoadTextureDataFromResidentMemoryImpl`) with strict `ImageView`/`Framebuffer`/`DescriptorSet` hazard tracking to cut GMEM tile flushes and stabilize FPS.\n  - Adds non-blocking hardware GPU frame profiling (`VK_QUERY_TYPE_TIMESTAMP`) plus edge-to-edge fullscreen rendering (`present_safe_area = 100`).\n- **Native ARM64 Audio DSP (`RwAudioCore Dac`):**\n  - Accelerates all 12 hot PowerPC software DSP kernels (PCM16/F32 channel mixers + Chamberlin SVF filters) with native AArch64 FMA fast paths, paired with `audio_maxqframes = 48` (~256 ms reserve) and OpenSL ES `512`-frame playback.",
-      "summary": "A native Android (ARM64-v8a) static recompilation port of Dante's Inferno (Xbox 360), powered by the ReXGlue SDK, SDL3, Vulkan, and optional AdrenoTools/Turnip custom drivers."
+      "summary": "A native Android (ARM64-v8a) static recompilation port of Dante's Inferno (Xbox 360), powered by the ReXGlue SDK, SDL3, Vulkan, and optional AdrenoTools/Turnip custom drivers.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/moralesrenzo31-dot-dantesinferno-android.png"
     },
     {
       "id": "sindufha-dmc-android",
@@ -168815,7 +168838,8 @@
         }
       ],
       "latest_body": "## What's new in 2.1\n\n### Story Mode HUD\n\n- On widescreen displays, driver portraits, their frames and Wumpa Fruit counters now line up with the sides of the screen. Lap numbers and the checkered flag move together.\n- The item slot and its quantity now sit to the left of the lap counter in widescreen Story races. Tap the slot in its new position to use an item. Cup races and the original 3:2 layout keep their previous positions.\n- The mission dialogue confirmation button and its touch area now follow the right edge.\n- Fixed clipping of the minimap in the original 3:2 view.\n\n### HD graphics\n\n- The renderer now checks that a replacement driver model has its matching texture before drawing it. This prevents incorrect colors when the texture is missing.\n- Improved how the game selects matching textures for mission interfaces and materials. The available replacements depend on the installed pack.\n\n### Widescreen and rendering\n\n- Fixed stretched clouds and panoramic backgrounds. Widescreen now reveals more scenery at the sides while keeping the original proportions.\n- Preserved the original sunbeams, lens flares and camera-dependent lighting.\n\n### Race starts",
-      "summary": "Native Android ARM64 static recompilation of Nitro Kart 3D. The portable Windows x64 Builder generates and signs the APK locally from your compatible IPA."
+      "summary": "Native Android ARM64 static recompilation of Nitro Kart 3D. The portable Windows x64 Builder generates and signs the APK locally from your compatible IPA.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/noxiousgit-nitrokart3d-recomp.png"
     },
     {
       "id": "robertjuniu-mhr-android",
@@ -170111,7 +170135,8 @@
         }
       ],
       "latest_body": "Cherry Native 1.2.0, build 352. **New Switch 2 engine (Asterwake 1.3.4)**, Peanuts Native 0.2.2.1 on the Switch 1 side, mods and cheats that reach the game, 23 more game profiles, and many fixes from your reports.\n\nUpdate type: critical\n\n## What 352 fixes\n\n- **The Legend of Zelda: Ocarina of Time (Switch 2):** Link, grass and many objects were invisible on 350 and 351. Prepare skipped the game's model shader file without saying so (it unpacks to 320 MB; files over 256 MB were read wrong). All of its 51,741 shaders are found again.\n- **ELDEN RING (Switch 2):** the *Game output* and *3D scene* options could turn the picture dark, black or striped. They only work in docked mode, so the game now **always runs docked** and its handheld option is gone. If it is too heavy, lower the 3D scene to 50%.\n- **Updates:** new switch *Check for updates automatically* (Settings › App › Updates, on by default), and small fixes are now offered to everyone who did not choose the Stable channel.",
-      "summary": "Nintendo Switch 1 and Switch 2 games, from dumps of your own console, running natively on Android."
+      "summary": "Nintendo Switch 1 and Switch 2 games, from dumps of your own console, running natively on Android.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/skoghostz-cherry-native.png"
     },
     {
       "id": "kenny-pr-emu-native",
@@ -170819,7 +170844,8 @@
         }
       ],
       "latest_body": "## OmniPlay Mobil 1.2.0 — PSP, Nintendo DS ve 3DS\n\n- **Nintendo DS** (melonDS DS): alt ekrana parmağınla dokunursun. Bütün cihazlarda.\n- **PSP** (PPSSPP): ARM telefon ve TV kutularında; sistem dosyaları uygulamanın içinde, internet gerekmez.\n- **Nintendo 3DS** (Citra): **64 bit** ve OpenGL ES 3.2 destekli güçlü telefonlarda (ucuz TV çubukları yetmez).\n- PSP ve 3DS ekran kartıyla çizilir; uygulama artık telefonun desteklediği en yeni OpenGL ES sürümünü kullanıyor (eski TV çubukları ES 2.0 ile çalışmaya devam ediyor).\n\n**Kurulum:** `OmniPlay-Mobil-1.2.0.apk` — 1.1.x'in üstüne güncelleme olarak kurulur, oyunların kalır. Yeni çekirdekler yüzünden APK 62 MB oldu.\n\nOmniPlay oyun içermez. Yalnızca sahibi olduğun oyunların yedeklerini kullan.\n\n---\n**EN:** Nintendo DS (touch with your finger), PSP (ARM devices, system files bundled) and Nintendo 3DS (64-bit phones with OpenGL ES 3.2). Installs over 1.1.x and keeps your games.\n",
-      "summary": "1.0.0'dan itibaren OmniPlay Mobil, OmniPlay masaüstüyle aynı C++ koduyla yapılıyor (SDL3, OpenGL ES 3.0, Kotlin, NDK). Kaynak kod: tarikfnaf13/omniplay → `android/` ve `src/`."
+      "summary": "1.0.0'dan itibaren OmniPlay Mobil, OmniPlay masaüstüyle aynı C++ koduyla yapılıyor (SDL3, OpenGL ES 3.0, Kotlin, NDK). Kaynak kod: tarikfnaf13/omniplay → `android/` ve `src/`.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/tarikfnaf13-omniplay-mobile.png"
     },
     {
       "id": "oneplus5elite-winscaler",
@@ -170947,7 +170973,8 @@
         }
       ],
       "latest_body": "## Что добавлено\n\n- **Драйверы Clarust Turnip** (`OnePlus5Elite/Turnip-Clarust`) — новый встроенный источник и репозиторий в Adrenotools. Доступны пять отдельных zip-вариантов: A7xx, A7xx-OneUI, A8xx, A8xx-Patched и Unified. Файлы драйверов не входят в APK, а скачиваются при выборе.\n- **AVX2 по умолчанию** в новых контейнерах: Box64 0.4.5 с dynarec и `BOX64_AVX=2`. Явно заданные значения контейнера, ярлыка или пресета не перезаписываются.\n- **Постоянные кэши**: DXVK state/VKD3D/Mesa shader cache, Box64 DynaCache и FEX JIT cache сохраняются между запусками в `<files>/imagefs/home/xuser/.cache`. Включены по умолчанию, при выходе не удаляются; очистка — вручную через «Очистить кэш» в настройках контейнера/StorageInfo.\n- **Режим производительности** в быстром меню игры: ADPF `PerformanceHintManager` (Android 12+) и Game Mode API. По умолчанию включён, root не требуется. Отдельный `sustainedPerfMode` остаётся выключенным.\n- **Разрешения экрана**: пресеты сгруппированы по соотношению сторон и расширены.\n- **Диагностика старта**: первые десять минут сессии раз в 5 секунд пишут fps, загрузку CPU, частоты и температуру в `stdout.log`, без обращения к сети.",
-      "summary": "Windows games and apps on Android — Wine + Box64 / FEXCore. Clean interface, automatic Adreno / Mali setup, package-name variants."
+      "summary": "Windows games and apps on Android — Wine + Box64 / FEXCore. Clean interface, automatic Adreno / Mali setup, package-name variants.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/oneplus5elite-winscaler.png"
     },
     {
       "id": "winlator842-winlator-",
@@ -171073,7 +171100,8 @@
         }
       ],
       "latest_body": "# Winlator CN v11.2-zh.1\n\n基于官方 Winlator 11.2（winlator-app main @ ecd5ab29, 2026-11-14）的简体中文增强构建。\n\n## 中文增强\n\n- 开箱即用中文：内置文泉驿微米黑字体，自动字体替换 + GBK(936) 代码页\n- 简体中文应用界面 + Wine 界面本地化（系统语言为中文时自动生效）\n- 修复旧容器升级时的注册表损坏问题（自动修复）\n- 稳定性：guest 启动失败/输出不再静默，问题可通过 logcat 诊断\n\n## 安装说明\n\n- 需要 Android 8.0+，arm64-v8a 设备\n- **包名为 com.winlator，与官方版不能共存**\n- 首次启动解压系统文件约 1-2 分钟，中文自动生效\n- 本包内置文泉驿微米黑（开源字体）。如需宋体/微软雅黑：\n  从你自己的 Windows 电脑 C:\\Windows\\Fonts 拷贝\n  simsun.ttc / simhei.ttf / msyh.ttc 等到容器 C:\\windows\\Fonts 即可\n  （仅限个人使用，这些字体不可再分发）\n\n## 已知限制\n\n- 切换到全屏时部分老游戏可能闪退（显示模式切换在部分 GPU 上不稳定）：\n  可尝试将容器\"屏幕分辨率\"设置为游戏原生分辨率规避\n\n## 致谢\n\n- [brunodev85/winlator](https://github.com/brunodev85/winlator) 原项目（LGPL-2.1）\n- Wine、Box64、DXVK、Mesa、文泉驿等上游项目\n",
-      "summary": "基于 brunodev85/winlator（官方 Winlator）的简体中文增强构建： 开箱即用的中文支持——内置中文字体、自动字体替换与 GBK(936) 代码页设置， 中文应用不再乱码，Wine 界面本地化为简体中文。"
+      "summary": "基于 brunodev85/winlator（官方 Winlator）的简体中文增强构建： 开箱即用的中文支持——内置中文字体、自动字体替换与 GBK(936) 代码页设置， 中文应用不再乱码，Wine 界面本地化为简体中文。",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/mikezhao0217-droid-winlator-cn.png"
     },
     {
       "id": "wuyouxiaokang-wuyou-winlator",
@@ -171258,7 +171286,8 @@
         }
       ],
       "latest_body": "EasyLauncher Android v2.1:\n- Auto-set Completed status on 100% RetroAchievements (preserving manual overrides)\n- Batch translation for RetroAchievements trophy list\n- Align metadata scraper priority to Windows Desktop (ScreenScraper -> IGDB -> LaunchBox)\n- Keep local status, play count & play time on Windows ZIP import",
-      "summary": "EasyLauncher Android Open Source Retro Game &amp; Emulator Frontend for Android (Kotlin / Jetpack Compose) English · 🇮🇹 Italiano"
+      "summary": "EasyLauncher Android Open Source Retro Game &amp; Emulator Frontend for Android (Kotlin / Jetpack Compose) English · 🇮🇹 Italiano",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/matteo0984-easylauncher-android.png"
     },
     {
       "id": "aidencantcode-deckos-andorid",
@@ -171626,7 +171655,8 @@
         }
       ],
       "latest_body": "# Rise of the Tomb Raider Android — Native AOT Port v0.2.0\n\nBig clarity and smoothness update. Still an early port — performance is scene-dependent, so please read Known issues before installing.\n\nUnofficial fan project. Not affiliated with or endorsed by Square Enix, Crystal Dynamics, Eidos Montréal or Nixxes. *Rise of the Tomb Raider*, *Tomb Raider* and *Lara Croft* are trademarks of their respective owners. Launcher/icon artwork is AI-generated fan art, not official game art. **No game files are included** — bring your own legally owned PC copy.\n\n## What this is\n\n- Native Android ARM64 AOT Port of Rise of the Tomb Raider PC (Steam, DirectX 11). No Wine, no emulator.\n- **On-device precompiled AOT only:** at first launch the app precompiles code from *your own* copy of the game on your phone, then locks. No JIT during gameplay. No precompiled game code is distributed.\n- Snow/ice launcher with a single Start, launcher gamepad navigation, and native dynamic touch controls. Touch stays on and is hidden only for a real external gamepad.\n- Saves in private app storage (`data/data`). **Uninstalling deletes new private saves** — back up first if your device allows it.\n\n## New in v0.2.0",
-      "summary": "Player Wiki: https://github.com/Rinto02/rise-of-the-tomb-raider-android-aot/wiki · Latest release: v0.2.0 (Native AOT Port, Win-FG x2, SGSR1/FSR1)"
+      "summary": "Player Wiki: https://github.com/Rinto02/rise-of-the-tomb-raider-android-aot/wiki · Latest release: v0.2.0 (Native AOT Port, Win-FG x2, SGSR1/FSR1)",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/rinto02-rise-of-the-tomb-raider-android-aot.png"
     },
     {
       "id": "mokomis-open-grimdawn-android",
@@ -171808,7 +171838,8 @@
         }
       ],
       "latest_body": "## Hard Corps: Uprising Android Port v0.1.0\n\n首个公开测试版（ARM64 / 原生实时 Vulkan 后端），崛起模式已实机通关。\n\n### 主要特性\n- **原生实时 Vulkan 渲染**：支持全关卡运行、模板遮罩、深度测试与 Resolve、LRU 纹理槽回收、点图元绘制，以及缺失法线/UV/顶点色的通用默认值补齐。\n- **暂停菜单**（Back / Menu 打开）：帧率与性能面板、场景分辨率（原有 / 720p / 900p / 1080p）、角色与界面平滑、节能渲染、ABXY 布局互换、四档震动反馈、中文成就列表、单次运行金手指。\n- **角色切换与双屏支持**：单人关卡内支持 5 名角色实时切换（含 7 套配色与全角色语音预加载），手柄 **Select** 键可直接循环切换；兼容双屏设备独立副屏面板。\n- **手柄兼容**：过滤内置指纹传感器等非手柄设备（如 `gf_input`），避免抢占 1P 槽位。\n- **局域网双机联机（实验性）**：复用原版在线大厅与会话协议支持局域网建房与搜房。\n\n### 使用说明\n本发布包**不包含**任何游戏数据。请自备正版 Xbox 360 游戏本体与 DLC，放置于机身存储 `Games/HardCorpsUprising/` 目录（详见 README），安装 APK 并授予“所有文件访问”权限后即可运行。\n\n### 校验信息\n- 文件：`HardCorpsUprising-Android-v0.1.0.apk`（23.57 MB，ARM64）\n- SHA-256：`B2274128B2E492D48938139E45ED0ED0C6AB44793A26B2960F631D07CC81A923`\n",
-      "summary": "本项目将 Xbox 360 版《Hard Corps: Uprising》静态重编译为 Android ARM64 原生应用，采用 D3D 调用接管 + 原生实时 Vulkan 渲染后端（GPU 插件仅保留同步协议处理，不运行双套绘制）。"
+      "summary": "本项目将 Xbox 360 版《Hard Corps: Uprising》静态重编译为 Android ARM64 原生应用，采用 D3D 调用接管 + 原生实时 Vulkan 渲染后端（GPU 插件仅保留同步协议处理，不运行双套绘制）。",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/081944-hardcorpsurport.png"
     },
     {
       "id": "noxiousgit-sporecreatures-recomp",
@@ -173647,7 +173678,8 @@
         }
       ],
       "latest_body": "## Zomb1 1.0.7\n\n- Corrige o erro \"Fatal error in GC — Collecting from unknown thread\" ao abrir o jogo com os cheats ligados. A DLL de cheats agora espera o Unity terminar de iniciar antes de agir.\n\nInstale por cima da versão anterior: o jogo importado e o progresso são mantidos.\n",
-      "summary": "Shred Dead no Android , a partir da sua cópia do jogo para Windows. Launcher em Kotlin + Compose sobre Wine + Box64 (Winlator), com painel de cheats."
+      "summary": "Shred Dead no Android , a partir da sua cópia do jogo para Windows. Launcher em Kotlin + Compose sobre Wine + Box64 (Winlator), com painel de cheats.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/ald3b4r4n-zomb1.png"
     },
     {
       "id": "gunacharanteja-orion",
@@ -173791,7 +173823,8 @@
         "pc"
       ],
       "subcategory": "winlator",
-      "summary": "Steam, Epic Games & GOG support. Sign in directly to browse, download, and launch your owned games, with cloud saves, save backups, achievements, trailers, and offline play."
+      "summary": "Steam, Epic Games & GOG support. Sign in directly to browse, download, and launch your owned games, with cloud saves, save backups, achievements, trailers, and offline play.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/gunacharanteja-orion.png"
     },
     {
       "id": "pravar37-yakuza-0-android-wrapper",
@@ -173868,7 +173901,8 @@
         "pc"
       ],
       "subcategory": "winlator",
-      "summary": "Yakuza 0 Wrapper is an Android launcher for running Yakuza 0 on phones. It is built on Winlator and packs the settings, controls, and presets that Yakuza 0 needs."
+      "summary": "Yakuza 0 Wrapper is an Android launcher for running Yakuza 0 on phones. It is built on Winlator and packs the settings, controls, and presets that Yakuza 0 needs.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/pravar37-yakuza-0-android-wrapper.png"
     },
     {
       "id": "sweard-banananative",
@@ -175598,7 +175632,8 @@
         "pc"
       ],
       "subcategory": "winlator",
-      "summary": "Winlator is an Android application that lets you to run Windows (x86_64) applications with Wine and Box86/Box64."
+      "summary": "Winlator is an Android application that lets you to run Windows (x86_64) applications with Wine and Box86/Box64.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/succubussix-winlator-bionic-glibc.png"
     },
     {
       "id": "mihsian77-emubox",
@@ -175715,7 +175750,8 @@
       "android_ready_source": "release",
       "platform_families": [],
       "subcategory": "frontend",
-      "summary": "安卓 Windows 模拟环境的驱动、组件与运行库下载管理器。完整中文界面、国内下载加速、按设备自动匹配。"
+      "summary": "安卓 Windows 模拟环境的驱动、组件与运行库下载管理器。完整中文界面、国内下载加速、按设备自动匹配。",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/mihsian77-emubox.png"
     },
     {
       "id": "emucnmod-winlator-cn",
@@ -175846,7 +175882,8 @@
         "pc"
       ],
       "subcategory": "winlator",
-      "summary": "Winlator is an Android application that lets you to run Windows (x86_64) applications with Wine and Box86/Box64."
+      "summary": "Winlator is an Android application that lets you to run Windows (x86_64) applications with Wine and Box86/Box64.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/emucnmod-winlator-cn.png"
     },
     {
       "id": "nznmc-galaether",
@@ -176358,7 +176395,8 @@
       "android_ready_source": "release",
       "platform_families": [],
       "subcategory": "frontend",
-      "summary": "An all-in-one libretro frontend for Android. One APK, fourteen systems, no in-app core downloads: every emulator core ships inside the app and is updated together with the app."
+      "summary": "An all-in-one libretro frontend for Android. One APK, fourteen systems, no in-app core downloads: every emulator core ships inside the app and is updated together with the app.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/aloyshf-retrodroid.png"
     },
     {
       "id": "netherfiles-revelations2android",
@@ -177188,7 +177226,8 @@
       "android_ready_source": "release",
       "platform_families": [],
       "subcategory": "multi",
-      "summary": "Torus Retro TV turns an Android TV or Google TV into one home for eleven classic systems: NES, Super NES, Mega Drive (and Master System and Game Gear), Game Boy, Game Boy Color, Ga…"
+      "summary": "Torus Retro TV turns an Android TV or Google TV into one home for eleven classic systems: NES, Super NES, Mega Drive (and Master System and Game Gear), Game Boy, Game Boy Color, Ga…",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/customgpter-torusretrotv.png"
     },
     {
       "id": "jsphgei-dot-moonlight-htpc",
@@ -177332,7 +177371,8 @@
         "pc"
       ],
       "subcategory": "tool",
-      "summary": "A fork of Moonlight for Android for streaming an emulator's screens to a phone from the HTPC suite, with its Sunshine fork."
+      "summary": "A fork of Moonlight for Android for streaming an emulator's screens to a phone from the HTPC suite, with its Sunshine fork.",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/jsphgei-dot-moonlight-htpc.png"
     },
     {
       "id": "binamar-voltswf-android-architect",
@@ -178267,7 +178307,8 @@
       "platform_families": [
         "retro-computer"
       ],
-      "subcategory": "retro-computer"
+      "subcategory": "retro-computer",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/retro-reing-np2-kai-re.png"
     },
     {
       "id": "smlghtr-termos-android",
@@ -179234,7 +179275,8 @@
       "download_kind": "github-release",
       "android_ready_source": "unknown",
       "platform_families": [],
-      "subcategory": "terminal-app"
+      "subcategory": "terminal-app",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/furkan00487-modern-termux-advanced.png"
     },
     {
       "id": "skynetigor-winlator-skynet-components",
@@ -179558,7 +179600,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator"
+      "subcategory": "winlator",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/drmarte-67-winlatormali.png"
     },
     {
       "id": "masgzy-winlator-zh",
@@ -179904,7 +179947,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "other-container"
+      "subcategory": "other-container",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/deivid22srk-mdg-emu.png"
     },
     {
       "id": "rayiflashtxhaker200-dev-ray-winlator-ide-cpp",
@@ -180006,7 +180050,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "tool"
+      "subcategory": "tool",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/rayiflashtxhaker200-dev-ray-winlator-ide-cpp.png"
     },
     {
       "id": "advancedappcreator-winlator-app",
@@ -180116,7 +180161,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator"
+      "subcategory": "winlator",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/advancedappcreator-winlator-app.png"
     },
     {
       "id": "tanzir71-khela",
@@ -180242,7 +180288,8 @@
       "download_kind": "github-release",
       "android_ready_source": "unknown",
       "platform_families": [],
-      "subcategory": "multi"
+      "subcategory": "multi",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/oouhzj-y-emulator.png"
     },
     {
       "id": "jayroh764-jaistation-one",
@@ -180733,7 +180780,8 @@
       "platform_families": [
         "nintendo"
       ],
-      "subcategory": "nintendo"
+      "subcategory": "nintendo",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/dfdx047-minishcaphd2d.png"
     },
     {
       "id": "joshhiie25-omnideck",
@@ -181761,7 +181809,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator"
+      "subcategory": "winlator",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/palazos-winlator-tuning-5-releases.png"
     },
     {
       "id": "slushiimusic-azahar-thor-framegen",
@@ -182525,7 +182574,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator"
+      "subcategory": "winlator",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/tux-and-wine-winfusion.png"
     },
     {
       "id": "the412banner-driverlab",
@@ -182666,7 +182716,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "tool"
+      "subcategory": "tool",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/the412banner-driverlab.png"
     },
     {
       "id": "kryvanta-lunixis",
@@ -184550,7 +184601,8 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator"
+      "subcategory": "winlator",
+      "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/hhfyugct7-wd2-lite.png"
     },
     {
       "id": "jsn01000111-pocketpcgaming",
