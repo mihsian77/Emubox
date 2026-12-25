@@ -156,11 +156,11 @@ jobs:
       - name: 计算预发布版本号
         id: ver
         run: |
-          # 版本号由 gradle 里的基线派生（1.4.0-pre → v1.4.0-pre），只用于 Actions 产物命名；
+          # 版本号由 gradle 里的基线派生（1.4.2-pre → v1.4.2-pre），只用于 Actions 产物命名；
           # 对外预发布走独立仓 Emubox-releases（version.json + UpdateManager），主仓只出 tag 前的校验包。
           # 构建序号只进 versionName，不进 tag —— 发布列表里不会堆出一串 pre.1 / pre.2 / pre.77。
           BASE=$(grep -oP '"\K[0-9]+\.[0-9]+\.[0-9]+(?=-pre")' app/build.gradle.kts | head -1)
-          BASE=${BASE:-1.4.0}
+          BASE=${BASE:-1.4.2}
           IFS=. read -r MAJ MIN PATCH <<< "$BASE"
           # 末段 build 留 0–899 给预发布，999 留给正式版，保证同版本号下正式版包能覆盖预发布包装的那个
           BUILD=$(( GITHUB_RUN_NUMBER % 900 + 1 ))
