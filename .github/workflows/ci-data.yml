@@ -13,6 +13,8 @@ on:
       - 'bench-data/**'
       - 'catalog/**'
       - 'app/src/main/assets/**/*.json'
+      - 'icons/**'
+      - 'scripts/check-icon-quality.py'
   pull_request:
     branches: [main]
     paths:
@@ -21,6 +23,8 @@ on:
       - 'bench-data/**'
       - 'catalog/**'
       - 'app/src/main/assets/**/*.json'
+      - 'icons/**'
+      - 'scripts/check-icon-quality.py'
 
 jobs:
   registry-check:
@@ -91,3 +95,11 @@ jobs:
           python3 scripts/build_source_profiles.py
           git diff --exit-code app/src/main/assets/source-profiles.json \
             || (echo "::error::source-profiles.json 与注册表不同步，本地跑 python3 scripts/build_source_profiles.py" && exit 1)
+
+  icon-check:
+    name: 图标质量与来源报告
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 检查图标与来源记录并输出质量报告
+        run: python3 scripts/check-icon-quality.py

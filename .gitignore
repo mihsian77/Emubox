@@ -58,3 +58,6 @@ data/source-readme/
 
 # 抓取原始中间件：只留加工后的数据，原始榜单不进仓库
 bench-data/*_raw.json
+
+# 图标抽取暂存区（人工复核用，可重建）
+icons/_staging/

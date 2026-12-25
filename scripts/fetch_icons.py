@@ -18,7 +18,7 @@
     python3 scripts/fetch_icons.py --apk --limit 20
     python3 scripts/fetch_icons.py --sheet
 """
-import argparse, json, os, re, struct, sys, urllib.error, urllib.request, zlib
+import argparse, io, json, os, re, struct, sys, urllib.error, urllib.request, zlib
 from concurrent.futures import ThreadPoolExecutor
 from jsonio import save
 
@@ -26,6 +26,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REGISTRY = os.path.join(ROOT, "data/emulator-registry.json")
 ICON_DIR = os.path.join(ROOT, "icons")
 RESULT = os.path.join(ROOT, "icons", "resolved.json")
+STAGE_DIR = os.path.join(ICON_DIR, "_staging")
+STAGE_LOG = os.path.join(STAGE_DIR, "results.json")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 # ghfast.top 2026-11 起对 release 资产返回空；换成实测可用的 gh-proxy
 PROXY = "https://gh-proxy.com/"
@@ -44,7 +46,7 @@ CANDIDATE_PATHS = [
 ]
 
 
-def http(url, start=None, end=None, timeout=20, method=None):
+def http(url, start=None, end=None, timeout=30, method=None):
     h = dict(UA)
     if start is not None:
         h["Range"] = f"bytes={start}-{end if end is not None else ''}"
@@ -117,21 +119,51 @@ def _png_size(blob):
     return struct.unpack(">II", blob[16:24])
 
 
+def _image_size(head):
+    """从条目头部读 PNG / WebP 尺寸（无 PIL 依赖，供快速筛选）。"""
+    size = _png_size(head)
+    if size:
+        return size
+    if len(head) >= 30 and head[:4] == b"RIFF" and head[8:12] == b"WEBP":
+        chunk = head[12:16]
+        try:
+            if chunk == b"VP8X" and len(head) >= 30:
+                w = 1 + int.from_bytes(head[24:27], "little")
+                h = 1 + int.from_bytes(head[27:30], "little")
+                return w, h
+            if chunk == b"VP8 " and len(head) >= 30 and head[23:26] == b"\x9d\x01\x2a":
+                w = int.from_bytes(head[26:28], "little") & 0x3fff
+                h = int.from_bytes(head[28:30], "little") & 0x3fff
+                return w, h
+            if chunk == b"VP8L" and len(head) >= 25 and head[20] == 0x2f:
+                b = int.from_bytes(head[21:25], "little")
+                return (b & 0x3fff) + 1, ((b >> 14) & 0x3fff) + 1
+        except Exception:
+            return None
+    return None
+
+
 def pick_launcher(url, entries):
-    """先按标准名取；混淆包按几何特征猜（3~60KB、正方形、96~512px）。"""
-    named = [e for e in entries if re.search(r"(ic_launcher|app_?icon|launcher)\.png$", e["name"], re.I)]
+    """先按标准名取（含 ic_launcher_round.webp 等变体）；混淆包按几何特征猜。"""
+    named = [e for e in entries
+             if re.search(r"(?:^|/)(ic_launcher|app_?icon|ic_?app|launcher|applogo)[^/]*\.(png|webp)$",
+                          e["name"], re.I)]
     if named:
-        named.sort(key=lambda e: -e["usize"])
-        return named[0]
-    pool = [e for e in entries if e["name"].lower().endswith(".png") and 3000 <= e["usize"] <= 60000]
+        clean = [e for e in named
+                 if not re.search(r"foreground|background|monochrome|adaptive|round", e["name"], re.I)]
+        pool = clean or named
+        pool.sort(key=lambda e: -e["usize"])
+        return pool[0]
+    pool = [e for e in entries
+            if e["name"].lower().endswith((".png", ".webp")) and 2500 <= e["usize"] <= 120000]
     pool.sort(key=lambda e: -e["usize"])
     scored = []
-    for ent in pool[:18]:
+    for ent in pool[:24]:
         try:
             head = _entry_bytes_head(url, ent)
         except Exception:
             continue
-        size = _png_size(head)
+        size = _image_size(head)
         if not size:
             continue
         w, h = size
@@ -212,17 +244,22 @@ def cmd_apk(limit, ids):
     hits = {}
 
     def work(e):
-        url = PROXY + e["latest_apk_url"]
-        try:
-            entries = _apk_entries(url)
-            ent = pick_launcher(url, entries)
-            if not ent:
-                return e["id"], "no-icon"
-            data = _entry_bytes(url, ent)
-            open(os.path.join(ICON_DIR, e["id"] + ".png"), "wb").write(data)
-            return e["id"], "ok"
-        except Exception as ex:
-            return e["id"], str(ex)[:60]
+        last = None
+        for base in (e["latest_apk_url"], PROXY + e["latest_apk_url"]):
+            try:
+                entries = _apk_entries(base)
+                ent = pick_launcher(base, entries)
+                if not ent:
+                    return e["id"], "no-icon"
+                data = _entry_bytes(base, ent)
+                png, _ = _icon_png_bytes(data, ent["name"])
+                if png is None:
+                    return e["id"], "not-image"
+                open(os.path.join(ICON_DIR, e["id"] + ".png"), "wb").write(png)
+                return e["id"], "ok"
+            except Exception as ex:
+                last = ex
+        return e["id"], str(last)[:60]
 
     with ThreadPoolExecutor(5) as pool:
         for i, (eid, st) in enumerate(pool.map(work, ems), 1):
@@ -241,6 +278,112 @@ def merge(hits):
     os.makedirs(os.path.dirname(RESULT), exist_ok=True)
     save(RESULT, cur)
     print(f"累计 {len(cur)} 条")
+
+
+def _icon_png_bytes(data, name):
+    """把 APK 里的图标条目转成 PNG 字节和尺寸；非 PNG/WebP 返回 (None, None)。"""
+    if name.lower().endswith(".webp"):
+        try:
+            from PIL import Image
+            im = Image.open(io.BytesIO(data)).convert("RGBA")
+            buf = io.BytesIO()
+            im.save(buf, "PNG")
+            return buf.getvalue(), im.size
+        except Exception:
+            return None, None
+    size = _png_size(data)
+    if not size:
+        return None, None
+    return data, size
+
+
+def _load_stage_log():
+    try:
+        return json.load(open(STAGE_LOG, encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+def cmd_apk_missing(limit, ids):
+    """从「active 且 logo_url 为空、有 APK 直链」的条目抽图标，先落暂存区等人工复核。"""
+    os.makedirs(STAGE_DIR, exist_ok=True)
+    ems = [e for e in load_registry()
+           if e.get("status") == "active"
+           and not (e.get("logo_url") or "").strip()
+           and e.get("latest_apk_url")
+           and (not ids or e["id"] in ids)]
+    log = _load_stage_log()
+    ems = [e for e in ems
+           if not (log.get(e["id"], {}).get("status") == "ok"
+                   and os.path.exists(os.path.join(STAGE_DIR, e["id"] + ".png")))]
+    ems = ems[:limit or None]
+    print(f"目标 {len(ems)} 条", flush=True)
+
+    def work(e):
+        last = None
+        for base in (e["latest_apk_url"], PROXY + e["latest_apk_url"]):
+            try:
+                entries = _apk_entries(base)
+                ent = pick_launcher(base, entries)
+                if not ent:
+                    return e["id"], {"status": "no-icon"}
+                data = _entry_bytes(base, ent)
+                png, size = _icon_png_bytes(data, ent["name"])
+                if png is None:
+                    return e["id"], {"status": "not-image", "entry": ent["name"]}
+                w, h = size
+                if min(w, h) < 48:
+                    return e["id"], {"status": "too-small", "entry": ent["name"], "width": w, "height": h}
+                open(os.path.join(STAGE_DIR, e["id"] + ".png"), "wb").write(png)
+                return e["id"], {"status": "ok", "entry": ent["name"], "width": w, "height": h, "bytes": len(png)}
+            except Exception as ex:
+                last = ex
+        return e["id"], {"status": "error", "error": f"{type(last).__name__}: {str(last)[:80]}"}
+
+    ok = 0
+    with ThreadPoolExecutor(5) as pool:
+        for i, (eid, result) in enumerate(pool.map(work, ems), 1):
+            log[eid] = result
+            save(STAGE_LOG, log)
+            if result["status"] == "ok":
+                ok += 1
+            print(i, eid, result["status"], result.get("width", ""), result.get("height", ""),
+                  result.get("entry", "") or result.get("error", ""), flush=True)
+    print(f"完成 {len(ems)} 条，暂存 ok {ok} 条，日志 {STAGE_LOG}")
+
+
+def cmd_sheet_staging():
+    """把暂存区里 status=ok 的候选拼成对照表，供人工过目。"""
+    from PIL import Image, ImageDraw, ImageFont
+    log = _load_stage_log()
+    items = [(eid, v) for eid, v in sorted(log.items())
+             if v.get("status") == "ok" and os.path.exists(os.path.join(STAGE_DIR, eid + ".png"))]
+    if not items:
+        sys.exit("暂存区没有候选图")
+    out_dir = os.path.join(STAGE_DIR, "sheets")
+    os.makedirs(out_dir, exist_ok=True)
+    cols, rows, cell = 5, 6, 170
+    per = cols * rows
+    font = ImageFont.load_default()
+    pages = 0
+    for page in range((len(items) + per - 1) // per):
+        chunk = items[page * per:(page + 1) * per]
+        sheet = Image.new("RGB", (cols * cell, rows * (cell + 22)), "white")
+        d = ImageDraw.Draw(sheet)
+        for j, (eid, meta) in enumerate(chunk):
+            p = os.path.join(STAGE_DIR, eid + ".png")
+            im = Image.open(p).convert("RGBA")
+            im.thumbnail((cell - 16, cell - 16))
+            x, y = (j % cols) * cell, (j // cols) * (cell + 22)
+            bg = Image.new("RGBA", (cell, cell), (240, 240, 240, 255))
+            bg.alpha_composite(im, ((cell - im.width) // 2, (cell - im.height) // 2))
+            sheet.paste(bg.convert("RGB"), (x, y))
+            d.text((x + 3, y + cell + 2), f"{eid[:20]} {meta.get('width')}x{meta.get('height')}", fill="black", font=font)
+        out = os.path.join(out_dir, f"sheet-{page + 1:02d}.png")
+        sheet.save(out)
+        pages += 1
+        print(out, len(chunk))
+    print(f"共 {len(items)} 条候选，{pages} 页")
 
 
 def cmd_sheet(out="icons/contact-sheet.png"):
@@ -276,7 +419,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--probe", action="store_true")
     ap.add_argument("--apk", action="store_true")
+    ap.add_argument("--apk-missing", action="store_true", help="抽 active 且空 logo 的 APK 图标到暂存区")
     ap.add_argument("--sheet", action="store_true")
+    ap.add_argument("--sheet-staging", action="store_true", help="把暂存区候选拼成对照表")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--ids", default="")
     a = ap.parse_args()
@@ -284,8 +429,12 @@ def main():
         cmd_probe(a.limit, [x for x in a.ids.split(",") if x])
     elif a.apk:
         cmd_apk(a.limit, [x for x in a.ids.split(",") if x])
+    elif a.apk_missing:
+        cmd_apk_missing(a.limit, [x for x in a.ids.split(",") if x])
     elif a.sheet:
         cmd_sheet()
+    elif a.sheet_staging:
+        cmd_sheet_staging()
     else:
         ap.print_help()
 
