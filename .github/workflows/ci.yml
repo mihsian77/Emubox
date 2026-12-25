@@ -96,7 +96,7 @@ jobs:
         with:
           name: lint-report
           path: app/build/reports/lint-results-debug.html
-      # 仓库有 18 个单元测试文件（Robolectric/Roborazzi），此前 CI 只编译从不执行，
+      # 仓库里的单元测试（Robolectric/Roborazzi）此前 CI 只编译从不执行，
       # 逻辑回归完全没被拦。单测在 lint 之后串行跑，失败即阻断合并。
       # 失败重试一次：测试是幂等的，重试只为吃掉 Robolectric 依赖下载的偶发抖动，
       # 真正的断言失败两次都会红，不会被掩盖。
