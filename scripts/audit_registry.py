@@ -18,7 +18,9 @@ from concurrent.futures import ThreadPoolExecutor
 from jsonio import save  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TOKEN = open(os.path.expanduser("~/.codebuddy/.secrets/gh-token")).read().strip()
+TOKEN = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or "").strip()
+if not TOKEN:
+    sys.exit("缺少 GITHUB_TOKEN")
 
 APK_RE = re.compile(r"\.(apk|apks|xapk)$", re.I)
 PKG_RE = re.compile(r"\.(zip|7z|wcp|tzst|adpkg|tar\.gz|tgz)$", re.I)

@@ -19,7 +19,9 @@ from jsonio import save  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REG = os.path.join(ROOT, "data/emulator-registry.json")
-TOKEN = open(os.path.expanduser("~/.codebuddy/.secrets/gh-token")).read().strip()
+TOKEN = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or "").strip()
+if not TOKEN:
+    sys.exit("缺少 GITHUB_TOKEN")
 
 
 def api(path, tries=3):

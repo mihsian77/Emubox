@@ -23,7 +23,6 @@ from infer import infer, builds_from_assets  # noqa: E402
 from jsonio import save  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TOKEN_FILE = "/root/.codebuddy/.secrets/gh-token"
 
 # 人工核定表：仓库已 404/归档，资产拉不到，只能按项目已知事实填。
 # 每条都必须有出处，不许凭印象——这是「自动提取」唯一允许的人工兜底口。
@@ -55,10 +54,10 @@ HOST_OVERRIDES = {
 
 
 def token():
-    if os.environ.get("GH_TOKEN"):
-        return os.environ["GH_TOKEN"].strip()
-    with open(TOKEN_FILE) as f:
-        return f.read().strip()
+    tok = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or "").strip()
+    if not tok:
+        sys.exit("缺少 GITHUB_TOKEN")
+    return tok
 
 
 def gh(url, tok, retry=2):
