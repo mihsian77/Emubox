@@ -30,7 +30,7 @@ import java.io.File
 @RunWith(AndroidJUnit4::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [34], qualifiers = "w411dp-h891dp-xxhdpi", shadows = [ShadowNativeVulkanBridge::class])
-class FinalAuditRenderTest {
+class ReleaseRenderTest {
     private val screenshots = System.getProperty("emubox.screenshots") == "true"
 
     @get:Rule
