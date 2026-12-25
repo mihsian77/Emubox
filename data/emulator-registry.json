@@ -2308,12 +2308,12 @@
       "official": false,
       "source": "github",
       "kind": "emulator",
-      "runtime": "desktop",
+      "runtime": "winlator",
       "platforms": [
         "windows-pc"
       ],
       "hosts": [
-        "windows"
+        "android"
       ],
       "status": "active",
       "needs_review": false,
@@ -29855,12 +29855,12 @@
       "repo": "sashkinbro/EmuCoreP-Releases",
       "repo_url": "https://github.com/sashkinbro/EmuCoreP-Releases",
       "homepage": "https://sashkinbro.github.io/",
-      "description": "Android 上的 Windows PC 游戏运行环境与库管理工具。",
+      "description": "Android 上的 Windows PC 游戏运行环境与库管理工具，内含 Bionic 运行组件。",
       "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/emucorep-android.png",
       "official": true,
       "source": "github",
       "kind": "emulator",
-      "runtime": "android-native",
+      "runtime": "winlator",
       "platforms": [
         "windows-pc"
       ],
@@ -29868,7 +29868,7 @@
         "android"
       ],
       "status": "archived",
-      "needs_review": false,
+      "needs_review": true,
       "method": "translation",
       "latest_tag": "v0.0.3",
       "latest_date": "2026-09-17T15:11:52Z",
@@ -29957,7 +29957,7 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "other-container",
+      "subcategory": "winlator",
       "downloads_lifetime": 2956,
       "latest_apk_tag": "v0.0.3",
       "download_kind": "github-release",
@@ -38532,7 +38532,7 @@
       "repo": "HorizonEmuTeam/Horizon-Emu",
       "repo_url": "https://github.com/HorizonEmuTeam/Horizon-Emu",
       "homepage": "",
-      "description": "在 Android 上运行 Windows x86_64 应用。",
+      "description": "在 Android 上运行 Windows x86_64 应用，当前仅提供发布物，未附源码。",
       "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/horizonemuteam-horizon-emu.png",
       "official": false,
       "source": "github",
@@ -38545,7 +38545,7 @@
         "android"
       ],
       "status": "stale",
-      "needs_review": false,
+      "needs_review": true,
       "method": "emulation",
       "latest_tag": "v4",
       "latest_date": "2025-02-28T07:48:56Z",
@@ -44164,7 +44164,7 @@
     },
     {
       "id": "jhinzuo-winlator",
-      "name": "Winlator Bionic jhinzuo",
+      "name": "Winlator CMOD jhinzuo",
       "category": "Windows 兼容层",
       "section": "windows-compat",
       "family": "winlator",
@@ -44173,7 +44173,7 @@
       "repo": "jhinzuo/winlator",
       "repo_url": "https://github.com/jhinzuo/winlator",
       "homepage": "https://winlator.org",
-      "description": "Winlator 分支，在 Android 上用 Wine 运行 Windows 应用。",
+      "description": "基于 Winlator CMOD（经 cjxyz/winlator）的衍生分支，在 Android 上用 Wine 运行 Windows 应用。",
       "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/jhinzuo-winlator.png",
       "official": false,
       "source": "github",
@@ -44312,7 +44312,7 @@
       "latest_apk_tag": "dev8",
       "download_kind": "github-release",
       "android_ready_source": "release",
-      "name_zh": "Winlator 分支"
+      "name_zh": "Winlator CMOD jhinzuo 模拟器"
     },
     {
       "id": "jica98-bachata-s4",
@@ -76602,7 +76602,7 @@
     },
     {
       "id": "stredohori-winlator-cmod",
-      "name": "Winlator Bionic Stredohiri",
+      "name": "Winlator Bionic Stredohori",
       "category": "Windows 兼容层",
       "section": "windows-compat",
       "family": "winlator",
@@ -76611,7 +76611,7 @@
       "repo": "Stredohori/Winlator-CMOD",
       "repo_url": "https://github.com/Stredohori/Winlator-CMOD",
       "homepage": "https://winlator.org",
-      "description": "Winlator 分支，在 Android 上用 Wine 运行 Windows 应用。",
+      "description": "Pipetto Winlator Bionic 分支，在 Android 上用 Wine 运行 Windows 应用。",
       "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/stredohori-winlator-cmod.png",
       "official": false,
       "source": "github",
@@ -81973,8 +81973,8 @@
       "name": "Bannerlator（The412Banner）",
       "category": "Windows 兼容层",
       "section": "windows-compat",
-      "family": "bannerhub",
-      "family_label": "BannerHub 系",
+      "family": "winlator",
+      "family_label": "Winlator 系",
       "owner": "The412Banner",
       "repo": "The412Banner/Bannerlator",
       "repo_url": "https://github.com/The412Banner/Bannerlator",
@@ -91556,7 +91556,7 @@
     },
     {
       "id": "winlator-releases",
-      "name": "Winlator Bionic cjxyz",
+      "name": "Winlator CMOD cjxyz",
       "category": "Windows 兼容层",
       "section": "windows-compat",
       "family": "winlator",
@@ -91565,7 +91565,7 @@
       "repo": "cjxyz/winlator",
       "repo_url": "https://github.com/cjxyz/winlator",
       "homepage": "https://winlator.org/",
-      "description": "Winlator Bionic 的 cjxyz 分支。",
+      "description": "基于 Winlator CMOD（coffincolors）的 cjxyz 分支，在 Android 上用 Wine 运行 Windows 应用。",
       "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/winlator-releases.png",
       "official": false,
       "source": "github",
@@ -91700,7 +91700,7 @@
       "downloads_lifetime": 77671,
       "latest_apk_tag": "f0891a0",
       "android_ready_source": "release",
-      "name_zh": "Winlator Bionic cjxyz 模拟器"
+      "name_zh": "Winlator CMOD cjxyz 模拟器"
     },
     {
       "id": "winlatormaliplus",
@@ -97739,12 +97739,12 @@
       "repo": "zenithblue-oss/panplay",
       "repo_url": "https://github.com/zenithblue-oss/panplay",
       "homepage": "https://winlator.org",
-      "description": "面向 Mali GPU 的 Android Windows 游戏启动器，整合 Wine、FEX、DXVK 与内置 X 服务。",
+      "description": "基于 Winlator 的 Mali GPU Windows 游戏启动器，整合 Wine、FEX、DXVK 与内置 X 服务。",
       "logo_url": "https://cdn.jsdelivr.net/gh/mihsian77/Emubox@main/icons/zenith-panplay.png",
       "official": true,
       "source": "github",
       "kind": "emulator",
-      "runtime": "android-native",
+      "runtime": "winlator",
       "platforms": [
         "windows-pc"
       ],
@@ -97972,7 +97972,7 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "launcher-tool",
+      "subcategory": "winlator",
       "downloads_lifetime": 67293,
       "name_zh": "Mali 设备上的 Windows 游戏启动器",
       "latest_apk_tag": "panplay-v1.3.1",
@@ -98996,11 +98996,11 @@
       "repo": "zolotvok/blobferry",
       "repo_url": "https://github.com/zolotvok/blobferry",
       "homepage": "https://github.com/zolotvok/blobferry",
-      "description": "实验性 Vulkan 桥，在安卓上跑 Windows 游戏（DXVK / vkd3d-proton），自带 DroidDeck 前端。",
+      "description": "实验性 Vulkan 桥，在安卓 glibc 用户空间运行 Windows 游戏，带 DroidDeck 前端。",
       "official": false,
       "source": "github",
       "kind": "emulator",
-      "runtime": "winlator",
+      "runtime": "android-native",
       "platforms": [
         "windows-pc"
       ],
@@ -99010,7 +99010,7 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator",
+      "subcategory": "other-container",
       "status": "active",
       "needs_review": true,
       "method": "translation",
@@ -125535,7 +125535,7 @@
     },
     {
       "id": "the412banner-droiddeck",
-      "name": "DroidDeck",
+      "name": "DroidDeck（The412Banner）",
       "name_zh": "DroidDeck Steam 安卓运行",
       "category": "Windows 兼容层",
       "section": "windows-compat",
@@ -125559,7 +125559,7 @@
       "status": "active",
       "needs_review": false,
       "method": "translation",
-      "runtime": "winlator",
+      "runtime": "android-native",
       "stars": 55,
       "pushed_at": "2026-11-10T12:25:19Z",
       "releases": [
@@ -125683,7 +125683,7 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator",
+      "subcategory": "launcher-tool",
       "downloads_basis": "lifetime",
       "downloads_lifetime": 15342,
       "downloads_total": 15342,
@@ -125875,17 +125875,17 @@
     },
     {
       "id": "the412banner-gamehub-components",
-      "name": "Bannerlator",
-      "name_zh": "Bannerlator Winlator 构建",
+      "name": "Gamehub Components",
+      "name_zh": "Gamehub 组件分发",
       "category": "Windows 兼容层",
       "section": "windows-compat",
       "family": "the412banner-gamehub-components",
-      "family_label": "Bannerlator（Bannerlator Winlator 构建）",
+      "family_label": "Gamehub Components（Bannerlator 组件分发）",
       "owner": "The412Banner",
       "repo": "The412Banner/Gamehub-Components",
       "repo_url": "https://github.com/The412Banner/Gamehub-Components",
       "homepage": "",
-      "description": "Winlator 构建分发仓，含 BannerHub 集成与多渠道打包。",
+      "description": "GameHub 组件原始文件与 Bannerlator 测试构建的分发仓。",
       "summary": "Repo for all components available from the Gamehub app as raw files.",
       "official": false,
       "source": "github",
@@ -126888,7 +126888,7 @@
       "repo": "ViaXTrace/winlator-redesign",
       "repo_url": "https://github.com/ViaXTrace/winlator-redesign",
       "homepage": "",
-      "description": "Winlator 安卓应用的玻璃拟态界面重设计构建。",
+      "description": "Winlator 安卓应用的玻璃拟态界面重设计演示壳，不含可运行容器资源。",
       "summary": "Complete glassmorphism UI/UX redesign of the Winlator Android app — built from scratch.",
       "official": false,
       "source": "github",
@@ -126900,7 +126900,7 @@
         "android"
       ],
       "status": "active",
-      "needs_review": false,
+      "needs_review": true,
       "method": "translation",
       "runtime": "winlator",
       "stars": 2,
@@ -126959,12 +126959,12 @@
       "category": "Windows 兼容层",
       "section": "windows-compat",
       "family": "palazos-winlatorcmod",
-      "family_label": "Winlator Cmod（Winlator Cmod 定制版）",
+      "family_label": "Palazo Winlator Bionic 改版",
       "owner": "palazos",
       "repo": "palazos/winlatorCmod",
       "repo_url": "https://github.com/palazos/winlatorCmod",
       "homepage": "",
-      "description": "Winlator 定制构建，带性能调优选项。",
+      "description": "基于 Pipetto Winlator Bionic 的改版，带性能调优选项。",
       "summary": "Winlator 定制构建，带性能调优选项。",
       "official": false,
       "source": "github",
@@ -128773,7 +128773,7 @@
       "repo": "nanofuxion/hyperwin",
       "repo_url": "https://github.com/nanofuxion/hyperwin",
       "homepage": "",
-      "description": "在手机上运行 Windows 11 ARM 的 Vulkan 方案。",
+      "description": "通过 Android AVF 运行 Windows 11 ARM 的虚拟机方案。",
       "summary": "1. Download a Windows 11 ARM64 ISO from Microsoft. HyperWin does not include Windows, so you need your own license. 2.",
       "official": false,
       "source": "github",
@@ -128787,7 +128787,7 @@
       "status": "active",
       "needs_review": true,
       "method": "virtualization",
-      "runtime": "winlator",
+      "runtime": "android-native",
       "stars": 39,
       "pushed_at": "2026-12-17T01:24:51Z",
       "releases": [
@@ -128978,7 +128978,7 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator",
+      "subcategory": "other-container",
       "downloads_basis": "lifetime",
       "downloads_lifetime": 214,
       "downloads_total": 214,
@@ -129231,7 +129231,7 @@
       "repo": "davizerascript/Winlator-RK3326-dArkOS",
       "repo_url": "https://github.com/davizerascript/Winlator-RK3326-dArkOS",
       "homepage": "",
-      "description": "面向 RK3326 掌机的 Winlator DarkOS 构建。",
+      "description": "面向 RK3326 掌机 dArkOS 的 Linux 移植，借 Winlator 容器模型运行 Windows 游戏。",
       "summary": "Este projeto é um port Linux enxuto inspirado no modelo de containers do Winlator v11.1 para consoles dArkOS baseados em RK3326, como R36S, R36H e RX6H.",
       "official": false,
       "source": "github",
@@ -129240,12 +129240,12 @@
         "windows-pc"
       ],
       "hosts": [
-        "android"
+        "linux"
       ],
       "status": "active",
       "needs_review": false,
       "method": "translation",
-      "runtime": "winlator",
+      "runtime": "desktop",
       "stars": 3,
       "pushed_at": "2026-08-20T21:37:29Z",
       "releases": [
@@ -129349,11 +129349,11 @@
       "latest_date": "2026-08-20T21:37:30Z",
       "latest_body": "# Winlator-RK3326-dArkOS v0.3.2\n\n## Correção principal\n\nA release 0.3.2 corrige a integração de controles para dArkOS em R36S, R36H e consoles RK3326 compatíveis. A versão anterior exportava apenas `SDL_JOYSTICK_ALLOW_BACKGROUND_EVENTS=1` quando `input_mode=sdl`; isso não era suficiente para transformar o controle interno do console em eventos que jogos Windows pudessem consumir.\n\nO runner agora localiza e exporta `SDL_GAMECONTROLLERCONFIG_FILE`, usando primeiro os arquivos instalados em `/opt/winlator-rk3326/share/` e depois a cópia já presente em `/opt/ppsspp/assets/gamecontrollerdb.txt` ou `/opt/inttools/gamecontrollerdb.txt`. O pacote inclui o banco SDL com os GUIDs `GO-Super Gamepad` e `GO-Advance Gamepad` observados no dArkOSRE-R36/PPSSPP.\n\nQuando `gptokeyb` está disponível, o runner inicia a ponte com o executável do jogo e `share/darkos-r36.gptk`. A ponte usa o mesmo modelo empregado pelo dArkOS/PortMaster: o controle físico é normalizado por SDL, e os nomes de botões são convertidos em teclado para jogos Windows que não expõem um gamepad XInput diretamente. A ponte é encerrada junto com o processo do jogo.\n\n## Mapeamento usado",
       "channel": "stable",
-      "latest_apk_name": "winlator-rk3326-darkos-0.3.2.zip",
-      "latest_apk_url": "https://github.com/davizerascript/Winlator-RK3326-dArkOS/releases/download/v0.3.2/winlator-rk3326-darkos-0.3.2.zip",
-      "latest_apk_size": 8685746,
-      "latest_apk_tag": "v0.3.2",
-      "distribution": "android-archive",
+      "latest_apk_name": "",
+      "latest_apk_url": "",
+      "latest_apk_size": 0,
+      "latest_apk_tag": "",
+      "distribution": "desktop-build",
       "artifacts": {
         "apk": 0,
         "android_zip": 0,
@@ -129364,16 +129364,18 @@
         "source": 0,
         "total": 2
       },
-      "download_kind": "zip",
+      "download_kind": "github-release",
       "android_ready_source": "unknown",
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator",
+      "subcategory": "other-container",
       "downloads_basis": "lifetime",
       "downloads_lifetime": 20,
       "downloads_total": 20,
-      "logo_url": "https://avatars.githubusercontent.com/u/192387416?v=4"
+      "logo_url": "https://avatars.githubusercontent.com/u/192387416?v=4",
+      "note": "dArkOS 的 Linux 移植包，非 Android APK。",
+      "download_url": "https://github.com/davizerascript/Winlator-RK3326-dArkOS/releases/download/v0.3.2/winlator-rk3326-darkos-0.3.2.zip"
     },
     {
       "id": "skyksit-winrunner",
@@ -129558,7 +129560,7 @@
       "status": "active",
       "needs_review": true,
       "method": "translation",
-      "runtime": "winlator",
+      "runtime": "android-native",
       "stars": 77,
       "pushed_at": "2021-08-06T07:09:11Z",
       "releases": [
@@ -129616,7 +129618,7 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator",
+      "subcategory": "other-container",
       "downloads_basis": "lifetime",
       "downloads_lifetime": 64887,
       "downloads_total": 64887,
@@ -131481,7 +131483,7 @@
       "repo": "YoruDev-Ryland/WoWForeverywhere",
       "repo_url": "https://github.com/YoruDev-Ryland/WoWForeverywhere",
       "homepage": "",
-      "description": "在骁龙安卓掌机上运行《魔兽世界》，从战网安装游戏本体。",
+      "description": "基于 GameNative 的《魔兽世界》安卓运行方案，从战网安装游戏本体。",
       "summary": "World of Warcraft: Forever on Snapdragon Android handhelds. No PC needed.",
       "official": false,
       "source": "github",
@@ -131495,7 +131497,7 @@
       "status": "active",
       "needs_review": true,
       "method": "translation",
-      "runtime": "winlator",
+      "runtime": "android-native",
       "stars": 142,
       "pushed_at": "2026-12-24T06:27:51Z",
       "releases": [
@@ -131620,7 +131622,7 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "winlator",
+      "subcategory": "other-container",
       "downloads_basis": "lifetime",
       "downloads_lifetime": 20876,
       "downloads_total": 20876,
@@ -170869,11 +170871,11 @@
       "repo": "OnePlus5Elite/WinScaler",
       "repo_url": "https://github.com/OnePlus5Elite/WinScaler",
       "homepage": "",
-      "description": "Winlator 系容器，专注超分与界面。",
+      "description": "基于 YurNLator 的 Winlator 系容器，专注超分与界面。",
       "official": false,
       "source": "github",
       "kind": "emulator",
-      "runtime": "android-native",
+      "runtime": "winlator",
       "platforms": [
         "windows-pc"
       ],

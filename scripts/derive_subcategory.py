@@ -52,6 +52,9 @@ EXTRA_OTHER = {
     "anderwer-torii", "zaoo-star-csm25-mobile",
     # 12-22 收录：安卓原生 x86 JIT/HLE 跑 D3D8 Windows 游戏，不走 Wine/容器
     "deivid22srk-mdg-emu",
+    # 名称无关键词的相邻方案（GameNative、AVF 虚拟机、Vulkan 桥、dArkOS 移植）
+    "yorudev-ryland-wowforeverywhere", "nanofuxion-hyperwin",
+    "zolotvok-blobferry", "davizerascript-winlator-rk3326-darkos",
 }
 
 # 名字里不带 winlator 字样、但确实是 Winlator 分支的条目。
