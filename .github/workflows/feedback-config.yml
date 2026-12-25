@@ -1,0 +1,57 @@
+name: 反馈中继配置签名
+
+# feedback.json 改了以后重新生成 Ed25519 签名，并同步 App 内置配置。
+# 客户端先从服务端拉配置与签名，验签通过后生效；失败时才用安装包内置配置。
+# 需要仓库 secret FEEDBACK_DATA_SIGNING_KEY（Ed25519 私钥 PEM，不出仓库）。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'feedback.json'
+      - 'scripts/sign_feedback_config.py'
+      - '.github/workflows/feedback-config.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-push-main
+  cancel-in-progress: false
+
+jobs:
+  sign:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 生成 feedback.sig 并同步内置配置
+        env:
+          FEEDBACK_DATA_SIGNING_KEY: ${{ secrets.FEEDBACK_DATA_SIGNING_KEY }}
+        run: |
+          pip install -q cryptography
+          python3 scripts/sign_feedback_config.py
+
+      - name: 提交配置与签名
+        run: |
+          if git diff --quiet && git diff --cached --quiet; then
+            echo "配置和签名没有变化"
+            exit 0
+          fi
+          git config user.name "emubox-ci[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feedback.json feedback.sig app/src/main/assets/feedback.json
+          git commit -m "chore: 更新反馈中继配置签名"
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || { git rebase --abort || true; exit 1; }
+            git push origin HEAD:main && break
+            sleep 5
+          done
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
