@@ -37,14 +37,13 @@ google-services.json
 scripts/__pycache__/
 __pycache__/
 
-# 本地社区监控产物（他人内容，禁止入库/分发）
-local-monitor/
-community-data.json
-community/
-
-# 审计中间产物（可重跑生成）
+# 本地脚本生成的审计产物（可重跑，不入库）
 audit-report.json
 resolve-report.json
+schema-audit.json
+download-source-audit.json
+缺口清单.md
+缺口清单.csv
 .cache/
 
 # 闭源驱动实测内核：由私有仓 emubox-drivercheck 的 CI 构建，
@@ -55,14 +54,5 @@ app/libs/*.aar
 data/readme-cache/
 data/source-readme/
 
-# 工作产物（可重跑生成，一律不入库）
-缺口清单.md
-缺口清单.csv
-schema-audit.json
-download-source-audit.json
-audit-report.json
-resolve-report.json
-
-# 抓取原始中间件与审计产物：只留加工后的数据，原始榜单/审计结果不进仓库
+# 抓取原始中间件：只留加工后的数据，原始榜单不进仓库
 bench-data/*_raw.json
-download-source-audit.json
