@@ -36,7 +36,7 @@ REG = os.path.join(ROOT, "data/emulator-registry.json")
 COMPAT_RULES = [
     ("winlator", r"winlator|winlite|wb64|skynet"),
     ("gamehub", r"gamehub"),
-    ("bannerhub", r"bannerhub|bannerlator"),
+    ("bannerhub", r"bannerhub"),
     ("mobox", r"mobox"),
     ("other-container", r"gamenative|winnative|winhub|emucorep|steamlator|micewine|box64droid|exagear"),
     ("launcher-tool", r"droiddeck|malibridge|panplay|panprobe"),
@@ -60,7 +60,7 @@ EXTRA_OTHER = {
 # 名字里不带 winlator 字样、但确实是 Winlator 分支的条目。
 # WinXclipse 面向三星 Xclipse GPU，id/name 都只有 xclipse，靠正则归不进容器组；
 # 放 EXTRA_OTHER 会归错成「其它容器」，所以单独列一张表。
-EXTRA_WINLATOR = {"avavo-winxclipse", "oneplus5elite-winscaler", "ald3b4r4n-zomb1"}
+EXTRA_WINLATOR = {"avavo-winxclipse", "oneplus5elite-winscaler", "ald3b4r4n-zomb1", "the412banner-bannerlator"}
 
 # frontend-tool：直接用 kind，不另造词
 FRONTEND_KINDS = {"frontend", "tool", "emulator"}

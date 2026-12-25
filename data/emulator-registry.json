@@ -38623,7 +38623,8 @@
       "download_kind": "github-release",
       "android_ready_source": "release",
       "subcategory": "other-container",
-      "name_zh": "Horizon Emu 模拟器"
+      "name_zh": "Horizon Emu 模拟器",
+      "note": "仅提供发布物、无源码；APK 包名与项目名称不一致。"
     },
     {
       "id": "hostei33-winlator-cn",
@@ -81984,7 +81985,7 @@
       "official": false,
       "source": "github",
       "kind": "emulator",
-      "runtime": "android-native",
+      "runtime": "winlator",
       "platforms": [
         "windows-pc"
       ],
@@ -82208,7 +82209,7 @@
       "platform_families": [
         "pc"
       ],
-      "subcategory": "bannerhub",
+      "subcategory": "winlator",
       "downloads_lifetime": 1469701,
       "latest_apk_tag": "3.5.0-pre2",
       "download_kind": "github-release",
