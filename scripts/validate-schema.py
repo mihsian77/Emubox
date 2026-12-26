@@ -115,6 +115,10 @@ INT_FIELDS = ["stars", "forks", "watchers", "downloads_total",
               "downloads_lifetime", "downloads_latest", "latest_apk_size"]
 LIST_FIELDS = ["platforms", "hosts", "topics", "releases", "builds",
                "community_sources", "platform_families"]
+# official 只表示“该项目自己的官方项目/发布仓库”，不是“官方 Winlator”；
+# Winlator 的衍生分支官方字段为 false，避免 UI 上“官方项目”与官方容器混淆。
+# family 是榜单聚合键（同项目多仓库共用），不是代码血统；windows-compat 的
+# 容器分类看 subcategory（derive_subcategory.py 派生）。
 BOOL_FIELDS = ["official", "dead", "dead_auto", "needs_review", "archived"]
 
 URL_RE = re.compile(r"^https?://", re.I)
