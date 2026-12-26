@@ -19,3 +19,8 @@
 
 # 注解在运行时被 Compose 与 Lifecycle 读取
 -keepattributes *Annotation*
+
+# net.i2p.crypto:eddsa 的 EdDSAEngine.engineInitVerify 里有一个处理 X509Key 的 else-if 分支。
+# Android 没有 sun.security.x509.X509Key；调用方只传 EdDSAPublicKey，不会进入该分支，
+# 但 R8 无法消除这段引用，缺少该类会让 Release 构建失败。
+-dontwarn sun.security.x509.X509Key
