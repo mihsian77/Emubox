@@ -26,7 +26,7 @@
         ]
       },
       "updatedAt": 1797858708000,
-      "stars": 1554
+      "stars": 1558
     },
     {
       "id": "whitebelyash",
@@ -67,7 +67,7 @@
         ]
       },
       "updatedAt": 1794107793000,
-      "stars": 5241
+      "stars": 5242
     },
     {
       "id": "mrpurple",
@@ -88,7 +88,7 @@
         ]
       },
       "updatedAt": 1797016339000,
-      "stars": 1072
+      "stars": 1075
     },
     {
       "id": "banner",
@@ -123,8 +123,8 @@
           "710-720-Test"
         ]
       },
-      "updatedAt": 1798216813000,
-      "stars": 338
+      "updatedAt": 1798297228000,
+      "stars": 342
     },
     {
       "id": "s1mptom",
@@ -234,7 +234,7 @@
         ]
       },
       "updatedAt": 1791605440000,
-      "stars": 58
+      "stars": 59
     }
   ],
   "qualcommSources": [
@@ -247,7 +247,7 @@
       "filters": [
         "Qualcomm"
       ],
-      "stars": 1554,
+      "stars": 1558,
       "updatedAt": 1797858708000
     },
     {
@@ -260,7 +260,7 @@
         "Qualcomm Driver",
         "Qualcomm"
       ],
-      "stars": 5241,
+      "stars": 5242,
       "updatedAt": 1794107793000
     },
     {
@@ -291,7 +291,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/nicholasx417/WinNative-Components/refs/heads/main/contents.json",
       "description": "WinNative 与 Winlator 的自动构建组件，含 Sarek 与 GPLAsync 分支。",
       "experimental": true,
-      "updatedAt": 1798118288000
+      "updatedAt": 1798288218000
     },
     {
       "id": "banner-components",
@@ -299,7 +299,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/The412Banner/winlator-contents/main/contents.json",
       "description": "Winlator 夜间构建的组件清单。",
       "experimental": true,
-      "updatedAt": 1798036582000
+      "updatedAt": 1798270431000
     },
     {
       "id": "ref4ik",
@@ -308,7 +308,7 @@
       "description": "AdrenoTools 组件合集，含 Wine、Box64、DXVK 等。",
       "experimental": true,
       "archived": false,
-      "updatedAt": 1798239904000
+      "updatedAt": 1798303753000
     },
     {
       "id": "arihany",

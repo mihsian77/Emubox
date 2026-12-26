@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T23:25:44Z",
+ "generated_at": "2026-12-26T22:34:49Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -235,7 +235,7 @@
    "modelName": "Pocket 5",
    "brandName": "Retroid",
    "socName": "Snapdragon 865",
-   "listingsCount": 1201,
+   "listingsCount": 1202,
    "keys": [
     "pocket5",
     "retroidpocket5"
@@ -1067,6 +1067,17 @@
    ]
   },
   {
+   "id": "68614afc-fad2-47e0-afcb-05545d92145f",
+   "modelName": "V60 ThinQ",
+   "brandName": "LG",
+   "socName": "Snapdragon 865",
+   "listingsCount": 28,
+   "keys": [
+    "v60thinq",
+    "lgv60thinq"
+   ]
+  },
+  {
    "id": "9e159cfd-d20d-41a0-8052-71997cba9c69",
    "modelName": "Edge 5G",
    "brandName": "Razer",
@@ -1086,17 +1097,6 @@
    "keys": [
     "galaxya52s5g",
     "samsunggalaxya52s5g"
-   ]
-  },
-  {
-   "id": "68614afc-fad2-47e0-afcb-05545d92145f",
-   "modelName": "V60 ThinQ",
-   "brandName": "LG",
-   "socName": "Snapdragon 865",
-   "listingsCount": 27,
-   "keys": [
-    "v60thinq",
-    "lgv60thinq"
    ]
   },
   {
@@ -3146,6 +3146,17 @@
    ]
   },
   {
+   "id": "3e605b1c-5759-489f-a0e0-581386c05c92",
+   "modelName": "V50 ThinQ",
+   "brandName": "LG",
+   "socName": "Snapdragon 855",
+   "listingsCount": 5,
+   "keys": [
+    "v50thinq",
+    "lgv50thinq"
+   ]
+  },
+  {
    "id": "c910e8f3-092a-41eb-8237-a2750fbaf5bd",
    "modelName": "Xbox One",
    "brandName": "Microsoft",
@@ -3484,17 +3495,6 @@
    "keys": [
     "hot50proplus",
     "infinixhot50proplus"
-   ]
-  },
-  {
-   "id": "3e605b1c-5759-489f-a0e0-581386c05c92",
-   "modelName": "V50 ThinQ",
-   "brandName": "LG",
-   "socName": "Snapdragon 855",
-   "listingsCount": 4,
-   "keys": [
-    "v50thinq",
-    "lgv50thinq"
    ]
   },
   {
@@ -4419,6 +4419,17 @@
    "keys": [
     "mate10pro",
     "huaweimate10pro"
+   ]
+  },
+  {
+   "id": "8c1d2281-5aad-4840-a17c-0264b804f239",
+   "modelName": "Zero 8",
+   "brandName": "Infinix",
+   "socName": "Helio G90T",
+   "listingsCount": 2,
+   "keys": [
+    "zero8",
+    "infinixzero8"
    ]
   },
   {
@@ -7722,17 +7733,6 @@
    ]
   },
   {
-   "id": "8c1d2281-5aad-4840-a17c-0264b804f239",
-   "modelName": "Zero 8",
-   "brandName": "Infinix",
-   "socName": "Helio G90T",
-   "listingsCount": 0,
-   "keys": [
-    "zero8",
-    "infinixzero8"
-   ]
-  },
-  {
    "id": "712d746e-a02c-494b-8c70-fc58a12f54ab",
    "modelName": "KT R2 3:2",
    "brandName": "KT Pocket",
@@ -9793,7 +9793,7 @@
     "nintendo_gamecube",
     "nintendo_wii"
    ],
-   "listings": 385,
+   "listings": 387,
    "description": ""
   },
   {
@@ -9950,7 +9950,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 88,
+   "listings": 89,
    "description": ""
   },
   {
@@ -10141,6 +10141,19 @@
    "description": ""
   },
   {
+   "id": "98c2d19c-dd7b-4d00-8f60-5e8da68008f6",
+   "name": "hakuX",
+   "logo": "hakux.webp",
+   "repositoryUrl": "https://github.com/rfandango/hakuX",
+   "officialUrl": "",
+   "androidRepoUrl": "https://github.com/rfandango/hakuX",
+   "systems": [
+    "microsoft_xbox"
+   ],
+   "listings": 10,
+   "description": "Original Xbox emulator for Android (ARM64), tuned for Adreno GPUs."
+  },
+  {
    "id": "3385d246-1da9-4574-8a40-0fb3e4012c50",
    "name": "Lemuroid",
    "logo": "lemuroid.png",
@@ -10155,19 +10168,6 @@
    ],
    "listings": 9,
    "description": ""
-  },
-  {
-   "id": "98c2d19c-dd7b-4d00-8f60-5e8da68008f6",
-   "name": "hakuX",
-   "logo": "hakux.webp",
-   "repositoryUrl": "https://github.com/rfandango/hakuX",
-   "officialUrl": "",
-   "androidRepoUrl": "https://github.com/rfandango/hakuX",
-   "systems": [
-    "microsoft_xbox"
-   ],
-   "listings": 8,
-   "description": "Original Xbox emulator for Android (ARM64), tuned for Adreno GPUs."
   },
   {
    "id": "65e56103-7407-46d6-8a34-9327ca5c04b6",
@@ -10352,19 +10352,6 @@
    "description": ""
   },
   {
-   "id": "28ec9d2a-3a33-4741-a6a6-124faac202ed",
-   "name": "XBSX2",
-   "logo": "xbsx2.png",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "sony_playstation_2"
-   ],
-   "listings": 0,
-   "description": ""
-  },
-  {
    "id": "1f6215c2-6147-4732-8726-7274f1fd7358",
    "name": "Cxbx-Reloaded",
    "logo": "cxbx.png",
@@ -10373,6 +10360,19 @@
    "androidRepoUrl": "",
    "systems": [
     "microsoft_xbox"
+   ],
+   "listings": 0,
+   "description": ""
+  },
+  {
+   "id": "28ec9d2a-3a33-4741-a6a6-124faac202ed",
+   "name": "XBSX2",
+   "logo": "xbsx2.png",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "sony_playstation_2"
    ],
    "listings": 0,
    "description": ""
