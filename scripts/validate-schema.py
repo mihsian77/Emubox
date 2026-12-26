@@ -57,6 +57,8 @@ ALLOWED = set(REQUIRED) | {
     "platform_families",
     # 二级分类的另一种轴：windows-compat 按容器方案、frontend-tool 按类型
     "subcategory",
+    # 发布仓与源码仓分离时的源码仓 owner/repo（同一项目，不单独收录）
+    "source_repo",
 }
 
 # 枚举值取自真实数据分布，不是猜的：
@@ -200,6 +202,10 @@ def check_entry(path, i, e):
                  f"跑 scripts/derive_download_kind.py 派生）")
     elif dk is not None and dk not in DOWNLOAD_KINDS:
         p.append(f"{where}: download_kind={dk!r} 不在 {sorted(DOWNLOAD_KINDS)}")
+    sr = e.get("source_repo")
+    if sr is not None and not (
+            isinstance(sr, str) and re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", sr)):
+        p.append(f"{where}: source_repo 应为 owner/repo 字符串，实为 {sr!r}")
 
     # android_ready 三态：None=没核过，别用 false 冒充「不支持」
     ar = e.get("android_ready")

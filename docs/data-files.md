@@ -63,6 +63,7 @@ CI 的 `index-check` 会在 registry 改了但索引没重建时直接失败。
 ## 字段口径
 
 - `official`：表示该条目自己的官方项目/官方发布仓库，不代表“官方 Winlator”。Winlator 的衍生分支仍为 `false`。
+- `source_repo`：发布仓和源码仓分离时的源码仓 `owner/repo`，例如官方 Winlator 的源码仓 `brunodev85/winlator-app`。它和 `repo` 属于同一个项目，审核、评分和去重按同一项目处理，源码仓不单独作为竞品收录。
 - `family`：榜单家族聚合键，同项目多个仓库/改版共用一个值，用来把同一项目归到一张卡；不是代码血统字段。缺省时榜单按条目 `id` 单独成组。
 - `subcategory`：`windows-compat` 的展示分类（`winlator` / `gamehub` / `bannerhub` / `mobox` / `other-container` / `launcher-tool` / `desktop`），由 `scripts/derive_subcategory.py` 按 id / name / runtime 派生。统计容器方案数量看这一列，不要直接数 `section`。
 
