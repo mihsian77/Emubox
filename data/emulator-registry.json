@@ -7130,7 +7130,10 @@
       "android_ready_source": "release",
       "downloads_total": 8596,
       "name_zh": "《魔兽世界》兼容层",
-      "summary": "Winlator fork for running World of Warcraft (ARM64 Windows version) and Battle.net on Android phones."
+      "summary": "Winlator fork for running World of Warcraft (ARM64 Windows version) and Battle.net on Android phones.",
+      "official": false,
+      "family": "winlator",
+      "family_label": "Winlator 系"
     },
     {
       "id": "ashnar2602-x360-mobile---official",
@@ -38738,7 +38741,10 @@
       "android_ready_source": "release",
       "downloads_total": 10588,
       "name_zh": "Winlator CN 模拟器",
-      "summary": "Winlator-CN为Winlator的改版，可通过 Wine 和 Box86/Box64 运行 Windows（x86_64）应用程序。 本仓库用于存放 Winlator 应用源码的最新更新内容。"
+      "summary": "Winlator-CN为Winlator的改版，可通过 Wine 和 Box86/Box64 运行 Windows（x86_64）应用程序。 本仓库用于存放 Winlator 应用源码的最新更新内容。",
+      "official": false,
+      "family": "winlator",
+      "family_label": "Winlator 系"
     },
     {
       "id": "huevoman77-redu",
@@ -51455,7 +51461,10 @@
       "download_kind": "github-release",
       "android_ready_source": "release",
       "downloads_total": 4363,
-      "summary": "Play World of Warcraft 3.3.5a (Wrath of the Lich King) on Android with a touch UI designed for ConsolePortLK — no manual setup, no fiddling with Wine, bindings or addons."
+      "summary": "Play World of Warcraft 3.3.5a (Wrath of the Lich King) on Android with a touch UI designed for ConsolePortLK — no manual setup, no fiddling with Wine, bindings or addons.",
+      "official": false,
+      "family": "winlator",
+      "family_label": "Winlator 系"
     },
     {
       "id": "mastergear",
@@ -56688,7 +56697,10 @@
       "android_ready_source": "release",
       "downloads_total": 3281,
       "name_zh": "Winlator glibc 分支",
-      "summary": "Winlator-Glibc 原本是 Winlator 的一个分支。在开发 glibc 版本的过程中，我们对原项目进行了大量修改和替换，开发轨迹已与原项目偏离，故决定将其独立出来，作为一个新项目开发。"
+      "summary": "Winlator-Glibc 原本是 Winlator 的一个分支。在开发 glibc 版本的过程中，我们对原项目进行了大量修改和替换，开发轨迹已与原项目偏离，故决定将其独立出来，作为一个新项目开发。",
+      "official": false,
+      "family": "winlator",
+      "family_label": "Winlator 系"
     },
     {
       "id": "mstan-wariowaretwistedrecomp",
@@ -91459,7 +91471,9 @@
       "latest_apk_tag": "2.0",
       "download_kind": "github-release",
       "android_ready_source": "release",
-      "name_zh": "WinHub 模拟器"
+      "name_zh": "WinHub 模拟器",
+      "family": "winhub",
+      "family_label": "WinHub"
     },
     {
       "id": "winlator-cn",
