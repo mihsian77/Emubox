@@ -67,6 +67,12 @@ CI 的 `index-check` 会在 registry 改了但索引没重建时直接失败。
 - `family`：榜单家族聚合键，同项目多个仓库/改版共用一个值，用来把同一项目归到一张卡；不是代码血统字段。缺省时榜单按条目 `id` 单独成组。
 - `subcategory`：`windows-compat` 的展示分类（`winlator` / `gamehub` / `bannerhub` / `mobox` / `other-container` / `launcher-tool` / `desktop`），由 `scripts/derive_subcategory.py` 按 id / name / runtime 派生。统计容器方案数量看这一列，不要直接数 `section`。
 
+## windows-compat 收录口径
+
+- 星数只作为社区信号，不作为质量判断或去留的唯一依据。
+- 低星、无独立上游改动的 fork 可以按个人备查档收录，标 `needs_review` 或补充证据说明；没有独立改动不等于没用，可能是版本记录、兼容样本或汉化/配置参考。
+- 公开主数据（工具箱）和个人备查档的准入标准分开：公开主数据要求来源清楚、条目真实、可定位；个人备查档可放宽到低星和边缘项目。网盘、搬运、破解等红线两条口径都不放松。
+
 ## 来源门槛
 
 `validate-schema.py` 会拦两类条目：
