@@ -1,16 +1,16 @@
 {
  "version": "1.3.0",
- "updated_at": "2026-12-26T00:00:00Z",
+ "updated_at": "2026-12-27T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + bannerhub-game-configs + Winlator-Mali-Community-Configs，按社区上传样本等权计数，非兼容性验证/成功率；官方层：入门配置指引）",
  "generated": true,
  "source_counts": {
-  "bannerlator-game-configs": 2975,
-  "bannerhub-game-configs": 14732,
+  "bannerlator-game-configs": 2980,
+  "bannerhub-game-configs": 14743,
   "Winlator-Mali-Community-Configs": 749
  },
  "gpu_combos": {
   "Mali-G57": {
-   "configs": 2922,
+   "configs": 2925,
    "top": [
     {
      "combo": [
@@ -27,7 +27,7 @@
        "2.12"
       ]
      ],
-     "count": 624,
+     "count": 625,
      "share": 21.4
     },
     {
@@ -65,7 +65,7 @@
    ]
   },
   "Mali-G52": {
-   "configs": 1421,
+   "configs": 1422,
    "top": [
     {
      "combo": [
@@ -120,7 +120,7 @@
    ]
   },
   "Adreno-830": {
-   "configs": 1387,
+   "configs": 1390,
    "top": [
     {
      "combo": [
@@ -305,7 +305,7 @@
    ]
   },
   "Adreno-825": {
-   "configs": 904,
+   "configs": 905,
    "top": [
     {
      "combo": [
@@ -372,7 +372,7 @@
    ]
   },
   "Adreno-610": {
-   "configs": 879,
+   "configs": 880,
    "top": [
     {
      "combo": [
@@ -581,7 +581,7 @@
    ]
   },
   "Adreno-840": {
-   "configs": 676,
+   "configs": 677,
    "top": [
     {
      "combo": [
@@ -603,7 +603,7 @@
       ]
      ],
      "count": 24,
-     "share": 3.6
+     "share": 3.5
     },
     {
      "combo": [
@@ -640,7 +640,7 @@
    ]
   },
   "Adreno-710": {
-   "configs": 606,
+   "configs": 607,
    "top": [
     {
      "combo": [
@@ -684,7 +684,7 @@
       ]
      ],
      "count": 61,
-     "share": 10.1
+     "share": 10.0
     },
     {
      "combo": [
@@ -705,8 +705,8 @@
        "2.12"
       ]
      ],
-     "count": 52,
-     "share": 8.6
+     "count": 53,
+     "share": 8.7
     }
    ]
   },
@@ -975,7 +975,7 @@
    ]
   },
   "Adreno-730": {
-   "configs": 279,
+   "configs": 280,
    "top": [
     {
      "combo": [
@@ -1037,7 +1037,7 @@
       ]
      ],
      "count": 13,
-     "share": 4.7
+     "share": 4.6
     }
    ]
   },
@@ -1227,7 +1227,7 @@
    ]
   },
   "Adreno-642": {
-   "configs": 182,
+   "configs": 183,
    "top": [
     {
      "combo": [
@@ -1249,7 +1249,7 @@
       ]
      ],
      "count": 18,
-     "share": 9.9
+     "share": 9.8
     },
     {
      "combo": [
@@ -1416,7 +1416,7 @@
    ]
   },
   "Adreno-618": {
-   "configs": 167,
+   "configs": 168,
    "top": [
     {
      "combo": [
@@ -1434,7 +1434,7 @@
       ]
      ],
      "count": 27,
-     "share": 16.2
+     "share": 16.1
     },
     {
      "combo": [
@@ -1456,7 +1456,7 @@
       ]
      ],
      "count": 14,
-     "share": 8.4
+     "share": 8.3
     },
     {
      "combo": [
@@ -1478,12 +1478,12 @@
       ]
      ],
      "count": 14,
-     "share": 8.4
+     "share": 8.3
     }
    ]
   },
   "Adreno-720": {
-   "configs": 142,
+   "configs": 143,
    "top": [
     {
      "combo": [
@@ -1505,7 +1505,7 @@
       ]
      ],
      "count": 12,
-     "share": 8.5
+     "share": 8.4
     },
     {
      "combo": [
@@ -1526,8 +1526,8 @@
        "2.12"
       ]
      ],
-     "count": 7,
-     "share": 4.9
+     "count": 8,
+     "share": 5.6
     },
     {
      "combo": [
@@ -2125,7 +2125,7 @@
    ]
   },
   "Adreno-732": {
-   "configs": 62,
+   "configs": 63,
    "top": [
     {
      "combo": [
@@ -2147,7 +2147,7 @@
       ]
      ],
      "count": 8,
-     "share": 12.9
+     "share": 12.7
     },
     {
      "combo": [
@@ -2169,7 +2169,7 @@
       ]
      ],
      "count": 6,
-     "share": 9.7
+     "share": 9.5
     },
     {
      "combo": [
@@ -2191,7 +2191,7 @@
       ]
      ],
      "count": 5,
-     "share": 8.1
+     "share": 7.9
     }
    ]
   },

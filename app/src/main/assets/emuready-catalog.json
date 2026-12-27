@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T22:34:49Z",
+ "generated_at": "2026-12-27T22:49:28Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -246,7 +246,7 @@
    "modelName": "Thor Pro",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 755,
+   "listingsCount": 756,
    "keys": [
     "thorpro",
     "aynthorpro"
@@ -268,7 +268,7 @@
    "modelName": "Pocket 6",
    "brandName": "Retroid",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 441,
+   "listingsCount": 442,
    "keys": [
     "pocket6",
     "retroidpocket6"
@@ -741,7 +741,7 @@
    "modelName": "Moto G75 5G",
    "brandName": "Motorola",
    "socName": "Snapdragon 6 Gen 3",
-   "listingsCount": 46,
+   "listingsCount": 47,
    "keys": [
     "motog755g",
     "motorolamotog755g"
@@ -752,10 +752,21 @@
    "modelName": "Galaxy Tab A8",
    "brandName": "Samsung",
    "socName": "Tiger T618",
-   "listingsCount": 46,
+   "listingsCount": 47,
    "keys": [
     "galaxytaba8",
     "samsunggalaxytaba8"
+   ]
+  },
+  {
+   "id": "a7dbaf98-1fab-4b02-880b-c6f305669d9f",
+   "modelName": "Galaxy A05s",
+   "brandName": "Samsung",
+   "socName": "Snapdragon 680",
+   "listingsCount": 46,
+   "keys": [
+    "galaxya05s",
+    "samsunggalaxya05s"
    ]
   },
   {
@@ -767,17 +778,6 @@
    "keys": [
     "rg406h",
     "anbernicrg406h"
-   ]
-  },
-  {
-   "id": "a7dbaf98-1fab-4b02-880b-c6f305669d9f",
-   "modelName": "Galaxy A05s",
-   "brandName": "Samsung",
-   "socName": "Snapdragon 680",
-   "listingsCount": 45,
-   "keys": [
-    "galaxya05s",
-    "samsunggalaxya05s"
    ]
   },
   {
@@ -825,6 +825,17 @@
    ]
   },
   {
+   "id": "31bfb234-1d7b-4503-8c4f-e175b174b8cf",
+   "modelName": "Galaxy S24",
+   "brandName": "Samsung",
+   "socName": "Exynos 2400",
+   "listingsCount": 42,
+   "keys": [
+    "galaxys24",
+    "samsunggalaxys24"
+   ]
+  },
+  {
    "id": "64348911-cdaa-48b0-af94-9691a0765a02",
    "modelName": "Redmi Note 13 Pro",
    "brandName": "Xiaomi",
@@ -844,17 +855,6 @@
    "keys": [
     "pocketclassic",
     "retroidpocketclassic"
-   ]
-  },
-  {
-   "id": "31bfb234-1d7b-4503-8c4f-e175b174b8cf",
-   "modelName": "Galaxy S24",
-   "brandName": "Samsung",
-   "socName": "Exynos 2400",
-   "listingsCount": 41,
-   "keys": [
-    "galaxys24",
-    "samsunggalaxys24"
    ]
   },
   {
@@ -1203,7 +1203,7 @@
    "modelName": "KONKR Pocket FIT (8 Elite)",
    "brandName": "AYANEO",
    "socName": "Snapdragon 8 Elite",
-   "listingsCount": 21,
+   "listingsCount": 22,
    "keys": [
     "konkrpocketfit",
     "ayaneokonkrpocketfit"
@@ -1240,6 +1240,17 @@
    "keys": [
     "galaxys23",
     "samsunggalaxys23"
+   ]
+  },
+  {
+   "id": "a60869f9-5ed4-476e-b694-a22f33996cdc",
+   "modelName": "14",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 8 Gen 3",
+   "listingsCount": 21,
+   "keys": [
+    "14",
+    "xiaomi14"
    ]
   },
   {
@@ -1284,17 +1295,6 @@
    "keys": [
     "galaxya355g",
     "samsunggalaxya355g"
-   ]
-  },
-  {
-   "id": "a60869f9-5ed4-476e-b694-a22f33996cdc",
-   "modelName": "14",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 8 Gen 3",
-   "listingsCount": 20,
-   "keys": [
-    "14",
-    "xiaomi14"
    ]
   },
   {
@@ -4213,6 +4213,17 @@
    ]
   },
   {
+   "id": "5f7d9bb4-5d0f-48b7-8320-d59081f30158",
+   "modelName": "Redmi 15 5G",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 6s Gen 3",
+   "listingsCount": 3,
+   "keys": [
+    "redmi155g",
+    "xiaomiredmi155g"
+   ]
+  },
+  {
    "id": "8a181229-70a6-4035-a006-f39f3492014b",
    "modelName": "3D One",
    "brandName": "ABXYLUTE",
@@ -4980,17 +4991,6 @@
    "keys": [
     "pad8",
     "xiaomipad8"
-   ]
-  },
-  {
-   "id": "5f7d9bb4-5d0f-48b7-8320-d59081f30158",
-   "modelName": "Redmi 15 5G",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 6s Gen 3",
-   "listingsCount": 2,
-   "keys": [
-    "redmi155g",
-    "xiaomiredmi155g"
    ]
   },
   {
@@ -9714,7 +9714,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6400,
+   "listings": 6403,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9727,7 +9727,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3448,
+   "listings": 3450,
    "description": ""
   },
   {
@@ -9793,7 +9793,7 @@
     "nintendo_gamecube",
     "nintendo_wii"
    ],
-   "listings": 387,
+   "listings": 388,
    "description": ""
   },
   {
@@ -9950,7 +9950,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 89,
+   "listings": 90,
    "description": ""
   },
   {
@@ -10088,6 +10088,20 @@
    "description": ""
   },
   {
+   "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
+   "name": "NX",
+   "logo": "nx.webp",
+   "repositoryUrl": "https://github.com/seedds/nxnative",
+   "officialUrl": "https://github.com/seedds/nxnative",
+   "androidRepoUrl": "https://github.com/seedds/nxnative",
+   "systems": [
+    "nintendo_switch_2",
+    "nintendo_switch"
+   ],
+   "listings": 18,
+   "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
+  },
+  {
    "id": "d887dca2-3217-4e79-ae7f-35f876935271",
    "name": "ARMSX3",
    "logo": "armsx3.webp",
@@ -10112,20 +10126,6 @@
    ],
    "listings": 17,
    "description": ""
-  },
-  {
-   "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
-   "name": "NX",
-   "logo": "nx.webp",
-   "repositoryUrl": "https://github.com/seedds/nxnative",
-   "officialUrl": "https://github.com/seedds/nxnative",
-   "androidRepoUrl": "https://github.com/seedds/nxnative",
-   "systems": [
-    "nintendo_switch_2",
-    "nintendo_switch"
-   ],
-   "listings": 17,
-   "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
   },
   {
    "id": "ec1ba56d-2da2-4d0f-8503-df3bdfe8176f",
@@ -10300,6 +10300,19 @@
    "description": ""
   },
   {
+   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
+   "name": "Xendroid+",
+   "logo": "xendroid-plus.webp",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox_360"
+   ],
+   "listings": 2,
+   "description": ""
+  },
+  {
    "id": "fb2b84af-9699-4e73-af29-52b18d98c19a",
    "name": "Torzu",
    "logo": "torzu.png",
@@ -10321,19 +10334,6 @@
    "androidRepoUrl": "",
    "systems": [
     "microsoft_windows"
-   ],
-   "listings": 1,
-   "description": ""
-  },
-  {
-   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
-   "name": "Xendroid+",
-   "logo": "xendroid-plus.webp",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_xbox_360"
    ],
    "listings": 1,
    "description": ""

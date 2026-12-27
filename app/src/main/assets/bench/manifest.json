@@ -13,7 +13,7 @@
         "ludashi_laptop_cpu": 500
       },
       "status": "ok",
-      "fetched_at": "2026-12-26T22:44:21.720Z",
+      "fetched_at": "2026-12-27T22:59:01.060Z",
       "note": "单页全量渲染，页码导航为页面干扰，无数据丢失"
     },
     "ludashi": {
@@ -29,7 +29,7 @@
         "ludashi_laptop_cpu": 500
       },
       "status": "ok",
-      "fetched_at": "2026-12-26T22:44:47.079Z",
+      "fetched_at": "2026-12-27T22:59:26.539Z",
       "note": "各榜均无\"加载更多\"，全量"
     },
     "socpk": {
@@ -37,6 +37,6 @@
       "note": "数值通道未完成（WASM codec / tooltip 采集）"
     }
   },
-  "fetched_at": "2026-12-26T22:44:21.720Z",
+  "fetched_at": "2026-12-27T22:59:01.060Z",
   "integrity": "ok"
 }
