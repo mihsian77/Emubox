@@ -33,7 +33,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      # schedule 事件里的 github.sha 固定在触发时的提交；任务若在并发队列中等待过，
+      # checkout 会拿到旧 main，生成的数据在 push 前 rebase 必冲突。直接拉取当前 main。
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
