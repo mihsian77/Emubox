@@ -31,6 +31,7 @@ import requests
 
 REPO = "mihsian77/Emubox-releases"
 API = f"https://api.github.com/repos/{REPO}"
+RELEASE_NAME = "EmuBox 最新构建（滚动发布）"
 
 
 def gh_token() -> str:
@@ -76,7 +77,7 @@ def main() -> int:
     if "id" not in rel:
         rel = requests.post(f"{API}/releases", headers=H, json={
             "tag_name": args.release_tag,
-            "name": f"EmuBox {args.version_name} ({'/'.join(channels)})",
+            "name": RELEASE_NAME,
             "prerelease": True,
             "draft": False,
             "body": "滚动发布位：App 自动更新的下载源。历史版本见 version.json。",
@@ -85,6 +86,11 @@ def main() -> int:
             sys.exit(f"建 release 失败: {rel}")
         print("已建 release", args.release_tag)
     rel_id = rel["id"]
+    if rel.get("name") != RELEASE_NAME:
+        r = requests.patch(f"{API}/releases/{rel_id}", headers=H, json={"name": RELEASE_NAME})
+        if r.status_code != 200:
+            sys.exit(f"更新 release 标题失败: {r.status_code} {r.text[:200]}")
+        print("已更新 release 标题")
 
     # 2. 清掉同名旧资产，上传新 APK
     for asset in rel.get("assets", []):
