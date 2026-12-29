@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T22:49:28Z",
+ "generated_at": "2026-12-29T02:22:13Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -257,7 +257,7 @@
    "modelName": "Pocket Flip 2 - SD",
    "brandName": "Retroid",
    "socName": "Snapdragon 865",
-   "listingsCount": 512,
+   "listingsCount": 521,
    "keys": [
     "pocketflip2sd",
     "retroidpocketflip2sd"
@@ -352,6 +352,17 @@
    ]
   },
   {
+   "id": "1b219767-3d66-4f7c-9f7c-d4405088c248",
+   "modelName": "Poco X6 Pro",
+   "brandName": "Xiaomi",
+   "socName": "Dimensity 8300 Ultra",
+   "listingsCount": 160,
+   "keys": [
+    "pocox6pro",
+    "xiaomipocox6pro"
+   ]
+  },
+  {
    "id": "905a1eae-252a-4d72-9590-296bb34c3858",
    "modelName": "Legion Y700 Gen 3",
    "brandName": "Lenovo",
@@ -360,17 +371,6 @@
    "keys": [
     "legiony700gen3",
     "lenovolegiony700gen3"
-   ]
-  },
-  {
-   "id": "1b219767-3d66-4f7c-9f7c-d4405088c248",
-   "modelName": "Poco X6 Pro",
-   "brandName": "Xiaomi",
-   "socName": "Dimensity 8300 Ultra",
-   "listingsCount": 158,
-   "keys": [
-    "pocox6pro",
-    "xiaomipocox6pro"
    ]
   },
   {
@@ -697,7 +697,7 @@
    "modelName": "Galaxy A15 5G",
    "brandName": "Samsung",
    "socName": "Dimensity 6100+",
-   "listingsCount": 55,
+   "listingsCount": 56,
    "keys": [
     "galaxya155g",
     "samsunggalaxya155g"
@@ -1331,6 +1331,17 @@
    ]
   },
   {
+   "id": "8ab65276-3acf-4852-ac20-15b40e9279ec",
+   "modelName": "Hot 30",
+   "brandName": "Infinix",
+   "socName": "Helio G88",
+   "listingsCount": 19,
+   "keys": [
+    "hot30",
+    "infinixhot30"
+   ]
+  },
+  {
    "id": "207c2e86-ee10-48f5-b506-f468d6d34d3a",
    "modelName": "Galaxy A56 5G",
    "brandName": "Samsung",
@@ -1405,17 +1416,6 @@
    "keys": [
     "x7b",
     "honorx7b"
-   ]
-  },
-  {
-   "id": "8ab65276-3acf-4852-ac20-15b40e9279ec",
-   "modelName": "Hot 30",
-   "brandName": "Infinix",
-   "socName": "Helio G88",
-   "listingsCount": 18,
-   "keys": [
-    "hot30",
-    "infinixhot30"
    ]
   },
   {
@@ -5225,6 +5225,17 @@
    ]
   },
   {
+   "id": "502a48ba-c4a4-4f7d-8d0f-58a8a0ebd87c",
+   "modelName": "Pixel 11",
+   "brandName": "Google",
+   "socName": "Tensor G6",
+   "listingsCount": 1,
+   "keys": [
+    "pixel11",
+    "googlepixel11"
+   ]
+  },
+  {
    "id": "6c5a695e-f345-4a4f-b57a-5da04bb164da",
    "modelName": "Pixel 4 XL",
    "brandName": "Google",
@@ -7246,17 +7257,6 @@
    "keys": [
     "pixel10a",
     "googlepixel10a"
-   ]
-  },
-  {
-   "id": "502a48ba-c4a4-4f7d-8d0f-58a8a0ebd87c",
-   "modelName": "Pixel 11",
-   "brandName": "Google",
-   "socName": "Tensor G6",
-   "listingsCount": 0,
-   "keys": [
-    "pixel11",
-    "googlepixel11"
    ]
   },
   {
@@ -9714,7 +9714,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6403,
+   "listings": 6406,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9727,7 +9727,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3450,
+   "listings": 3451,
    "description": ""
   },
   {
@@ -9779,7 +9779,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 720,
+   "listings": 721,
    "description": ""
   },
   {
@@ -9950,7 +9950,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 90,
+   "listings": 99,
    "description": ""
   },
   {
@@ -10287,19 +10287,6 @@
    "description": ""
   },
   {
-   "id": "4450e29f-86d4-4604-a9fd-2f12b6c357f2",
-   "name": "Pluvia",
-   "logo": "pluvia.png",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_windows"
-   ],
-   "listings": 2,
-   "description": ""
-  },
-  {
    "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
    "name": "Xendroid+",
    "logo": "xendroid-plus.webp",
@@ -10308,6 +10295,19 @@
    "androidRepoUrl": "",
    "systems": [
     "microsoft_xbox_360"
+   ],
+   "listings": 2,
+   "description": ""
+  },
+  {
+   "id": "4450e29f-86d4-4604-a9fd-2f12b6c357f2",
+   "name": "Pluvia",
+   "logo": "pluvia.png",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_windows"
    ],
    "listings": 2,
    "description": ""
@@ -10378,19 +10378,6 @@
    "description": ""
   },
   {
-   "id": "39103252-c5db-42c3-a72b-93bb86361034",
-   "name": "UTM",
-   "logo": "utm.png",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_windows"
-   ],
-   "listings": 0,
-   "description": ""
-  },
-  {
    "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
    "name": "touchHLE",
    "logo": "touchhle.webp",
@@ -10402,6 +10389,19 @@
    ],
    "listings": 0,
    "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
+  },
+  {
+   "id": "39103252-c5db-42c3-a72b-93bb86361034",
+   "name": "UTM",
+   "logo": "utm.png",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_windows"
+   ],
+   "listings": 0,
+   "description": ""
   }
  ]
 }

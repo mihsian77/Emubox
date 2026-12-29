@@ -25,8 +25,8 @@
           "Rutabaga"
         ]
       },
-      "updatedAt": 1798385903000,
-      "stars": 1562
+      "updatedAt": 1798422463000,
+      "stars": 1567
     },
     {
       "id": "whitebelyash",
@@ -67,7 +67,7 @@
         ]
       },
       "updatedAt": 1794107793000,
-      "stars": 5243
+      "stars": 5245
     },
     {
       "id": "mrpurple",
@@ -88,7 +88,7 @@
         ]
       },
       "updatedAt": 1797016339000,
-      "stars": 1077
+      "stars": 1079
     },
     {
       "id": "banner",
@@ -123,7 +123,7 @@
           "710-720-Test"
         ]
       },
-      "updatedAt": 1798389902000,
+      "updatedAt": 1798484779000,
       "stars": 343
     },
     {
@@ -213,8 +213,8 @@
           "720"
         ]
       },
-      "updatedAt": 1797887277000,
-      "stars": 181
+      "updatedAt": 1798442507000,
+      "stars": 182
     },
     {
       "id": "panvk-g720",
@@ -247,8 +247,8 @@
       "filters": [
         "Qualcomm"
       ],
-      "stars": 1562,
-      "updatedAt": 1798385903000
+      "stars": 1567,
+      "updatedAt": 1798422463000
     },
     {
       "id": "k11mch1-qualcomm",
@@ -260,7 +260,7 @@
         "Qualcomm Driver",
         "Qualcomm"
       ],
-      "stars": 5243,
+      "stars": 5245,
       "updatedAt": 1794107793000
     },
     {
@@ -291,7 +291,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/nicholasx417/WinNative-Components/refs/heads/main/contents.json",
       "description": "WinNative 与 Winlator 的自动构建组件，含 Sarek 与 GPLAsync 分支。",
       "experimental": true,
-      "updatedAt": 1798375401000
+      "updatedAt": 1798472441000
     },
     {
       "id": "banner-components",
