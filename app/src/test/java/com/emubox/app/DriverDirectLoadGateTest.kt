@@ -47,6 +47,17 @@ class DriverDirectLoadGateTest {
     }
 
     @Test
+    fun `RadvQuasar 的 AMD vendor meta 仍按 adrenotools 包拦截`() {
+        val m = meta(
+            name = "Quasar-v0.5.8-rc14",
+            vendor = "AMD",
+            libraryName = "vulkan.quasar.so",
+            description = "Mesa RADV Vulkan driver for Samsung Xclipse GPUs"
+        )
+        assertEquals(DriverDirectLoadGate.Verdict.BLOCKED_ADRENOTOOLS, DriverDirectLoadGate.verdict(m))
+    }
+
+    @Test
     fun `厂商系统提取驱动被拦下`() {
         val m = meta(vendor = "qualcomm")
         assertEquals(DriverDirectLoadGate.Verdict.BLOCKED_VENDOR_SYSTEM, DriverDirectLoadGate.verdict(m))

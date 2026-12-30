@@ -87,9 +87,10 @@ fun detectAdrenoSeries(gpuString: String): String {
 }
 
 /**
- * Extracts the specific GPU model number.
+ * Extracts the specific GPU model number/name.
  * Adreno: "740", "810", "830"
- * Mali: "G720", "G610", "G710" (提取 G 后面的数字)
+ * Mali: 旧款 "G720"/"G610"/"G710" 返回 G 后的数字（"720"）；
+ *       G1/G2 系列带代际后缀，返回完整型号 "G1-Ultra" / "G2-Ultra-NX"
  * Returns "unknown" if the model cannot be parsed.
  */
 fun detectGpuModel(gpuString: String): String {
@@ -101,6 +102,15 @@ fun detectGpuModel(gpuString: String): String {
     // （xclipse940-radv 的 ['940']）永远命中不了，被当「非本机型号」降分。
     Regex("Xclipse[\\s-]*(\\d{3,4})", RegexOption.IGNORE_CASE)
         .find(gpuString)?.groupValues?.get(1)?.let { return it }
+    // 新一代 Mali：G1-Ultra / G1-Pro / G1-Premium、G2-Ultra-NX 等一位数字型号。
+    // 后缀是区分型号的一部分，不能只留数字；负向前瞻避免截到 G720 这类多位数字。
+    Regex("(?:Mali|Immortalis)[\\s-]*G(\\d)(?!\\d)(?:[\\s-]*(Ultra|Pro|Premium)(?:[\\s-]*(NX))?)?", RegexOption.IGNORE_CASE)
+        .find(gpuString)?.let { m ->
+            val tier = m.groupValues[2].takeIf { it.isNotEmpty() }
+                ?.let { "-" + it.lowercase().replaceFirstChar { c -> c.uppercase() } } ?: ""
+            val nx = if (m.groupValues[3].isNotEmpty()) "-NX" else ""
+            return "G${m.groupValues[1]}$tier$nx"
+        }
     // Mali: Mali-G720, Mali G610, Immortalis-G720，也包括两位数的旧型号 G31/G52/G57/G76
     Regex("(?:Mali|Immortalis)[\\s-]*G(\\d{2,4})", RegexOption.IGNORE_CASE)
         .find(gpuString)?.groupValues?.get(1)?.let { return it }

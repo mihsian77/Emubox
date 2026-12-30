@@ -49,6 +49,7 @@ object DriverMetaParser {
                         lib.contains("turnip") || ven.contains("mesa") || ven.contains("turnip") ||
                         nm.contains("turnip") || nm.contains("panvk") || ven.contains("panvk") ||
                         lib.contains("vulkan_driver") || lib.contains("panvk") ||
+                        lib.contains("quasar") || nm.contains("quasar") || desc.contains("radv") ||
                         lib == "libvulkan.so" || haystack.contains("adrenotools") ->
                     DriverType.ADRENOTOOLS_PACKAGE
                 else -> DriverType.UNKNOWN

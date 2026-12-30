@@ -36,6 +36,16 @@ class HardwareUtilsTest {
     }
 
     @Test
+    fun `新一代 Mali 型号保留代际后缀`() {
+        assertEquals("G1-Ultra", detectGpuModel("Mali-G1-Ultra MC12"))
+        assertEquals("G1-Ultra", detectGpuModel("Mali G1 Ultra"))
+        assertEquals("G1-Pro", detectGpuModel("Mali-G1-Pro"))
+        assertEquals("G2-Ultra-NX", detectGpuModel("Mali-G2-Ultra-NX"))
+        // 一位数字的新规则不能截断多位数字旧型号
+        assertEquals("720", detectGpuModel("Mali-G720"))
+    }
+
+    @Test
     fun `Adreno 型号仍按三位四位识别`() {
         assertEquals("750", detectGpuModel("Adreno (TM) 750"))
         assertEquals("830", detectGpuModel("Adreno 830"))

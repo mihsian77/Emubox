@@ -35,6 +35,9 @@ data class DriverRegistryEntry(
     val notes: String,
     val companion: List<String>,    // 配套组件 id（指向 component 类型条目）
     val filters: Map<String, List<String>>,
+    /** 资产名包含/排除规则（与 filters 同为 {分组: [关键词]}）；用于同仓多平台产物只放出目标包 */
+    val assetIncludes: Map<String, List<String>> = emptyMap(),
+    val assetExcludes: Map<String, List<String>> = emptyMap(),
     /** 严格过滤：只按 filters 精确匹配 release，禁用 turnip/mesa fallback 兜底与全量兜底
      *  （wrapper 类来源专用：仓库混装多种内容 release，如 winlator-contents / WinXclipse） */
     val strictFilter: Boolean = false,
@@ -55,6 +58,17 @@ data class DriverMatchResult(
  *
  */
 object DriverRegistryRepository {
+
+    /** 解析 {分组: [关键词]} 结构；filters / asset_includes / asset_excludes 共用 */
+    private fun parseListMap(obj: JSONObject?): Map<String, List<String>> {
+        val map = mutableMapOf<String, List<String>>()
+        obj?.keys()?.forEach { key ->
+            map[key] = obj.optJSONArray(key)?.let { ja ->
+                (0 until ja.length()).map { ja.getString(it) }
+            } ?: emptyList()
+        }
+        return map
+    }
 
     private const val REGISTRY_URL_PRIMARY =
         "https://raw.githubusercontent.com/mihsian77/Emubox/main/data/driver-registry.json"
@@ -81,15 +95,25 @@ object DriverRegistryRepository {
         "G68" to ("valhall-v9" to "JM"),
         "G77" to ("valhall-v9" to "JM"),
         "G78" to ("valhall-v9" to "JM"),
-        // Valhall v10+, CSF
+        // Valhall v10+，CSF（Emubox 将 v10–v15 统一归入 valhall-v10 粗分类）
+        "G310" to ("valhall-v10" to "CSF"),
+        "G510" to ("valhall-v10" to "CSF"),
         "G610" to ("valhall-v10" to "CSF"),
         "G615" to ("valhall-v10" to "CSF"),
+        "G620" to ("valhall-v10" to "CSF"),
+        "G625" to ("valhall-v10" to "CSF"),
         "G710" to ("valhall-v10" to "CSF"),
         "G715" to ("valhall-v10" to "CSF"),
         "G720" to ("valhall-v10" to "CSF"),
         "G725" to ("valhall-v10" to "CSF"),
         "G920" to ("valhall-v10" to "CSF"),
-        "G925" to ("valhall-v10" to "CSF")
+        "G925" to ("valhall-v10" to "CSF"),
+        "G1" to ("valhall-v10" to "CSF"),
+        "G1-Pro" to ("valhall-v10" to "CSF"),
+        "G1-Premium" to ("valhall-v10" to "CSF"),
+        "G1-Ultra" to ("valhall-v10" to "CSF"),
+        "G2-Ultra" to ("valhall-v10" to "CSF"),
+        "G2-Ultra-NX" to ("valhall-v10" to "CSF")
     )
 
     /** 网络不可用时的全量兜底：读 App 内置 data/driver-registry.json（39 源），
@@ -148,13 +172,6 @@ object DriverRegistryRepository {
                 for (i in 0 until arr.length()) {
                     val o = arr.optJSONObject(i) ?: continue
                     val entry = runCatching {
-                        val filtersObj = o.optJSONObject("filters")
-                        val filters = mutableMapOf<String, List<String>>()
-                        filtersObj?.keys()?.forEach { key ->
-                            filters[key] = filtersObj.optJSONArray(key)?.let { ja ->
-                                (0 until ja.length()).map { ja.getString(it) }
-                            } ?: emptyList()
-                        }
                         DriverRegistryEntry(
                             id = o.optString("id"),
                             name = o.optString("name"),
@@ -185,7 +202,9 @@ object DriverRegistryRepository {
                             companion = o.optJSONArray("companion")?.let { ja ->
                                 (0 until ja.length()).map { ja.getString(it) }
                             } ?: emptyList(),
-                            filters = filters,
+                            filters = parseListMap(o.optJSONObject("filters")),
+                            assetIncludes = parseListMap(o.optJSONObject("asset_includes")),
+                            assetExcludes = parseListMap(o.optJSONObject("asset_excludes")),
                             strictFilter = o.optBoolean("strict_filter", false),
                             archived = o.optBoolean("archived", false)
                         )
@@ -408,6 +427,8 @@ object DriverRegistryRepository {
             // 此前只对 wrapper 传 filters，导致 WinXclipse 三星驱动/community-configs
             // 等混装 release 全量误入 Xclipse 区。无 filters 的源仍不过滤避免版本丢失。
             filters = if (entry.filters.isNotEmpty()) entry.filters else emptyMap(),
+            assetIncludes = entry.assetIncludes,
+            assetExcludes = entry.assetExcludes,
             strictFilter = entry.strictFilter,
             // 可下载资产：zip/adpkg/wcp/tzst/so 一律放行；Winlator 整包分支再多收 .apk
             assetExts = if (entry.targetEmulator == "winlator") WINLATOR_ASSET_EXTS else DRIVER_ASSET_EXTS,
@@ -426,13 +447,24 @@ object DriverRegistryRepository {
         }.getOrDefault(0L)
     }
 
-    /** Mali 型号归一化：detectGpuModel 返回纯数字 "57"，注册表用 "G57" */
+    /**
+     * Mali 型号归一化：旧型号 detectGpuModel 返回纯数字 "57"，注册表用 "G57"；
+     * 新型号返回 "G1-Ultra" / "G2-Ultra-NX"，统一成注册表写法。
+     */
     private fun normalizeMaliModel(rawModel: String): String? {
-        if (rawModel == "unknown") return null
-        if (rawModel.startsWith("G")) return rawModel
-        val num = rawModel.toIntOrNull() ?: return null
-        // 3 位数（610/720）和 2 位数（52/57）都加 G 前缀
-        return "G$num"
+        val raw = rawModel.trim()
+        if (raw.isEmpty() || raw.equals("unknown", true)) return null
+        val m = Regex("^G?(\\d+)(?:-(ULTRA|PRO|PREMIUM))?(?:-(NX))?$", RegexOption.IGNORE_CASE)
+            .matchEntire(raw.replace(" ", "-"))
+        if (m != null) {
+            val tier = m.groupValues[2].takeIf { it.isNotEmpty() }
+                ?.let { "-" + it.lowercase().replaceFirstChar { c -> c.uppercase() } } ?: ""
+            val nx = if (m.groupValues[3].isNotEmpty()) "-NX" else ""
+            return "G${m.groupValues[1]}$tier$nx"
+        }
+        // 兼容历史上直接写入的 "G" 开头型号
+        if (raw.startsWith("G", ignoreCase = true)) return raw.replaceFirstChar { it.uppercase() }
+        return null
     }
 
     /** 内置精简兜底表，远程不可用时保证基础功能 */
