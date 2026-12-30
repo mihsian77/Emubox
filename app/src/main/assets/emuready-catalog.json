@@ -1,12 +1,12 @@
 {
  "version": 1,
- "generated_at": "2026-12-29T02:22:13Z",
+ "generated_at": "2026-12-30T00:07:41Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
-  "devices": 866,
+  "devices": 868,
   "brands": 55,
-  "socs": 223,
+  "socs": 224,
   "systems": 21,
   "emulators": 53
  },
@@ -235,7 +235,7 @@
    "modelName": "Pocket 5",
    "brandName": "Retroid",
    "socName": "Snapdragon 865",
-   "listingsCount": 1202,
+   "listingsCount": 1203,
    "keys": [
     "pocket5",
     "retroidpocket5"
@@ -246,7 +246,7 @@
    "modelName": "Thor Pro",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 756,
+   "listingsCount": 757,
    "keys": [
     "thorpro",
     "aynthorpro"
@@ -257,7 +257,7 @@
    "modelName": "Pocket Flip 2 - SD",
    "brandName": "Retroid",
    "socName": "Snapdragon 865",
-   "listingsCount": 521,
+   "listingsCount": 525,
    "keys": [
     "pocketflip2sd",
     "retroidpocketflip2sd"
@@ -312,7 +312,7 @@
    "modelName": "Odin 3 Max",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Elite",
-   "listingsCount": 233,
+   "listingsCount": 234,
    "keys": [
     "odin3max",
     "aynodin3max"
@@ -400,7 +400,7 @@
    "modelName": "Poco X7 Pro",
    "brandName": "Xiaomi",
    "socName": "Dimensity 8400 Ultra",
-   "listingsCount": 148,
+   "listingsCount": 149,
    "keys": [
     "pocox7pro",
     "xiaomipocox7pro"
@@ -444,7 +444,7 @@
    "modelName": "Galaxy S24 Ultra (SD)",
    "brandName": "Samsung",
    "socName": "Snapdragon 8 Gen 3",
-   "listingsCount": 111,
+   "listingsCount": 112,
    "keys": [
     "galaxys24ultra",
     "samsunggalaxys24ultra"
@@ -968,6 +968,17 @@
    ]
   },
   {
+   "id": "49cf4336-d407-426b-b29c-2543864672df",
+   "modelName": "Moto G Stylus 5G (2024)",
+   "brandName": "Motorola",
+   "socName": "Snapdragon 6 Gen 1",
+   "listingsCount": 30,
+   "keys": [
+    "motogstylus5g",
+    "motorolamotogstylus5g"
+   ]
+  },
+  {
    "id": "17c2508f-dd36-40d2-9004-bb0631894ac3",
    "modelName": "Moto G20",
    "brandName": "Motorola",
@@ -1020,17 +1031,6 @@
    "keys": [
     "pocketds",
     "ayaneopocketds"
-   ]
-  },
-  {
-   "id": "49cf4336-d407-426b-b29c-2543864672df",
-   "modelName": "Moto G Stylus 5G (2024)",
-   "brandName": "Motorola",
-   "socName": "Snapdragon 6 Gen 1",
-   "listingsCount": 29,
-   "keys": [
-    "motogstylus5g",
-    "motorolamotogstylus5g"
    ]
   },
   {
@@ -2035,6 +2035,17 @@
    ]
   },
   {
+   "id": "7321c463-26db-4ca9-9935-403a28f9d873",
+   "modelName": "RG34XXSP",
+   "brandName": "Anbernic",
+   "socName": "H700",
+   "listingsCount": 10,
+   "keys": [
+    "rg34xxsp",
+    "anbernicrg34xxsp"
+   ]
+  },
+  {
    "id": "39597734-0f05-4a8e-8a04-73b88697de20",
    "modelName": "RG406V",
    "brandName": "Anbernic",
@@ -2197,17 +2208,6 @@
    "keys": [
     "rg35",
     "anbernicrg35"
-   ]
-  },
-  {
-   "id": "7321c463-26db-4ca9-9935-403a28f9d873",
-   "modelName": "RG34XXSP",
-   "brandName": "Anbernic",
-   "socName": "H700",
-   "listingsCount": 9,
-   "keys": [
-    "rg34xxsp",
-    "anbernicrg34xxsp"
    ]
   },
   {
@@ -3014,6 +3014,17 @@
    ]
   },
   {
+   "id": "cc2b6f5e-e45e-43c2-9424-b6926e1a92d3",
+   "modelName": "Redmi Note 8 Pro",
+   "brandName": "Xiaomi",
+   "socName": "Helio G90T",
+   "listingsCount": 6,
+   "keys": [
+    "redminote8pro",
+    "xiaomiredminote8pro"
+   ]
+  },
+  {
    "id": "a3f7fd47-fe28-4721-bfdc-d86f313e1576",
    "modelName": "Pocket DMG",
    "brandName": "AYANEO",
@@ -3396,17 +3407,6 @@
    "keys": [
     "pocox8pro",
     "xiaomipocox8pro"
-   ]
-  },
-  {
-   "id": "cc2b6f5e-e45e-43c2-9424-b6926e1a92d3",
-   "modelName": "Redmi Note 8 Pro",
-   "brandName": "Xiaomi",
-   "socName": "Helio G90T",
-   "listingsCount": 5,
-   "keys": [
-    "redminote8pro",
-    "xiaomiredminote8pro"
    ]
   },
   {
@@ -8052,6 +8052,17 @@
    ]
   },
   {
+   "id": "005e217d-bcc8-46e5-a30f-bd55e1cd6ca6",
+   "modelName": "Moto G05",
+   "brandName": "Motorola",
+   "socName": "Helio G81 Extreme",
+   "listingsCount": 0,
+   "keys": [
+    "motog05",
+    "motorolamotog05"
+   ]
+  },
+  {
    "id": "61224aa6-354d-4013-be03-c9e9d08e0ce1",
    "modelName": "Moto Pad 60 Pro",
    "brandName": "Motorola",
@@ -9614,6 +9625,17 @@
    ]
   },
   {
+   "id": "4d99dd95-70ef-4692-a75e-c1d55ab10222",
+   "modelName": "Poco F9 Pro",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 8 Elite Gen 5",
+   "listingsCount": 0,
+   "keys": [
+    "pocof9pro",
+    "xiaomipocof9pro"
+   ]
+  },
+  {
    "id": "31c8b6c9-816b-4a0d-8a99-2970d67a727d",
    "modelName": "Poco M8 5G",
    "brandName": "Xiaomi",
@@ -9714,7 +9736,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6406,
+   "listings": 6410,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9727,7 +9749,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3451,
+   "listings": 3452,
    "description": ""
   },
   {
@@ -9927,6 +9949,19 @@
    "description": ""
   },
   {
+   "id": "435a39f7-72d1-4e98-b633-f0fe25280fcc",
+   "name": "DroidDeck",
+   "logo": "droiddeck.webp",
+   "repositoryUrl": "https://github.com/Droid-Deck/DroidDeck",
+   "officialUrl": "https://github.com/Droid-Deck/DroidDeck",
+   "androidRepoUrl": "https://github.com/Droid-Deck/DroidDeck",
+   "systems": [
+    "microsoft_windows"
+   ],
+   "listings": 105,
+   "description": ""
+  },
+  {
    "id": "7cc756d8-d280-4f90-8554-eb249984b1f9",
    "name": "RPCSX",
    "logo": "rpcsx.png",
@@ -9938,19 +9973,6 @@
     "sony_playstation_4"
    ],
    "listings": 104,
-   "description": ""
-  },
-  {
-   "id": "435a39f7-72d1-4e98-b633-f0fe25280fcc",
-   "name": "DroidDeck",
-   "logo": "droiddeck.webp",
-   "repositoryUrl": "https://github.com/Droid-Deck/DroidDeck",
-   "officialUrl": "https://github.com/Droid-Deck/DroidDeck",
-   "androidRepoUrl": "https://github.com/Droid-Deck/DroidDeck",
-   "systems": [
-    "microsoft_windows"
-   ],
-   "listings": 99,
    "description": ""
   },
   {
@@ -10045,7 +10067,7 @@
    "systems": [
     "microsoft_xbox_360"
    ],
-   "listings": 33,
+   "listings": 34,
    "description": ""
   },
   {
@@ -10196,19 +10218,6 @@
    "description": ""
   },
   {
-   "id": "1a99c78b-8f8f-4805-90c9-9d4076b2c761",
-   "name": "MiceWine",
-   "logo": "micewine.png",
-   "repositoryUrl": "",
-   "officialUrl": "",
-   "androidRepoUrl": "",
-   "systems": [
-    "microsoft_windows"
-   ],
-   "listings": 5,
-   "description": ""
-  },
-  {
    "id": "abfa7ff4-878e-46d0-8a6b-30436a5e7459",
    "name": "Lime3DS",
    "logo": "lime3ds.png",
@@ -10222,16 +10231,16 @@
    "description": ""
   },
   {
-   "id": "c1246d7c-04a2-43d2-967d-839a7373037e",
-   "name": "ExaGear",
-   "logo": "exagear.png",
+   "id": "1a99c78b-8f8f-4805-90c9-9d4076b2c761",
+   "name": "MiceWine",
+   "logo": "micewine.png",
    "repositoryUrl": "",
    "officialUrl": "",
    "androidRepoUrl": "",
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 4,
+   "listings": 5,
    "description": ""
   },
   {
@@ -10261,16 +10270,16 @@
    "description": ""
   },
   {
-   "id": "176c18ac-cf59-4a6b-9795-a8cc173c7e2c",
-   "name": "ShadPS4",
-   "logo": "shadps4.png",
+   "id": "c1246d7c-04a2-43d2-967d-839a7373037e",
+   "name": "ExaGear",
+   "logo": "exagear.png",
    "repositoryUrl": "",
    "officialUrl": "",
    "androidRepoUrl": "",
    "systems": [
-    "sony_playstation_4"
+    "microsoft_windows"
    ],
-   "listings": 3,
+   "listings": 4,
    "description": ""
   },
   {
@@ -10287,16 +10296,16 @@
    "description": ""
   },
   {
-   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
-   "name": "Xendroid+",
-   "logo": "xendroid-plus.webp",
+   "id": "176c18ac-cf59-4a6b-9795-a8cc173c7e2c",
+   "name": "ShadPS4",
+   "logo": "shadps4.png",
    "repositoryUrl": "",
    "officialUrl": "",
    "androidRepoUrl": "",
    "systems": [
-    "microsoft_xbox_360"
+    "sony_playstation_4"
    ],
-   "listings": 2,
+   "listings": 3,
    "description": ""
   },
   {
@@ -10308,6 +10317,19 @@
    "androidRepoUrl": "",
    "systems": [
     "microsoft_windows"
+   ],
+   "listings": 2,
+   "description": ""
+  },
+  {
+   "id": "f5e95b70-25ac-4c85-8ad6-5f3979691b81",
+   "name": "Xendroid+",
+   "logo": "xendroid-plus.webp",
+   "repositoryUrl": "",
+   "officialUrl": "",
+   "androidRepoUrl": "",
+   "systems": [
+    "microsoft_xbox_360"
    ],
    "listings": 2,
    "description": ""
@@ -10378,19 +10400,6 @@
    "description": ""
   },
   {
-   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
-   "name": "touchHLE",
-   "logo": "touchhle.webp",
-   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
-   "officialUrl": "https://github.com/touchHLE/touchHLE",
-   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
-   "systems": [
-    "apple_ios"
-   ],
-   "listings": 0,
-   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
-  },
-  {
    "id": "39103252-c5db-42c3-a72b-93bb86361034",
    "name": "UTM",
    "logo": "utm.png",
@@ -10402,6 +10411,19 @@
    ],
    "listings": 0,
    "description": ""
+  },
+  {
+   "id": "cce3de3e-f1fb-46c7-8f77-0997850328ea",
+   "name": "touchHLE",
+   "logo": "touchhle.webp",
+   "repositoryUrl": "https://github.com/touchHLE/touchHLE",
+   "officialUrl": "https://github.com/touchHLE/touchHLE",
+   "androidRepoUrl": "https://github.com/touchHLE/touchHLE",
+   "systems": [
+    "apple_ios"
+   ],
+   "listings": 0,
+   "description": "touchHLE is a high-level emulator for early iOS apps. It runs on modern desktop operating systems and Android, and is written in Rust."
   }
  ]
 }

@@ -1,16 +1,16 @@
 {
  "version": "1.3.0",
- "updated_at": "2026-12-29T00:00:00Z",
+ "updated_at": "2026-12-30T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + bannerhub-game-configs + Winlator-Mali-Community-Configs，按社区上传样本等权计数，非兼容性验证/成功率；官方层：入门配置指引）",
  "generated": true,
  "source_counts": {
-  "bannerlator-game-configs": 2984,
-  "bannerhub-game-configs": 14753,
-  "Winlator-Mali-Community-Configs": 753
+  "bannerlator-game-configs": 2985,
+  "bannerhub-game-configs": 14762,
+  "Winlator-Mali-Community-Configs": 754
  },
  "gpu_combos": {
   "Mali-G57": {
-   "configs": 2927,
+   "configs": 2929,
    "top": [
     {
      "combo": [
@@ -28,7 +28,7 @@
       ]
      ],
      "count": 625,
-     "share": 21.4
+     "share": 21.3
     },
     {
      "combo": [
@@ -65,7 +65,7 @@
    ]
   },
   "Mali-G52": {
-   "configs": 1426,
+   "configs": 1430,
    "top": [
     {
      "combo": [
@@ -83,7 +83,7 @@
       ]
      ],
      "count": 343,
-     "share": 24.1
+     "share": 24.0
     },
     {
      "combo": [
@@ -372,7 +372,7 @@
    ]
   },
   "Adreno-610": {
-   "configs": 882,
+   "configs": 881,
    "top": [
     {
      "combo": [
@@ -394,7 +394,7 @@
       ]
      ],
      "count": 130,
-     "share": 14.7
+     "share": 14.8
     },
     {
      "combo": [
@@ -439,7 +439,7 @@
    ]
   },
   "Adreno-750": {
-   "configs": 864,
+   "configs": 865,
    "top": [
     {
      "combo": [
@@ -581,7 +581,7 @@
    ]
   },
   "Adreno-840": {
-   "configs": 677,
+   "configs": 678,
    "top": [
     {
      "combo": [
@@ -904,7 +904,7 @@
    ]
   },
   "Adreno-735": {
-   "configs": 303,
+   "configs": 305,
    "top": [
     {
      "combo": [
@@ -925,8 +925,8 @@
        "2.12"
       ]
      ],
-     "count": 17,
-     "share": 5.6
+     "count": 18,
+     "share": 5.9
     },
     {
      "combo": [
@@ -1042,7 +1042,7 @@
    ]
   },
   "Adreno-810": {
-   "configs": 226,
+   "configs": 227,
    "top": [
     {
      "combo": [
@@ -1108,7 +1108,7 @@
       ]
      ],
      "count": 13,
-     "share": 5.8
+     "share": 5.7
     }
    ]
   },
@@ -4000,7 +4000,7 @@
  },
  "mali_combos": {
   "Mali-G720": {
-   "configs": 212,
+   "configs": 213,
    "top": [
     {
      "combo": [
@@ -4026,7 +4026,7 @@
       ]
      ],
      "count": 28,
-     "share": 13.2
+     "share": 13.1
     },
     {
      "combo": [
