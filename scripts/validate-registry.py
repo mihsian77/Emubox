@@ -87,6 +87,15 @@ def validate(path):
                         errors.append(f"{rid}: filters[{k!r}] 应为字符串数组")
         if "strict_filter" in r and not isinstance(r.get("strict_filter"), bool):
             errors.append(f"{rid}: strict_filter 应为布尔值")
+        for field in ("asset_includes", "asset_excludes"):
+            if field in r:
+                val = r.get(field)
+                if not isinstance(val, dict):
+                    errors.append(f"{rid}: {field} 应为对象 {{分组: [关键词]}}")
+                else:
+                    for k, v in val.items():
+                        if not isinstance(v, list) or any(not isinstance(x, str) for x in v):
+                            errors.append(f"{rid}: {field}[{k!r}] 应为字符串数组")
         # 厂商与架构不能跨系（mali 配 bifrost/valhall、xclipse 配 rdna、adreno 配 3/6/7/8xx）
         _vendor = r.get("gpu_vendor")
         _arch = r.get("gpu_arch") or []

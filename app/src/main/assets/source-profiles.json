@@ -178,6 +178,16 @@
       "caution": "",
       "generated": true
     },
+    "danishsalute-g1-ultra": {
+      "fit": "DanishSalute 的 PanVK 驱动，面向 Mali-G1-Ultra（如 OPPO Find X9），基于 Mesa PanVK 与 panvk-kbase-android 补丁。",
+      "how": [
+        "下载 .adpkg / .zip 驱动包",
+        "模拟器「设置 → 驱动」里导入并选中",
+        "回到游戏重启（部分模拟器要重开容器）"
+      ],
+      "caution": "实验性：作者主要在单台 Find X9 验证，部分游戏可能崩溃或出现色闪；导入后需在驱动选择器手动切换。",
+      "generated": true
+    },
     "diskdvd-a8xx": {
       "fit": "Adreno 810/829 想试新补丁时用。基于 whitebelyash 的 gen8，额外加了 A8XX 补丁",
       "how": [
@@ -346,6 +356,16 @@
       "caution": "",
       "generated": true
     },
+    "freefrank-mali-g2": {
+      "fit": "freefrank 的 PanVK 驱动预览，面向 Mali-G2-Ultra-NX（Valhall v15，XRing O3），基于 JimVulkan/mali-panvk 与 Mesa。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "实验性预览（v0.1.0-preview.4）：仅面向 XRing O3 平板，Android 12+；另有 DroidDeck 专用 Pair 包，需按应用选择。",
+      "generated": true
+    },
     "fristoner-g57": {
       "fit": "Mali-G57 PanVK 驱动，D3D11+DXVK 2.x 已可用，专为 Winlator 调优",
       "how": [
@@ -384,6 +404,16 @@
         "回到游戏重启"
       ],
       "caution": "",
+      "generated": true
+    },
+    "honovk": {
+      "fit": "thehonored66-stack 的 PanVK 驱动，覆盖 Mali Bifrost/Valhall（G52/G57/G77/G610/G720/G925 等），基于 Mesa 27.0-devel。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "实验性：主要在三星 Galaxy A17 5G（Mali-G57）验证，其他 Mali 型号兼容性仍在验证；Vulkan 1.4 元数据。",
       "generated": true
     },
     "ilhan-athn7-ci": {
@@ -768,6 +798,16 @@
         "容器组件设置里切成这个版本"
       ],
       "caution": "",
+      "generated": true
+    },
+    "radv-quasar": {
+      "fit": "avavo 的 Quasar RADV 驱动，适配三星 Xclipse 530/540/550/920/940/950/960，基于 Mesa RADV/NIR/ACO。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "实验性：稳定版仍待发布，v0.5.8-rc14 为预发布；下载 Android arm64 包，不要选 glibc/source 包。",
       "generated": true
     },
     "ref4ik": {
@@ -1168,6 +1208,16 @@
         "其它场景用通用包"
       ],
       "caution": "调优只针对上面几款 GPU，其余 6xx/7xx/8xx 属于「上游支持范围」而非专用优化"
+    },
+    "vega-vk": {
+      "fit": "DavidVega707 的 PanVK 驱动，面向 Mali Valhall/CSF（v10–v14），支持 G720/G615/G725/G1-Ultra 等型号。",
+      "how": [
+        "下载 zip 解压或直接导入",
+        "模拟器「设置 → 驱动」里选中",
+        "回到游戏重启"
+      ],
+      "caution": "实验性：G720 已实测，G1/G1-Ultra 有少量反馈，其余型号多为构建通过未逐一验证；基于 Mesa 27.0-devel。",
+      "generated": true
     },
     "waim908-wine": {
       "fit": "Winlator proot 与 glibc 的 x86_64 补丁及 Wine WCP。",

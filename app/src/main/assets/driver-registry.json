@@ -847,7 +847,8 @@
       "description": "Mali-G57 PanVK 驱动，D3D11+DXVK 2.x 已可用，专为 Winlator 调优",
       "notes": "G57 用户首选，需配合 FristOneRR-Wrapper",
       "companion": [
-        "pandxvk"
+        "pandxvk",
+        "wrapper-fristoner"
       ],
       "filters": {
         "default": [
@@ -4587,6 +4588,219 @@
       "latest_tag": "v11",
       "latest_date": "2026-12-13T20:37:41Z",
       "latest_body": "# N+ Turnip V11 — Stability, Rendering Fixes & Mesa 26.3.2 🇧🇷\n\nThe next evolution of N+ Turnip is here!\n\nBuilding on top of **V10 Bandwidth**, **V11** upgrades the driver base to **Mesa 26.3.2** and brings targeted upstream fixes for Adreno 8xx/7xx hardware quirks, shader synchronization, rendering correctness, and compute performance — while keeping all V10 Bandwidth optimizations intact.\n\n## ✨ What's New in V11"
+    },
+    {
+      "id": "radv-quasar",
+      "name": "RadvQuasar RADV (Xclipse)",
+      "owner": "avavo",
+      "repo": "RadvQuasar",
+      "api_url": "https://api.github.com/repos/avavo/RadvQuasar/releases",
+      "gpu_vendor": "xclipse",
+      "gpu_arch": [
+        "rdna"
+      ],
+      "gpu_models": [
+        "530",
+        "540",
+        "550",
+        "920",
+        "940",
+        "950",
+        "960"
+      ],
+      "driver_type": "radv",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 6,
+      "description": "avavo 的 Quasar RADV 驱动，适配三星 Xclipse 530/540/550/920/940/950/960，基于 Mesa RADV/NIR/ACO。",
+      "notes": "实验性：稳定版仍待发布，v0.5.8-rc14 为预发布；下载 Android arm64 包，不要选 glibc/source 包。",
+      "companion": [],
+      "filters": {
+        "default": [
+          "Quasar"
+        ]
+      },
+      "asset_excludes": {
+        "default": [
+          "glibc",
+          "source",
+          "linux"
+        ],
+        "rdna": [
+          "glibc",
+          "source",
+          "linux"
+        ]
+      },
+      "updated_at": "2026-12-28T02:13:01Z",
+      "latest_tag": "v0.5.7",
+      "latest_date": "2026-12-28T02:13:01Z",
+      "latest_body": "# Quasar v0.5.7\r\n\r\nQuasar v0.5.7 changes the Xclipse 940 default BC7 storage policy to address\r\nhigh texture memory use observed with v0.5.6. Mesa remains at the same pinned\r\n27.0.0-devel base as v0.5.6.\r\n\r\n## Xclipse 940 BC7 storage\r\n\r\nBC7 uses the compact BC3 carrier by default. BC7 source blocks and the BC3\r\nsampling carrier can share an allocation when their surface layouts match.\r\nThe BC3 carrier is lossy and may reduce visual fidelity for some textures.\r\n\r\nSet `QUASAR_940_BCN_EXACT=1` or the Android property\r\n`debug.quasar_940_bcn_exact=1` to opt into decoded RGBA8 storage while retaining\r\nthe original BC7 blocks for raw copies. That path can use roughly five times\r\nthe backing storage for BC7 images before tiling and mip overhead.\r\n\r\nPGO does not alter BCn storage selection. Android packages are built with and\r\nwithout PGO for performance comparison. The existing Xclipse 940 profile is\r\nreused for this source update and was not retrained on v0.5.7.\r\n\r\n## Validation limits\r\n\r\nThe release matrix distinguishes the selector test and package builds from\r\ngame and hardware validation. No RE3 Remake or Vulkan CTS result is claimed for\r\nv0.5.7 unless it is recorded in the accompanyi…"
+    },
+    {
+      "id": "danishsalute-g1-ultra",
+      "name": "DanishSalute PanVK (Mali-G1-Ultra)",
+      "owner": "DanishSalute",
+      "repo": "panvk-danishsalute-g1-ultra",
+      "api_url": "https://api.github.com/repos/DanishSalute/panvk-danishsalute-g1-ultra/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "valhall-v10"
+      ],
+      "gpu_models": [
+        "G1-Ultra"
+      ],
+      "driver_type": "panvk",
+      "frontend": "CSF",
+      "target_emulator": "generic",
+      "package_format": "adpkg",
+      "maturity": "experimental",
+      "stars": 16,
+      "description": "DanishSalute 的 PanVK 驱动，面向 Mali-G1-Ultra（如 OPPO Find X9），基于 Mesa PanVK 与 panvk-kbase-android 补丁。",
+      "notes": "实验性：作者主要在单台 Find X9 验证，部分游戏可能崩溃或出现色闪；导入后需在驱动选择器手动切换。",
+      "companion": [],
+      "filters": {
+        "default": [
+          "panvk_danishsalute"
+        ]
+      },
+      "updated_at": "2026-12-28T15:56:08Z",
+      "latest_tag": "v0.7.1",
+      "latest_date": "2026-12-28T15:56:08Z",
+      "latest_body": "Mostly fixes, not more speed. For the Mali-G1-Ultra, tested on one phone (Oppo Find X9, Android 17). Still an early version.\n\n**⚠️ Warning: single frames can flash in bright colours in some programs**, as in v0.5.2 to v0.7.0. To turn that off, set the environment variable `PANVK_VERTEX_AHEAD=0` for the game. Do this first if you are sensitive to flashing light.\n\n**New since v0.7.0**\n- **Right pictures with 17 to 32 vertex inputs.** The driver could only handle 16, but DXVK, which runs DirectX games, may use up to 32. In our test every picture with 17 or more was completely wrong, now all are right.\n- **Two fixes in the shader compiler.** One shader with a large array crashed it. In another case constants got lost, and every output had the same wrong value.\n- **A little less waiting between the steps of a frame.** 20 small steps take 0.69 ms instead of 0.94 in our test. No gain in fps was seen in a game.\n- **For testers:** `PANVK_PASS_STATS=5` writes a table to the log every 5 seconds that shows what each step of a frame costs.\n\nNo game we know was hit by the faults above. If your game already looks right, do not expect a difference.\n\n**Games with this driver, short sessions at 1280…"
+    },
+    {
+      "id": "vega-vk",
+      "name": "VegaVK PanVK (Valhall/CSF)",
+      "owner": "DavidVega707",
+      "repo": "VegaVK",
+      "api_url": "https://api.github.com/repos/DavidVega707/VegaVK/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "valhall-v10"
+      ],
+      "gpu_models": [
+        "G310",
+        "G510",
+        "G610",
+        "G710",
+        "G615",
+        "G715",
+        "G720",
+        "G620",
+        "G625",
+        "G725",
+        "G925",
+        "G1",
+        "G1-Ultra"
+      ],
+      "driver_type": "panvk",
+      "frontend": "CSF",
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 3,
+      "description": "DavidVega707 的 PanVK 驱动，面向 Mali Valhall/CSF（v10–v14），支持 G720/G615/G725/G1-Ultra 等型号。",
+      "notes": "实验性：G720 已实测，G1/G1-Ultra 有少量反馈，其余型号多为构建通过未逐一验证；基于 Mesa 27.0-devel。",
+      "companion": [],
+      "filters": {
+        "default": [
+          "VegaVK"
+        ]
+      },
+      "updated_at": "2026-12-29T05:46:59Z",
+      "latest_tag": "v1.4.5",
+      "latest_date": "2026-12-29T05:46:59Z",
+      "latest_body": "Custom Mesa 27.0-devel PanVK driver for Arm Mali CSF GPUs (`v10–v14`), built in C only (no Kraid/Rust) and verified on POCO X7 Pro (Mali-G720 MC7, MT6899, Android 17, `mali_kbase` r49).\r\n\r\n- **API:** Vulkan `1.4.363`, `minApi: 31`, `16 KiB` (`0x4000`) `PT_LOAD` page alignment\r\n- **Full notes:** [`docs/v1.4.5_release_notes.md`](https://github.com/DavidVega707/VegaVK/blob/v1.4.5/docs/v1.4.5_release_notes.md)\r\n- **Patch:** [`patches/v1.4.5/0001-vegavk-v1.4.5-universal-csf.patch`](https://github.com/DavidVega707/VegaVK/blob/v1.4.5/patches/v1.4.5/0001-vegavk-v1.4.5-universal-csf.patch)\r\n\r\n### Checksums\r\n```text\r\ne9e307b0d906355a6b7a4bf1139795c85629d3ee3f4865accea59fc31606be24  VegaVK-v1.4.5-Universal-CSF.zip (5,288,629 B)\r\n16d112f7b3b612753534960d62806c213ff939b86d3a9d8766ebfa1c83cbd02b  libvulkan_panfrost.so (20,845,656 B)\r\n```\r\n\r\n### Changes since v1.4.1\r\nAll optimizations were tested on Mali-G720 (`v12`) first and then generalized to Universal CSF (`v10–v14`, `MAX_VS_ATTRIBS=32` on `v12–v14`).\r\n\r\n- **Valhall C compiler (`arch >= 10`):** flow scheduling and aligned `STORE_I128` TLS write grouping (`ASTC7` waits `-21.5%`), bitwise/shift/UBO overlap optimization (`-13.3%` instr / `-48.8…"
+    },
+    {
+      "id": "honovk",
+      "name": "HonoVK PanVK (Mali)",
+      "owner": "thehonored66-stack",
+      "repo": "HonoVK",
+      "api_url": "https://api.github.com/repos/thehonored66-stack/HonoVK/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "bifrost",
+        "valhall-v9",
+        "valhall-v10"
+      ],
+      "gpu_models": [
+        "G52",
+        "G71",
+        "G76",
+        "G57",
+        "G68",
+        "G77",
+        "G78",
+        "G610",
+        "G710",
+        "G715",
+        "G720",
+        "G925"
+      ],
+      "driver_type": "panvk",
+      "frontend": null,
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 7,
+      "description": "thehonored66-stack 的 PanVK 驱动，覆盖 Mali Bifrost/Valhall（G52/G57/G77/G610/G720/G925 等），基于 Mesa 27.0-devel。",
+      "notes": "实验性：主要在三星 Galaxy A17 5G（Mali-G57）验证，其他 Mali 型号兼容性仍在验证；Vulkan 1.4 元数据。",
+      "companion": [],
+      "filters": {
+        "default": [
+          "HonoVK"
+        ]
+      },
+      "updated_at": "2026-12-28T00:03:53Z",
+      "latest_tag": "V2.2.0",
+      "latest_date": "2026-12-28T00:03:53Z",
+      "latest_body": "Uma atualização focada em compatibilidade multi-GPU, velocidade de carregamento de texturas e estabilidade de FPS, baseada no **Mesa PanVK (27.0.0-devel)** para GPUs **Arm Mali** rodando sobre o driver padrão do kernel Android (`mali_kbase`).\r\n\r\n---\r\n\r\n## Novidades da Versão v2.2.0\r\n\r\n* **Correção de Tela Preta em GPUs CSF / Mali-G610 (Dimensity 8200):** Desativa `VK_ANDROID_external_format_resolve` no caminho `kbase` CSF e protege buffers nativos Android Gralloc/AHardwareBuffer, corrigindo telas pretas em emuladores nativos de Switch no Android (Eden, Citron, Sudachi, Valhall/Peanuts).\r\n* **Compatibilidade Aprimorada com Mali-G77 MC9 e Valhall+:** Adiciona fallback seguro de `>= 1024` threads por workgroup para kernels `mali_kbase` mais antigos e dobra a memória compartilhada de compute (`64 KB`) para aproveitar melhor caches L2 maiores.\r\n* **Roteamento Inteligente de Carregamento de Texturas:** Texturas pequenas que não são render targets (`< 128x128`) vão direto para `16x16 U-Interleaved` (eliminando o overhead de cabeçalho AFBC em UI, fontes e streaming dinâmico de *ports* mobile e emuladores), mantendo **100% da compressão AFBC** ativa para render targets e texturas maiores.…"
+    },
+    {
+      "id": "freefrank-mali-g2",
+      "name": "PanVK for Mali-G2 (Preview)",
+      "owner": "freefrank",
+      "repo": "mali-g2-panvk",
+      "api_url": "https://api.github.com/repos/freefrank/mali-g2-panvk/releases",
+      "gpu_vendor": "mali",
+      "gpu_arch": [
+        "valhall-v10"
+      ],
+      "gpu_models": [
+        "G2-Ultra-NX"
+      ],
+      "driver_type": "panvk",
+      "frontend": "CSF",
+      "target_emulator": "generic",
+      "package_format": "zip",
+      "maturity": "experimental",
+      "stars": 5,
+      "description": "freefrank 的 PanVK 驱动预览，面向 Mali-G2-Ultra-NX（Valhall v15，XRing O3），基于 JimVulkan/mali-panvk 与 Mesa。",
+      "notes": "实验性预览（v0.1.0-preview.4）：仅面向 XRing O3 平板，Android 12+；另有 DroidDeck 专用 Pair 包，需按应用选择。",
+      "companion": [],
+      "filters": {
+        "default": [
+          "Mali-G2"
+        ]
+      },
+      "asset_excludes": {
+        "default": [
+          "Pair",
+          "O1"
+        ],
+        "valhall-v10": [
+          "Pair",
+          "O1"
+        ]
+      },
+      "updated_at": "2026-12-28T17:05:54Z",
+      "latest_tag": "v0.1.0-preview.4",
+      "latest_date": "2026-12-28T17:05:54Z",
+      "latest_body": "PanVK Vulkan 驱动，用于搭载玄戒 O3（Mali-G2-Ultra-NX）的小米平板。\n\n打不开 GitHub，可以到 [panvk.dotslash.pro](https://panvk.dotslash.pro) 下载。\n\n这一版：\n\n- DroidDeck 里 Steam 的游戏也有性能浮层和补帧，在 O3 驱动助手的 DroidDeck 页打开，重开游戏生效\n- 补帧和 DroidDeck 自带的帧生成只开一个\n\n驱动有两个包，按应用选：\n\n- **DroidDeck 0.9.0** 用 `PanVK-Mali-G2-Preview4-Pair.zip`：进入「更多 → 组件 → 驱动 → 自由搭配 → 导入 .zip」，运行时选 Preview 4，显示驱动不用动。关闭 Mali 桥接和 Venus，重启会话。\n- **可自选 Vulkan 驱动的 Android 应用**用 `PanVK-Mali-G2-Preview4-Android.zip`：在应用里导入并选中，重启应用。\n\n**`O3-Driver-Assistant-0.12.apk`（可选）**：O3 驱动助手，中英双语。检查新版本，把驱动下载到平板的「下载/PanVK」文件夹，再按上面的步骤导入；按 Android 游戏设置驱动选项，也能设置 DroidDeck 里的 Steam 游戏。有 root 时，让 DroidDeck 的 Steam 界面用 Vulkan 绘制，滑动更流畅。\n\n装过旧版的，导入新包，改选 Preview 4。不需要 root，也不动系统驱动，想换回去就在应用里选回原来的。\n\n需要 Android 12（API 31）以上；DroidDeck 的 Linux 环境需要 glibc 2.38 以上。玄戒 O1 请用 [O1 实验版](https://github.com/freefrank/mali-g2-panvk/releases/tag/v0.1.0-o1-experimental.1)。\n\n[安装说明](https://github.com/freefrank/mali-g2-panvk/blob/main/README.zh-CN.md) · [设置](https://github.com/freefrank/mali-g2-panvk/blob/main/docs/settings.zh-CN.md) · [更新记录](https://github.com/freefrank/mali-g2-panvk/blob/main/CHANGELOG.zh-CN.md)\n\n驱动里显示的版本号是 `87f90f3`，就是本 tag 的提交。\n\n支持开发：[爱发电](https://ifdian.net/a/anothervaporauth) · […"
     }
   ]
 }
