@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T00:07:41Z",
+ "generated_at": "2026-12-31T00:19:09Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -257,7 +257,7 @@
    "modelName": "Pocket Flip 2 - SD",
    "brandName": "Retroid",
    "socName": "Snapdragon 865",
-   "listingsCount": 525,
+   "listingsCount": 530,
    "keys": [
     "pocketflip2sd",
     "retroidpocketflip2sd"
@@ -268,7 +268,7 @@
    "modelName": "Pocket 6",
    "brandName": "Retroid",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 442,
+   "listingsCount": 443,
    "keys": [
     "pocket6",
     "retroidpocket6"
@@ -385,6 +385,17 @@
    ]
   },
   {
+   "id": "d4c109d5-d408-40e9-bf7e-ed7ee27d7a4e",
+   "modelName": "Poco X7 Pro",
+   "brandName": "Xiaomi",
+   "socName": "Dimensity 8400 Ultra",
+   "listingsCount": 154,
+   "keys": [
+    "pocox7pro",
+    "xiaomipocox7pro"
+   ]
+  },
+  {
    "id": "b8ef6825-a234-4bd8-bc47-7a4997150a77",
    "modelName": "GT 2 Pro",
    "brandName": "Realme",
@@ -393,17 +404,6 @@
    "keys": [
     "gt2pro",
     "realmegt2pro"
-   ]
-  },
-  {
-   "id": "d4c109d5-d408-40e9-bf7e-ed7ee27d7a4e",
-   "modelName": "Poco X7 Pro",
-   "brandName": "Xiaomi",
-   "socName": "Dimensity 8400 Ultra",
-   "listingsCount": 149,
-   "keys": [
-    "pocox7pro",
-    "xiaomipocox7pro"
    ]
   },
   {
@@ -466,7 +466,7 @@
    "modelName": "Poco F6",
    "brandName": "Xiaomi",
    "socName": "Snapdragon 8s Gen 3",
-   "listingsCount": 100,
+   "listingsCount": 101,
    "keys": [
     "pocof6",
     "xiaomipocof6"
@@ -1496,6 +1496,17 @@
    ]
   },
   {
+   "id": "07caf603-d1cc-4f8e-85b0-8da676edaa1d",
+   "modelName": "Pocket S",
+   "brandName": "AYANEO",
+   "socName": "Snapdragon G3x Gen 2",
+   "listingsCount": 16,
+   "keys": [
+    "pockets",
+    "ayaneopockets"
+   ]
+  },
+  {
    "id": "14b6bf82-8468-41ea-b872-fb13e507311f",
    "modelName": "Pixel 7 Pro",
    "brandName": "Google",
@@ -1581,17 +1592,6 @@
    "keys": [
     "pad7",
     "xiaomipad7"
-   ]
-  },
-  {
-   "id": "07caf603-d1cc-4f8e-85b0-8da676edaa1d",
-   "modelName": "Pocket S",
-   "brandName": "AYANEO",
-   "socName": "Snapdragon G3x Gen 2",
-   "listingsCount": 15,
-   "keys": [
-    "pockets",
-    "ayaneopockets"
    ]
   },
   {
@@ -2134,6 +2134,17 @@
    ]
   },
   {
+   "id": "d8c05545-522c-48fc-9df1-341de392ece9",
+   "modelName": "Find X3",
+   "brandName": "Oppo",
+   "socName": "Snapdragon 870",
+   "listingsCount": 10,
+   "keys": [
+    "findx3",
+    "oppofindx3"
+   ]
+  },
+  {
    "id": "bb9ec1e5-3599-48cc-a4cd-6cea3d300d82",
    "modelName": "8 Pro",
    "brandName": "RedMagic",
@@ -2274,17 +2285,6 @@
    "keys": [
     "11r",
     "oneplus11r"
-   ]
-  },
-  {
-   "id": "d8c05545-522c-48fc-9df1-341de392ece9",
-   "modelName": "Find X3",
-   "brandName": "Oppo",
-   "socName": "Snapdragon 870",
-   "listingsCount": 9,
-   "keys": [
-    "findx3",
-    "oppofindx3"
    ]
   },
   {
@@ -3256,6 +3256,17 @@
    ]
   },
   {
+   "id": "f07b78f8-c7c4-4203-ad56-19bcdb1ea292",
+   "modelName": "Galaxy S20",
+   "brandName": "Samsung",
+   "socName": "Exynos 990",
+   "listingsCount": 5,
+   "keys": [
+    "galaxys20",
+    "samsunggalaxys20"
+   ]
+  },
+  {
    "id": "33285b80-d0ae-4d66-9797-32ae3495f6d9",
    "modelName": "Galaxy S20 FE",
    "brandName": "Samsung",
@@ -3553,6 +3564,17 @@
    ]
   },
   {
+   "id": "6dfb2773-94ce-482b-8ae8-5d7c65693851",
+   "modelName": "C55",
+   "brandName": "Realme",
+   "socName": "Helio G88",
+   "listingsCount": 4,
+   "keys": [
+    "c55",
+    "realmec55"
+   ]
+  },
+  {
    "id": "1ceeb57c-679e-42de-989f-08c383e8a0d6",
    "modelName": "GT 6",
    "brandName": "Realme",
@@ -3594,17 +3616,6 @@
    "keys": [
     "galaxya12",
     "samsunggalaxya12"
-   ]
-  },
-  {
-   "id": "f07b78f8-c7c4-4203-ad56-19bcdb1ea292",
-   "modelName": "Galaxy S20",
-   "brandName": "Samsung",
-   "socName": "Exynos 990",
-   "listingsCount": 4,
-   "keys": [
-    "galaxys20",
-    "samsunggalaxys20"
    ]
   },
   {
@@ -4001,17 +4012,6 @@
    "keys": [
     "8pro",
     "realme8pro"
-   ]
-  },
-  {
-   "id": "6dfb2773-94ce-482b-8ae8-5d7c65693851",
-   "modelName": "C55",
-   "brandName": "Realme",
-   "socName": "Helio G88",
-   "listingsCount": 3,
-   "keys": [
-    "c55",
-    "realmec55"
    ]
   },
   {
@@ -9736,7 +9736,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6410,
+   "listings": 6418,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9801,7 +9801,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 721,
+   "listings": 722,
    "description": ""
   },
   {
@@ -9867,7 +9867,7 @@
    "systems": [
     "nintendo_wii_u"
    ],
-   "listings": 232,
+   "listings": 233,
    "description": ""
   },
   {
@@ -9958,7 +9958,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 105,
+   "listings": 110,
    "description": ""
   },
   {
@@ -10110,6 +10110,19 @@
    "description": ""
   },
   {
+   "id": "d887dca2-3217-4e79-ae7f-35f876935271",
+   "name": "ARMSX3",
+   "logo": "armsx3.webp",
+   "repositoryUrl": "https://github.com/ARMSX2/ARMSX3",
+   "officialUrl": "https://github.com/ARMSX2/ARMSX3",
+   "androidRepoUrl": "https://github.com/ARMSX2/ARMSX3",
+   "systems": [
+    "sony_playstation_3"
+   ],
+   "listings": 19,
+   "description": ""
+  },
+  {
    "id": "2b1bc2cd-577a-4866-a610-55c1d040ed9b",
    "name": "NX",
    "logo": "nx.webp",
@@ -10122,19 +10135,6 @@
    ],
    "listings": 18,
    "description": "This is a collective emulator category for all the NxNative, Peanuts Native, Banana Native, Banana Launcher, Eden NX2, and the other 5 bazilion forks"
-  },
-  {
-   "id": "d887dca2-3217-4e79-ae7f-35f876935271",
-   "name": "ARMSX3",
-   "logo": "armsx3.webp",
-   "repositoryUrl": "https://github.com/ARMSX2/ARMSX3",
-   "officialUrl": "https://github.com/ARMSX2/ARMSX3",
-   "androidRepoUrl": "https://github.com/ARMSX2/ARMSX3",
-   "systems": [
-    "sony_playstation_3"
-   ],
-   "listings": 18,
-   "description": ""
   },
   {
    "id": "fb7d52ac-3461-4b0e-a2c1-b2b71c60f552",

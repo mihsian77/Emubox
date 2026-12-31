@@ -1,16 +1,16 @@
 {
  "version": "1.3.0",
- "updated_at": "2026-12-30T00:00:00Z",
+ "updated_at": "2026-12-31T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + bannerhub-game-configs + Winlator-Mali-Community-Configs，按社区上传样本等权计数，非兼容性验证/成功率；官方层：入门配置指引）",
  "generated": true,
  "source_counts": {
   "bannerlator-game-configs": 2985,
-  "bannerhub-game-configs": 14762,
-  "Winlator-Mali-Community-Configs": 754
+  "bannerhub-game-configs": 14769,
+  "Winlator-Mali-Community-Configs": 755
  },
  "gpu_combos": {
   "Mali-G57": {
-   "configs": 2929,
+   "configs": 2935,
    "top": [
     {
      "combo": [
@@ -46,7 +46,7 @@
       ]
      ],
      "count": 233,
-     "share": 8.0
+     "share": 7.9
     },
     {
      "combo": [
@@ -65,7 +65,7 @@
    ]
   },
   "Mali-G52": {
-   "configs": 1430,
+   "configs": 1431,
    "top": [
     {
      "combo": [
@@ -115,7 +115,7 @@
       ]
      ],
      "count": 98,
-     "share": 6.9
+     "share": 6.8
     }
    ]
   },
@@ -191,7 +191,7 @@
    ]
   },
   "Mali-G720": {
-   "configs": 1157,
+   "configs": 1158,
    "top": [
     {
      "combo": [
@@ -227,7 +227,7 @@
       ]
      ],
      "count": 70,
-     "share": 6.1
+     "share": 6.0
     },
     {
      "combo": [
@@ -581,7 +581,7 @@
    ]
   },
   "Adreno-840": {
-   "configs": 678,
+   "configs": 677,
    "top": [
     {
      "combo": [
@@ -4249,7 +4249,7 @@
    ]
   },
   "Mali-G52": {
-   "configs": 42,
+   "configs": 43,
    "top": [
     {
      "combo": [
@@ -4275,7 +4275,7 @@
       ]
      ],
      "count": 10,
-     "share": 23.8
+     "share": 23.3
     },
     {
      "combo": [
@@ -4301,7 +4301,7 @@
       ]
      ],
      "count": 3,
-     "share": 7.1
+     "share": 7.0
     },
     {
      "combo": [
@@ -4327,7 +4327,7 @@
       ]
      ],
      "count": 2,
-     "share": 4.8
+     "share": 4.7
     }
    ]
   },
