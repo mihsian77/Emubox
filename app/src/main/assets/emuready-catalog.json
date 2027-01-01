@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T00:19:09Z",
+ "generated_at": "2027-01-01T00:11:36Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -257,7 +257,7 @@
    "modelName": "Pocket Flip 2 - SD",
    "brandName": "Retroid",
    "socName": "Snapdragon 865",
-   "listingsCount": 530,
+   "listingsCount": 536,
    "keys": [
     "pocketflip2sd",
     "retroidpocketflip2sd"
@@ -345,7 +345,7 @@
    "modelName": "Thor Base",
    "brandName": "AYN",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 162,
+   "listingsCount": 163,
    "keys": [
     "thorbase",
     "aynthorbase"
@@ -374,6 +374,17 @@
    ]
   },
   {
+   "id": "d4c109d5-d408-40e9-bf7e-ed7ee27d7a4e",
+   "modelName": "Poco X7 Pro",
+   "brandName": "Xiaomi",
+   "socName": "Dimensity 8400 Ultra",
+   "listingsCount": 155,
+   "keys": [
+    "pocox7pro",
+    "xiaomipocox7pro"
+   ]
+  },
+  {
    "id": "5d49376e-44db-4fca-ae46-5e7169f53b59",
    "modelName": "Odin 2 Pro",
    "brandName": "AYN",
@@ -382,17 +393,6 @@
    "keys": [
     "odin2pro",
     "aynodin2pro"
-   ]
-  },
-  {
-   "id": "d4c109d5-d408-40e9-bf7e-ed7ee27d7a4e",
-   "modelName": "Poco X7 Pro",
-   "brandName": "Xiaomi",
-   "socName": "Dimensity 8400 Ultra",
-   "listingsCount": 154,
-   "keys": [
-    "pocox7pro",
-    "xiaomipocox7pro"
    ]
   },
   {
@@ -715,6 +715,17 @@
    ]
   },
   {
+   "id": "f0a8f20f-ba30-4dbc-a792-acfeb0ac80bb",
+   "modelName": "Redmi 10C",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 680",
+   "listingsCount": 52,
+   "keys": [
+    "redmi10c",
+    "xiaomiredmi10c"
+   ]
+  },
+  {
    "id": "9f1aa375-ce2b-4586-b0b0-ae07cc5189e0",
    "modelName": "iQOO Neo 10",
    "brandName": "Vivo",
@@ -723,17 +734,6 @@
    "keys": [
     "iqooneo10",
     "vivoiqooneo10"
-   ]
-  },
-  {
-   "id": "f0a8f20f-ba30-4dbc-a792-acfeb0ac80bb",
-   "modelName": "Redmi 10C",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 680",
-   "listingsCount": 50,
-   "keys": [
-    "redmi10c",
-    "xiaomiredmi10c"
    ]
   },
   {
@@ -1914,6 +1914,17 @@
    ]
   },
   {
+   "id": "d8c05545-522c-48fc-9df1-341de392ece9",
+   "modelName": "Find X3",
+   "brandName": "Oppo",
+   "socName": "Snapdragon 870",
+   "listingsCount": 11,
+   "keys": [
+    "findx3",
+    "oppofindx3"
+   ]
+  },
+  {
    "id": "b76fdd05-55f1-4762-b0ca-6bcf96c5503b",
    "modelName": "Galaxy S20 (SD)",
    "brandName": "Samsung",
@@ -2131,17 +2142,6 @@
    "keys": [
     "15r",
     "oneplus15r"
-   ]
-  },
-  {
-   "id": "d8c05545-522c-48fc-9df1-341de392ece9",
-   "modelName": "Find X3",
-   "brandName": "Oppo",
-   "socName": "Snapdragon 870",
-   "listingsCount": 10,
-   "keys": [
-    "findx3",
-    "oppofindx3"
    ]
   },
   {
@@ -2387,6 +2387,17 @@
    ]
   },
   {
+   "id": "87c87a84-023e-4b88-b00a-451378a72c08",
+   "modelName": "Magic 8 Lite",
+   "brandName": "Honor",
+   "socName": "Snapdragon 6 Gen 4",
+   "listingsCount": 8,
+   "keys": [
+    "magic8lite",
+    "honormagic8lite"
+   ]
+  },
+  {
    "id": "55b809e6-102a-439d-ab03-9bac04be4cbc",
    "modelName": "P30 Pro",
    "brandName": "Huawei",
@@ -2618,17 +2629,6 @@
    ]
   },
   {
-   "id": "87c87a84-023e-4b88-b00a-451378a72c08",
-   "modelName": "Magic 8 Lite",
-   "brandName": "Honor",
-   "socName": "Snapdragon 6 Gen 4",
-   "listingsCount": 7,
-   "keys": [
-    "magic8lite",
-    "honormagic8lite"
-   ]
-  },
-  {
    "id": "cca65983-e997-46c1-94a6-3c6831075760",
    "modelName": "X7",
    "brandName": "Honor",
@@ -2659,6 +2659,17 @@
    "keys": [
     "quest3s",
     "metaquest3s"
+   ]
+  },
+  {
+   "id": "5611ade2-9d01-4341-ae02-9712226065c3",
+   "modelName": "Moto G200",
+   "brandName": "Motorola",
+   "socName": "Snapdragon 888+",
+   "listingsCount": 7,
+   "keys": [
+    "motog200",
+    "motorolamotog200"
    ]
   },
   {
@@ -2846,17 +2857,6 @@
    "keys": [
     "pixel9proxl",
     "googlepixel9proxl"
-   ]
-  },
-  {
-   "id": "5611ade2-9d01-4341-ae02-9712226065c3",
-   "modelName": "Moto G200",
-   "brandName": "Motorola",
-   "socName": "Snapdragon 888+",
-   "listingsCount": 6,
-   "keys": [
-    "motog200",
-    "motorolamotog200"
    ]
   },
   {
@@ -3212,6 +3212,17 @@
    ]
   },
   {
+   "id": "2d842cd2-41eb-48ed-9d33-857f557979b6",
+   "modelName": "Reno7",
+   "brandName": "Oppo",
+   "socName": "Snapdragon 680",
+   "listingsCount": 5,
+   "keys": [
+    "reno7",
+    "opporeno7"
+   ]
+  },
+  {
    "id": "37c84250-d487-4122-84e9-15c0ffbd9661",
    "modelName": "9S Pro",
    "brandName": "RedMagic",
@@ -3539,17 +3550,6 @@
    "keys": [
     "pad2",
     "onepluspad2"
-   ]
-  },
-  {
-   "id": "2d842cd2-41eb-48ed-9d33-857f557979b6",
-   "modelName": "Reno7",
-   "brandName": "Oppo",
-   "socName": "Snapdragon 680",
-   "listingsCount": 4,
-   "keys": [
-    "reno7",
-    "opporeno7"
    ]
   },
   {
@@ -9736,7 +9736,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6418,
+   "listings": 6420,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9749,7 +9749,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3452,
+   "listings": 3454,
    "description": ""
   },
   {
@@ -9841,7 +9841,7 @@
    "systems": [
     "nintendo_3ds"
    ],
-   "listings": 267,
+   "listings": 269,
    "description": "Azahar is an open-source 3DS emulator project based on Citra. It was created from the merging of PabloMK7's Citra fork and the Lime3DS project, both of which emerged shortly after Citra was taken down. The goal of this project is to be the de-facto platform for future development"
   },
   {
@@ -9867,7 +9867,7 @@
    "systems": [
     "nintendo_wii_u"
    ],
-   "listings": 233,
+   "listings": 234,
    "description": ""
   },
   {
@@ -9958,7 +9958,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 110,
+   "listings": 117,
    "description": ""
   },
   {
