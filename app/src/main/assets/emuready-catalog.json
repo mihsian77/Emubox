@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T00:11:36Z",
+ "generated_at": "2027-01-02T00:17:02Z",
  "source": "https://www.emuready.com/api/mobile/trpc",
  "note": "EmuReady 公开接口离线目录：设备用于本地精确匹配（避免联网模糊搜索命中错设备），systems/emulators 供界面展示。由 scripts/refresh-emuready.py 生成。",
  "stats": {
@@ -257,7 +257,7 @@
    "modelName": "Pocket Flip 2 - SD",
    "brandName": "Retroid",
    "socName": "Snapdragon 865",
-   "listingsCount": 536,
+   "listingsCount": 537,
    "keys": [
     "pocketflip2sd",
     "retroidpocketflip2sd"
@@ -268,7 +268,7 @@
    "modelName": "Pocket 6",
    "brandName": "Retroid",
    "socName": "Snapdragon 8 Gen 2",
-   "listingsCount": 443,
+   "listingsCount": 447,
    "keys": [
     "pocket6",
     "retroidpocket6"
@@ -880,6 +880,17 @@
    ]
   },
   {
+   "id": "7d61b924-da0f-4f25-a259-baa1585ef34e",
+   "modelName": "Redmi Note 12",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 685",
+   "listingsCount": 39,
+   "keys": [
+    "redminote12",
+    "xiaomiredminote12"
+   ]
+  },
+  {
    "id": "a1955a74-82d2-41d9-91b9-b6e47f7de16d",
    "modelName": "12",
    "brandName": "OnePlus",
@@ -899,17 +910,6 @@
    "keys": [
     "pocof5",
     "xiaomipocof5"
-   ]
-  },
-  {
-   "id": "7d61b924-da0f-4f25-a259-baa1585ef34e",
-   "modelName": "Redmi Note 12",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 685",
-   "listingsCount": 38,
-   "keys": [
-    "redminote12",
-    "xiaomiredminote12"
    ]
   },
   {
@@ -1705,6 +1705,17 @@
    ]
   },
   {
+   "id": "1fb8d7c8-b9ad-402e-94fb-c8fa654621d6",
+   "modelName": "Galaxy A16",
+   "brandName": "Samsung",
+   "socName": "Helio G99",
+   "listingsCount": 14,
+   "keys": [
+    "galaxya16",
+    "samsunggalaxya16"
+   ]
+  },
+  {
    "id": "85150c75-c1a0-471b-b55e-36f0afcb5ecd",
    "modelName": "Galaxy S20 Ultra (SD)",
    "brandName": "Samsung",
@@ -1790,17 +1801,6 @@
    "keys": [
     "galaxya145g",
     "samsunggalaxya145g"
-   ]
-  },
-  {
-   "id": "1fb8d7c8-b9ad-402e-94fb-c8fa654621d6",
-   "modelName": "Galaxy A16",
-   "brandName": "Samsung",
-   "socName": "Helio G99",
-   "listingsCount": 13,
-   "keys": [
-    "galaxya16",
-    "samsunggalaxya16"
    ]
   },
   {
@@ -2860,6 +2860,17 @@
    ]
   },
   {
+   "id": "03eba492-6c62-4d9d-95ec-f1affa60af83",
+   "modelName": "X9B",
+   "brandName": "Honor",
+   "socName": "Snapdragon 6 Gen 1",
+   "listingsCount": 6,
+   "keys": [
+    "x9b",
+    "honorx9b"
+   ]
+  },
+  {
    "id": "2165396f-9d3d-4a95-aeed-171b88b12533",
    "modelName": "Find X2",
    "brandName": "Oppo",
@@ -3014,6 +3025,17 @@
    ]
   },
   {
+   "id": "5cf4c471-9344-4d81-9652-2cceee93c80e",
+   "modelName": "Poco X8 Pro",
+   "brandName": "Xiaomi",
+   "socName": "Dimensity 8500 Ultra",
+   "listingsCount": 6,
+   "keys": [
+    "pocox8pro",
+    "xiaomipocox8pro"
+   ]
+  },
+  {
    "id": "cc2b6f5e-e45e-43c2-9424-b6926e1a92d3",
    "modelName": "Redmi Note 8 Pro",
    "brandName": "Xiaomi",
@@ -3132,17 +3154,6 @@
    "keys": [
     "magicv3",
     "honormagicv3"
-   ]
-  },
-  {
-   "id": "03eba492-6c62-4d9d-95ec-f1affa60af83",
-   "modelName": "X9B",
-   "brandName": "Honor",
-   "socName": "Snapdragon 6 Gen 1",
-   "listingsCount": 5,
-   "keys": [
-    "x9b",
-    "honorx9b"
    ]
   },
   {
@@ -3418,17 +3429,6 @@
    "keys": [
     "pocox5",
     "xiaomipocox5"
-   ]
-  },
-  {
-   "id": "5cf4c471-9344-4d81-9652-2cceee93c80e",
-   "modelName": "Poco X8 Pro",
-   "brandName": "Xiaomi",
-   "socName": "Dimensity 8500 Ultra",
-   "listingsCount": 5,
-   "keys": [
-    "pocox8pro",
-    "xiaomipocox8pro"
    ]
   },
   {
@@ -6157,6 +6157,17 @@
    "keys": [
     "redminote6pro",
     "xiaomiredminote6pro"
+   ]
+  },
+  {
+   "id": "23d243fc-59ad-4409-b7a2-234271b0a330",
+   "modelName": "Redmi Pad SE",
+   "brandName": "Xiaomi",
+   "socName": "Snapdragon 680",
+   "listingsCount": 1,
+   "keys": [
+    "redmipadse",
+    "xiaomiredmipadse"
    ]
   },
   {
@@ -9691,17 +9702,6 @@
    ]
   },
   {
-   "id": "23d243fc-59ad-4409-b7a2-234271b0a330",
-   "modelName": "Redmi Pad SE",
-   "brandName": "Xiaomi",
-   "socName": "Snapdragon 680",
-   "listingsCount": 0,
-   "keys": [
-    "redmipadse",
-    "xiaomiredmipadse"
-   ]
-  },
-  {
    "id": "75352774-2eb8-42de-b7e3-8cd8e183442f",
    "modelName": "Zone 2",
    "brandName": "Zotac",
@@ -9736,7 +9736,7 @@
     "nintendo_switch_2",
     "nintendo_switch"
    ],
-   "listings": 6420,
+   "listings": 6424,
    "description": "**Nintendo Switch Emulator** Eden is an experimental open-source emulator for the Nintendo Switch, built with performance and stability in mind. It is written in C++ with cross-platform support for Windows, Linux, FreeBSD, Solaris, OpenBSD, and Android."
   },
   {
@@ -9749,7 +9749,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 3454,
+   "listings": 3455,
    "description": ""
   },
   {
@@ -9958,7 +9958,7 @@
    "systems": [
     "microsoft_windows"
    ],
-   "listings": 117,
+   "listings": 121,
    "description": ""
   },
   {
@@ -10146,7 +10146,7 @@
    "systems": [
     "nintendo_switch"
    ],
-   "listings": 17,
+   "listings": 18,
    "description": ""
   },
   {

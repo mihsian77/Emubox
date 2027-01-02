@@ -1,16 +1,16 @@
 {
  "version": "1.3.0",
- "updated_at": "2027-01-01T00:00:00Z",
+ "updated_at": "2027-01-02T00:00:00Z",
  "description": "Winlator 社区配置推荐（统计层：聚合 bannerlator-game-configs + bannerhub-game-configs + Winlator-Mali-Community-Configs，按社区上传样本等权计数，非兼容性验证/成功率；官方层：入门配置指引）",
  "generated": true,
  "source_counts": {
-  "bannerlator-game-configs": 2987,
-  "bannerhub-game-configs": 14779,
-  "Winlator-Mali-Community-Configs": 756
+  "bannerlator-game-configs": 2990,
+  "bannerhub-game-configs": 14786,
+  "Winlator-Mali-Community-Configs": 758
  },
  "gpu_combos": {
   "Mali-G57": {
-   "configs": 2938,
+   "configs": 2941,
    "top": [
     {
      "combo": [
@@ -27,7 +27,7 @@
        "2.12"
       ]
      ],
-     "count": 625,
+     "count": 626,
      "share": 21.3
     },
     {
@@ -65,7 +65,7 @@
    ]
   },
   "Mali-G52": {
-   "configs": 1431,
+   "configs": 1433,
    "top": [
     {
      "combo": [
@@ -83,7 +83,7 @@
       ]
      ],
      "count": 343,
-     "share": 24.0
+     "share": 23.9
     },
     {
      "combo": [
@@ -97,7 +97,7 @@
       ]
      ],
      "count": 154,
-     "share": 10.8
+     "share": 10.7
     },
     {
      "combo": [
@@ -114,13 +114,13 @@
        "2.12"
       ]
      ],
-     "count": 98,
-     "share": 6.8
+     "count": 99,
+     "share": 6.9
     }
    ]
   },
   "Adreno-830": {
-   "configs": 1393,
+   "configs": 1394,
    "top": [
     {
      "combo": [
@@ -376,7 +376,7 @@
    ]
   },
   "Adreno-610": {
-   "configs": 881,
+   "configs": 882,
    "top": [
     {
      "combo": [
@@ -398,7 +398,7 @@
       ]
      ],
      "count": 130,
-     "share": 14.8
+     "share": 14.7
     },
     {
      "combo": [
@@ -585,7 +585,7 @@
    ]
   },
   "Adreno-840": {
-   "configs": 677,
+   "configs": 679,
    "top": [
     {
      "combo": [
@@ -786,7 +786,7 @@
    ]
   },
   "Mali-G68": {
-   "configs": 461,
+   "configs": 462,
    "top": [
     {
      "combo": [
@@ -4348,7 +4348,7 @@
    ]
   },
   "Mali-G610": {
-   "configs": 39,
+   "configs": 41,
    "top": [
     {
      "combo": [
@@ -4374,7 +4374,7 @@
       ]
      ],
      "count": 4,
-     "share": 10.3
+     "share": 9.8
     },
     {
      "combo": [
@@ -4400,7 +4400,7 @@
       ]
      ],
      "count": 3,
-     "share": 7.7
+     "share": 7.3
     },
     {
      "combo": [
@@ -4426,7 +4426,7 @@
       ]
      ],
      "count": 3,
-     "share": 7.7
+     "share": 7.3
     }
    ]
   },

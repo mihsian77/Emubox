@@ -26,7 +26,7 @@
         ]
       },
       "updatedAt": 1798422463000,
-      "stars": 1581
+      "stars": 1591
     },
     {
       "id": "whitebelyash",
@@ -49,7 +49,7 @@
         ]
       },
       "updatedAt": 1789825063000,
-      "stars": 512
+      "stars": 513
     },
     {
       "id": "k11mch1",
@@ -67,7 +67,7 @@
         ]
       },
       "updatedAt": 1794107793000,
-      "stars": 5245
+      "stars": 5246
     },
     {
       "id": "mrpurple",
@@ -88,7 +88,7 @@
         ]
       },
       "updatedAt": 1797016339000,
-      "stars": 1088
+      "stars": 1094
     },
     {
       "id": "banner",
@@ -123,8 +123,8 @@
           "710-720-Test"
         ]
       },
-      "updatedAt": 1798752631000,
-      "stars": 352
+      "updatedAt": 1798845111000,
+      "stars": 355
     },
     {
       "id": "s1mptom",
@@ -213,8 +213,8 @@
           "720"
         ]
       },
-      "updatedAt": 1798442507000,
-      "stars": 186
+      "updatedAt": 1798814866000,
+      "stars": 189
     },
     {
       "id": "panvk-g720",
@@ -234,7 +234,7 @@
         ]
       },
       "updatedAt": 1791605440000,
-      "stars": 59
+      "stars": 60
     }
   ],
   "qualcommSources": [
@@ -247,7 +247,7 @@
       "filters": [
         "Qualcomm"
       ],
-      "stars": 1581,
+      "stars": 1591,
       "updatedAt": 1798422463000
     },
     {
@@ -260,7 +260,7 @@
         "Qualcomm Driver",
         "Qualcomm"
       ],
-      "stars": 5245,
+      "stars": 5246,
       "updatedAt": 1794107793000
     },
     {
@@ -291,7 +291,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/nicholasx417/WinNative-Components/refs/heads/main/contents.json",
       "description": "WinNative 与 Winlator 的自动构建组件，含 Sarek 与 GPLAsync 分支。",
       "experimental": true,
-      "updatedAt": 1798725391000
+      "updatedAt": 1798814043000
     },
     {
       "id": "banner-components",
@@ -299,7 +299,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/The412Banner/winlator-contents/main/contents.json",
       "description": "Winlator 夜间构建的组件清单。",
       "experimental": true,
-      "updatedAt": 1798716990000
+      "updatedAt": 1798805697000
     },
     {
       "id": "ref4ik",
